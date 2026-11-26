@@ -1,0 +1,150 @@
+_id: Cxj95E865XDu0Kg2
+name: 'Salarian: Lystheni'
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <p><em>Variant of @UUID[Compendium.me5e.species.Item.X89OuSwrD94u6Xou]{Salarian}.</em></p><p>The Lystheni are an
+      &quot;offshoot&quot; of the salarians, unwelcome in Council space. They may be found living among batarians,
+
+      exiled quarians, and other galactic refuse at the Omega station. Little is known about Lystheni other than they
+      are
+
+      considerably stronger, durable, and live longer lives. There are rumors on the extranet that their genes have
+
+      been spliced with Krogan DNA, though there is no evidence to support the claim.</p>
+
+      <p>If you choose to play a Lystheni, replace the Ability Score Increase, High-Speed Metabolism, and Twice as
+      Bright
+
+      with the following.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lystheni
+  advancement:
+    - _id: irSYm16hvOgcwc6c
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 1
+          dex: 0
+          con: 1
+          int: 1
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: u7mCVVikVtjJ5AO5
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: ''
+    - _id: qlBiX2zhjhOJVOzT
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.59jgifup6OV4pHuZ
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.X8TNkMuoac0vsc1i
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.IGHRx6M9zA8Wq5xB
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.82bdO0e2ipSfk3KB
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: G7VS4RHOXn49sj9O
+      type: ItemGrant
+      level: 0
+      title: Salarian Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.X8TNkMuoac0vsc1i
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.dlCCWEOkaguoAhUW
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.82bdO0e2ipSfk3KB
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.cvC2YwiR02lp4dQm
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: nyQwN4LRehMz8Ygi
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lystheni
+    galaxy: null
+    group: null
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Cxj95E865XDu0Kg2'

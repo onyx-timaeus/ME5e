@@ -1,0 +1,148 @@
+_id: nl4J7moHKyOGQ67b
+name: Biotic Slash
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>The next time you hit a creature with a melee weapon attack during the power's duration, increase the density
+      of the
+
+      weapon dealing an extra 2d8 force damage to the target. This damage detonates primed targets.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      extra damage dealt by the
+
+      attack increases by 2d8 for each slot above the 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power
+      you may instead learn one advanced version.</em></p><ul><li><strong>Improved Damage.</strong> Increase the damage
+      die to 2d12</li><li><strong>Destined Hit.</strong> Gain a +5 bonus to your next melee weapon attack roll</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-slash
+  activation:
+    type: bonus
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - detonates
+  activities:
+    31Ilz43FCsTvFkjI:
+      _id: 31Ilz43FCsTvFkjI
+      type: damage
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        critical:
+          allow: false
+        parts:
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-slash
+    classes:
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - damage
+      - buff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!nl4J7moHKyOGQ67b'

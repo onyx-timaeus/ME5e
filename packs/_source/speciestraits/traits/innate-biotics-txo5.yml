@@ -1,0 +1,52 @@
+_id: tXO5hypWyMHhuwdv
+name: Innate Biotics
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>You learn two biotic cantrips of your choice. In addition, choose one 1st-level biotic power of your choice.
+
+      You learn that power and can cast it at 1st-level level. Once you cast it, you must finish a long rest before you
+      can
+
+      cast it again. Wisdom is your powercasting modifier for these powers.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: innate-biotics
+  requirements: Asari, Ardat-Yakshi
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: innate-biotics
+    species:
+      - asari
+      - ardat-yakshi
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!tXO5hypWyMHhuwdv'

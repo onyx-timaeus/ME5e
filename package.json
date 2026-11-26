@@ -1,0 +1,42 @@
+{
+  "scripts": {
+    "build": "npm run build:code && npm run build:css && npm run build:db",
+    "build:clean": "node ./utils/packs.mjs package clean",
+    "build:code": "rollup me5e.mjs -f es -o me5e-compiled.mjs -p node-resolve -m --sourcemapFile me5e.mjs",
+    "build:css": "lessc less/me5e.less me5e.css --source-map",
+    "build:db": "node ./utils/packs.mjs package pack",
+    "build:json": "node ./utils/packs.mjs package unpack",
+    "build:source": "node ./utils/packs.mjs package unpack",
+    "compile": "npm run build:db",
+    "extract": "npm run build:source",
+    "lint": "eslint --ext .mjs --ignore-path .gitignore ./",
+    "lint:fix": "eslint --ext .mjs --ignore-path .gitignore ./ --fix",
+    "watch": "less-watch-compiler less/ ./ me5e.less --source-map",
+    "build:n7": "node ./utils/n7/import-n7.mjs",
+    "rebrand": "node ./utils/rebrand.mjs",
+    "build:all": "npm run rebrand && npm run build:n7 && node ./utils/n7/build-lang.mjs && npm run build",
+    "package": "node ./utils/package.mjs",
+    "validate": "node ./utils/n7/validate.mjs",
+    "test": "node ./utils/n7/test-mechanics.mjs"
+  },
+  "devDependencies": {
+    "@babel/eslint-parser": "^7.22.15",
+    "@foundryvtt/foundryvtt-cli": "^1.0.0-rc.4",
+    "@rollup/plugin-node-resolve": "^15.2.1",
+    "eslint-plugin-jsdoc": "^46.5.0",
+    "fancy-log": "^2.0.0",
+    "js-yaml": "^4.1.0",
+    "less": "^4.2.0",
+    "less-watch-compiler": "^1.16.3",
+    "rollup": "^3.29.5",
+    "yargs": "^17.7.2"
+  },
+  "name": "me5e",
+  "description": "Mass Effect 5e system for Foundry VTT, built on the dnd5e engine",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onyx-timaeus/me5e.git"
+  },
+  "author": "Onyx Timaeus"
+}

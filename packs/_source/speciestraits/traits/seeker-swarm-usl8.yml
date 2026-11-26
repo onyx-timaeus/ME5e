@@ -1,0 +1,60 @@
+_id: usl80D6r53Eh9fZD
+name: Seeker Swarm
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Seeker Swarm
+
+      As an action, you call three seeker swarms that orbit around you. The swarms remain for 1 hour or until you
+      dismiss
+
+      them as a bonus action. While active, you may use a bonus action to expend one to three swarms that hit a creature
+
+      of your choice within 60 meters. A swarm deals 1d4 + 1 necrotic damage to its target and detonates any primed
+
+      condition (this damage bypasses shields). If you expend more than one swarm, they all strike simultaneously, and
+      you
+
+      can direct them to hit one creature or several.</p>
+
+      <p>Once you use this feature, you must take a long rest before using it again.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: seeker-swarm
+  requirements: Awakened Collector
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: seeker-swarm
+    species:
+      - awakened-collector
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!usl80D6r53Eh9fZD'

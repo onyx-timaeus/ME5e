@@ -1,0 +1,108 @@
+_id: eNgicieHj8RhdjH4
+name: N7 Defender Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Defender Armor is a variation on the N7 Special Forces’ combat gear, built to protect soldiers in
+      long-running engagements where reinforcements may be sparse. When the wearer fires a weapon, the suit's computers
+      divert energy from the main power cell to the gun's kinetic coils, offering an extra punch. The Defender's storage
+      compartments are designed to hold spare thermal clips, while capacitors throughout the armor provide extra power
+      to shields during critical moments in battle. The armor also comes with an injection system built into the suit
+      and neural-linked bio-monitors that help adjust the wearer's breathing rate and adrenaline levels.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      </ul><p><strong>Armor set:</strong> n-7-defender</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: n-7-defender-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 25000
+    denomination: cr
+  rarity: rare
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: n-7-defender
+effects:
+  - _id: 0Qem3JtrYZ4izbqn
+    name: N7 Defender Helmet
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!eNgicieHj8RhdjH4.0Qem3JtrYZ4izbqn'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: n-7-defender-helmet
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!eNgicieHj8RhdjH4'

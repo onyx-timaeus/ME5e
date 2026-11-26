@@ -1,0 +1,71 @@
+_id: 5eLZIDPQhZkYhL1x
+name: Flash_Hypno.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>This program activates strobes in the user's visor/eyewear with 3 powerful charges. You can expend 1 charge as
+      an
+
+      action to attempt to charm a sentient creature (Intelligence score of 4 or more) with which you have eye contact
+
+      within 12 meters. It must make a DC 13 Charisma saving
+
+      throw, and does so with advantage if you or your companions are fighting it. If it fails the saving throw, it is
+
+      charmed by you for 1 hour or until your companions do anything harmful to it. The charmed creature
+
+      regards you as a friendly acquaintance. When the effect ends, the creature knows it was charmed by you.</p>
+
+      <p>Your omni-tool regains all expended charges after a long rest, provided that the program is Active.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: flash-hypno-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: flash-hypno-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5eLZIDPQhZkYhL1x'

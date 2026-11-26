@@ -1,0 +1,70 @@
+_id: lryAklBqg5NINNaI
+name: Blood Rage
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>When you are reduced to 0 hit points but not killed outright, you can choose to not fall unconscious and enter
+      a
+
+      blood rage instead. When you enter your blood rage, you lose concentration on any powers you are maintaining.</p>
+
+      <p>The blood rage lasts for 1 minute. It ends early if you regain hit points or if your turn ends and
+
+      you haven’t attacked a hostile creature or taken damage since the end of your last turn.</p>
+
+      <p>For the duration, you are immune to being charmed or frightened and the only Action you may take is
+
+      either Attack or Dash. You continue to make death saving throws as normal and damage causes death saving throw
+
+      failures. However, no amount of success or failures cause you to stabilize or die until blood rage ends.
+
+      Additionally, when you would receive a death saving throw success you may, instead, remove a death saving throw
+
+      failure, or vice versa.</p>
+
+      <p>When blood rage ends, if you have four or more death saving throw failures, you die. Otherwise,
+
+      you fall unconscious.</p>
+
+      <p>Once you use this feature, you can’t use it again until you finish a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: blood-rage
+  requirements: Krogan, Tank-Bred
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: blood-rage
+    species:
+      - krogan
+      - tankbred
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lryAklBqg5NINNaI'

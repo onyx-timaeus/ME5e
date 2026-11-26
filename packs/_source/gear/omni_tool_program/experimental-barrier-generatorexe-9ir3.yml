@@ -1,0 +1,89 @@
+_id: 9Ir3Y5m9J20FWrcf
+name: Experimental_Barrier_Generator.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>Convert 10 omni-gel into 1d4+4 black beads that measure 0.4 meters in diameter but weigh nothing. These beads
+      are held
+
+      in place on the user's wrist by the omni-tool's hard light field.</p>
+
+      <p>As an action, you can launch a bead at a target location within 36 meters. The bead explodes on impact and is
+      destroyed. Each
+
+      creature within a 6-meter radius of where the bead landed must make a DC 13 Dexterity saving throw or take 5d4
+      Force damage.
+
+      A sphere of transparent biotic energy then encloses that area for 1 minute. Any creature that fails its save and
+      is
+
+      completely within the area is trapped inside this sphere. Creatures that succeeded their saves or are partially
+      within
+
+      the area are pushed away from the center of the sphere until they are no longer inside it.</p>
+
+      <p>Only breathable air can pass through the sphere's wall. No attack or other effect penetrate it.</p>
+
+      <p>An enclosed creature can use its action to push against the sphere's wall, moving the sphere up to half the
+      creature's
+
+      walking speed.</p>
+
+      <p>The sphere can be picked up, and its altered mass causes it to weigh only half a kilogram (~ 1lb). regardless
+      of the
+
+      weight of creatures inside.</p>
+
+      <p><strong>Single-use</strong>: Once you use this program, it deletes itself from your omni-tool.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: experimental-barrier-generator-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: experimental-barrier-generator-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!9Ir3Y5m9J20FWrcf'

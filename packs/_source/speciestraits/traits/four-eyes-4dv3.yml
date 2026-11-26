@@ -1,0 +1,59 @@
+_id: 4dV3aj0gdwZv9cf6
+name: Four Eyes
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>You have proficiency in the Perception skill and you can take the Search action as a bonus action on each of
+      your turns.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: four-eyes
+  requirements: Batarian
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: v8zqDwLj40IY23Y5
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:prc
+        choices: []
+      value:
+        chosen: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: four-eyes
+    species:
+      - batarian
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!4dV3aj0gdwZv9cf6'

@@ -1,0 +1,87 @@
+_id: z1RKi4U7HWZW3ZOD
+name: Weapon of Choice
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>By 3rd level, you have undergone extensive training with a single weapon type. Choose a weapon type which
+      becomes your Weapon of Choice.
+
+      When you are holding your Weapon of Choice you gain a set of abilities that are fueled by special dice called
+      superiority dice.
+
+      You may spend 1 month of intensive training to exchange your Weapon of Choice with another weapon type.</p>
+
+      <p><strong>Superiority Dice</strong>: You have four superiority dice, which are d8s. A superiority die is expended
+      when you use it.
+
+      You regain all of your expended superiority dice when you finish a short or long rest.</p>
+
+      <p>You can expend superiority dice to gain a number of different benefits:</p>
+
+      <ul>
+
+      <li>When you make a weapon attack against a creature with your Weapon of Choice, you can expend one superiority
+      die to add
+
+      it to the attack roll. You can use this ability before or after making the attack roll, but before any of the
+      effects of
+
+      the attack are applied.</li>
+
+      <li>When you damage a creature with a weapon attack from your Weapon of Choice, you can expend one superiority die
+      to add
+
+      it to the damage roll. You can use this ability after rolling damage. If the attack causes the target to make a
+      Constitution
+
+      saving throw to maintain concentration, it has disadvantage on that save.</li>
+
+      <li>When you are hit by a melee attack, if you are currently holding your Weapon of Choice, you can expend one
+      superiority
+
+      die as a reaction, adding the number rolled to your AC. If the attack still hits, you take half damage from
+      it.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: weapon-of-choice-1
+  requirements: Weapon Master 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: weapon-of-choice-1
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!z1RKi4U7HWZW3ZOD'

@@ -1,0 +1,255 @@
+_id: IKTt1iYbftB0ojws
+name: Asari
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Homeworld</dt><dd>Thessia</dd><dt>Biotic
+      Potential</dt><dd>All</dd><dt>Age</dt><dd>Asari are very long-lived and can reach ages of over 1000
+      years.</dd><dt>Alignment</dt><dd>Asari are biased towards goodness, but exhibit a range of alignments not
+      dissimilar to humans. Most Maiden stage asari are chaotic, Matrons level out to neutral, Matriarchs are heavily
+      lawful.</dd><dt>Size</dt><dd>Asari have builds incredibly similar to female humans. Your size is
+      Medium.</dd><dt>Skin</dt><dd>Light or Dark Blue (rarely Green)</dd><dt>Eyes</dt><dd>Blue, Red, Orange, or Black
+      (Embrace Eternity!)</dd></dl><p>Asari are a species of elegant, mono-gendered humanoids. The asari resemble female
+      humans with blue or purple skin and a
+
+      crest of rigid tentacles in place of hair. Despite their feminine appearance, asari have little use for gender or
+
+      gender roles, though they often use female pronouns and gendered language. They possess a unique method of
+      reproduction
+
+      initiated by a &quot;mind meld&quot; which links the asari's nervous system with a partner-even one of a different
+      species-to
+
+      randomize genes to create asari offspring. Asari have an innate biotic ability and don't require a biotic implant
+      to
+
+      manipulate mass effect fields.</p>
+
+      <h3>Unmatched Patience</h3>
+
+      <p>Because of their long lifespan, asari tend to have a &quot;long view&quot; not common in other species. When
+      they encounter a new
+
+      species or situation, the asari are more comfortable with an extended period of passive observation and study than
+      immediate action.
+
+      They invite new species of advanced development to join the galactic community, knowing that their ideals and
+      beliefs will
+
+      inevitably influence the existing culture.</p>
+
+      <h3>Mothers of the Galaxy</h3>
+
+      <p>Asari reproduction is very different from other forms of sexual reproduction. When a meld for reproduction is
+      initiated, the
+
+      asari accesses her partner's genes and subconsciously uses them as an algorithmic seed to remap genes into a
+      unique set of DNA.
+
+      The offspring resulting from such interspecies pairings are always asari as no DNA is taken from the partner.
+      Instead,
+
+      the asari uses the meld to explore her partner's genetic heritage and pass desirable traits on to any offspring
+      and
+
+      as a &quot;map&quot; to randomize the genes of the offspring.</p>
+
+      <p>Asari believe that their offspring acquire the best qualities of the &quot;father&quot; from the melded genes.
+      Therefore, they frown
+
+      upon intraspecies conception, since genetic traits and cultural insight is gained from mating outside their
+      species, so
+
+      it's considered wasteful for asari to reproduce together. The results of such unions are occasionally referred to
+      as
+
+      &quot;purebloods&quot;, a great insult among contemporary asari. A rare genetic defect known as Ardat-Yakshi,
+      which makes
+
+      asari destroy the partner's mind during melding, occurs much more frequently among the daughters of
+      purebloods.</p>
+
+      <h3>Maiden, Matron, Matriarch</h3>
+
+      <p>Asari pass through three climacteric life stages, marked by biochemical and physiological changes. The
+      <strong>Maiden</strong> stage
+
+      begins at puberty and is marked by the drive to explore and experience. Most young asari are curious and restless,
+      and
+
+      it is not uncommon for many to try their hand at dancing in bars or working as mercenaries during this time. The
+      <strong>Matron</strong>
+
+      stage of life begins around the age of 350, though it can be triggered earlier if the individual melds frequently.
+      This
+
+      period is marked by a desire to settle in one area and raise children. The <strong>Matriarch</strong> stage begins
+      around 700 years
+
+      of age, or earlier if the individual melds rarely. Matriarchs become active in their community as sages and
+      councilors,
+
+      dispensing wisdom from centuries of experience. Their knowledge and guidance may be one reason why Matriarchs are
+      rarely seen outside asari space.
+
+      However, each stage can be started whenever an asari feels that she has reached the correct level of maturity.</p>
+
+      <h3>Asari Names</h3>
+
+      <p>Asari are given a personal name by their parents and take the surname of their mothers, even if the child has 2
+      asari
+
+      parents. Outside of asari communities, they normally do not use their surnames and prefer to introduce themselves
+      with
+
+      their personal name only. Matriarchs are addressed as &quot;Matriarch&quot; but other titles may be used for
+      matriarchs in prestigious positions.</p>
+
+      <p><strong>Personal Names</strong>: Aeian, Aethyta, Aleena, Alestia, Aria, Batha, Benezia, Dahlia, Falere, Irissa,
+      Jona, Liara, Lidanya,
+
+      Liselle, Mallene, Morinth, Nassana, Nyxeris, Pelessaria, Rana, Rila, Samara, Sarissa, Shiala, Tela, Tevos,
+      Treeya</p>
+
+      <p><strong>Surnames</strong>: Ateyne, B'Sayle, Calis, D'Layne, D'Nava, D'Ysesan, Dantius, Iallis, Iasava, Janieri,
+      Kelis, M'Loari, M'Taros,
+
+      Makenus, Nuwani, Sedela, Sederis, T'Goni, T'Loak, T'Soni, Thanoptis, Theris, V'Lanis, V'Nato, V'Tizor, Vasir</p>
+
+      <p></p><h3>Life Stage</h3><p>Asari pass through three climacteric life stages, marked by biochemical and
+      physiological changes. As an asari, you
+
+      choose which life stage you are in, gaining additional traits based on the stage.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: asari
+  advancement:
+    - _id: dbqlQb4Km9o7iHd6
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 1
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: VoeILEB2J7JucEdG
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: Asari have builds incredibly similar to female humans. Your size is Medium.
+    - _id: sKpqOQl14kjKlKd6
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.tXO5hypWyMHhuwdv
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.r3mDa8OowTOsfKO8
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 90t0ZUvViacj7ko4
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+          - languages:standard:asari
+        choices: []
+      value:
+        chosen: []
+    - _id: r1mckQgJ6mx79dLi
+      type: ItemChoice
+      level: 0
+      title: Life Stage
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.Lzg5Nq047uM2Ghz3
+          - uuid: Compendium.me5e.speciestraits.Item.ht9qc2i5YKLLr2xK
+          - uuid: Compendium.me5e.speciestraits.Item.yG3wWVYdqx9dR04W
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: asari
+    galaxy: milky_way
+    group: primary
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!IKTt1iYbftB0ojws'

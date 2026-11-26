@@ -1,0 +1,107 @@
+_id: 88khjTXf8t2IxtcA
+name: Destructive Charging
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 15th level, when your hologram is destroyed, you can recharge your shields by taking advantage of the freed
+      up
+
+      RAM from your omni-tool. When your hologram is destroyed because it took damage, you can recharge your
+
+      shields by 2d6 + your Constitution modifier. If this would bring you above your shield's max value, the
+
+      overflowing shield points are instead transformed into temporary health points, which persist for 1 hour.</p>
+
+      <p>You can use this feature a number of times equal to your proficiency modifier, and regain all uses when you
+      finish a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: destructive-charging
+  requirements: Holo-Operative 15
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '@prof'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    tfJdVi0va26ChSlK:
+      _id: tfJdVi0va26ChSlK
+      type: utility
+      name: Destructive Charging
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 15
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: destructive-charging
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!88khjTXf8t2IxtcA'

@@ -1,0 +1,63 @@
+_id: JP2evth0n9q7a46f
+name: Sneak Attack
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Beginning at 1st level, you know how to strike subtly and exploit a foe's distraction. Once per turn, you can
+
+      deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The
+      attack must
+
+      be made with a melee or ranged weapon.</p>
+
+      <p>You don't need advantage on the attack roll if another enemy of the target is within 2 meters of it, that enemy
+      isn't incapacitated,
+
+      and you don't have disadvantage on the attack roll.</p>
+
+      <p>The amount of the extra damage increases as you gain levels in this class, as shown in the Sneak Attack column
+      of the
+
+      Infiltrator table.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sneak-attack
+  requirements: Infiltrator 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sneak-attack
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!JP2evth0n9q7a46f'

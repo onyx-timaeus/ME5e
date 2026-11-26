@@ -1,0 +1,55 @@
+_id: rw3rsWhcQ8WzEmA3
+name: Hardened Weave
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>A complex filament network of element zero microcores combined with advanced firewall technology provides
+      protection against both biotic and tech attacks.</em></p><p>Resistance to cold, fire, force, lightning, and
+      necrotic damage types.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hardened-weave
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 250000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hardened-weave
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!rw3rsWhcQ8WzEmA3'

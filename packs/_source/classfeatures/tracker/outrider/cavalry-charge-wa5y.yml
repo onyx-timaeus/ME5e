@@ -1,0 +1,57 @@
+_id: Wa5yKQp6ZYMmhRix
+name: Cavalry Charge
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 14th level, your capabilities of overwhelming the enemy with a sudden charge extends to your
+      allies.
+
+      Creatures have had their movement speed increased by Leading the Charge gain the effects of Shock Cavalry for as
+
+      long as their movement speed is increased.</p>
+
+      <p>The DC for your allies attempting to frighten targets is the same as your DC. A creature can only be
+
+      frightened by the effects of Shock Cavalry once, and cannot be frightened of multiple users of Shock Cavalry.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cavalry-charge
+  requirements: Outrider 14
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cavalry-charge
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Wa5yKQp6ZYMmhRix'

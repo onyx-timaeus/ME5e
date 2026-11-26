@@ -1,0 +1,61 @@
+_id: D0bfaUgNSx1kjrLL
+name: Integrated Protection
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Your body has built-in defensive layers, which can be enhanced with armor:</p>
+
+      <ul>
+
+      <li>You can equip only armor with which you have proficiency. To equip armor other than a shield,
+
+      you must incorporate it into your body over the course of 1 hour, during which you remain in
+
+      contact with the armor. To unequip armor, you must spend 1 hour removing it.</li>
+
+      <li>You can rest while equipping or unequipping armor in this way.</li>
+
+      </ul>
+
+      <p>While you inhabit this mobile platform, the armor incorporated into your body can’t be removed against your
+      will.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: integrated-protection
+  requirements: Geth
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: integrated-protection
+    species:
+      - geth
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!D0bfaUgNSx1kjrLL'

@@ -1,0 +1,67 @@
+_id: LXy02yc285KtlMR5
+name: The Right Cantrip for the Job
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Your expertise in multiple fields allows you to creatively apply your powers, and if you can't, you can quickly
+      find
+
+      one that does fit to your situation.</p>
+
+      <p>You have 2 cantrip slots. Each slot must always be occupied by a cantrip of different origin - one Combat and
+      one Biotic.
+
+      On a Short Rest, you can change any of the two to any other cantrip.</p>
+
+      <p>At 10th level, you can choose one augmentation for each.</p>
+
+      <p>In addition, when you finish a short rest, you can select 3 non-Intelligence based skills. Your skillful
+      execution
+
+      allows you to add your Intelligence modifier to those skills, in addition to the standard modifier.</p>
+
+      <p>All of the biotic cantrips available to the Sentinel are available to the Explorer. All of the combat cantrips
+
+      available to the Infiltrator are available to the Explorer.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: the-right-cantrip-for-the-job
+  requirements: Explorer 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: the-right-cantrip-for-the-job
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!LXy02yc285KtlMR5'

@@ -1,0 +1,69 @@
+_id: oSuTd1O67UMCGYLM
+name: Tank Imprints
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>The tank has imparted knowledge into you via imprints. You gain proficiency with one weapon of your choice, one
+      skill
+
+      of your choice, and one tool of your choice.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tank-imprints
+  requirements: Tank-Bred
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: rwCw19eeAex1wZ6Z
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - skills:*
+          - count: 1
+            pool:
+              - weapon:*
+          - count: 1
+            pool:
+              - tool:*
+      value:
+        chosen: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tank-imprints
+    species:
+      - tankbred
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!oSuTd1O67UMCGYLM'

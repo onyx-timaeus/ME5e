@@ -1,0 +1,492 @@
+_id: KFS20BERt5ymmeTs
+name: Musician
+type: class
+img: icons/tools/instruments/harp-yellow-teal.webp
+system:
+  description:
+    value: >-
+      <aside class="notable"><p><strong>Homebrew</strong> class by Spagheddy.</p></aside><p><em>Musicians are beings who
+      dedicate their lives to inspiring others.</em></p><p>As old as stories themselves, Musicians are beings who
+      dedicate their lives to inspiring others. Their outlooks vary:
+
+      cult leaders, entertainers, even war criers. It matters not. All that matters is that they listen to the music
+
+      of the spheres... and through them, others can hear whispers of it.</p><h3>Hit Points</h3><p><strong>Hit
+      Dice:</strong> 1d6 per musician level<br><strong>Hit Points at 1st Level:</strong> 6 + your Constitution
+      modifier<br><strong>Hit Points at Higher Levels:</strong> 1d6 (or 4) + your Constitution modifier per level after
+      1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> Light Armor</p><p><strong>Weapons:</strong> Heavy Pistols,
+      and choose one from Melee, SMGs, Sniper Rifles, and Shotguns</p><p><strong>Saving Throws:</strong> Charisma,
+      Wisdom</p><p><strong>Skills:</strong> Performance and choose three from Acrobatics, Athletics, Deception,
+      Electronics, Engineering, History, Intimidation, Persuasion, Science, Sleight of Hand, and Vehicle
+      Handling</p><h3>Starting Equipment</h3><ul><li>(a) Omni-Blade (b) Omni-Hammer or (c) Riot Shield</li><li>(a) M-3
+      Predator or (b) M-92 Mantis or (c) M-23 Katana or (d) M-6 Shuriken</li><li>Light Stock Armor</li></ul><h2>Musician
+      Progression</h2><table><thead><tr><th>Level</th><th>Prof</th><th>Features</th><th>Tech points</th><th>Tech point
+      limit</th></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.2TR3Vukc6bL05bcd]{Musician's
+      Inspiration},
+      @UUID[Compendium.me5e.classfeatures.Item.uvunqLGOuS7QTeIz]{Powercasting}</td><td>2</td><td>1</td></tr><tr><td>2nd</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.vLqO3L0uDZajoupC]{Musician's
+      Touch}</td><td>3</td><td>1</td></tr><tr><td>3rd</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.15RMpFBNRnwl0M0a]{Soothing
+      Music}, Subclass feature</td><td>4</td><td>1</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score
+      Improvement</td><td>5</td><td>1</td></tr><tr><td>5th</td><td>+3</td><td>@UUID[Compendium.me5e.classfeatures.Item.eOo45EzO7ReQ9SIX]{Deck
+      Charger}, @UUID[Compendium.me5e.classfeatures.Item.4M3gqLOmAJA2PnCB]{Musician's Inspiration
+      (d8)}</td><td>7</td><td>2</td></tr><tr><td>6th</td><td>+3</td><td>@UUID[Compendium.me5e.classfeatures.Item.qEe92cr8i8s3NjKv]{Pump
+      Up}</td><td>9</td><td>2</td></tr><tr><td>7th</td><td>+3</td><td>Subclass
+      feature</td><td>11</td><td>2</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score
+      Improvement</td><td>14</td><td>2</td></tr><tr><td>9th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.0QbKQI2N7zZYrZnF]{Flow}</td><td>16</td><td>2</td></tr><tr><td>10th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.DL0UDquNHjUsVMiJ]{Musician's
+      Inspiration (d10)}</td><td>19</td><td>3</td></tr><tr><td>11th</td><td>+4</td><td>Subclass
+      feature</td><td>22</td><td>3</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score
+      Improvement</td><td>25</td><td>3</td></tr><tr><td>13th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.QZe1FrhSs05EvUPM]{Wild
+      Crowd}</td><td>27</td><td>3</td></tr><tr><td>14th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.EWtKLI3VIbyHd1G8]{Arpeggio}</td><td>27</td><td>3</td></tr><tr><td>15th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.8YCwUGz8NAhsV8OL]{Musician's
+      Inspiration (d12)}</td><td>30</td><td>4</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score
+      Improvement</td><td>30</td><td>4</td></tr><tr><td>17th</td><td>+6</td><td>Subclass
+      feature</td><td>34</td><td>4</td></tr><tr><td>18th</td><td>+6</td><td>@UUID[Compendium.me5e.classfeatures.Item.ARlI73G955ob2F4q]{Efficient
+      Inspiration}</td><td>34</td><td>4</td></tr><tr><td>19th</td><td>+6</td><td>Ability Score
+      Improvement</td><td>40</td><td>4</td></tr><tr><td>20th</td><td>+6</td><td>Subclass
+      feature</td><td>40</td><td>4</td></tr></tbody></table><h2>Subclasses</h2><ul><li>@UUID[Compendium.me5e.subclasses.Item.Mht8mpcKjrG6bjQ7]{Operatic}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.5JI1YrXIYJ6OZ8Ud]{Techno}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.V5DjB08Mh1rDjzzk]{Tradition}
+      <em>(homebrew, Spagheddy)</em></li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: musician
+  levels: 1
+  hd:
+    denomination: d6
+    spent: 0
+    additional: ''
+  advancement:
+    - _id: yzzKKCC7RpdCsCk7
+      type: HitPoints
+      configuration: {}
+      value: {}
+      title: Hit Points
+    - _id: Ses141B5C6nVmsat
+      type: Trait
+      level: 1
+      title: Saving Throws
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - saves:cha
+          - saves:wis
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: XU5Y1NoRjX2Jj066
+      type: Trait
+      level: 1
+      title: Armor
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: zIbRjav42luxGgK1
+      type: Trait
+      level: 1
+      title: Weapons
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:hp
+        choices:
+          - count: 2
+            pool:
+              - weapon:mel
+              - weapon:sg
+              - weapon:sr
+              - weapon:smg
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: lNLXosxs1VKWnLp2
+      type: Trait
+      level: 1
+      title: Skills
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:prf
+        choices:
+          - count: 3
+            pool:
+              - skills:acr
+              - skills:ath
+              - skills:dec
+              - skills:ele
+              - skills:eng
+              - skills:his
+              - skills:itm
+              - skills:per
+              - skills:sci
+              - skills:slt
+              - skills:veh
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: 3iAmVzaVlIaUEvPs
+      type: ItemGrant
+      level: 1
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.2TR3Vukc6bL05bcd
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.uvunqLGOuS7QTeIz
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: jYy64Q0xQgKkCL61
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.vLqO3L0uDZajoupC
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: aehypVDLnOuHPSEF
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.15RMpFBNRnwl0M0a
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: hjkOLRtf918gq1rG
+      type: ItemGrant
+      level: 5
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.eOo45EzO7ReQ9SIX
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.4M3gqLOmAJA2PnCB
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: ksb3Arn1BwkyhMy2
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.qEe92cr8i8s3NjKv
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: zZa505B7g49hjBDm
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.0QbKQI2N7zZYrZnF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: kcHPbkXbHPhcKWl7
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.DL0UDquNHjUsVMiJ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: Jt1v4fOjXg6Pq649
+      type: ItemGrant
+      level: 13
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.QZe1FrhSs05EvUPM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: uCCTcHq9ZgMeXxG5
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.EWtKLI3VIbyHd1G8
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: aLkwLRyJPAOmEVWs
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.8YCwUGz8NAhsV8OL
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 1LfXeZBxhijt4SjU
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.ARlI73G955ob2F4q
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: DCuXejrd8oQWkfuJ
+      type: ScaleValue
+      title: Tech points
+      configuration:
+        identifier: tech-points
+        type: number
+        scale:
+          '1':
+            value: 2
+          '2':
+            value: 3
+          '3':
+            value: 4
+          '4':
+            value: 5
+          '5':
+            value: 7
+          '6':
+            value: 9
+          '7':
+            value: 11
+          '8':
+            value: 14
+          '9':
+            value: 16
+          '10':
+            value: 19
+          '11':
+            value: 22
+          '12':
+            value: 25
+          '13':
+            value: 27
+          '15':
+            value: 30
+          '17':
+            value: 34
+          '19':
+            value: 40
+        distance:
+          units: ''
+      value: {}
+    - _id: yf0JP3HuDlleM1on
+      type: ScaleValue
+      title: Tech point limit
+      configuration:
+        identifier: tech-point-limit
+        type: number
+        scale:
+          '1':
+            value: 1
+          '5':
+            value: 2
+          '10':
+            value: 3
+          '15':
+            value: 4
+        distance:
+          units: ''
+      value: {}
+    - _id: eaj2uUeOXExBkgTr
+      type: Subclass
+      level: 3
+      title: Subclass
+      configuration: {}
+      value: {}
+    - _id: LCAQvV7fgjXpbYSm
+      type: AbilityScoreImprovement
+      level: 4
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: RE1HHv3vkbxXg4kD
+      type: AbilityScoreImprovement
+      level: 8
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: tFtEP4cFh7xyT82Y
+      type: AbilityScoreImprovement
+      level: 12
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: uMi5abLjV7bjQGpo
+      type: AbilityScoreImprovement
+      level: 16
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: jqz0354h0nWNHfdh
+      type: AbilityScoreImprovement
+      level: 19
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+  spellcasting:
+    progression: musician
+    ability: cha
+    preparation:
+      formula: ''
+  primaryAbility:
+    value:
+      - cha
+    all: false
+  startingEquipment: []
+  wealth: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: musician
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!KFS20BERt5ymmeTs'

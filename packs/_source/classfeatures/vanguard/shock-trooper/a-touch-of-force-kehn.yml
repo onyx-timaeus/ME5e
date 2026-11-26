@@ -1,0 +1,106 @@
+_id: KEhNowrxmgsCpuoM
+name: A Touch of Force
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 14th level, you gain the ability to augment your weapons with your barrier. As a bonus action, you can
+      expend
+
+      up to 3 barrier ticks to grant one weapon you're carrying a bonus to damage rolls equal to the number
+
+      of barrier ticks spent. The additional damage is force damage and can detonate primed targets. This effect lasts
+
+      1 minute.</p>
+
+      <p>Once you use this feature, you can't use it again until you finish a short or long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: a-touch-of-force
+  requirements: Shock Trooper 14
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    UxZINxWSZ84uW9pS:
+      _id: UxZINxWSZ84uW9pS
+      type: utility
+      name: A Touch of Force
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: a-touch-of-force
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!KEhNowrxmgsCpuoM'

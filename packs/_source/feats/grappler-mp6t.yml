@@ -1,0 +1,58 @@
+_id: Mp6Ta77SKQbOvNl2
+name: Grappler
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>Hold your own in close-quarters grappling</em></p><p>You’ve developed the skills necessary to hold your own
+      in close-quarters grappling. You gain the following benefits:</p>
+
+      <ul>
+
+      <li>You have advantage on attack rolls against a creature you are grappling.</li>
+
+      <li>You can use your action to try to pin a creature grappled by you. To do so, make another grapple check. If you
+      succeed, you and the creature are both restrained until the grapple ends.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: grappler
+  requirements: Strength 13 or higher
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: grappler
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Mp6Ta77SKQbOvNl2'

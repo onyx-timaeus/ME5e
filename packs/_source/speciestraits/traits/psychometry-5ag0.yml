@@ -1,0 +1,58 @@
+_id: 5Ag0uzWFCD4efhwF
+name: Psychometry
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>While in physical contact with a creature or object, you can recall its experiences. If you touch an object or
+
+      creature and concentrate on it for 1 minute, you learn a few basic facts about it. You gain a mental image from
+      the object
+
+      or creature's point of view, learning of any events that have occurred within 12 meters  of the
+
+      object or creature within the past 24 hours. If in contact with an object, you see the last creature to
+
+      hold the object, regardless of how long ago it was last handled.</p>
+
+      <p>You may use your psychometry once per long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: psychometry
+  requirements: Prothean, No Avatar
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: psychometry
+    species:
+      - prothean
+      - prothean-no-avatar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5Ag0uzWFCD4efhwF'

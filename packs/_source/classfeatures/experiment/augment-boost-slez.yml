@@ -1,0 +1,60 @@
+_id: sLEZX9Yxo6LnKZOn
+name: Augment Boost
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 9th level, you've been with your Main Augment enough that you feel even more comfortable while using it.
+
+      Depending on your choice of Augment at 3rd level, you gain new features.</p>
+
+      <p><strong>Boosted Weaponry</strong>: If your weapon was melee, you can now either grant it the Reach property or
+      change its damage type to Lightning or Fire. If your weapon was ranged, you can give it the Arc property or change
+      its damage type to Force or Radiant. You can change your choice at the end of each short rest.</p>
+
+      <p><strong>Boosted Processor</strong>: Your processor now grants you expertise in one other skill of your choice,
+      and you have advantage on Wisdom and Dexterity saving throws.</p>
+
+      <p><strong>Boosted Plating</strong>: Whenever you would suffer physical damage (slashing, bludgeoning or piercing)
+      to your health, you subtract an amount of damage from each hit equal to your proficiency modifier.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: augment-boost
+  requirements: Experiment 9
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 9
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: augment-boost
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!sLEZX9Yxo6LnKZOn'

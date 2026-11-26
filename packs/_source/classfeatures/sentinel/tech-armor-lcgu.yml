@@ -1,0 +1,186 @@
+_id: lcgU9i9vjevxR9cR
+name: Tech Armor
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You've bolstered your armor with a powerful, defense-oriented AI. As a bonus action or as a reaction to taking
+      damage,
+
+      activate your Tech Armor.</p>
+
+      <p>When activated, tech armor creates a new kinetic barrier with additional hit points equal to the sum of your
+      sentinel level
+
+      and powercasting modifier, multiplied by 2. When you have tech armor hit points and take damage, the tech armor
+      hit points
+
+      are lost first, and any leftover damage carries over to your shields and/or normal hit points. Tech armor lasts 1
+      minute
+
+      or until it has 0 hit points remaining.</p>
+
+      <p>While tech armor is active, you can use your action to overload it. Each creature within 4 meters must make a
+      Constitution
+
+      saving throw. On a failed save, a creature takes force damage equal to the remaining hit points of your tech
+      armor,
+
+      or half as much on a successful one.</p>
+
+      <p>You can use Tech Armor twice between long rests.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tech-armor
+  requirements: Sentinel 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '2'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    nq1g50wJX6fXTaWa:
+      _id: nq1g50wJX6fXTaWa
+      type: utility
+      name: Activate Tech Armor
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: or reaction to taking damage
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+    SSuRLSixFs0AvzT2:
+      _id: SSuRLSixFs0AvzT2
+      type: save
+      name: Overload Tech Armor
+      img: ''
+      sort: 1
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: true
+        template:
+          type: radius
+          size: '4'
+          units: m
+          contiguous: false
+        affects:
+          type: creature
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - custom:
+              enabled: true
+              formula: '@me5e.techArmor.value'
+            types:
+              - force
+            number: null
+            denomination: null
+            bonus: ''
+            scaling:
+              mode: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tech-armor
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lcgU9i9vjevxR9cR'

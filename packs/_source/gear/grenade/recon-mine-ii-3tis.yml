@@ -1,0 +1,127 @@
+_id: 3TISZmnPsEsi8F1p
+name: Recon Mine II
+type: consumable
+img: icons/weapons/thrown/grenade-round.webp
+system:
+  description:
+    value: >-
+      Launch a recon mine to a target location you can see within 12 meters. It first sticks to the target then scans
+      creatures within a 12-meter cone. Each creature within the cone or enters the cone suffers a -1 penalty to its AC
+      and cannot benefit from being invisible. A creature can only be affected by this penalty once per combat. A
+      creature can spot the mine with a DC 10 Wisdom (Perception) check and disarm it with a DC 13 Intelligence
+      (Electronics) check. If a creature fails to disarm the mine, it detonates; you may detonate the mine with a bonus
+      action; and, the mine has an AC 10 and detonates when hit by a weapon attack roll. When the mine detonates, each
+      creature within a 2-meter-radius sphere centred on the mine must make a DC 13 Dexterity saving throw. A creature
+      suffers 2d4 thunder damage on a failed save or half as much damage on a successful one.
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: recon-mine-ii
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 3500
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities:
+    QAK5eqKAZnMsP78O:
+      _id: QAK5eqKAZnMsP78O
+      type: save
+      name: Throw
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 2
+            denomination: 4
+            bonus: ''
+            types:
+              - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: '10'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: recon-mine-ii
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3TISZmnPsEsi8F1p'

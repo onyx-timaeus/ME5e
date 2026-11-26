@@ -1,0 +1,53 @@
+_id: f0NZ7UIFKxZ5lt1Q
+name: Probability Modulator
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>An advanced VI embedded in the strike of the weapon that reads kinetic vibrations and learns to increase
+      the probability of vicious blows.</em></p><p>Attacks made with this weapon score a critical hit on a roll of 19 or
+      20.</p><p><strong>Mod slot:</strong> Weapon (melee)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: probability-modulator
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 42000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: probability-modulator
+    mod:
+      type: weapon
+      placement: strike
+      availability:
+        - melee
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!f0NZ7UIFKxZ5lt1Q'

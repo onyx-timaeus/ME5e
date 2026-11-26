@@ -1,0 +1,57 @@
+_id: 0C41jVsb0jQ5Hw8W
+name: High-Velocity Barrel I
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Increase bullet velocity to ensure bullets pierce armor.</em></p><p>When you roll a 1 on a damage die for
+      an attack you make with this weapon, you can reroll the die and must use the new roll, even if the new roll is a
+      1.</p><p><strong>Mod slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: high-velocity-barrel-i
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 20000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: high-velocity-barrel-i
+    mod:
+      type: weapon
+      placement: barrel
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0C41jVsb0jQ5Hw8W'

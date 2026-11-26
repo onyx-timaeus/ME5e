@@ -1,0 +1,165 @@
+_id: 82ruvvFjUYLuBody
+name: Flak Cannon
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>As an Attack action, you load and fire krogan-designed shells that burst into shrapnel upon impact. Choose a
+      target location
+
+      within range. Each creature in a 4-meter-radius sphere centered on the point of impact of the shell must make a
+      Dexterity
+
+      saving throw (DC 8 + proficiency bonus + DEX modifier). A target takes 2d6 piercing damage on a failed save,
+
+      or half as much damage on a successful one.</p>
+
+      <p>You have 3 charges of Flak Cannon. You regain all of your charges on a long rest.</p>
+
+      <p>This feature's damage increases by 2d6 when you reach 5th level (4d6), 11th level (6d6), 17th level
+      (8d6)</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Shredder.</strong> If a creature with 0 shield points takes damage from Flak
+      Cannon, it becomes wounded. A wounded creature takes 1d4 damage from blood loss at the start of each of its turns.
+      A wounded creature can make a DC 15 Constitution saving throw, ending the effect on a success. Alternatively, any
+      creature (including the wounded creature), can make a DC 15 Wisdom (Medicine) check or use a charge of Medi-gel,
+      ending the effect on a success.</li><li><strong>Stunner.</strong> When you attack with Flak Cannon, you can choose
+      to fire concussive blasts dealing no damage. Creatures within the sphere must instead make a Constitution saving
+      throw. On a failed save, a creature becomes stunned until the start of your next turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: flak-cannon
+  activation:
+    type: action
+    value: 1
+    condition: Replaces one attack
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '12'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '4'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: '3'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    njgajTj755VvTMWq:
+      _id: njgajTj755VvTMWq
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: Replaces one attack
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: dex
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: flak-cannon
+    classes:
+      - soldier
+      - tracker
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!82ruvvFjUYLuBody'

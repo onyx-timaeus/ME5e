@@ -1,0 +1,460 @@
+_id: dK76B76KWnAipdaF
+name: Explorer
+type: class
+img: icons/tools/navigation/map-chart-tan.webp
+system:
+  description:
+    value: >-
+      <aside class="notable"><p><strong>Homebrew</strong> class by Spagheddy.</p></aside><p><em>Be it unknown tech,
+      thunderous combat or explosive biotics, you can deal with any situation that comes your way.</em></p><p>Eager to
+      explore the far reaches of the galaxy, you developed your abilities to the point where you only need your
+
+      brains and some gumption to handle any problem. Be it unknown tech, thunderous combat or explosive biotics, you
+      can deal with any situation that comes your way.</p><h3>Hit Points</h3><p><strong>Hit Dice:</strong> 1d8 per
+      explorer level<br><strong>Hit Points at 1st Level:</strong> 8 + your Constitution modifier<br><strong>Hit Points
+      at Higher Levels:</strong> 1d8 (or 5) + your Constitution modifier per level after
+      1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> Light Armor, Medium Armor</p><p><strong>Weapons:</strong>
+      Heavy Pistols, Melee and two of Assault Rifle, Sniper Rifle, Shotgun or SMG</p><p><strong>Saving Throws:</strong>
+      Intelligence, Dexterity</p><p><strong>Skills:</strong> Choose four of any skills</p><h3>Starting
+      Equipment</h3><ul><li>One common starter weapon of your choice</li><li>One Omni Weapon</li><li>(a) Light Stock
+      Armor or (b) Medium Stock Armor</li></ul><h2>Explorer
+      Progression</h2><table><thead><tr><th>Level</th><th>Prof</th><th>Features</th><th>Barrier uses</th><th>Barrier
+      ticks</th></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.sPCeME2rqpeJO3Co]{Barrier},
+      @UUID[Compendium.me5e.classfeatures.Item.RlJkL2VT0n6s3qp6]{Powercasting},
+      @UUID[Compendium.me5e.classfeatures.Item.LXy02yc285KtlMR5]{The Right Cantrip for the
+      Job}</td><td>2</td><td>3</td></tr><tr><td>2nd</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.Iyj6P60OtcAGQ2jd]{Boost
+      Weapon}, @UUID[Compendium.me5e.classfeatures.Item.nvybQiFLP9y5xnSq]{Fighting Style},
+      @UUID[Compendium.me5e.classfeatures.Item.IUbvosRxR0XxtZzo]{Personal
+      Armament}</td><td>2</td><td>3</td></tr><tr><td>3rd</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.2FIn1hd4Lv0O0usy]{Explorer's
+      Ingenuity}, Subclass feature</td><td>3</td><td>3</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score
+      Improvement</td><td>3</td><td>4</td></tr><tr><td>5th</td><td>+3</td><td>Subclass
+      feature</td><td>4</td><td>4</td></tr><tr><td>6th</td><td>+3</td><td>@UUID[Compendium.me5e.classfeatures.Item.PFu4T7MYiGzvuT4t]{Blink},
+      Ability Score
+      Improvement</td><td>4</td><td>4</td></tr><tr><td>7th</td><td>+3</td><td>—</td><td>4</td><td>5</td></tr><tr><td>8th</td><td>+3</td><td>Ability
+      Score Improvement</td><td>4</td><td>5</td></tr><tr><td>9th</td><td>+4</td><td>Subclass
+      feature</td><td>4</td><td>5</td></tr><tr><td>10th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.SMJBnuwEh71W1eQF]{Diagnostic
+      Drone}, @UUID[Compendium.me5e.classfeatures.Item.gnQlpn2LUG9vy8W8]{The Right Cantrip for the
+      Job}</td><td>5</td><td>6</td></tr><tr><td>11th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.wdg17EcxENFjw4Zt]{Improved
+      Boost}</td><td>5</td><td>6</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score
+      Improvement</td><td>5</td><td>6</td></tr><tr><td>13th</td><td>+5</td><td>—</td><td>5</td><td>7</td></tr><tr><td>14th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.s9EPzeurZeDlA4Qd]{Burst
+      Savant}</td><td>5</td><td>7</td></tr><tr><td>15th</td><td>+5</td><td>Subclass
+      feature</td><td>5</td><td>8</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score
+      Improvement</td><td>5</td><td>8</td></tr><tr><td>17th</td><td>+6</td><td>—</td><td>6</td><td>8</td></tr><tr><td>18th</td><td>+6</td><td>—</td><td>6</td><td>9</td></tr><tr><td>19th</td><td>+6</td><td>Ability
+      Score
+      Improvement</td><td>6</td><td>9</td></tr><tr><td>20th</td><td>+6</td><td>@UUID[Compendium.me5e.classfeatures.Item.1XpcM4jztUSFWzVu]{True
+      Explorer}</td><td>6</td><td>9</td></tr></tbody></table><h2>Subclasses</h2><ul><li>@UUID[Compendium.me5e.subclasses.Item.D7rDHaLMvql0vYzT]{Path
+      of Cyber} <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.cltmeTZy8vYh6wGv]{Path of
+      Eezo} <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.lIZ10CzhJUTm3kNn]{Path of the
+      Voidhopper} <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.jFLUjvVKWCW7SwVt]{Path of
+      War} <em>(homebrew, Spagheddy)</em></li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: explorer
+  levels: 1
+  hd:
+    denomination: d8
+    spent: 0
+    additional: ''
+  advancement:
+    - _id: Q5RRJsLTkDIuG0LA
+      type: HitPoints
+      configuration: {}
+      value: {}
+      title: Hit Points
+    - _id: s0k2AruX68d7VekC
+      type: Trait
+      level: 1
+      title: Saving Throws
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - saves:int
+          - saves:dex
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: GMoQAkCX4O4vM538
+      type: Trait
+      level: 1
+      title: Armor
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+          - armor:med
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: 1ec4fz0rDUpVn0cZ
+      type: Trait
+      level: 1
+      title: Weapons
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:hp
+          - weapon:mel
+        choices:
+          - count: 2
+            pool:
+              - weapon:ar
+              - weapon:sg
+              - weapon:smg
+              - weapon:sr
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: QGtZ9y2GFCYSqRCW
+      type: Trait
+      level: 1
+      title: Skills
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 4
+            pool:
+              - skills:acr
+              - skills:ath
+              - skills:dec
+              - skills:ele
+              - skills:eng
+              - skills:his
+              - skills:itm
+              - skills:inv
+              - skills:med
+              - skills:prc
+              - skills:prf
+              - skills:per
+              - skills:sci
+              - skills:slt
+              - skills:ste
+              - skills:sur
+              - skills:veh
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: 8pS2AxTg0AxGIt6q
+      type: ItemGrant
+      level: 1
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.sPCeME2rqpeJO3Co
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.RlJkL2VT0n6s3qp6
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.LXy02yc285KtlMR5
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: kPKKVo76AAVBfbcF
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Iyj6P60OtcAGQ2jd
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.nvybQiFLP9y5xnSq
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.IUbvosRxR0XxtZzo
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 4mcrx0asWkefH8vD
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.2FIn1hd4Lv0O0usy
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: iDGRkIi2jizD2EpP
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.PFu4T7MYiGzvuT4t
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: iEF4KTpUioy9SLlN
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.SMJBnuwEh71W1eQF
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.gnQlpn2LUG9vy8W8
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: o2Y788oLQQnTZ6P9
+      type: ItemGrant
+      level: 11
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.wdg17EcxENFjw4Zt
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: XlG7f18Bh3b1d3E4
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.s9EPzeurZeDlA4Qd
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: wiYNQeR0AqPPYL48
+      type: ItemGrant
+      level: 20
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.1XpcM4jztUSFWzVu
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: VOtpvQKlxYtZoMRy
+      type: ScaleValue
+      title: Barrier uses
+      configuration:
+        identifier: barrier-uses
+        type: number
+        scale:
+          '1':
+            value: 2
+          '3':
+            value: 3
+          '5':
+            value: 4
+          '10':
+            value: 5
+          '17':
+            value: 6
+        distance:
+          units: ''
+      value: {}
+    - _id: xhQVJB0UQ27t1XZf
+      type: ScaleValue
+      title: Barrier ticks
+      configuration:
+        identifier: barrier-ticks
+        type: number
+        scale:
+          '1':
+            value: 3
+          '4':
+            value: 4
+          '7':
+            value: 5
+          '10':
+            value: 6
+          '13':
+            value: 7
+          '15':
+            value: 8
+          '18':
+            value: 9
+        distance:
+          units: ''
+      value: {}
+    - _id: NF1KMk0aa7bwZbSn
+      type: Subclass
+      level: 3
+      title: Subclass
+      configuration: {}
+      value: {}
+    - _id: zIOBgVdnVW4SRXWW
+      type: AbilityScoreImprovement
+      level: 4
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: MX5IKu7tMvkLlczj
+      type: AbilityScoreImprovement
+      level: 6
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: CIGXJEzH0FYh9xma
+      type: AbilityScoreImprovement
+      level: 8
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: Uvh1e9sOXAtEte96
+      type: AbilityScoreImprovement
+      level: 12
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: vpn3lLIt6wmywKAX
+      type: AbilityScoreImprovement
+      level: 16
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: eihsu2CR9ahxyBK1
+      type: AbilityScoreImprovement
+      level: 19
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+  spellcasting:
+    progression: explorer
+    ability: int
+    preparation:
+      formula: ''
+  primaryAbility:
+    value:
+      - int
+      - dex
+    all: false
+  startingEquipment: []
+  wealth: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: explorer
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!dK76B76KWnAipdaF'

@@ -1,0 +1,128 @@
+_id: qYi6PvBPNF7iAI24
+name: Reaver/Enforcer
+type: subclass
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p>Focusing on using your Blade Armor, you developed a brutal and swift fighting style all about closing distances
+      quickly and expanding your uses of Blade Armor.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.SXKZOou2PCMlYSku]{Grapple Spikes}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.VV7JNpxWsC73fWvn]{War Machine}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.OIhMGa4ZgDRLddoo]{Lunge}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.as0pHdR1Jiysrems]{Barbed Strikes}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.7fG7k11yIyOTIfNo]{Ripper}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.ZvY02uZIpzCbDWp6]{Adrenaline Frenzy}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: reaver-enforcer
+  classIdentifier: soldier
+  advancement:
+    - _id: 2ilSysNKMtlwCQ9z
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.SXKZOou2PCMlYSku
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.VV7JNpxWsC73fWvn
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: aXuFJSGyEpP5SuyQ
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.OIhMGa4ZgDRLddoo
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: bne0tZbTrvm7pZZ0
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.as0pHdR1Jiysrems
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: bf4fs6iwbOXLILDt
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.7fG7k11yIyOTIfNo
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 67HEgnxGvtdk983z
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.ZvY02uZIpzCbDWp6
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: reaver-enforcer
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qYi6PvBPNF7iAI24'

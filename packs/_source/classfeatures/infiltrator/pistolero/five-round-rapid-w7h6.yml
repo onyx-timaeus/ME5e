@@ -1,0 +1,62 @@
+_id: w7H6FRqh8EFkFcV2
+name: Five Round Rapid
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 17th level, when you take the Attack action with a Heavy Pistol, you can chose to fire your pistol a number
+      of times
+
+      equal to your proficiency modifier. These shots can be aimed at one person or at several, and Sneak Attack can be
+
+      applied once to each person you aim at if they fulfill the conditions for Sneak Attack.</p>
+
+      <p>Once you use this feature, your weapon runs out of Heat (no matter how much heat remained in your weapon) and
+      must
+
+      be reloaded and cooled down using an action on your next turn. You must use an action to do this: it cannot be
+
+      reduced to a bonus action by any means, and it can't be done as part of the Attack action via Lightning Reload.
+
+      Until you take this special reload action, your pistol is jammed and cannot fire.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: five-round-rapid
+  requirements: Pistolero 17
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 17
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: five-round-rapid
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!w7H6FRqh8EFkFcV2'

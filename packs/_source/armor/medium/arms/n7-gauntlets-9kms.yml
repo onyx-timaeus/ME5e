@@ -1,0 +1,73 @@
+_id: 9KMSZ92TQtaU0rxT
+name: N7 Gauntlets
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>A combination of fabric armor with kinetic padding and plates of ablative ceramic for
+      protection.</em></p><ul>
+
+      <li>You are considered proficient with this armor even if you lack proficiency with medium
+
+      armor.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> n-7</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: n-7-gauntlets
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 25800
+    denomination: cr
+  rarity: rare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: n-7
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: n-7-gauntlets
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!9KMSZ92TQtaU0rxT'

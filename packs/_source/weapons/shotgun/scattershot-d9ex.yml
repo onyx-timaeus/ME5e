@@ -1,0 +1,157 @@
+_id: D9EXp8UULMVSiwmx
+name: Scattershot
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: |-
+      <p>The Scattershot does not use thermal clips. Instead, use a d4 to track the &quot;heat&quot;. Whenever you make
+      a ranged attack with the weapon, spin down the die 1 face. Every round that you don't fire the
+      weapon, spin the die up 1 face. This represents the weapon internally cooling off. If you ever spin
+      down the die to 0, the weapon jams and cannot be fired again this combat.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: scattershot
+  quantity: 1
+  weight:
+    value: 9
+    units: kg
+  price:
+    value: 39000
+    denomination: cr
+  rarity: rare
+  type:
+    value: shotgun
+    baseItem: ''
+  damage:
+    base:
+      number: 2
+      denomination: 8
+      bonus: ''
+      types:
+        - force
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 12
+    long: 24
+    reach: null
+    units: m
+  uses:
+    max: '4'
+    spent: 0
+    recovery: []
+  properties:
+    - two
+    - hvy
+    - hipFire
+    - spc
+    - vented
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    dA1Vvkj2HA7muFdG:
+      _id: dA1Vvkj2HA7muFdG
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: scattershot
+    heat: 4
+    slots: 2
+    manufacturer: remnant
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!D9EXp8UULMVSiwmx'

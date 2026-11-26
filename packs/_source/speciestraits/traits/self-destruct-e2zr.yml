@@ -1,0 +1,178 @@
+_id: e2Zrh15ZozXOBN0O
+name: Self Destruct
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>If you have less than half your hit points remaining, you can use your reaction to initiate a self-destruct
+      sequence.
+
+      If you do so, each creature within 4 meters of you must make a Dexterity saving throw. The DC of this saving throw
+      is
+
+      equal to 15 plus your proficiency bonus. On a failed save, a creature suffers fire damage equal to 8d6 + your
+
+      remaining hit points, or half as much on a successful save. Then, you drop to 0 hit points and suffer one death
+
+      saving throw failure.</p>
+
+      <p>After you use your this trait, you cannot do so again until you’ve successfully reinstalled your explosive
+      devices.
+
+      The process takes 4 hours and 5,000 credits worth of explosives.</p>
+
+      <h5>Variant: Aftermath</h5>
+
+      <p>After you use this trait, roll a d8 and consult the Self Destruct Aftermath table. The result of the d8
+
+      indicates the parts of your hardware that are irreparable and must be replaced. When you are stabilized or healed
+      you
+
+      suffer the effect listed in the table which persists until you can purchase or find replacement parts and install
+      them.
+
+      Typically installation requires 4 hours of work and a successful DC 15 Intelligence (Engineering) or (Electronics)
+      check.</p>
+
+      <p>You cannot use Self Destruct again until all of your parts are replaced.</p>
+
+      <p><strong>Self Destruct Aftermath</strong></p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Effect</th>
+
+      <th>Replacement Cost</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Damage to voice and expression modulators. You have disadvantage on Charisma checks and saving throws.</td>
+
+      <td>1,000 credits</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Damage to auxiliary CPUs. You have disadvantage on Intelligence checks and saving throws.</td>
+
+      <td>1,000 credits</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Damage to power modulators. You have disadvantage on all ability checks.</td>
+
+      <td>2,000 credits</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Loss of 1 arm. You cannot perform tasks or take actions that would require two hands.</td>
+
+      <td>2,000 credits</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Loss of 1 leg. Your speed becomes 6 meters, you cannot take the Dash action, and you have disadvantage on
+      Dexterity saving throws.</td>
+
+      <td>2,000 credits</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Loss of one leg and one arm. Combined effects of 4 and 5 on this table.</td>
+
+      <td>4,000 credits</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>Loss of lower body. Your speed becomes 2 meters, you cannot take the Dash action, and you automatically fail
+      Dexterity saving throws.</td>
+
+      <td>5,000 credits</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>Loss of both arms. You cannot wield weapons or cast powers.</td>
+
+      <td>4,000 credits</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: self-destruct
+  requirements: LOKI
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: self-destruct
+    species:
+      - hardware-loki
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!e2Zrh15ZozXOBN0O'

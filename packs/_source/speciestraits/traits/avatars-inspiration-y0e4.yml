@@ -1,0 +1,64 @@
+_id: y0e4vAlafczyT3dq
+name: Avatar's Inspiration
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>You can inspire others by being an exemplar of your selected virtue, allowing creature’s to gain an Avatar’s
+
+      Inspiration die; a d4.</p>
+
+      <p>Once within the next 10 minutes, the creature can roll the die and add the number rolled to one ability check,
+
+      attack roll, or saving throw it makes. The creature can wait until after it rolls the d20 before deciding to use
+
+      the Avatar’s Inspiration die, but must decide before the GM says whether the roll succeeds or fails. Once the
+
+      Avatar’s Inspiration die is rolled, it is lost. A creature can have only one Avatar’s Inspiration die at a
+      time.</p>
+
+      <p>Your chosen avatar identifies the conditions that allow granting Avatar’s Inspiration.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: avatars-inspiration
+  requirements: Humor, Leadership, Sacrifice, Strength, Tranquility, Vengeance
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: avatars-inspiration
+    species:
+      - avatar-humor
+      - avatar-leadership
+      - avatar-sacrifice
+      - avatar-strength
+      - avatar-tranquility
+      - avatar-vengeance
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!y0e4vAlafczyT3dq'

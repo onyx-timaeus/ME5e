@@ -1,0 +1,143 @@
+_id: GTySDWe3pOd2DxGL
+name: Reaper
+type: subclass
+img: icons/magic/life/heart-cross-strong-flame-purple-orange.webp
+system:
+  description:
+    value: >-
+      <p>Your implants come from a race beyond organic understanding. In exchange for your servitude, you were given
+
+      awesome power. Now, you act as the harbinger for your benefactors.</p><h3>Features</h3><ul><li>1st:
+      @UUID[Compendium.me5e.classfeatures.Item.CxA1WMB4A9PejYvF]{Reaper Scar}</li><li>2nd:
+      @UUID[Compendium.me5e.classfeatures.Item.wROYWP3ue73iTpg9]{Exploit: Excruciate}</li><li>6th:
+      @UUID[Compendium.me5e.classfeatures.Item.Mg93emuKqB6wb0ZY]{Aura of Dominance}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.65rAhYybWh3b1qzm]{Exploit: Torture}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.7MFS7yYH62vMqkdT]{Feeblemind}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.O5gG74UT8NZgFUwy]{Apex Augments}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: reaper
+  classIdentifier: experiment
+  advancement:
+    - _id: H3hUXbKC6fDgn9Dz
+      type: ItemGrant
+      level: 1
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.CxA1WMB4A9PejYvF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: rjkaoqQjQVM66nqm
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.wROYWP3ue73iTpg9
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: QEWN6vEx0KOim905
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Mg93emuKqB6wb0ZY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: qhXz8aktiCEhwvj8
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.65rAhYybWh3b1qzm
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: y7hNlwLgVg7bHR2Z
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.7MFS7yYH62vMqkdT
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: rEeKe4D7f9nXEHYf
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.O5gG74UT8NZgFUwy
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: reaper
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!GTySDWe3pOd2DxGL'

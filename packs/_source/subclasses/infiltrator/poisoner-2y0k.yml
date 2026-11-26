@@ -1,0 +1,121 @@
+_id: 2Y0kkoEthCzn74yU
+name: Poisoner
+type: subclass
+img: icons/magic/perception/silhouette-stealth-shadow.webp
+system:
+  description:
+    value: >-
+      <p>You know that poisoning is a subtle art that takes time and effort to learn. Fortunately, you have both,
+
+      and have learned to create potent poisons that can affect even the hardiest of
+      targets.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.kZkD2fnauhUQX7Pa]{Sneak
+      Toxin}</li><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.rHyKMZ3cEKoYOZhQ]{Venom Arsenal}</li><li>9th:
+      @UUID[Compendium.me5e.classfeatures.Item.H2buV3KojmsS5O4d]{Injection}</li><li>9th:
+      @UUID[Compendium.me5e.classfeatures.Item.Gut5HTQ77AgcK1z0]{Sneak Toxin}</li><li>13th:
+      @UUID[Compendium.me5e.classfeatures.Item.2VoDufOOebar8leU]{Amplified Venom}</li><li>13th:
+      @UUID[Compendium.me5e.classfeatures.Item.561Gm1qjjU2rQZqc]{Sneak Toxin}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.gyZI0yR3jIix3hC8]{Fulminate}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.qe9qja64uMvINNGF]{Sneak Toxin}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: poisoner
+  classIdentifier: infiltrator
+  advancement:
+    - _id: d4IpLjae33x6VDCw
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.kZkD2fnauhUQX7Pa
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.rHyKMZ3cEKoYOZhQ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: X5aJt3RhmlUhNW8K
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.H2buV3KojmsS5O4d
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.Gut5HTQ77AgcK1z0
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 3yhXlK55kZhMF0TT
+      type: ItemGrant
+      level: 13
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.2VoDufOOebar8leU
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.561Gm1qjjU2rQZqc
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: rrcQf9L2boUGjR7R
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.gyZI0yR3jIix3hC8
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.qe9qja64uMvINNGF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: poisoner
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2Y0kkoEthCzn74yU'

@@ -1,0 +1,55 @@
+_id: oFarsb1ETVIyLmJB
+name: Reactive Kinetic Compensator
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>A vi-response program that generates a burst of hard light between the layers of the user's armor to reduce
+      trauma from otherwise-lethal hits.</em></p><p>Any critical hit against you becomes a normal hit.</p><p><strong>Mod
+      slot:</strong> Armor (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: reactive-kinetic-compensator
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 20000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: reactive-kinetic-compensator
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!oFarsb1ETVIyLmJB'

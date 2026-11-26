@@ -1,0 +1,100 @@
+_id: ug6RcDYuNxngJMKd
+name: Biotic Bull Rush
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you learn the charge cantrip. If you have already learned it, you may learn a new cantrip
+      instead.</p>
+
+      <p>The distance of charge is now 24 meters. When you use your action to cast charge, you may use a bonus action to
+      shove or make one
+
+      weapon attack against the target. You gain +5 to the attack’s damage roll or shove the target 6 meters. To shove a
+      target this
+
+      way, it must be no more than one size larger than you.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-bull-rush
+  requirements: Shock Trooper 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    XsHw1YMPKzagZOEd:
+      _id: XsHw1YMPKzagZOEd
+      type: utility
+      name: Biotic Bull Rush
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-bull-rush
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ug6RcDYuNxngJMKd'

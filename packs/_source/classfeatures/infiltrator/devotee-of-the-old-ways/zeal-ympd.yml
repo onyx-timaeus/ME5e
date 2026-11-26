@@ -1,0 +1,128 @@
+_id: YMpDp1PyBC7bkkkC
+name: Zeal
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 13th level, your prayers have become more sincere, and the gods grant you more benefits for them. During a
+      short
+
+      rest, you can chose one of the three gods you worship - Amonkira, Arashu or Kalahira - to become your focus, which
+
+      strengthens the effects of their respective Prayers.</p>
+
+      <p><strong>Kalahira</strong>: The prayers of a zealous devotee of the Goddess of the Afterlife are a powerful
+      thing.
+
+      When an ally within 10 meters of you loses their last hit point, you can spend your reaction to
+
+      cause them to instead be reduced to 1 hit point. This effect only works once per long rest per ally.</p>
+
+      <p><strong>Arashu</strong>: The zealous prayers of Arashu nurture and grow your companions to let them reach new
+      heights. When an ally
+
+      within 10 meters suffers a hit from an attack roll, you can spend your reaction to grant them a
+
+      bonus to AC equal to your Wisdom modifier. This can only work once per short rest per ally.</p>
+
+      <p><strong>Amonkira</strong>: Amonkira's prayers make you an even more effective hunter, striking fear into your
+      enemies.
+
+      When you succeed at an attack roll, you can use your reaction to cause bonus damage to your target equal to
+
+      1d6+your level. This can only work a number of times equal to your Wisdom modifier per short rest.</p>
+
+      <p>The prayer you focused on becomes the Zealous prayer, and you cannot benefit from the effects of the normal
+      prayer
+
+      for that god while you have the effects of Zeal on them.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: zeal
+  requirements: Devotee of the Old Ways 13
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    CGk1mVEdVhneDGCa:
+      _id: CGk1mVEdVhneDGCa
+      type: utility
+      name: Zeal
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 13
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: zeal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!YMpDp1PyBC7bkkkC'

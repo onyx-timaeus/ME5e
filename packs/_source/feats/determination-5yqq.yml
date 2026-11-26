@@ -1,0 +1,69 @@
+_id: 5yQQ6F0bsBPJrby5
+name: Determination
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>You are filled with an immense determination that can turn events in your favor.</p>
+      <ul>
+      <li>Increase one ability score of your choice by 1, to a maximum of 20.</li>
+      <li>When you make an attack roll, an ability check, or a saving throw, you can do so with advantage.
+      Once you use this feat, you can’t use it again until you finish a short or long rest.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: determination
+  requirements: Human, Batarian, or Quarian
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: SsLMBSB6svv4u1Fs
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 1
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: determination
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5yQQ6F0bsBPJrby5'

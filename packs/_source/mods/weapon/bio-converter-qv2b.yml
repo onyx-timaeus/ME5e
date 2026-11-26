@@ -1,0 +1,60 @@
+_id: QV2be1yb2XG5U4gW
+name: Bio-Converter
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>An experimental thermal clip replacement that vents heat into the user's armor system. While painful, it is
+      very effective at keeping weapons cool and firing.</em></p><p>When this weapon's heat becomes 0, it immediately
+      gains X heat and you take Xd4 fire damage where X is the maximum
+
+      heat of the weapon. This damage bypasses shields and barriers and cannot be reduced in any way.</p><p><strong>Mod
+      slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bio-converter
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 33000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bio-converter
+    mod:
+      type: weapon
+      placement: magazine
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!QV2be1yb2XG5U4gW'

@@ -1,0 +1,56 @@
+_id: ofHnY0kytjeKb90u
+name: Jump Jets
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Quickly compresses the atmosphere and ejects it from boosters built into the soles of the boots, allowing
+      for longer jumps and brief hovering.</em></p><p>Your jump distance is tripled. If you jump straight up, you can
+      hover at the apex of your jump until the start of your next turn, at which point, you fall slowly back to the
+      ground, taking half of your movement speed for this turn.</p><p><strong>Mod slot:</strong> Armor (legs)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: jump-jets
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 22500
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: jump-jets
+    mod:
+      type: armor
+      placement: legs
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ofHnY0kytjeKb90u'

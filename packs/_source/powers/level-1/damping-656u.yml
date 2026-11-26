@@ -1,0 +1,141 @@
+_id: 656UNUvuIkhoNMSk
+name: Damping
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Target a creature you can see within range and cause interference with their biotic implant and omni-tool,
+      reducing their
+
+      ability to use them effectively. The creature must make a saving throw using its powercasting ability or it
+      suffers a penalty
+
+      to its next biotic or tech power. If the next power it casts requires an attack roll, it has disadvantage on the
+      attack.
+
+      If the next power forces one or more creatures to make a saving throw, those creatures have advantage on the
+      saving throw.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 2nd level or higher, you can
+      affect one additional
+
+      creature for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Cooldown.</strong> If creature that fails its saving
+      throw casts a tech or biotic power, it cannot cast another tech or biotic power until the end of its next
+      turn.</li><li><strong>Power Damping.</strong> Creatures have disadvantage on the saving throw against this
+      power.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: damping
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    FHp6JRYK5qfp370L:
+      _id: FHp6JRYK5qfp370L
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: damping
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - explorer
+    tags:
+      - debuff
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!656UNUvuIkhoNMSk'

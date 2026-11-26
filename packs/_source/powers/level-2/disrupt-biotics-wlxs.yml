@@ -1,0 +1,140 @@
+_id: wLXsRKf7GgrItkgp
+name: Disrupt Biotics
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Attempt to interrupt a creature in the process of casting a biotic power. If the creature is casting a power of
+      2nd level
+
+      or lower, its power fails and has no effect. If it is casting a power of 3rd level or higher, make an ability
+      check
+
+      using your powercasting ability. The DC equals 10 + twice power's level. On a success, the creature's power fails
+      and
+
+      has no effect.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 3rd level or higher, the
+      interrupted power has no
+
+      effect if its level is less than or equal to the level of the power slot you used.</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Lockdown.</strong> If you successfully disrupt the power, you overload the
+      target's biotic implant and it cannot cast biotic powers until the end of its turn.</li><li><strong>Psychic
+      Strain.</strong> If you successfully disrupt the power, the target takes Xd10 psychic damage, where X is the level
+      of the power. Targets take 1d6 psychic damage for disrupted cantrips.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: disrupt-biotics
+  activation:
+    type: reaction
+    value: 1
+    condition: which you take when you see a creature casting a biotic power
+  duration:
+    value: '1'
+    units: inst
+    concentration: false
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 2
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    dzcOnjc2QFH76v06:
+      _id: dzcOnjc2QFH76v06
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: 1
+        condition: which you take when you see a creature casting a biotic power
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: disrupt-biotics
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - explorer
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!wLXsRKf7GgrItkgp'

@@ -1,0 +1,142 @@
+_id: 8KZDEGc54Ou4w5HU
+name: 'Turian: Non-Hierarchy'
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <p><em>Variant of @UUID[Compendium.me5e.species.Item.m7LTJsgTajfxCOPi]{Turian}.</em></p><p>Though uncommon,
+      turians that grow up on other homeworlds may not be raised in the strict bureaucratic society of the
+
+      turian Hierarchy. If you wish to play a Non-Hierarchy turian, you can replace Military Doctrine with
+
+      the following.</p>
+
+      <aside class="notable"><h5>Barefaced Turians</h5>
+
+      <p>During the Unification War, turians began utilizing facial markings to differentiate themselves from members of
+      other
+
+      colonies, a tradition that exists to this day. However, some turians choose not to receive these markings; others
+      may
+
+      have grown up outside of the Hierarchy. Whatever the reason, a barefaced turian is generally associated with
+      someone
+
+      who is beguiling or cannot be trusted in turian society. However, as with any society, an individual’s perception
+      of
+
+      the “bareface” stereotype might be anywhere from extremely potent to completely indifferent. Therefore, the ME5e
+
+      designers believe this stylistic choice should be ruled by the GM during roleplay and not globally codified.</p>
+
+      <p>As a general guideline, GMs may impose disadvantage or increase the DC of Charisma-based skill checks when a
+
+      barefaced turian interacts with a turian with facial markings.</p>
+
+      </aside>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: turian-non-hierarchy
+  advancement:
+    - _id: AFEpfCdao7CNnoPt
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: ''
+    - _id: 0ONQiRBOznsnPC1L
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.6vlj9pR6WTsmAvBG
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.ye435f8sYoIEwvpd
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.tRCjcRomuQoiAaRj
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 2vZQKt8XYxKV6svP
+      type: ItemGrant
+      level: 0
+      title: Turian Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.tRCjcRomuQoiAaRj
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: EUcf2utbPg7HwxpQ
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: turian-non-hierarchy
+    galaxy: null
+    group: null
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!8KZDEGc54Ou4w5HU'

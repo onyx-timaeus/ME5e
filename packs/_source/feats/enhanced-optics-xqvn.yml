@@ -1,0 +1,93 @@
+_id: xqVNi3YlnNGDCmZl
+name: Enhanced Optics
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>Increased vision. Proficiency in Perception, Investigation, and Insight</em></p><p>Your optic nerves have
+      been enhanced by science to perceive more.</p>
+
+      <ul>
+
+      <li>Gain darkvision.</li>
+
+      <li>You now gain proficiency in Perception, Investigation, and Insight. If you are already proficient in any of
+      these, gain
+
+      expertise instead.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: enhanced-optics
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects:
+  - _id: sIIvR58oymeAfiFh
+    name: Enhanced Optics
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.senses.ranges.darkvision
+        mode: 4
+        value: '24'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!xqVNi3YlnNGDCmZl.sIIvR58oymeAfiFh'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: enhanced-optics
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!xqVNi3YlnNGDCmZl'

@@ -1,0 +1,182 @@
+_id: k2jswjJmidOVNOIF
+name: Pull
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Make a ranged power attack on a Medium or smaller creature or object within range. On a hit, you create a mass
+
+      effect field around the target and it becomes <em>lifted</em> 2 meters in the air until the end of your next turn.
+
+      While you maintain this power, as a bonus action, you can move the target up to 4 meters in any direction. If you
+      move the
+
+      target further than 36 meters away from you, the power ends and the target falls to the ground.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, increase
+      the duration.
+
+      1 minute at 2nd level, 10 minutes at 3rd level, and 1 hour at 4th level.</p><h3>Advanced Options</h3><p><em>When
+      you learn this power you may instead learn one advanced version.</em></p><ul><li><strong>Heavy Pull.</strong> You
+      may target a Large or smaller creature or object.</li><li><strong>Grip.</strong> While maintaining this power, you
+      may use your bonus action to increase pressure around the target, dealing 2d6 bludgeoning damage.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: pull
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: round
+    concentration: true
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    wLOXWXw9zKQSHLci:
+      _id: wLOXWXw9zKQSHLci
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: 0063mc8EG1jVkOAq
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts: []
+effects:
+  - _id: 0063mc8EG1jVkOAq
+    name: 'Pull: Lifted'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - lifted
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!k2jswjJmidOVNOIF.0063mc8EG1jVkOAq'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: pull
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!k2jswjJmidOVNOIF'

@@ -1,0 +1,64 @@
+_id: EHQs4NyAebqVeSKd
+name: Cognition_Booster.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>This program diverts positive energy from your omni-tool to the nerve clusters in your brain, accelerating your
+      thought
+
+      processes and critical thinking. Your Intelligence score becomes 19 while this program is active. If your
+      Intelligence
+
+      is equal to or higher than 19, this program has no effect.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cognition-booster-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cognition-booster-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!EHQs4NyAebqVeSKd'

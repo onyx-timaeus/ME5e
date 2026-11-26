@@ -1,0 +1,69 @@
+_id: n8IMQV7sQH6JP4dV
+name: Deflector_Array.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>Developed by technicians who wanted more protection while maintaining light armor, while this program is Active
+      your
+
+      omni-tool generates a form-fitting nano-cloud of hard light atoms around you, invisible to the naked eye. This
+      increases
+
+      the chances that an incoming bullet or attack will be turned aside by the nano-cloud, acting as an extra layer of
+      protection.</p>
+
+      <p>The user gains +2 to AC while not wearing Medium or Heavy Armor. (Anything bulkier than Light
+
+      Armor throws off the cloud's bio-tracking, and renders it ineffective.)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: deflector-array-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: deflector-array-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!n8IMQV7sQH6JP4dV'

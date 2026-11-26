@@ -1,0 +1,135 @@
+_id: pX5frhlMEzjVaw0J
+name: Fortification
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Reinforce your armor using protective Foucault currents. Gain +5 AC until the start of your next turn,
+      including against
+
+      the triggering attack.</p>
+
+      <p>You must finish a short or long rest before you can use this ability again.</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Lasting Fortification.</strong> Fortification lasts an additional
+      turn.</li><li><strong>Venting Fortification.</strong> When fortification ends, the currents are sent to your
+      gauntlets. Your next melee weapon attack is made at advantage and deals an additional 2d10 bludgeoning
+      damage.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fortification
+  activation:
+    type: reaction
+    value: 1
+    condition: which you take when you are targeted by an attack you can see
+  duration:
+    value: '1'
+    units: round
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    hBwx5zmHN5H1uy58:
+      _id: hBwx5zmHN5H1uy58
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: 1
+        condition: which you take when you are targeted by an attack you can see
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fortification
+    classes:
+      - soldier
+      - vanguard
+      - tracker
+    tags:
+      - buff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!pX5frhlMEzjVaw0J'

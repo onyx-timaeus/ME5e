@@ -1,0 +1,54 @@
+_id: w8Rinakrc4Za5qP5
+name: Galaxy of Fantasy Link
+type: tool
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>A massively multiplayer extranet role-playing game based on turian mythology. It has over 11 billion players.
+      The
+
+      recently released expansion Waters of Kolono dominated sales charts and adds 200-300 hours of gameplay. Skilled
+
+      players can earn favors by gathering and trading virtual valuables.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: galaxy-of-fantasy-link
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 250
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: kit
+    baseItem: ''
+  ability: int
+  proficient: null
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: galaxy-of-fantasy-link
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!w8Rinakrc4Za5qP5'

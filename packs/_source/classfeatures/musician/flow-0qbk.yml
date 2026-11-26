@@ -1,0 +1,94 @@
+_id: 0QbKQI2N7zZYrZnF
+name: Flow
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>At 9th level, your music has you and your allies on their feet, ready for action.</p>
+      <p>While you have at least one Inspiration die available, you and your allies increase your movement speed by
+      2 meters. In addition, when you see a creature provoke an attack of opportunity from movement,
+      you can use your reaction to negate that attack of opportunity.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: flow
+  requirements: Musician 9
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    Dv2vsz0o7IlaaGnR:
+      _id: Dv2vsz0o7IlaaGnR
+      type: utility
+      name: Flow
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 9
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: flow
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0QbKQI2N7zZYrZnF'

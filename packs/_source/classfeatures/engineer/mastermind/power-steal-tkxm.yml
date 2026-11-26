@@ -1,0 +1,113 @@
+_id: tKXMVolVWEo9Midi
+name: Power Steal
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 18th level, you gain the ability to clone power effects onto your omni-tool.</p>
+
+      <p>Immediately after a creature casts a power that targets you or includes you in its area of effect, you can use
+      your
+
+      reaction to force the creature to make a saving throw with its powercasting ability modifier. The DC equals your
+      power
+
+      save DC. On a failed save, you negate the power's effect on you and you copy a temporary version of the power onto
+
+      your omni-tool if it is at least 1st level and of a level you can cast (it does not have to be a tech power). For
+      the
+
+      next 8 hours, you know the power and can cast it using your tech points. The creature can't cast that power until
+      the
+
+      8 hours have passed.</p>
+
+      <p>Once you use this feature, you can't use it again until you finish a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: power-steal
+  requirements: Mastermind 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities:
+    WS3CrPNUR6l9cX1b:
+      _id: WS3CrPNUR6l9cX1b
+      type: utility
+      name: Power Steal
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: power-steal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!tKXMVolVWEo9Midi'

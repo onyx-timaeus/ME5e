@@ -1,0 +1,63 @@
+_id: OpIS3A5w4K1DJsAN
+name: Grenade Launcher
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Augment the weapons firing system to explosive projectiles.</em></p><p>The weapon loses the Burst Fire and
+      Double Tap property. Its damage type becomes thunder. When you attack
+
+      with this weapon choose a target location within the weapon's normal range. Each creature within 4 meters
+
+      of the target must make a DC 13 Dexterity saving throw. On a failed save, a target takes thunder damage equal to
+
+      twice the weapon's damage, or half as much on a successful one. Each attack costs 2 heat.</p><p><strong>Mod
+      slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: grenade-launcher
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 48000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: grenade-launcher
+    mod:
+      type: weapon
+      placement: ammo
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!OpIS3A5w4K1DJsAN'

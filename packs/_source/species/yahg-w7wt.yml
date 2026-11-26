@@ -1,0 +1,192 @@
+_id: w7wtSpUgps3OVTdp
+name: Yahg
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Homeworld</dt><dd>Parnack</dd><dt>Age</dt><dd>Yahg have natural lifespans
+      comparable to humans.</dd><dt>Alignment</dt><dd>Yahg are an aggressive species that tend to focus on their own
+      needs over others. Often chaotic, their intentions are generally neutral or evil.</dd><dt>Size</dt><dd>Yahg
+      average around 2 meters tall (between 6' to 8') and weigh between 250 and 350 pounds. Your size is
+      Medium.</dd><dt>Speed</dt><dd>Your speed is not reduced by wearing armor.</dd></dl><p>The yahg are a sentient race
+      of towering humanoids native to the world of Parnack, known for their violent and
+
+      aggressive nature. Consummate predators, the yahg possess unrivaled perceptiveness and mental adaptability.</p>
+
+      <h3>Apex Predator</h3>
+
+      <p>The yahg evolved to fill the niche of apex predator on Parnack. Yahg have four pairs of eyes, each pair
+      designed to
+
+      track and predict the movements of prey. A keen sensitivity to movement and light allows the yahg to easily read
+      the
+
+      body language of any species, making it almost impossible to lie to a yahg.</p>
+
+      <p>They have scaly, partially armored skin, a triangular mouth adorned with sharp teeth, two large horns and
+      facial
+
+      markings on their heads. Their hands each have three fingers which include a thumb, as well as three toes on each
+      foot.</p>
+
+      <p>The yahg possess a large, muscular body, standing over even the krogan, which provides considerable physical
+      strength and agility.</p>
+
+      <h3>Discovery</h3>
+
+      <p>When Parnack was discovered by Citadel Council surveyors in 2125 CE, the yahg were a pre-spaceflight
+      civilization with
+
+      technology equivalent to that of 20th century Earth. A Council delegation of ambassadors made first contact with
+      the
+
+      yahg and attempted to establish diplomatic relations. Unfortunately, the yahg perceived the ambassadors' attitudes
+      and
+
+      behavior as equal individuals instead of subordinates as a sign of contempt, and attacked and massacred the entire
+
+      delegation. Immediately following that incident, the Citadel Council severed all contact with the yahg and
+      declared
+
+      Parnack off-limits. The Council maintains that the yahg's aggression and obsession with control make them poorly
+      suited
+
+      to integrate with the galactic community.</p>
+
+      <h3>Clan Culture</h3>
+
+      <p>Yahg society is built around a pack mentality. A group of yahg will not cooperate until a single leader has
+      attained
+
+      dominance through either social maneuvering or brute force. Once the leader is established, the defeated yahg do
+      not
+
+      hold a grudge and former rivals serve their new superior loyally. Due to this mentality, the concept of equality
+      is
+
+      offensive to them.</p>
+
+      <h3>Yahg Names</h3>
+
+      <p>Yahg individuals typically carry three names with them. The first name is their status name, representing their
+      status
+
+      within their clan. This name can change often. The second name is their isle name, which represents one of the
+
+      continents of Parnack. The final name is their given name.</p>
+
+      <p><strong>Status names</strong>: Bahk (Shamed), Daug (Vanished), Eobath (Champion), Pique (Adored), Wooban
+      (Honored), Yolat (Victorious)</p>
+
+      <p><strong>Clan/Isle names</strong>: Chend, Foesk, Gohm-Hak, Gohm-Nur, Icktah, Kurteck, Koltash, Mokash, Niche,
+      Soltahg</p>
+
+      <p><strong>Given Names</strong>: Bak, Behm, Chok, Dut, Dahm, Fosk, Gur, Kaht, Mos, Nur, Par, Tur</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: yahg
+  advancement:
+    - _id: 12FAb3W7h7drhCR9
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 2
+          dex: 0
+          con: 1
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: aDkFaRjVsknWqRnI
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: Yahg average around 2 meters tall (between 6' to 8') and weigh between 250 and 350 pounds. Your size is Medium.
+    - _id: k7SUqUOyTZMatiXw
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.5iZcycQauo4zllhX
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.bs1lfrPHte4JgVja
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.vqpt4qUjWa6kgK9b
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.c06ZP4uEpf91Zcjz
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: Z9xalDbfakXytxdO
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 14
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: yahg
+    galaxy: milky_way
+    group: villainous
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!w7wtSpUgps3OVTdp'

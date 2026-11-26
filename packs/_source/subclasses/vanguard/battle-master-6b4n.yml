@@ -1,0 +1,133 @@
+_id: 6B4nYfBRB7wNfse9
+name: Battle Master
+type: subclass
+img: icons/magic/movement/trail-streak-impact-blue.webp
+system:
+  description:
+    value: >-
+      <p>Battle masters use their barrier to execute unique maneuvers on the battlefield, controlling and harrying enemy
+      forces.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.0D0RzIHrLVxYb7KL]{Biotic
+      Maneuvers}</li><li>6th: @UUID[Compendium.me5e.classfeatures.Item.CH7u6T8fGHdGLiDS]{Biotic Focus}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.B5HGDfOeQRaMTzI9]{Biotic Maneuvers}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.PeiBAOVLIk66eLUJ]{Improved Barrier}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.9tsn4a66rsNK4bR9]{Biotic Maneuvers}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.1AOM5An2rnd2NYVl]{Extra Attack (2)}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.kcJq5puy2qZH48da]{Improved Barrier}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.HIPUsuUDZq0aEQ4H]{Opportunist}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: battle-master
+  classIdentifier: vanguard
+  advancement:
+    - _id: 0erVsdfxQq0sWmSP
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.0D0RzIHrLVxYb7KL
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: lAWFcdWdLqt6MBXn
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.CH7u6T8fGHdGLiDS
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: CFp8ijbb3H545XX9
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.B5HGDfOeQRaMTzI9
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.PeiBAOVLIk66eLUJ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: qV27RW49S3Su4dYB
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.9tsn4a66rsNK4bR9
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.1AOM5An2rnd2NYVl
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: yJZJKgd7P0DQsIqx
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.kcJq5puy2qZH48da
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.HIPUsuUDZq0aEQ4H
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: battle-master
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!6B4nYfBRB7wNfse9'

@@ -1,0 +1,64 @@
+_id: BlXM4egIenUhw57W
+name: Plasma Charge System
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Augment the weapons firing system to plasma rounds.</em></p><p>The weapon loses the Burst Fire and Double
+      Tap property. Its damage type becomes radiant.
+
+      Hit or miss, each creature within 2 meters of the target takes 2d10 radiant damage.
+
+      Use a bonus action to charge the weapon before firing, consuming 2 heat. If charged, increase the hit or miss
+      radiant
+
+      damage to 4d10.</p><p><strong>Mod slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun,
+      sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: plasma-charge-system
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 69000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: plasma-charge-system
+    mod:
+      type: weapon
+      placement: ammo
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!BlXM4egIenUhw57W'

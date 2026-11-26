@@ -1,0 +1,54 @@
+_id: MrAgpDJdK2TU4XnZ
+name: Teflon Coating
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>A spray of Teflon that reflects multiple types of radiation.</em></p><p>Resistance to radiant
+      damage.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: teflon-coating
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 15000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: teflon-coating
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!MrAgpDJdK2TU4XnZ'

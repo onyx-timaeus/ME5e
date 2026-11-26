@@ -1,0 +1,50 @@
+_id: WtyyfH4P12fcGy04
+name: Grasping Hand of the Universe
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>At 18th level, your Biotic Punch's reach increases to 10 meters. When you hit a non
+      adjacent target, you can move them 4 meters towards you. You can also make
+      Trip and Shove maneuvers at that distance.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: grasping-hand-of-the-universe
+  requirements: Void Fist 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: grasping-hand-of-the-universe
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!WtyyfH4P12fcGy04'

@@ -1,0 +1,51 @@
+_id: SXHsnz8Nz8wvhd6V
+name: Exalted Lineage
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>You are an exalted version of another species. Pick an organic species (or synthetic at you
+      GM's discretion) and gain the following elements from it: any ability score increases, any resistances,
+      any immunities, any senses, and any climbing, flying, or swimming speed.</p>
+      <p>If you are not using an exalted version, you may instead gain +2 Constitution,
+      +1 to another ability score of your choice, and proficiency in two skills of
+      your choice.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: exalted-lineage
+  requirements: Kett
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: exalted-lineage
+    species:
+      - kett
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!SXHsnz8Nz8wvhd6V'

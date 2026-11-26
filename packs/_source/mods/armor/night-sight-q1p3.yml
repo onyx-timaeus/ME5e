@@ -1,0 +1,54 @@
+_id: Q1P3F33GSVIF5TRD
+name: Night Sight
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>A standard night-vision mod issued to infantry across the galaxy.</em></p><p>You gain darkvision 36
+      meters.</p><p><strong>Mod slot:</strong> Armor (head)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: night-sight
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 10000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: night-sight
+    mod:
+      type: armor
+      placement: head
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Q1P3F33GSVIF5TRD'

@@ -1,0 +1,63 @@
+_id: bsrYWx8OMLgVHIC7
+name: Heavy Weapon Charge
+type: consumable
+img: icons/commodities/tech/power-cell.webp
+system:
+  description:
+    value: >-
+      <p>A heavy weapon charge is a generic term that can refer to a missile, energy source, or
+
+      raw material. Heavy weapons require charges to be used. Generally, heavy weapon charges are not available to
+      purchase
+
+      by the general public. They must be bought at your local black market dealer or obtained from a military
+      connection.</p>
+
+      <p><strong>Use.</strong> Each heavy weapon has a maximum number of charges it can hold at one time. Loading new
+      charges into a weapon
+
+      requires 1 heavy weapon charge and the Reload action.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: heavy-weapon-charge
+  quantity: 1
+  weight:
+    value: 0.5
+    units: kg
+  price:
+    value: Military
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: ammo
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: heavy-weapon-charge
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!bsrYWx8OMLgVHIC7'

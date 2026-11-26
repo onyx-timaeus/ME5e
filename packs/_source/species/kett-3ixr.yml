@@ -1,0 +1,226 @@
+_id: 3ixr2xT1s4NlpDvj
+name: Kett
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Age</dt><dd>The Kett lifespan is currently undetermined. The only known
+      datapoint is that the Archon of the Heleus contingent has been active in cluster affairs for over seven decades.
+      Due to their unique reproduction process via exaltation, Kett are fully mature when the exaltation is
+      complete.</dd><dt>Alignment</dt><dd>Kett view all other species as inferior, but follow a strict hierarchy,
+      generally making them Lawful Evil.</dd><dt>Size</dt><dd>Kett have a similar height to humans with slightly bulkier
+      builds due to the external bones. Your size is Medium.</dd></dl><p>Kett are a dangerous race native to the
+      Andromeda galaxy. They are brutal conquerors from an unknown area of Andromeda
+
+      beyond the borders of the Heleus Cluster. Seemingly genderless, they prize physical supremacy and genetic
+      dominance,
+
+      assimilating conquered peoples. The kett believe their species is superior to all others, and as such, the
+      conquered
+
+      have two fates: either become Exalted, altered on a genetic level to become kett, or enslaved for the glory of the
+
+      empire.</p>
+
+      <h3>Threat from the Void</h3>
+
+      <p>The kett are not native to the Heleus Cluster, which they call Sector 1-19-NYKZ, and began invading it in 2744.
+
+      When the angara encountered them, the kett lured them into a false sense of security with gifts and offers of
+
+      friendship, before kidnapping their leadership and providing information which provoked arguments between angaran
+
+      worlds. Little is known about how large the Kett empire truly is, but the advance on the Heleus Cluster represents
+
+      only a portion of their invading force.</p>
+
+      <h3>Masters of Bioengineering</h3>
+
+      <p>The kett possess technology that is comparable in advancement to the Andromeda Initiative, but have an
+      unparalleled
+
+      mastery of biotechnology and medical technology. Bio-engineered components are used in all of their machines and
+
+      devices. Instead of conventional research and development programs, kett prefer to improve their technology
+
+      incrementally by taking features and designs from other species' technology.</p>
+
+      <h3>Exaltation</h3>
+
+      <p>Kett possess no reproductive organs, and they reproduce only through an artificial process called exaltation.
+      It is
+
+      speculated that exaltation arose long ago in kett history when their genetics reached a point of stagnation,
+      leaving
+
+      the species unable to breed through natural means. The kett began adding beneficial genes from other species into
+      their
+
+      own genome in order to continually improve themselves, which they refer to as harmonization. Kett mastery over
+      genetic
+
+      manipulation enabled them to develop a serum to rapidly convert other species into obedient kett, which became the
+
+      basis for exaltation.</p>
+
+      <p>Kett biology retains traits taken from many other species. One such trait is that kett can survive for limited
+      periods
+
+      in inhospitable environments without protective suits, including vacuum. However, nothing from the original
+      species'
+
+      body is left: a kett exalted from an angara, for example, only has traces of angaran genome remaining. Internal
+      scans
+
+      show kett organs, not angaran ones. They are physically kett, for all intents and purposes, and exaltation appears
+      to
+
+      be permanent and irreversible thus far.</p>
+
+      <p>The kett revere exaltation as a sacred ritual, believing that the species selected to undergo exaltation are
+      ascending
+
+      to greatness while helping the kett do the same. These subjugated species are initially called &quot;Chosen&quot;,
+      and may later
+
+      advance to higher tiers with the kett hierarchy, such as &quot;Anointed&quot;.</p>
+
+      <h3>Kett Names</h3>
+
+      <p>Kett are mostly known through titles related to their position in society. Their personal names as translated
+      appear
+
+      to consist of barely pronounceable strings of consonants with no vowels.</p>
+
+      <p><strong>Kett names</strong>: Bxckr, Chbcd, Jtksb, Ksmzh, Pqtk, Pcnht, Rkshq, Xjbrk,
+      Zgtt</p><h3>Exaltation</h3><p>Kett DNA is implanted into subjects through several rounds of injections,
+
+      building up the subject's systems, while kett scientists take the opportunity
+
+      to run further tests upon the subject's genetic structure in hopes of isolating
+
+      valuable traits to be harvested and applied to the rest of the species.</p>
+
+      <p>As kett gain rank and the patronage of their superiors, so too do they receive
+
+      further genetic modifications, up to and including traits acquired from newer
+
+      species encountered and assimilated into the Empire.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: kett
+  advancement:
+    - _id: 3xwKsgVqOwTy9rt6
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: >-
+        Kett have a similar height to humans with slightly bulkier builds due to the external bones. Your size is
+        Medium.
+    - _id: gGVBtoJBzEAPQd1J
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.SXHsnz8Nz8wvhd6V
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.hL8zYeUY5JmtmsCh
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: cORifkK89AbsW4er
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+    - _id: 3yexgDMS7oUUbY6p
+      type: ItemChoice
+      level: 0
+      title: Exaltation
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.JOB1iOYlVWUqpzdk
+          - uuid: Compendium.me5e.speciestraits.Item.PQMSG4VMidf9gkLb
+          - uuid: Compendium.me5e.speciestraits.Item.lGVHfPPYOhyukTZz
+          - uuid: Compendium.me5e.speciestraits.Item.HLmZqeqqlNPJlx1I
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: kett
+    galaxy: milky_way
+    group: andromeda
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3ixr2xT1s4NlpDvj'

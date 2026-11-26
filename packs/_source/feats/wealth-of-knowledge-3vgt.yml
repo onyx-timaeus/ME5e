@@ -1,0 +1,73 @@
+_id: 3VGTdYmklkifzwD1
+name: Wealth of Knowledge
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>+1 Intelligence, advantage on Intelligence based skill checks</em></p><p>Your grasp of random factoids
+      knows no bounds.</p>
+
+      <ul>
+
+      <li>Increase your Intelligence score by 1, to a maximum of 20.</li>
+
+      <li>You have advantage on the first Intelligence-based skill check you make after a short rest.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: wealth-of-knowledge
+  requirements: Intelligence 13 or higher
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: AKyYzBsDSLEmC32P
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 1
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: wealth-of-knowledge
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3VGTdYmklkifzwD1'

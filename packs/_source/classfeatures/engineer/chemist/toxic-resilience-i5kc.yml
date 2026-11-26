@@ -1,0 +1,85 @@
+_id: I5kcAVyqMAJckUkC
+name: Toxic Resilience
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 6th level, your body has built up resistance to all the toxins you work with and expose yourself
+      to.
+
+      You gain resistance to poison damage, and gain advantage on Constitution saving throws against poison amd natural
+      toxins.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: toxic-resilience
+  requirements: Chemist 6
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 6
+    items: []
+    repeatable: false
+effects:
+  - _id: LkJyMVsTpKugng1n
+    name: Toxic Resilience
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: poison
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!I5kcAVyqMAJckUkC.LkJyMVsTpKugng1n'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: toxic-resilience
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!I5kcAVyqMAJckUkC'

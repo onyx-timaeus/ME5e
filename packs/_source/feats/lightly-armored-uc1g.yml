@@ -1,0 +1,79 @@
+_id: Uc1gbco654DEBE6S
+name: Lightly Armored
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: <p><em>+1 Strength or Dexterity, proficiency with light armor</em></p><p>Player's Handbook, p. 167</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lightly-armored
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 5m6AHdi8E4wfwZSZ
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 1
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked:
+          - con
+          - int
+          - wis
+          - cha
+      value: {}
+    - _id: p5yxGZKCy8S4Ptjv
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+        choices: []
+      value:
+        chosen: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lightly-armored
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Uc1gbco654DEBE6S'

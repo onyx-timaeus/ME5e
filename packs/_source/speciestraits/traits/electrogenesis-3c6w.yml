@@ -1,0 +1,56 @@
+_id: 3c6WKUe6zx9ps05f
+name: Electrogenesis
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>When you are hit by a melee weapon attack by a creature you can see, you may use your reaction to release a
+      powerful
+
+      bioelectrical charge. The attacking creature suffers 2d4 lightning damage and cannot take reactions until the end
+      of its next turn.</p>
+
+      <p>Alternatively, you may use your Action to touch one creature and end the stunned condition or stabilize it.</p>
+
+      <p>You may use this feature between long rests equal to your Constitution modifier (minimum 1).</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: electrogenesis
+  requirements: Angara
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: max(@abilities.con.mod, 1)
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: electrogenesis
+    species:
+      - angara
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3c6WKUe6zx9ps05f'

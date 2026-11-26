@@ -1,0 +1,56 @@
+_id: PmdMNwa6g2VVp8Q7
+name: Ever Ready
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>By 7th level, you've learned to never let your guard down. You have advantage on initiative rolls.</p>
+
+      <p>Additionally, if you are surprised at the beginning of combat and aren't incapacitated, you can act normally on
+      your
+
+      first turn, but only if you activate your tactical focus, selecting an area that encompasses your location, before
+      doing
+
+      anything else on that turn.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: ever-ready
+  requirements: Bastion 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: ever-ready
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!PmdMNwa6g2VVp8Q7'

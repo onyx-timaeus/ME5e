@@ -1,0 +1,169 @@
+_id: WKPzvVqHdfk5QKkK
+name: Invasion
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Unleash a VI-controlled machine swarm at a creature or object within range. Two swarms then spread from that
+      target
+
+      to as many as two other targets, each of which must be within 6 meters of the first target. A target can be a
+      creature or an
+
+      object and can be targeted by only one of the swarms.</p>
+
+      <p>A target must make a Constitution saving throw. On a failed save, the target takes 1d8 psychic damage and has
+      disadvantage on
+
+      attack rolls until the power ends. A creature affected by the swarm can use its action to make a Constitution
+      check
+
+      against your power save DC. On a success, it breaks free of the swarm.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      damage increases by 1d8
+
+      and the range the swarms can spread increases by 2m for each slot level above 1st.</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Exploding Swarm.</strong> As a bonus action, you can target a creature affected
+      by one of your swarms and detonate it. The target takes 3d8 thunder damage and is no longer affected by the
+      swarm.</li><li><strong>Plague.</strong> Three swarms spread from the initial target to as many as three other
+      targets. When you cast this power using a power slot of 2nd level or higher, the number of swarms increases by 1
+      for each power slot above the 1st.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: invasion
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '24'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '6'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    02b6uZA6OfyPI3Dv:
+      _id: 02b6uZA6OfyPI3Dv
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 1
+            denomination: 8
+            bonus: ''
+            types:
+              - psychic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 1
+              formula: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: invasion
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - explorer
+    tags:
+      - damage
+      - debuff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!WKPzvVqHdfk5QKkK'

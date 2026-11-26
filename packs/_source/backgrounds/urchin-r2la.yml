@@ -1,0 +1,70 @@
+_id: r2LAWDX5DADTyNLb
+name: Urchin
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Sleight of Hand, Stealth</p>
+
+      <p><strong>Tool Proficiencies</strong>. Disguise kit, thieves' tools</p>
+
+      <p><strong>Equipment</strong>. A small shiv, an electronic map of your city, a pet vermin, a set of poor clothes,
+      and 100 credits</p>
+
+      <p><strong>Feature: City Secrets</strong>. You know the secret patterns and flow to cities and can find passages
+      through the urban sprawl
+
+      that others would miss. When you are not in combat, you (and companions you lead) can travel between any two
+      locations
+
+      in the city twice as fast as your speed would normally allow.</p>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>Use the Urchin background's suggested characteristics in the D&amp;D Player's Handbook, pg. 141</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: urchin
+  advancement:
+    - _id: Q6G8Ghy6qppZmcPG
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:disguise
+          - tool:thief
+          - skills:slt
+          - skills:ste
+        choices: []
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '1000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: urchin
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!r2LAWDX5DADTyNLb'

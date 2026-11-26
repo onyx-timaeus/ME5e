@@ -1,0 +1,54 @@
+_id: GpEHWvlGUBH0A3Qp
+name: Amplifier Plates
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Includes an internal micro-control system to maximize resources.</em></p><p>+1 bonus to power damage
+      rolls</p><p><strong>Mod slot:</strong> Armor (arms)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: amplifier-plates
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 12000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: amplifier-plates
+    mod:
+      type: armor
+      placement: arms
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!GpEHWvlGUBH0A3Qp'

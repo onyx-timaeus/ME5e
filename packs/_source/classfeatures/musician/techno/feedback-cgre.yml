@@ -1,0 +1,103 @@
+_id: cGreUP91TgrrVLjA
+name: Feedback
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 7th level, you can generate a shrill, piercing sound that distracts and harries your enemies when they need
+      to focus.
+
+      You can chose to expend a use of Inspiration as a reaction to an ally being targeted by an attack or when an enemy
+
+      is subject to a saving throw. You must chose to use this feature before the attack is made or the saving throw is
+      rolled.
+
+      When you do so, you roll the Inspiration die and your enemy subtracts that amount from their roll.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: feedback
+  requirements: Techno 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: max(@abilities.cha.mod, 1)
+    spent: 0
+    recovery: []
+  activities:
+    DzFFMHK2wQWMugMX:
+      _id: DzFFMHK2wQWMugMX
+      type: utility
+      name: Feedback
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: feedback
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cGreUP91TgrrVLjA'

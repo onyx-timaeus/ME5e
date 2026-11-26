@@ -1,0 +1,76 @@
+_id: f2VOF7DK1kMSOx2U
+name: Tranquility
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <ul>
+
+      <li>You do not need to sleep. Instead, you can meditate deeply, remaining semiconscious,
+
+      for 4 hours a day. After resting in this way, you gain the same benefit that a human does from 8 hours of
+      sleep.</li>
+
+      <li>Whenever you take a short or long rest, you can grant Avatar’s Inspiration to a number of creatures,
+
+      other than yourself, equal to your proficiency bonus. The creatures must be able to see and hear you.
+
+      The inspiration lasts 1 hour instead of 10 minutes.</li>
+
+      <li>Creatures can apply their Avatar’s Inspiration die gained from you to death saving throws.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: avatar-tranquility
+  requirements: Prothean
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: AItxcyOi11s9F0QK
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.y0e4vAlafczyT3dq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: avatar-tranquility
+    species: prothean
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!f2VOF7DK1kMSOx2U'

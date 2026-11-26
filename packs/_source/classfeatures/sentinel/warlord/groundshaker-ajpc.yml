@@ -1,0 +1,55 @@
+_id: aJPcuwOeNyxqjm41
+name: Groundshaker
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 14th level, if you do not move before using Power Slam, you can chose to slam the ground instead of an enemy
+
+      for your attack. If you do so, enemies within a 4 meters burst centred on you must make a
+
+      Dexterity saving throw against your Powercasting DC or be knocked prone and take the damage of the power you
+
+      discharged. If they succeed on the saving throw, they still take half of the damage of the power you
+      discharged.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: groundshaker
+  requirements: Warlord 14
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: groundshaker
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!aJPcuwOeNyxqjm41'

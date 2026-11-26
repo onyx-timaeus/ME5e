@@ -1,0 +1,202 @@
+_id: HhcolO08IXJjJDVw
+name: Biotic Scar
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>Beggining at 1st level, you gain a small power list. Your powers use your Constitution modifier as your
+      powercasting modifier, and you regain all power slots used on a long rest. You can choose from the
+      cantrips available to the Adept, and from the powers available to the Vanguard</p>
+      <h4>Biotic Experiment Powercasting</h4>
+      <thead>
+      <tr>
+      <th>Level</th>
+      <th>Cantrips Known</th>
+      <th>Powers Known</th>
+      <th>Lvl 1</th>
+      <th>Lvl 2</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>1st</td>
+      <td>1</td>
+      <td>0</td>
+      <td>-</td>
+      <td>-</td>
+      </tr>
+      <tr>
+      <td>2nd</td>
+      <td>1</td>
+      <td>0</td>
+      <td>-</td>
+      <td>-</td>
+      </tr>
+      <tr>
+      <td>3rd</td>
+      <td>1</td>
+      <td>2</td>
+      <td>2</td>
+      <td>-</td>
+      </tr>
+      <tr>
+      <td>4th</td>
+      <td>1</td>
+      <td>2</td>
+      <td>2</td>
+      <td>-</td>
+      </tr>
+      <tr>
+      <td>5th</td>
+      <td>1</td>
+      <td>2</td>
+      <td>2</td>
+      <td>-</td>
+      </tr>
+      <tr>
+      <td>6th</td>
+      <td>1</td>
+      <td>3</td>
+      <td>2</td>
+      <td>-</td>
+      </tr>
+      <tr>
+      <td>7th</td>
+      <td>2</td>
+      <td>3</td>
+      <td>2</td>
+      <td>-</td>
+      </tr>
+      <tr>
+      <td>8th</td>
+      <td>2</td>
+      <td>3</td>
+      <td>2</td>
+      <td>1</td>
+      </tr>
+      <tr>
+      <td>9th</td>
+      <td>2</td>
+      <td>4</td>
+      <td>3</td>
+      <td>1</td>
+      </tr>
+      <tr>
+      <td>10th</td>
+      <td>2</td>
+      <td>4</td>
+      <td>3</td>
+      <td>1</td>
+      </tr>
+      <tr>
+      <td>11th</td>
+      <td>2</td>
+      <td>4</td>
+      <td>3</td>
+      <td>1</td>
+      </tr>
+      <tr>
+      <td>12th</td>
+      <td>2</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>13th</td>
+      <td>3</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>14th</td>
+      <td>3</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>15th</td>
+      <td>3</td>
+      <td>6</td>
+      <td>4</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>16th</td>
+      <td>3</td>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td>17th</td>
+      <td>3</td>
+      <td>6</td>
+      <td>4</td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td>18th</td>
+      <td>3</td>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td>19th</td>
+      <td>4</td>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td>20th</td>
+      <td>4</td>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      </tr>
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: powercasting-biotic-scar
+  requirements: Biotic 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: powercasting-biotic-scar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!HhcolO08IXJjJDVw'

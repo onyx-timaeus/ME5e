@@ -1,0 +1,56 @@
+_id: 1Y40sSS6xdSWnhgY
+name: ER Jetpack
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>An advanced jetpack that can be used for longer than the standard version, but takes longer to
+      recharge.</em></p><p>As a bonus action, activate the jetpack to gain a flying speed of 6 meters for 10 minutes.
+
+      This device cannot be used again until you finish a long rest.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: er-jetpack
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 150000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: er-jetpack
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1Y40sSS6xdSWnhgY'

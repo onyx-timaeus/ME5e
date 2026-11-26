@@ -1,0 +1,79 @@
+_id: lPBr2Tm7rN8AcWBs
+name: Lockdown Greaves
+type: equipment
+img: icons/equipment/feet/boots-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>A pair of leg armor pieces that connect the wearer's boots to the suit's power supply, turning the boots
+      into a powerful electromagnet.</em></p><ul>
+
+      <li>As a bonus action, the wearer can activate the effect of the greaves to stick to the surface they
+
+      are walking on, provided it's made of metal. This can aid them in walking up walls, upside down,
+
+      etc. If the surface is metal, the user is immune to being lifted, otherwise, they have advantage on
+
+      saving throws against being lifted. The effect lasts for 1 minute and can only be used once per
+
+      short rest.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lockdown-greaves
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 18700
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: legs
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lockdown-greaves
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lPBr2Tm7rN8AcWBs'

@@ -1,0 +1,77 @@
+_id: WlNeM65lnlBvHTwh
+name: Mantis Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Hahne-Kedar's line of armor that utilizes arm-length, serrated switchblades in the greaves meant to hook
+      targets. Don't cut yourself!</em></p><ul>
+
+      <li>Whenever you hit a target with a melee weapon attack, you may use your reaction to activate your
+
+      armor's switchblades, dealing an additional 1d6 slashing damage to the target. If you use your
+
+      reaction this way, you may then use your bonus action to attempt to grapple the target. You have
+
+      advantage on the Strength (Athletics) check.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: mantis-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 27200
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: mantis-armor
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!WlNeM65lnlBvHTwh'

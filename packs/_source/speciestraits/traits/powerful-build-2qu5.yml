@@ -1,0 +1,49 @@
+_id: 2qU51sW8thkZ24tv
+name: Powerful Build
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>You count as one size larger when determining your carrying capacity and the weight you can push, drag, or
+      lift.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: powerful-build
+  requirements: 'Krogan, Anointed, Variant: Behemoth'
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: powerful-build
+    species:
+      - krogan
+      - exaltation-anointed
+      - behemoth
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2qU51sW8thkZ24tv'

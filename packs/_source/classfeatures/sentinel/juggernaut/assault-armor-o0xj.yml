@@ -1,0 +1,69 @@
+_id: o0XJz3FT1Ocu3h7x
+name: Assault Armor
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 3rd level, your Tech Armor is rigged for keeping the action on you. When
+
+      you activate tech armor, you project a distracting holographic image (your choice) and each hostile creature
+      within 24 meters
+
+      that can see you must make a Wisdom saving throw (DC = 8 + proficiency bonus + powercasting modifier). On a
+      failure,
+
+      a creature is compelled to attack you while your Tech Armor is active. A creature that is compelled to attack you
+      always
+
+      targets you when it makes a weapon or power attack.</p>
+
+      <p>Each time a creature that is compelled to attack you takes damage from a source other than you, it makes a new
+      Wisdom saving
+
+      throw against the power. If the saving throw succeeds, the creature is no longer compelled to attack you and is
+      immune to
+
+      Assault Armor for the next 24 hours.</p>
+
+      <p>Synthetic creatures have advantage on the Wisdom saving throw.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: assault-armor
+  requirements: Juggernaut 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: assault-armor
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!o0XJz3FT1Ocu3h7x'

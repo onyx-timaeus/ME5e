@@ -1,0 +1,151 @@
+_id: v1Vb7ulsFJEb3ZsK
+name: M-597 Landon
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: >-
+      <p>As an Attack, begin targeting, choosing up to 10 creatures within 120 meters. If you remain targeting
+
+      until the start of your next turn, launch a miniature missile at each target, dealing 4d8 thunder damage. Each
+      missile
+
+      used consumes a weapon charge.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: m-597-landon
+  quantity: 1
+  weight:
+    value: 9.9
+    units: kg
+  price:
+    value: 68000
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: heavyWeapon
+    baseItem: ''
+  damage:
+    base:
+      number: 4
+      denomination: 8
+      bonus: ''
+      types:
+        - thunder
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 120
+    long: null
+    reach: null
+    units: m
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  properties:
+    - two
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    KDdhAgr04YT4UgBb:
+      _id: KDdhAgr04YT4UgBb
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: m-597-landon
+    heat: 0
+    slots: null
+    manufacturer: null
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!v1Vb7ulsFJEb3ZsK'

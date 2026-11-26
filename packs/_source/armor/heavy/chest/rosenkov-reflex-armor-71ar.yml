@@ -1,0 +1,71 @@
+_id: 71ARn2tkXg8SyDEG
+name: Rosenkov Reflex Armor
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Sturdy armor that gathers real-time battle telemetry and and onboard combat computer that can help a
+      combatant move faster than they can think.</em></p><ul>
+
+      <li>Once per short rest, you may take 2 reactions within a single turn.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: rosenkov-reflex-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 20400
+    denomination: cr
+  rarity: rare
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: rosenkov-reflex-armor
+    manufacturer: rosenkov-materials
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!71ARn2tkXg8SyDEG'

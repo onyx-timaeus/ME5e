@@ -1,0 +1,110 @@
+_id: cltmeTZy8vYh6wGv
+name: Path of Eezo
+type: subclass
+img: icons/tools/navigation/map-chart-tan.webp
+system:
+  description:
+    value: >-
+      <p>Your focus is on biotics and the manipulation of the world around you. You learn how to improve your biotics to
+      truly
+
+      make a your brain your most valuable tool.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.9y6QusOV30wkrK4O]{Deep Biotics}</li><li>5th:
+      @UUID[Compendium.me5e.classfeatures.Item.u2Ezc6suI9V2lWb4]{Quick Reaction}</li><li>9th:
+      @UUID[Compendium.me5e.classfeatures.Item.GYBvy05sHVR29ekX]{Neural Dampening}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.doOrRAFjaxcibtTq]{Mind Barrage}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: path-of-eezo
+  classIdentifier: explorer
+  advancement:
+    - _id: JiAoJqYEL5to2JMd
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.9y6QusOV30wkrK4O
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: gtM3IYDKglGo0q57
+      type: ItemGrant
+      level: 5
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.u2Ezc6suI9V2lWb4
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: TqRF5eUy3WAaUJYm
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.GYBvy05sHVR29ekX
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: dWqJkpwY9DJOCOg7
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.doOrRAFjaxcibtTq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: path-of-eezo
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cltmeTZy8vYh6wGv'

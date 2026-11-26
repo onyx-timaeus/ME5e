@@ -1,0 +1,74 @@
+_id: kYTWZoRlK1Gl5TY7
+name: Cerberus Spirit Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Spirit armor is worn by Cerberus Phantoms fortunate enough to be biotic or for those who are skilled enough
+      to use highly technical attacks. The armor has small gains for shield strength and regeneration, but where it
+      truly shines is in its capacity to amplify biotic amps and omni-tools. These attacks hit significantly harder and
+      more often, allowing the Phantom to dismantle heavily-armored targets.</em></p><ul>
+
+      <li>15 shields (regen 5).</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      cerberus-spirit</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cerberus-spirit-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 28050
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 15
+      regen: 5
+    set: cerberus-spirit
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cerberus-spirit-armor
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!kYTWZoRlK1Gl5TY7'

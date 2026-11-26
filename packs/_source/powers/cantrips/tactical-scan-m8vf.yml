@@ -1,0 +1,134 @@
+_id: M8vfn101CBDU3aeZ
+name: Tactical Scan
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Spend your action scanning a creature you can see, studying its movement and revealing weaknesses.
+
+      Make a Wisdom (Insight) check, contested by the target's Charisma (Deception) check. On a success, you have
+      advantage on
+
+      attack rolls against the target and you score a critical hit on a roll of 19 or 20.</p>
+
+      <p>This benefit lasts 1 minute or until you successfully use this feature against a different
+      target.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Area Scan.</strong> Scan a 6-meter cube. Each creature within the cube must make
+      the Charisma (Deception) check against your Wisdom (Insight). This feature only affects a single target, but you
+      can choose one creature from the ones that failed the contested check.</li><li><strong>Telegraphed
+      Attacks.</strong> Your HUD alerts you when the creature is about to attack. It has disadvantage on ranged and
+      melee attacks against you and you have advantage on any saving throws caused by powers and abilities of the
+      creature.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tactical-scan
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: false
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    WjOY7wzFzjM73zZp:
+      _id: WjOY7wzFzjM73zZp
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tactical-scan
+    classes:
+      - infiltrator
+      - soldier
+      - tracker
+      - explorer
+    tags:
+      - debuff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!M8vfn101CBDU3aeZ'

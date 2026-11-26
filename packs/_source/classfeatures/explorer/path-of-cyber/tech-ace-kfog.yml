@@ -1,0 +1,56 @@
+_id: kfOG6uvraAvMzDOX
+name: Tech Ace
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, your tools are calibrated enough that you can rely on them without fear. Choose one power between
+
+      Incinerate, Cryo Blast and Overload. You always have this power prepared. You may cast the 1 tech point version of
+      that
+
+      power without expending a 1st level power slot. This power is hereafter known as your Tech Ace.
+
+      When you receive the 10th level improvement to your cantrips, you can also select an advancement for your Tech
+      Ace</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tech-ace
+  requirements: Path of Cyber 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tech-ace
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!kfOG6uvraAvMzDOX'

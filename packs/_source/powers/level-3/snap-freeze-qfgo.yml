@@ -1,0 +1,296 @@
+_id: QfgOTX5gLqF5wqZn
+name: Snap Freeze
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Launch a globe of supercooled helium. Make a ranged power attack on a target within range, choosing a location
+      on its
+
+      body. The location can be body, legs, or head.</p>
+
+      <p><strong>Legs</strong>. +2 bonus to hit. The target is <em>restrained</em> for the next minute. Any creature can
+      use its
+
+      action to make a Strength check against your power save DC to try and break the ice. On a success, the affected
+
+      creature is freed but suffers 6d4 bludgeoning damage.</p>
+
+      <p><strong>Body</strong>. On a hit, the target takes 6d8 cold damage.</p>
+
+      <p><strong>Head (Large or smaller creature)</strong>. -5 penalty to hit. The creature becomes <em>blinded</em> and
+
+      <em>deafened</em> for the next minute. Any creature can use an action to make a Strength check against your
+
+      power save DC to and break the ice. On a success, the affected creature is freed but suffers 6d12 bludgeoning
+      damage.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the
+      damage increases
+
+      by 2 dice for each slot level above 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Solid Freeze.</strong> The ice is rock solid.
+      Creatures have disadvantage on their Strength checks to break it.</li><li><strong>Brittle Freeze.</strong> A
+      critical success on the Strength check completely shatters the affected creature's appendage. If legs, it falls
+      prone and loses half its remaining hit points. If head, it immediately dies.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: snap-freeze
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    ROkbfSipavs7PzEN:
+      _id: ROkbfSipavs7PzEN
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: 73i6TxsEbMS2rfVk
+        - _id: NWuHddtQaiA2rkP3
+        - _id: SFvHSawrVN2NgavG
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 6
+            denomination: 4
+            bonus: ''
+            types:
+              - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+          - number: 6
+            denomination: 8
+            bonus: ''
+            types:
+              - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+          - number: 6
+            denomination: 12
+            bonus: ''
+            types:
+              - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+effects:
+  - _id: 73i6TxsEbMS2rfVk
+    name: 'Snap Freeze: Restrained'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - restrained
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!QfgOTX5gLqF5wqZn.73i6TxsEbMS2rfVk'
+  - _id: NWuHddtQaiA2rkP3
+    name: 'Snap Freeze: Blinded'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - blinded
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!QfgOTX5gLqF5wqZn.NWuHddtQaiA2rkP3'
+  - _id: SFvHSawrVN2NgavG
+    name: 'Snap Freeze: Deafened'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - deafened
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!QfgOTX5gLqF5wqZn.SFvHSawrVN2NgavG'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: snap-freeze
+    classes:
+      - engineer
+      - musician
+      - sentinel
+      - infiltrator
+      - explorer
+    tags:
+      - control
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!QfgOTX5gLqF5wqZn'

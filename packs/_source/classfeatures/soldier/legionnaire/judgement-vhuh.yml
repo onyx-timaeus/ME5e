@@ -1,0 +1,105 @@
+_id: vhuH5R8kgw1etKcG
+name: Judgement
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Your might and ability to hold your ground against difficult odds start to weaken the resolve of lesser
+
+      gangs and other troublemakers.</p>
+
+      <p>At 7th level, whenever a failed attack roll is made against you (The attack missed), you may use a reaction to
+      make
+
+      that same enemy creature succeed on a Wisdom saving throw (DC= 8 + Constitution modifier + Proficiency Bonus) or
+      become
+
+      Frightened of you for 1 minute. The affected creature may roll another Wisdom saving throw at the end of each of
+
+      their next turns. On a success, they're no longer Frightened.</p>
+
+      <p>Additionally, if you have 0 charges of Justice when you roll for initiative, you regain one use of Justice.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: judgement
+  requirements: Legionnaire 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    1QsrpVx3PifN2G8O:
+      _id: 1QsrpVx3PifN2G8O
+      type: utility
+      name: Judgement
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: judgement
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!vhuH5R8kgw1etKcG'

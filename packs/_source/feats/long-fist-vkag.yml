@@ -1,0 +1,82 @@
+_id: VKagSbtyR0HRzzJz
+name: Long Fist
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>You’ve trained in an ancient Elcor martial art which adds range and impact to your slow and sweeping
+      strikes.</p>
+
+      <ul>
+
+      <li>Increase your Dexterity or Strength score by 1, to a maximum of 20.</li>
+
+      <li>When you make a melee attack on your turn, your reach for it is 2 meters greater than normal.</li>
+
+      <li>Your unarmed strike uses a d8 for damage.</li>
+
+      <li>Whenever you roll a 1 on a damage die for a melee attack, you can reroll the die and must use the new
+      roll.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: long-fist
+  requirements: Elcor
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: K7JQtRZYjx4wH5lT
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 1
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked:
+          - con
+          - int
+          - wis
+          - cha
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: long-fist
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!VKagSbtyR0HRzzJz'

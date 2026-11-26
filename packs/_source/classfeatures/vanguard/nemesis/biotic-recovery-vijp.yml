@@ -1,0 +1,59 @@
+_id: VIJp7t6AZeWAEWfh
+name: Biotic Recovery
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you have learned to regain some of your biotic energy by meditating and calming your mind. Once
+      per day when you finish
+
+      a short rest, you can choose expended power slots to recover. The power slots can have a combined level that is
+      equal
+
+      to or less than a third of your vanguard level (rounded up), and none of the slots can be 3rd level or higher.</p>
+
+      <p>For example, if you’re a 10th-level vanguard, you can recover up to 4 levels worth of power slots. You can
+      recover either
+
+      two 2nd-level power slots, one 2nd-level and two 1st-level power slots, or four first-level power slots.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-recovery-nemesis
+  requirements: Nemesis 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-recovery-nemesis
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!VIJp7t6AZeWAEWfh'

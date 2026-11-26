@@ -1,0 +1,202 @@
+_id: LVUJt8AcM4IvCgeB
+name: Sovoa
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: |-
+      <p>Instead of making a ranged weapon attack, target an area within normal or long range of this weapon.
+      Each creature within a 4 meters radius of the target makes a Dexterity saving
+      throw. The DC of this saving throw equals 8 + your Dexterity modifier + your proficiency bonus (if
+      you are proficient with Assault Rifles). A creature takes thunder damage equal to the weapon's
+      damage on a failed save or half as much on a successful one. Each creature within the radius has
+      advantage on the saving throw the target area is beyond the normal range of this
+      weapon.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sovoa
+  quantity: 1
+  weight:
+    value: 5.9
+    units: kg
+  price:
+    value: 59000
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: assaultRifle
+    baseItem: ''
+  damage:
+    base:
+      number: 2
+      denomination: 8
+      bonus: ''
+      types:
+        - thunder
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 10
+    long: 30
+    reach: null
+    units: m
+  uses:
+    max: '3'
+    spent: 0
+    recovery: []
+  properties:
+    - two
+    - spc
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    pndjJrLAduT9WTpY:
+      _id: pndjJrLAduT9WTpY
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    vjxVVzwgNEw9KqfN:
+      _id: vjxVVzwgNEw9KqfN
+      type: utility
+      name: Reload
+      img: icons/commodities/tech/power-cell.webp
+      sort: 2
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags:
+        me5e:
+          reload: true
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sovoa
+    heat: 3
+    slots: 2
+    manufacturer: taravay-industries
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!LVUJt8AcM4IvCgeB'

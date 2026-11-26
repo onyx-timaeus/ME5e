@@ -1,0 +1,72 @@
+_id: 3b7zPKovui4PNjRQ
+name: Kett Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Although this hardsuit's basic materials-ceramic armor plating and kinetic padding-are Initiative standard,
+      kett biotech permeates the overall design and feeds directly into the user's nervous system. Kett armor enhances
+      combat prowess through chemical regulation and stimulation.</em></p><ul>
+
+      <li>+1 bonus to melee weapon attack and damage rolls.</li>
+
+      </ul><p><strong>Armor set:</strong> kett</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: kett-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 50375
+    denomination: cr
+  rarity: rare
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: kett
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: kett-helmet
+    manufacturer: kett
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3b7zPKovui4PNjRQ'

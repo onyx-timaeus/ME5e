@@ -1,0 +1,86 @@
+_id: 2py3Ans00OpgVqzB
+name: Improved Bio-Electric Ward
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>You have honed your bio-electric ward to new heights providing greater defense.</p>
+      <ul>
+      <li>Your AC increases by 1.</li>
+      <li>Once per long rest, if you suffer cold or lightning damage that would reduce you to 0
+      hit points but not kill you outright, you can drop to 1 hit point instead.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: improved-bio-electric-ward
+  requirements: Angara
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects:
+  - _id: pHYq9u0pfmd2S5Vu
+    name: Improved Bio-Electric Ward
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!2py3Ans00OpgVqzB.pHYq9u0pfmd2S5Vu'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: improved-bio-electric-ward
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2py3Ans00OpgVqzB'

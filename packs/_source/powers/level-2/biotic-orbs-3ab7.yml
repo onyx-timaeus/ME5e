@@ -1,0 +1,164 @@
+_id: 3AB79PM0uOSgT50Y
+name: Biotic Orbs
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Summon 3 biotic orbs that float around you, fueling your biotic energies. As an action, you may expend an orb
+      and make a
+
+      ranged power attack on a creature within 36 meters. On a hit, deal 2d10 force damage.</p>
+
+      <p>As an action, you may expend 3 orbs to cast a power using your highest available power slot. Casting a power in
+      this way
+
+      does not consume the power slot.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 3rd level or higher, the
+      number of orbs increases by
+
+      2 for each slot level above the 2nd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead
+      learn one advanced version.</em></p><ul><li><strong>Improved Orbs.</strong> You may expend 2 orbs to cast a power
+      using your highest available power slot.</li><li><strong>Retribution.</strong> As a reaction to taking damage, you
+      may expend all of your remaining biotic orbs. For each expended orb, make a ranged power attack on a target you
+      can see within range. You can direct all attacks to hit one creature or several.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-orbs
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 2
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - detonates
+  activities:
+    x5gfK7YZVUTZLPAC:
+      _id: x5gfK7YZVUTZLPAC
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-orbs
+    classes:
+      - adept
+      - vanguard
+    tags:
+      - damage
+      - buff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3AB79PM0uOSgT50Y'

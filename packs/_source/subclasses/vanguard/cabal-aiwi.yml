@@ -1,0 +1,131 @@
+_id: aIwihX90CHOt3Ys2
+name: Cabal
+type: subclass
+img: icons/magic/movement/trail-streak-impact-blue.webp
+system:
+  description:
+    value: >-
+      <p>&quot;The Intangible Is Unbeatable&quot;. That is the motto of the Turian Cabal corps. Traditionally called
+      &quot;Cabalin&quot;, these
+
+      troops handle sensitive missions for the Hierarchy, including assassinations. You are part of this elite
+      squad.</p>
+
+      <p><strong>Restricted to Turians</strong>: This subclass is canonically only available to Turian characters.
+      Consult with your GM about waiving this restriction.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.dGSOSQuGoXP5nnoj]{Venom Training}</li><li>6th:
+      @UUID[Compendium.me5e.classfeatures.Item.lNj22AJFkPswdj0J]{Biotic Focus}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.7hKDmEsc1WeuT0ju]{Poison Strike}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.5qIQjj47NYHIAjB1]{Intangible}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.xhbJP0XMs2j1AXEo]{Cabal Cloak}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cabal
+  classIdentifier: vanguard
+  advancement:
+    - _id: jaOngJKx2Bm2ygw1
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.dGSOSQuGoXP5nnoj
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: YZeTHax7n775J55A
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.lNj22AJFkPswdj0J
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 7m9isin6FTGZoG1O
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.7hKDmEsc1WeuT0ju
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: sEdTvGjDfyMTC9QJ
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.5qIQjj47NYHIAjB1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: fzgMvsD2TASG6fFw
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.xhbJP0XMs2j1AXEo
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cabal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!aIwihX90CHOt3Ys2'

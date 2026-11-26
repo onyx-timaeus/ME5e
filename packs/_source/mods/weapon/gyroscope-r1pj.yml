@@ -1,0 +1,53 @@
+_id: R1pj31rwDUBA1ouO
+name: Gyroscope
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>A small device that uses mass effect fields to stabilize the weapon when in flight.</em></p><p>The weapon
+      gains the Thrown property and gains +2 to hit with a ranged weapon attack.</p><p><strong>Mod slot:</strong> Weapon
+      (melee)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: gyroscope
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 10000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: gyroscope
+    mod:
+      type: weapon
+      placement: grip
+      availability:
+        - melee
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!R1pj31rwDUBA1ouO'

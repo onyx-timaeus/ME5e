@@ -1,0 +1,211 @@
+_id: 50MF4ZSzHvPGHtE2
+name: Drell
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Homeworld</dt><dd>Rakhanna (Now Kahje)</dd><dt>Biotic
+      Potential</dt><dd>Some</dd><dt>Age</dt><dd>Drell have slightly shorter lifespans of 85 years, on average. However,
+      Kepral's Syndrome - a unique, incurable disease caused by long-term exposure to humid climates - is the leading
+      cause of death.</dd><dt>Alignment</dt><dd>Their religious influences set the Drell firmly in a trend towards
+      lawful neutral, but this is often dependent on their station in life and career.</dd><dt>Size</dt><dd>Drell range
+      from under 150 to 180 cm tall and have slender builds. Your size is Medium.</dd><dt>Speed</dt><dd>Their light
+      frames and wiry strength make drell slightly faster than other species.</dd><dt>Skin</dt><dd>Shades of Green,
+      Blue, Yellow, Orange, Red or even Violet</dd><dt>Eyes</dt><dd>Black</dd></dl><p>Drell are omnivorous reptile-like
+      humanoids with dense muscle tissue, giving them a wiry strength. Their skin is
+
+      infused with a venom mild enough to be served in drinks and may cause mild hallucinations on oral contact. Drell
+
+      also possess eidetic memory, an adaptation to a world where they must remember the location of every necessary
+      resource
+
+      across vast distances. The memories are so strong that an external stimulus can trigger a powerful memory recall
+      and
+
+      these recalls are so vivid and detailed that some drell may mistake it for reality.</p>
+
+      <h3>Homeworld Lost</h3>
+
+      <p>The drell ancestors emerged from dry, rocky deserts on the barren world of Rakhana. Eight centuries ago, the
+      already-arid
+
+      drell homeworld began its swift descent into lifelessness due to disastrous industrial expansion. At the time, the
+      drell
+
+      lacked interstellar flight capacity, and with their population bursting at eleven billion, they faced certain
+      doom.</p>
+
+      <p>It was around the 1980s CE that the hanar made first contact with the drell species. In the following ten
+      years, the hanar
+
+      would transport a total of 375,000 drell to the hanar homeworld, Kahje. The remaining billions left on Rakhana
+      would
+
+      perish on their dying planet, warring against each other for diminishing resources.</p>
+
+      <h3>Servants of the Hanar</h3>
+
+      <p>The debt of gratitude that the drell owe the hanar is referred to as the Compact, which the drell fulfill by
+      taking on
+
+      tasks that the hanar find difficult, such as combat. Any drell may refuse to serve, but as being requested to
+      serve
+
+      is a great honor, few turn down the offer. Some drell grow a close, personal relationship with the hanar, so much
+      so
+
+      that the hanar will even tell the drell their &quot;soul name&quot;. Drell have adapted to communication with
+      hanar by getting
+
+      implants in their eyes to allow them to observe the bioluminescence the hanar use for communication.</p>
+
+      <h3>Devout</h3>
+
+      <p>Most drell are deeply religious, believing that they have souls separate from their bodies. They see death as a
+
+      departure from the body, and they also state that a person's body and soul form a Whole. When the soul is
+      traumatized or
+
+      otherwise disrupted, or the body is ill or injured, a person is no longer Whole. They also believe that their body
+      can be
+
+      directed as a separate entity from themselves, thus, some drell take no responsibility when executing an order
+      given by
+
+      the hanar even if the order is an assassination.</p>
+
+      <p>The religion includes at least three gods which drell often pray to for guidance and protection:</p>
+
+      <ul>
+
+      <li><strong>Amonkira</strong>, Lord of Hunters</li>
+
+      <li><strong>Arashu</strong>, Goddess of Motherhood and Protection</li>
+
+      <li><strong>Kalahira</strong>, Goddess of Oceans and Afterlife.</li>
+
+      </ul>
+
+      <br>
+
+      <h3>Drell Names</h3>
+
+      <p>Drell use given and family names.</p>
+
+      <p><strong>Male Names</strong>: Chas, Drino, Hite, Hoskim, Lofo, Massa, Neta, Nitos, Ruyim, Tako, Tayu, Thane,
+      Tumil, Yesit</p>
+
+      <p><strong>Female Names</strong>: Ares, Arina, Ehanen, Ekire, Eshesnu, Inashe, Inukmel, Itheyl, Odrinne, Oshane,
+      Ulanten, Uthoru</p>
+
+      <p><strong>Family Names</strong>: Dreis, Feun, Futos, Keas, Krios, Kuun, Mout, Soas, Shuit, Suul, Thatos, Yeos</p>
+
+      <p></p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: drell
+  advancement:
+    - _id: x4TFBZXfMX91aFWO
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 2
+          con: 0
+          int: 0
+          wis: 1
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: VOO9RFAzXqgo5lcY
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: Drell range from under 150 to 180 cm tall and have slender builds. Your size is Medium.
+    - _id: 2HP13c9NkwaYEkWQ
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.34wrKzLmR3GiTj8P
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.apva2SMl9FSHgdQE
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.2oJUcO1qLjVM39MR
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.B2G0WeqbF5LAaVv0
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: ttaT94qk9xy99WuG
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 14
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: drell
+    galaxy: milky_way
+    group: primary
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!50MF4ZSzHvPGHtE2'

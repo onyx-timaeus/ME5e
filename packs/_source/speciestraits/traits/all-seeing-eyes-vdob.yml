@@ -1,0 +1,61 @@
+_id: VdOBUPtPwYZWOfJ1
+name: All-Seeing Eyes
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>Your four eyes can look in multiple directions and have some ability to see through cloaked objects. You have
+      proficiency in the Perception skill and when you take the Search action on your turn, you gain truesight
+      until your Search action is resolved.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: all-seeing-eyes
+  requirements: Prothean, No Avatar
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: gZ4YzaTwY6DtmCM7
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:prc
+        choices: []
+      value:
+        chosen: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: all-seeing-eyes
+    species:
+      - prothean
+      - prothean-no-avatar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!VdOBUPtPwYZWOfJ1'

@@ -1,0 +1,75 @@
+_id: qkgn8zE3hoUBKfnQ
+name: Beam Emitter
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>The weapon now fires a sustained energy beam that accurately deals rapid damage to the
+      target.</em></p><p>+2 on ranged attack rolls made with this weapon. It loses the Burst Fire and Double Tap
+      properties and its damage type
+
+      becomes radiant. After successfully hitting a target with a ranged attack with this weapon, you may use your bonus
+
+      action to begin targeting. Until the targeting condition ends, you deal weapon damage to the target at each of the
+
+      following combat phases: the end of your turn, the beginning of the target's turn, the end of the target's turn,
+      and
+
+      the beginning of your turn. Each time you deal damage, remove 1 heat. In addition to standard targeting rules,
+      this
+
+      targeting condition can end when this weapon's heat becomes 0, when the targeted creature gains three-quarter or
+
+      full cover, the target uses an action and succeeds on an opposed Dexterity check (you may add your proficiency
+      bonus
+
+      if you are proficient with this weapon type), or you use a bonus action on your turn to end the
+      condition.</p><p><strong>Mod slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: beam-emitter
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 52000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: beam-emitter
+    mod:
+      type: weapon
+      placement: ammo
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qkgn8zE3hoUBKfnQ'

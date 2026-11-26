@@ -1,0 +1,186 @@
+_id: d5XWDgYZDZSJHFJZ
+name: Vortex
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>You intertwine negative and positive mass effect fields to create a swirling vortex. Creatures within a
+      12-meter cone must
+
+      make a Strength saving throw. On a failed save a creature takes 6d10 force damage, or half as much damage on a
+      successful one.</p>
+
+      <p>Creatures that fail the saving throw are thrown 1d6 + 2 meters away from you and become prone.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, increase
+      the damage by 2d10 for
+
+      each slot level above the 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Radial.</strong> You may cast the vortex in a 6-meter-radius sphere
+      centered on you instead.</li><li><strong>Damage.</strong> Increase the damage to d12</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: vortex
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: cone
+      size: '12'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    ZMzdahe05De4DknX:
+      _id: ZMzdahe05De4DknX
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: HgJOycBFVE44iZ4O
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 6
+            denomination: 10
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: HgJOycBFVE44iZ4O
+    name: 'Vortex: Prone'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - prone
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!d5XWDgYZDZSJHFJZ.HgJOycBFVE44iZ4O'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: vortex
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!d5XWDgYZDZSJHFJZ'

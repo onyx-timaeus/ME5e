@@ -1,0 +1,431 @@
+_id: 2AVS0np4oGqpCZOg
+name: Engineer
+type: class
+img: icons/tools/hand/wrench-steel-grey.webp
+system:
+  description:
+    value: >-
+      <p><em>Engineers are tech specialists, the only class able to employ combat drones on the
+      battlefield.</em></p><p>The Engineer is a tech specialist, able to quickly and easily manipulate the environment
+      with specific talents, and repair or modify technical equipment. Gameplay focus is on shaping the battlefield
+      during combat, healing the party, and debuffing enemies (disabling weapons and lowering shields).</p><h3>Hit
+      Points</h3><p><strong>Hit Dice:</strong> 1d8 per engineer level<br><strong>Hit Points at 1st Level:</strong> 8 +
+      your Constitution modifier<br><strong>Hit Points at Higher Levels:</strong> 1d8 (or 5) + your Constitution
+      modifier per level after 1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> Light Armor, Medium
+      Armor</p><p><strong>Weapons:</strong> Heavy Pistols and choose one from Assault Rifles, Melee, or
+      SMGs</p><p><strong>Tools:</strong> Choose 1 from Armorsmith's Workbench, Tailor's Tools, Tinker's Tools, and
+      Weaponsmith's Workbench</p><p><strong>Saving Throws:</strong> Constitution,
+      Intelligence</p><p><strong>Skills:</strong> Choose three from Athletics, Electronics, Engineering, History,
+      Investigation, Medicine, Science, and Vehicle Handling</p><h3>Starting Equipment</h3><ul><li>(a) M-3 Predator or
+      (b) M-4 Shuriken or (c) M-8 Avenger</li><li>(a) Omni-Blade or (b) Omni-Taser or (c) Omni-Torch</li><li>(a) Stock
+      Light Armor or (b) Stock Medium Armor</li></ul><h2>Engineer
+      Progression</h2><table><thead><tr><th>Level</th><th>Prof</th><th>Features</th><th>Tech points</th><th>Tech point
+      limit</th></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.1DcuMxAA51HQkRYO]{Drone},
+      @UUID[Compendium.me5e.classfeatures.Item.YI0B3gQNfdG8XYp5]{Powercasting}</td><td>2</td><td>1</td></tr><tr><td>2nd</td><td>+2</td><td>Subclass
+      feature</td><td>4</td><td>1</td></tr><tr><td>3rd</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.867ok5R66ZrKHeBz]{Engineer's
+      Efficiency}</td><td>5</td><td>1</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score
+      Improvement</td><td>7</td><td>1</td></tr><tr><td>5th</td><td>+3</td><td>—</td><td>11</td><td>2</td></tr><tr><td>6th</td><td>+3</td><td>Subclass
+      feature</td><td>13</td><td>2</td></tr><tr><td>7th</td><td>+3</td><td>@UUID[Compendium.me5e.classfeatures.Item.Le4e47bHmXS4PKWY]{Recharge
+      (1d4)}</td><td>15</td><td>2</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score
+      Improvement</td><td>17</td><td>2</td></tr><tr><td>9th</td><td>+4</td><td>—</td><td>20</td><td>3</td></tr><tr><td>10th</td><td>+4</td><td>Subclass
+      feature</td><td>23</td><td>3</td></tr><tr><td>11th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.eI65iw2u857eGvsw]{Improved
+      Efficiency}, @UUID[Compendium.me5e.classfeatures.Item.N2Lrsu6gOoY4NB9r]{Recharge
+      (1d6)}</td><td>26</td><td>3</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score
+      Improvement</td><td>26</td><td>3</td></tr><tr><td>13th</td><td>+5</td><td>—</td><td>30</td><td>4</td></tr><tr><td>14th</td><td>+5</td><td>Subclass
+      feature</td><td>30</td><td>4</td></tr><tr><td>15th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.3lrOoT3LaOyA2ztn]{Recharge
+      (1d8)}</td><td>34</td><td>4</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score
+      Improvement</td><td>34</td><td>4</td></tr><tr><td>17th</td><td>+6</td><td>—</td><td>39</td><td>5</td></tr><tr><td>18th</td><td>+6</td><td>Subclass
+      feature</td><td>42</td><td>5</td></tr><tr><td>19th</td><td>+6</td><td>Ability Score
+      Improvement</td><td>45</td><td>6</td></tr><tr><td>20th</td><td>+6</td><td>@UUID[Compendium.me5e.classfeatures.Item.QsuXbRmdJlz7447Z]{Invention}</td><td>50</td><td>6</td></tr></tbody></table><h2>Subclasses</h2><ul><li>@UUID[Compendium.me5e.subclasses.Item.VMco3GYiPnL3gtFv]{Armorer}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.iuCm33gFllf78RNX]{Biohacker}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.nZDGZYAk5sZgm1ya]{Bowman}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.xfKsF3aooBMw41LX]{Chemist}
+      <em>(homebrew, Helios)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.P0sZsTwOAOn5jagr]{Drone
+      Jockey}</li><li>@UUID[Compendium.me5e.subclasses.Item.AhQ19iqNJGaF5zHi]{Holosmith} <em>(homebrew,
+      Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.jY5ciCP298RkJHtx]{Mastermind}</li><li>@UUID[Compendium.me5e.subclasses.Item.xoLdJWm3y0KTIezm]{Medic}</li><li>@UUID[Compendium.me5e.subclasses.Item.1ZbAcisdaspRSmdG]{STG}
+      <em>(homebrew, Spagheddy)</em></li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: engineer
+  levels: 1
+  hd:
+    denomination: d8
+    spent: 0
+    additional: ''
+  advancement:
+    - _id: fxuxStDaYCB4dC4X
+      type: HitPoints
+      configuration: {}
+      value: {}
+      title: Hit Points
+    - _id: 7VWnqFue4T4v3B4p
+      type: Trait
+      level: 1
+      title: Saving Throws
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - saves:con
+          - saves:int
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: 63BwLLWqvvBiVjWT
+      type: Trait
+      level: 1
+      title: Armor
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+          - armor:med
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: wEkd02KtfFuNSJhc
+      type: Trait
+      level: 1
+      title: Weapons
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:hp
+        choices:
+          - count: 1
+            pool:
+              - weapon:ar
+              - weapon:mel
+              - weapon:smg
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: PE7vIG0OXXnx6hR8
+      type: Trait
+      level: 1
+      title: Tools
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:armorsmith
+              - tool:tailor
+              - tool:tinker
+              - tool:weaponsmith
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: 6jQETMz3h0Ug4JKx
+      type: Trait
+      level: 1
+      title: Skills
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 3
+            pool:
+              - skills:ath
+              - skills:ele
+              - skills:eng
+              - skills:his
+              - skills:inv
+              - skills:med
+              - skills:sci
+              - skills:veh
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: ovc2WMv5bjdSq7vB
+      type: ItemGrant
+      level: 1
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.1DcuMxAA51HQkRYO
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.YI0B3gQNfdG8XYp5
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: y43LYTwpCr9sXQ5j
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.867ok5R66ZrKHeBz
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: EqjVaIgs6I660izD
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Le4e47bHmXS4PKWY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: e0JvhqcvC1BXh5qy
+      type: ItemGrant
+      level: 11
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.eI65iw2u857eGvsw
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.N2Lrsu6gOoY4NB9r
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: GmfW344G0bI945iF
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.3lrOoT3LaOyA2ztn
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: vNFdvINtIEAQECQM
+      type: ItemGrant
+      level: 20
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.QsuXbRmdJlz7447Z
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: O7ZkAtJ1fykZwW0W
+      type: ScaleValue
+      title: Tech points
+      configuration:
+        identifier: tech-points
+        type: number
+        scale:
+          '1':
+            value: 2
+          '2':
+            value: 4
+          '3':
+            value: 5
+          '4':
+            value: 7
+          '5':
+            value: 11
+          '6':
+            value: 13
+          '7':
+            value: 15
+          '8':
+            value: 17
+          '9':
+            value: 20
+          '10':
+            value: 23
+          '11':
+            value: 26
+          '13':
+            value: 30
+          '15':
+            value: 34
+          '17':
+            value: 39
+          '18':
+            value: 42
+          '19':
+            value: 45
+          '20':
+            value: 50
+        distance:
+          units: ''
+      value: {}
+    - _id: NDdhlQMg3mibpE5x
+      type: ScaleValue
+      title: Tech point limit
+      configuration:
+        identifier: tech-point-limit
+        type: number
+        scale:
+          '1':
+            value: 1
+          '5':
+            value: 2
+          '9':
+            value: 3
+          '13':
+            value: 4
+          '17':
+            value: 5
+          '19':
+            value: 6
+        distance:
+          units: ''
+      value: {}
+    - _id: Hb1yeqrrd0hDvPPa
+      type: Subclass
+      level: 2
+      title: Subclass
+      configuration: {}
+      value: {}
+    - _id: 4SFPDWK4OafQ1OWM
+      type: AbilityScoreImprovement
+      level: 4
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: 80NKbvhFkYAA3BZA
+      type: AbilityScoreImprovement
+      level: 8
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: SyuvOKdi4YfDCHW9
+      type: AbilityScoreImprovement
+      level: 12
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: LaLfM206qseD3RnD
+      type: AbilityScoreImprovement
+      level: 16
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: WSUV1HK4N6LJYVED
+      type: AbilityScoreImprovement
+      level: 19
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+  spellcasting:
+    progression: engineer
+    ability: int
+    preparation:
+      formula: ''
+  primaryAbility:
+    value:
+      - int
+    all: false
+  startingEquipment: []
+  wealth: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: engineer
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2AVS0np4oGqpCZOg'

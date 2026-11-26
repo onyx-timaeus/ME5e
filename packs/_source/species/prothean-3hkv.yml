@@ -1,0 +1,303 @@
+_id: 3hKVuE1dEgezPNxZ
+name: Prothean
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Age</dt><dd>Protheans live between 300 and 400 years, reaching adulthood in
+      their early teens.</dd><dt>Alignment</dt><dd>Protheans come from a society that was heavily regulated and favored
+      the strong. They are generally lawful neutral.</dd><dt>Size</dt><dd>Protheans are slightly taller than humans, but
+      generally never taller than 2 meters (6'5"). Your size is Medium.</dd></dl><p>The Protheans are an ancient alien
+      species which mysteriously vanished over 50,000 years ago. The Protheans arose from a
+
+      single planet and developed an immense galaxy-wide empire encompassing many other spacefaring species. Not much is
+      known
+
+      about them, but many of their artifacts, ruins and technology have apparently survived the ages.</p>
+
+      <h3>Ancient Empire</h3>
+
+      <p>After achieving spaceflight, the Protheans discovered the ruins of a previous spacefaring species, the
+      inusannon, and from
+
+      those ruins learned about mass effect physics and developed FTL technology. The Protheans would expand throughout
+      the
+
+      galaxy with the help of the mass relay network and make the Citadel their capital.</p>
+
+      <p>Early in their development, the Protheans encountered a hostile machine intelligence which threatened to
+      overwhelm them.
+
+      To defeat the machines, the Protheans decided to unite all of the galaxy's sentient organic life under their
+      empire.
+
+      The other organic species were free to resist, but those that tried were crushed, and none ever managed to best
+      the Protheans' might.</p>
+
+      <h3>Reaper Invasion</h3>
+
+      <p>The Protheans' belief that they could hold their own against machine intelligence was shattered with the
+      arrival of the
+
+      Reapers in approximately 48,000 BCE, who were far more advanced than the machines the Protheans had been battling.
+      They
+
+      were caught completely off-guard by the scale and rapidity of the assault. The Reapers entered the galaxy through
+      the
+
+      Citadel, instantly decapitating the Protheans' government and disrupting the mass relay network, isolating
+      Prothean systems
+
+      from one another. The Protheans' greatest strength, their unified empire, proved to be their downfall.</p>
+
+      <h3>Stasis</h3>
+
+      <p>In a desperate attempt to survive the Reaper invasion, the Protheans built massive, hidden stasis facilities
+      that
+
+      could hold hundreds of thousands of stasis pods. Some facilities were found by Reaper agents or betrayed by
+
+      indoctrinated Protheans. Unfortunately, the facilities that remained hidden faced another challenge: a finite
+      power
+
+      source. The VI's left to control these facilities began systematically cutting power to non-essential staff to
+      conserve
+
+      energy. 50,000 years later, the number of active pods in each facility might be less than a dozen and without
+      knowing
+
+      the location of these hidden bunkers, it's impossible to know how many Protheans have survived.</p>
+
+      <h3>All Eyes on You</h3>
+
+      <p>As a Prothean, you constantly attract the attention of other species. Your accent, mannerisms, figures of
+      speech, and
+
+      appearance all mark you as more alien than most aliens. Curious glances are directed your way wherever you go,
+      which
+
+      can be a nuisance, but you also gain the friendly interest of scholars and others intrigued by your ancient
+      culture,
+
+      to say nothing of everyday beings who are eager to hear stories of your origin.</p>
+
+      <h3>Avatars</h3>
+
+      <p>Protheans that ascended to places of prominence in their society were designated as avatars, or exemplars, of a
+      particular
+
+      virtue of their culture. Example virtues include benevolence, cleanliness, courage, dignity, frugality, honor,
+      justice,
+
+      mercy, order, perseverance, temperance, tranquility, truthfulness, vengeance. As one of the last remaining
+      Protheans,
+
+      it is likely you are an avatar or, waking up to find you species all but extinct, you may self-appoint
+
+      your own virtue.</p>
+
+      <h3>Prothean Names</h3>
+
+      <p>Interestingly, protheans name themselves, usually after an icon or mentor. Until they've chosen a name, they
+      are
+
+      called little one, child, or some other generic term.</p>
+
+      <p><strong>Male names</strong>: Arkath, Esrad, Caed, Dervan Had, Dencen, Hsed Mik, Javik, Jacen, Ksad Ishan,
+      Lucen, Pashek Vran, Seset Amat, Tev Boken</p>
+
+      <p><strong>Female names</strong>: Athi Let, Brene She, Balani, Calise, Cethi, Cosene, Eri Mase, Hulana, Haetha,
+      Janiri, Kelthana, Laene Valte, Masani, Neona, Penta Tetha, Savisa</p>
+
+      <p></p><h3>Avatar</h3><p>The Protheans designated certain people as avatars, or exemplars, of particular virtues:
+      bravery, strength, cunning,
+
+      etc. You may pick an Avatar below or create your own using the Creating an Avatar section. Whichever avatar you
+
+      choose, you gain the Avatar’s Inspiration trait as well.</p>
+
+      <h4>Creating an Avatar</h4>
+
+      <p>Instead of selecting an Avatar, you may choose to create your own, working with your GM and following these
+      guidelines:</p>
+
+      <ol>
+
+      <li>The avatar should have some mechanic for triggering Avatar’s Inspiration</li>
+
+      <li>If the triggering mechanic is likely to only be used once per long rest or less:
+
+      <ul>
+
+      <li>Avatar’s Inspiration should apply to multiple creatures simultaneously (if thematically appropriate)</li>
+
+      <li>+1 to a thematically appropriate ability score</li>
+
+      <li>One additional “minor” trait, such as a skill or tool proficiency, advantage on an uncommon saving throw,
+      etc</li>
+
+      </ul>
+
+      </li>
+
+      <li>If the triggering mechanic is likely to be used once per short rest:
+
+      <ul>
+
+      <li>Avatar’s Inspiration should apply to one creature</li>
+
+      <li>One additional “minor” trait, such as a skill or tool proficiency, advantage on an uncommon saving throw,
+      etc</li>
+
+      </ul>
+
+      </li>
+
+      <li>If the triggering mechanic is likely to be used multiple times per short rest:
+
+      <ul>
+
+      <li>Avatar’s Inspiration should apply to one creature</li>
+
+      <li>No other benefits</li>
+
+      </ul>
+
+      </li>
+
+      </ol>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: prothean
+  advancement:
+    - _id: UdTdTevk412PT2CJ
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 2
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: fLRJ8ZHA1vq9lwh2
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: Protheans are slightly taller than humans, but generally never taller than 2 meters (6'5"). Your size is Medium.
+    - _id: ap4sfiWU3nzBQ7LI
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.VdOBUPtPwYZWOfJ1
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.5Ag0uzWFCD4efhwF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: teR3Bat8Vjpw7uhF
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+    - _id: SnB8rBXWHuNy5tnM
+      type: ItemChoice
+      level: 0
+      title: Avatar
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.JYKx1XLVGHKmkJMz
+          - uuid: Compendium.me5e.speciestraits.Item.Cd7o2EzLW5xvMAU1
+          - uuid: Compendium.me5e.speciestraits.Item.jkp38ZM4zreUO6uy
+          - uuid: Compendium.me5e.speciestraits.Item.YCpc349ID3eE2mWq
+          - uuid: Compendium.me5e.speciestraits.Item.cpEx085BqB15fjDY
+          - uuid: Compendium.me5e.speciestraits.Item.f2VOF7DK1kMSOx2U
+          - uuid: Compendium.me5e.speciestraits.Item.7EQuDljDsPs4kueK
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: prothean
+    galaxy: milky_way
+    group: expanded
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3hKVuE1dEgezPNxZ'

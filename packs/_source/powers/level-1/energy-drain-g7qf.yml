@@ -1,0 +1,163 @@
+_id: g7QF3l2grTwG0JHG
+name: Energy Drain
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Cycle your omni-tool, sapping electromagnetic energy from a creature you can see within range. Make a ranged
+      power attack
+
+      against the target. On a hit, the target takes 3d6 lightning damage, and you regain shield points equal to half
+      the
+
+      amount of lightning damage dealt.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      damage increases
+
+      by 1d6 for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead
+      learn one advanced version.</em></p><ul><li><strong>Linked Current.</strong> On a successful hit, you can
+      designate yourself or an ally within range of the ability to direct a positive current. Instead of gaining shield
+      points, this current doubles a creature's waking speed for 1d4 rounds. Using this advanced tech skill more than
+      once does not stack the speed boost.</li><li><strong>Improved Regen.</strong> On a successful hit, you regain
+      shield points equal to the amount of lightning damage dealt.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: energy-drain
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '60'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - detonates
+  activities:
+    3WOBlHqnqgezGapj:
+      _id: 3WOBlHqnqgezGapj
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+              - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 1
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: energy-drain
+    classes:
+      - engineer
+      - musician
+      - sentinel
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!g7QF3l2grTwG0JHG'

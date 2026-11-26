@@ -1,0 +1,54 @@
+_id: urXzx4SpTHxcwK7e
+name: Bloodseeker
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 10th level, your beast is able to follow up on your targeting and chases with the same, if not more
+      ferocity.</p>
+
+      <p>When you affect a creature with Shot in the Heel, your beast can use it reaction to immediately move up to its
+
+      movement speed towards the affected creature, and if it has a weapon that is in range, it can make one attack
+      against that creature.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bloodseeker
+  requirements: Bloodhound 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bloodseeker
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!urXzx4SpTHxcwK7e'

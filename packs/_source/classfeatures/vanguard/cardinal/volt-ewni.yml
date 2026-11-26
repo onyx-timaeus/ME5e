@@ -1,0 +1,60 @@
+_id: ewnIJBHRGR30Jgcn
+name: Volt
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Your gifts of focussing your energy have now allowed you to push it out as a bolt of biotic lightning.</p>
+
+      <p>At 6th level, as an Action, you may spend a Focus Point to cast a 1st level Overload at a target within 12
+      meters.
+
+      The damage type of this overload is force damage and the Primed condition becomes force instead of lightning.
+
+      The DC for the Dexterity saving throw is 8 + your proficiency bonus + your Wisdom modifier.</p>
+
+      <p>Additionally, your Cardinal Blades can now potentially charge Focus Points on a successful weapon attack. If
+      you roll
+
+      a 9-10 on the d10 damage die (Or a 6 on either d6 when using Versatile), you also gain one Focus Point.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: volt
+  requirements: Cardinal 6
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 6
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: volt
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ewnIJBHRGR30Jgcn'

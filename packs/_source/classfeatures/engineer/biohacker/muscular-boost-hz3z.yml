@@ -1,0 +1,53 @@
+_id: hz3zV3io5tiBFd5o
+name: Muscular Boost
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 6th level, the implants along your body supplement your physical strength. When you make an attack that uses
+
+      Strength, you instead can chose to use your Intelligence for both the attack and damage roll. If you do so for a
+
+      melee attack, you can add half of your proficiency bonus and half of your intelligence bonus again to the damage
+      roll.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: muscular-boost
+  requirements: Biohacker 6
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 6
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: muscular-boost
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!hz3zV3io5tiBFd5o'

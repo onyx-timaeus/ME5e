@@ -1,0 +1,73 @@
+_id: vGFO2hXReeRJpF9T
+name: Hair Trigger
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>+1 Dexterity, mastery of double tap weapons</em></p><p>You've mastered Double Tap weapons.</p>
+
+      <ul>
+
+      <li>Increase your Dexterity score by 1, to a maximum of 20.</li>
+
+      <li>When you use your bonus action to make a ranged attack with a Double Tap weapon, you add your ability modifier
+      to the damage roll.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hair-trigger
+  requirements: Dexterity 13 or higher
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: TvbzTcaTZugLqwA2
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 1
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hair-trigger
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!vGFO2hXReeRJpF9T'

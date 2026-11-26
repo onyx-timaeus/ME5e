@@ -1,0 +1,82 @@
+_id: zavpxyXz514ELlYq
+name: Reckoner-Knight Armorsuit
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>The Reckoner-Knight armor was originally worn by the winners of Earth's Urban Combat Championship 2186, the
+      Rhode Island Knights. A military-grade version of this equipment was presented to longtime Knight fans at the
+      Alliance's Rhode Island base, in thanks for their passionate (and vocal) support during the EUCC championship
+      matches. Beneath this armor's medieval-gothic facade lie a host of biofeedback systems intended to monitor the
+      wearer's health and combat performance. Micro-servos maximize damage done in close-quarters combat, while a
+      beefed-up power cell feeds energy into weapons systems to increase projectile velocity. Befitting gear originally
+      designed for a full-contact sport, a sophisticated shield system also offers the wearer solid protection from
+      incoming attacks.</em></p><ul>
+
+      <li>30 shields (regen 5).</li>
+
+      <li>When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon, you can reroll
+
+      the die and must use the new roll, even if the new roll is a 1 or a 2.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      reckoner-knight</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: reckoner-knight-armorsuit
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 144500
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 30
+      regen: 5
+    set: reckoner-knight
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: reckoner-knight-armorsuit
+    manufacturer: armax-arsenal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!zavpxyXz514ELlYq'

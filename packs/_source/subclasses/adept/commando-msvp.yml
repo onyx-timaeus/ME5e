@@ -1,0 +1,113 @@
+_id: Msvp63iBRKIt7ELb
+name: Commando
+type: subclass
+img: icons/magic/control/silhouette-hold-change-blue.webp
+system:
+  description:
+    value: >-
+      <p>Commandos don't need heavy weapons because they ARE the heavy weapon. Their features improve both the damage
+      potential
+
+      and output of their biotic powers, making them a deadly force.</p><h3>Features</h3><ul><li>2nd:
+      @UUID[Compendium.me5e.classfeatures.Item.mWzhY77GDhjMdLFK]{Combat Training}</li><li>2nd:
+      @UUID[Compendium.me5e.classfeatures.Item.oI5NH0p0tIrCmd8F]{Fitness}</li><li>6th:
+      @UUID[Compendium.me5e.classfeatures.Item.cUnHAX1Q7wYaNbxy]{Extra Attack}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.M0qpfMSLBWd5mnvB]{Improved Barrier}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.nYTDB1zw9DmTaqRK]{Biotic Harmony}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: commando
+  classIdentifier: adept
+  advancement:
+    - _id: W4E9Q6IqfSyeTe1J
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.mWzhY77GDhjMdLFK
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.oI5NH0p0tIrCmd8F
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 1q7JQU10NcLGYBWJ
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.cUnHAX1Q7wYaNbxy
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: FUbjlZjNbUyIyCuf
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.M0qpfMSLBWd5mnvB
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: XRRE7MGS7qrv5Qwb
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.nYTDB1zw9DmTaqRK
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: commando
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Msvp63iBRKIt7ELb'

@@ -1,0 +1,998 @@
+_id: aDIXJDPI9OU81nLV
+name: Conditions
+img: icons/sundries/books/book-embossed-blue.webp
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+categories: []
+pages:
+  - _id: ezl4KX5PT3NC60IC
+    name: Blinded
+    type: text
+    sort: 100000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: |-
+        <ul>
+        <li>A blinded creature can't see and automatically fails any ability check that requires sight.</li>
+        <li>Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.</li>
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.ezl4KX5PT3NC60IC'
+  - _id: Uj9t2kcc2t8En236
+    name: Charmed
+    type: text
+    sort: 200000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A charmed creature can't attack the charmer or target the charmer with harmful abilities or magical
+        effects.</li>
+
+        <li>The charmer has advantage on any ability check to interact socially with the creature.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.Uj9t2kcc2t8En236'
+  - _id: yZJZyMKQdyV1EmLV
+    name: Deafened
+    type: text
+    sort: 300000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: |-
+        <ul>
+        <li>A deafened creature can't hear and automatically fails any ability check that requires hearing.</li>
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.yZJZyMKQdyV1EmLV'
+  - _id: e5HXNMo11GtG39bu
+    name: Exhaustion
+    type: text
+    sort: 400000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p>Some special abilities and environmental hazards, such as starvation and the long-term effects of freezing or
+        scorching
+
+        temperatures, can lead to a special condition called exhaustion. Exhaustion is measured in six levels. An effect
+        can give a
+
+        creature one or more levels of exhaustion, as specified in the effect's description.</p>
+
+        <thead>
+
+        <tr>
+
+        <th>Level</th>
+
+        <th>Effect</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        <tr>
+
+        <td>1</td>
+
+        <td>Disadvantage on ability checks</td>
+
+        </tr>
+
+        <tr>
+
+        <td>2</td>
+
+        <td>Speed halved</td>
+
+        </tr>
+
+        <tr>
+
+        <td>3</td>
+
+        <td>Disadvantage on attack rolls and saving throws</td>
+
+        </tr>
+
+        <tr>
+
+        <td>4</td>
+
+        <td>Hit point maximum halved</td>
+
+        </tr>
+
+        <tr>
+
+        <td>5</td>
+
+        <td>Speed reduced to 0</td>
+
+        </tr>
+
+        <tr>
+
+        <td>6</td>
+
+        <td>Death</td>
+
+        </tr>
+
+        </tbody>
+
+        <br>
+
+        <p>If an already exhausted creature suffers another effect that causes exhaustion, its current level of
+        exhaustion increases by the amount specified in the effect's description.</p>
+
+        <p>A creature suffers the effect of its current level of exhaustion as well as all lower levels. For example, a
+        creature suffering level 2 exhaustion has its speed halved and has disadvantage on ability checks.</p>
+
+        <p>An effect that removes exhaustion reduces its level as specified in the effect's description, with all
+        exhaustion effects ending if a creature's exhaustion level is reduced below 1.
+
+        Finishing a long rest reduces a creature's exhaustion level by 1, provided that the creature has also ingested
+        some food and drink.</p>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.e5HXNMo11GtG39bu'
+  - _id: 46CQMyO9ID94R6p6
+    name: Frightened
+    type: text
+    sort: 500000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is
+        within line of sight.</li>
+
+        <li>The creature can't willingly move closer to the source of its fear.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.46CQMyO9ID94R6p6'
+  - _id: x5rdqSNBANe32Mvx
+    name: Frozen
+    type: text
+    sort: 600000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A frozen creature is <em>incapacitated</em> and can't move or speak.</li>
+
+        <li>The creature is <em>primed (cold)</em>. Any detonating attack ends the frozen condition after resolving
+
+        the detonation effect.</li>
+
+        <li>The creature automatically fails Dexterity saving throws. Attack rolls against the creature have
+        advantage.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.x5rdqSNBANe32Mvx'
+  - _id: R1Fwmzqh7a1sOOQz
+    name: Grappled
+    type: text
+    sort: 700000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A grappled creature's speed becomes 0, and it can't benefit from any bonus to its speed.</li>
+
+        <li>The condition ends if the grappler is <em>incapacitated</em>.</li>
+
+        <li>The condition also ends if an effect removes the grappled creature from the reach of the grappler or
+        grappling effect,
+
+        such as when a creature is hurled away by the throw power.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.R1Fwmzqh7a1sOOQz'
+  - _id: Tw8HdB7N3jcFc2Ae
+    name: Incapacitated
+    type: text
+    sort: 800000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: |-
+        <ul>
+        <li>An incapacitated creature can't take actions or reactions.</li>
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.Tw8HdB7N3jcFc2Ae'
+  - _id: 7qEm4P04pqOE6sBV
+    name: Indoctrinated
+    type: text
+    sort: 900000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <p><em>Inspired by Stephen W.</em></p>
+
+        <p>If your campaign is set during any part of the Reaper invasion, it's likely you'll need some
+
+        <a href="http://masseffect.wikia.com/wiki/Indoctrination" target="_blank">indoctrination</a> effects.
+
+        While we encourage you to riff on these ideas or make up your own, here is a baseline for using indoctrination
+        in your
+
+        campaign.</p>
+
+        <p>Spending time in the presence of a creature or object that can cause indoctrination (namely, Reaper
+        technology) can
+
+        lead to a special condition called indoctrination. Indoctrination is measured in six levels. For each 24 hour
+
+        period a creature spends within the presence of an indoctrinating source, the creature must make a DC 10 Wisdom
+        saving throw.
+
+        On a failed save, the creature suffers one level of indoctrination. If an already indoctrinated creature spends
+        another
+
+        24 hour period within the presence of Reaper technology, the DC of the saving throw increases as described
+        below.</p>
+
+        <thead>
+
+        <tr>
+
+        <th>Level</th>
+
+        <th>Next Wisdom DC</th>
+
+        <th>Effect</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        <tr>
+
+        <td>1</td>
+
+        <td>12</td>
+
+        <td>You have difficulty sleeping and constantly have dreams of inky black and oily shadows. To gain the benefits
+        of a long rest takes an additional 4 hours.</td>
+
+        </tr>
+
+        <tr>
+
+        <td>2</td>
+
+        <td>14</td>
+
+        <td>You begin showings signs of paranoia, having feelings of being watched. You have disadvantage on all your
+        Charisma-based skill checks.</td>
+
+        </tr>
+
+        <tr>
+
+        <td>3</td>
+
+        <td>16</td>
+
+        <td>You have extreme paranoia. You have disadvantage on all of your Wisdom- and Intelligence-based skill
+        checks.</td>
+
+        </tr>
+
+        <tr>
+
+        <td>4</td>
+
+        <td>18</td>
+
+        <td>You begin to hear voices that issue simple commands. If you do not immediately follow the command, you take
+        11 (2d10) psychic damage. This damage bypasses shields.</td>
+
+        </tr>
+
+        <tr>
+
+        <td>5</td>
+
+        <td>20</td>
+
+        <td>The voices in your head speak to you often and you begin to agree with what they're saying. You are
+        considered charmed.</td>
+
+        </tr>
+
+        <tr>
+
+        <td>6</td>
+
+        <td>-</td>
+
+        <td>You become a Reaper thrall and lose all control of your character (You are effectively dead).</td>
+
+        </tr>
+
+        </tbody>
+
+        <br>
+
+        <h3>Reducing Indoctrination Levels</h3>
+
+        <p>Every long rest that a creature spends outside of the range of an indoctrinating source, it can make a new
+
+        Wisdom saving throw (DC based on its current indoctrination level). On a success, reduce its indoctrination
+        level by 1.</p>
+
+        <p>Note: Synthetic creatures are immune to indoctrination.</p>
+
+        <h3>Reaper Tech</h3>
+
+        <p>Usually, indoctrination happens when another creature (such as a reaper, thorian, or leviathan) is actively
+        trying to
+
+        indoctrinate one or many creatures. An exception to this is Reaper technology (i.e., reaper parts or devices
+        salvaged from
+
+        battle or space). Reaper technology can passively indoctrinate creatures that are merely in the technology's
+        presence.
+
+        Determining if a creature is within the presence of a piece of Reaper technology is based on the technology's
+        size.
+
+        The larger the object, the farther the range.</p>
+
+        <h4>Distance of Indoctrination</h4>
+
+        <thead>
+
+        <tr>
+
+        <th>Size of tech</th>
+
+        <th>Range</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        <tr>
+
+        <td>Tiny</td>
+
+        <td>12 meters</td>
+
+        </tr>
+
+        <tr>
+
+        <td>Small</td>
+
+        <td>40 meters</td>
+
+        </tr>
+
+        <tr>
+
+        <td>Medium</td>
+
+        <td>100 meters</td>
+
+        </tr>
+
+        <tr>
+
+        <td>Large</td>
+
+        <td>240 meters</td>
+
+        </tr>
+
+        <tr>
+
+        <td>Huge</td>
+
+        <td>9.6 kilometers</td>
+
+        </tr>
+
+        <tr>
+
+        <td>Gargantuan</td>
+
+        <td>96 kilometers</td>
+
+        </tr>
+
+        </tbody>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.7qEm4P04pqOE6sBV'
+  - _id: oZ4CjYMNpbQBZFY8
+    name: Invisible
+    type: text
+    sort: 1000000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>An invisible creature is impossible to see without the aid of gadgets or a special sense. For the purpose of
+        hiding,
+
+        the creature is heavily obscured. The creature's location can be detected by any noise it makes or any tracks it
+        leaves.</li>
+
+        <li>Attack rolls against the creature have disadvantage, and the creature's attack rolls have advantage.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.oZ4CjYMNpbQBZFY8'
+  - _id: FO7pz4GpWIbReMHf
+    name: Lifted
+    type: text
+    sort: 1100000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A lifted creature is <em>restrained</em>.</li>
+
+        <li>The creature is <em>primed (force)</em>. Any detonating attack ends the lifted condition after resolving the
+
+        detonation effect.</li>
+
+        <li>Any lifted object has no mass and is dangled in the air by a temporary mass effect field. Thus, a lifted
+        creature can be
+
+        pushed, pulled, or otherwise manipulated for varying results.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.FO7pz4GpWIbReMHf'
+  - _id: HrEYmTW8fXHnuaD9
+    name: Paralyzed
+    type: text
+    sort: 1200000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A paralyzed creature is <em>incapacitated</em> and can't move or speak.</li>
+
+        <li>The creature automatically fails Strength and Dexterity saving throws. Attack rolls against the creature
+        have advantage.</li>
+
+        <li>Any attack that hits the creature is a critical hit if the attacker is within 2 meters of the creature.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.HrEYmTW8fXHnuaD9'
+  - _id: vNo6yk1VkqqSrJbb
+    name: Poisoned
+    type: text
+    sort: 1300000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: |-
+        <ul>
+        <li>A poisoned creature has disadvantage on attack rolls and ability checks.</li>
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.vNo6yk1VkqqSrJbb'
+  - _id: EtH7Q5j68q7k6Vg2
+    name: Primed
+    type: text
+    sort: 1400000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>When a primed creature is hit with a power or ability that <strong>detonates</strong>, the primed condition
+        explodes, resulting
+
+        in one of the following effects. After resolving the effect, the primed condition ends.</li>
+
+        <li>A creature can be primed with multiple types at once. When detonated, the order in which the effects are
+        resolved is random (the GM can roll a dice to determine the order or resolution).</li>
+
+        <li>At higher levels, the effect of the explosion changes. This increase is based on the level of creature who
+        caused the primed condition.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.EtH7Q5j68q7k6Vg2'
+  - _id: kT9mHuNMN7gkNwzs
+    name: Prone
+    type: text
+    sort: 1500000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A prone creature's only movement option is to crawl, unless it stands up and thereby ends the
+        condition.</li>
+
+        <li>The creature has disadvantage on attack rolls.</li>
+
+        <li>An attack roll against the creature has advantage if the attacker is within 2 meters of the creature.
+        Otherwise, the
+
+        attack roll has disadvantage.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.kT9mHuNMN7gkNwzs'
+  - _id: HaGOH13DjM4phAtY
+    name: Restrained
+    type: text
+    sort: 1600000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: |-
+        <ul>
+        <li>A restrained creature's speed becomes 0, and it can't benefit from any bonus to its speed.</li>
+        <li>Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.</li>
+        <li>The creature has disadvantage on Dexterity saving throws.</li>
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.HaGOH13DjM4phAtY'
+  - _id: V2T7KeE4lak5DGDj
+    name: Stunned
+    type: text
+    sort: 1700000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: |-
+        <ul>
+        <li>A stunned creature is <em>incapacitated</em>, can't move, and can speak only falteringly.</li>
+        <li>The creature automatically fails Strength and Dexterity saving throws.</li>
+        <li>Attack rolls against the creature have advantage.</li>
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.V2T7KeE4lak5DGDj'
+  - _id: m84kNrAswy6l6RBo
+    name: Targeting
+    type: text
+    sort: 1800000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>A targeting creature's speed is reduced by half and it cannot take actions and or reactions, except to end
+        this condition.</li>
+
+        <li>The creature automatically fails Dexterity saving throws. Attack rolls against the creature have
+        advantage.</li>
+
+        <li>Targeting ends if one of the following occurs:
+
+        <ul>
+
+        <li>The creature uses a bonus action or reaction to end the condition. The reaction is taken which the creature
+        sees another creature make an attack or cast a power.</li>
+
+        <li>When the creature gains full or three-quarter cover</li>
+
+        <li>When the creature is knocked prone, lifted, or incapacitated.</li>
+
+        </ul>
+
+        </li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.m84kNrAswy6l6RBo'
+  - _id: GqHd3Zjnyz47GhnQ
+    name: Unconscious
+    type: text
+    sort: 1900000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <ul>
+
+        <li>An unconscious creature is incapacitated (see the condition), can't move or speak, and is unaware of its
+        surroundings</li>
+
+        <li>The creature drops whatever it's holding and falls prone.</li>
+
+        <li>The creature automatically fails Strength and Dexterity saving throws.</li>
+
+        <li>Attack rolls against the creature have advantage.</li>
+
+        <li>Any attack that hits the creature is a critical hit if the attacker is within 2 meters of the creature.</li>
+
+        </ul>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!aDIXJDPI9OU81nLV.GqHd3Zjnyz47GhnQ'
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!journal!aDIXJDPI9OU81nLV'

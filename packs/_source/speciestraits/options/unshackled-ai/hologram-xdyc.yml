@@ -1,0 +1,88 @@
+_id: XdYcbzdNT92Ot0UQ
+name: Hologram
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Once a VI with a hard-light holographic interface, the Hologram has gained sentience either through a
+      programming error or an intentional test brought on by an experiment into “friendly” AI. Unlike other sentient
+      AI’s that struggle to understand humanoids, Holograms were programmed from the ground up to be empathetic and
+      relatable.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hardware-hologram
+  requirements: Unshackled AI
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 5i4RkizBDVbVWU7W
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 1
+        cap: 1
+        locked: []
+      value: {}
+    - _id: Ft7nOhsINp41mDC5
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.5pn5zIQglrJTqfYV
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.CB8xw3sJFJCMk0I0
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.SjaLT2nWR7is9o2v
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.mEkVX06eFRyT9D24
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.7Jm7MS2onBfr9M82
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hardware-hologram
+    species: unshackled-ai
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!XdYcbzdNT92Ot0UQ'

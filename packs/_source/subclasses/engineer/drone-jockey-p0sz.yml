@@ -1,0 +1,125 @@
+_id: P0sZsTwOAOn5jagr
+name: Drone Jockey
+type: subclass
+img: icons/tools/hand/wrench-steel-grey.webp
+system:
+  description:
+    value: >-
+      <p>A drone jockey forms a bond with their mechanical companion, giving it a body, name and increasing its potency
+      on the battlefield.</p><h3>Features</h3><ul><li>2nd:
+      @UUID[Compendium.me5e.classfeatures.Item.nE6QmTEfOkZj36e4]{Drone Companion}</li><li>6th:
+      @UUID[Compendium.me5e.classfeatures.Item.76Fk71jddtNgaDtT]{Coordinated Attack}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.7Dixrb3BVz4w4Qvm]{Drone's Defense}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.bOm6i1ja0o69H7hl]{Assault Protocol}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.elA2vUD4w5eQ3wv7]{Drone's Defense}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: drone-jockey
+  classIdentifier: engineer
+  advancement:
+    - _id: LOr9aMwmW0s1yW0f
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.nE6QmTEfOkZj36e4
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: XXN0zdq9DzucQKfj
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.76Fk71jddtNgaDtT
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: urq951V8fuhJJlgO
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.7Dixrb3BVz4w4Qvm
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: MkNPDM2p8NniPc0F
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.bOm6i1ja0o69H7hl
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: euMXBrdzwUMh156h
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.elA2vUD4w5eQ3wv7
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: drone-jockey
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!P0sZsTwOAOn5jagr'

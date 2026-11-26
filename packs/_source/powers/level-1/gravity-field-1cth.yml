@@ -1,0 +1,211 @@
+_id: 1CthYDNH7zLDjzhF
+name: Gravity Field
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>You create a field of unstable gravity in a 6-meter cube starting from a point within range.  For the duration,
+      this
+
+      space becomes difficult terrain.</p>
+
+      <p>A creature in the area when you cast the power must succeed on a Strength saving throw or be
+      <em>restrained</em>
+
+      until the power ends. A creature restrained by this power can use its action to make a Strength check against your
+
+      power save DC. On a success, it frees itself.</p>
+
+      <p>When the power ends, the gravity field dissipates.</p><h3>Advanced Options</h3><p><em>When you learn this power
+      you may instead learn one advanced version.</em></p><ul><li><strong>Pulsing Field.</strong> As a bonus action, for
+      the duration of the power, you can force a number of creatures equal to twice the power level that are within the
+      gravity field to make a Strength saving throw or be restrained until the power ends.</li><li><strong>Warping
+      Field.</strong> A creature takes 1d6 necrotic damage per power level when it enters the gravity field for the
+      first time on a turn or ends its turn there.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: gravity-field
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: cube
+      size: '6'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - primes
+  activities:
+    6s2VmJeimsied9DK:
+      _id: 6s2VmJeimsied9DK
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: veokNIPOVi84U2pw
+        - _id: DEeWYpN3iCHSiMhE
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: veokNIPOVi84U2pw
+    name: 'Gravity Field: Restrained'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - restrained
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!1CthYDNH7zLDjzhF.veokNIPOVi84U2pw'
+  - _id: DEeWYpN3iCHSiMhE
+    name: Primed (Force)
+    img: systems/me5e/icons/me5e/primed-force.svg
+    changes: []
+    statuses:
+      - primedForce
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!1CthYDNH7zLDjzhF.DEeWYpN3iCHSiMhE'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: gravity-field
+    primes: force
+    classes:
+      - adept
+      - vanguard
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1CthYDNH7zLDjzhF'

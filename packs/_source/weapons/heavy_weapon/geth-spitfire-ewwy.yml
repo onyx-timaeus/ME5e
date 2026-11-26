@@ -1,0 +1,156 @@
+_id: eWWyvBRy8zQahNJG
+name: Geth Spitfire
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: >-
+      <p>As an Attack, begin targeting, releasing a torrent of bullets in a 12-meter cone extending from your location
+      and
+
+      consuming 1 charge. The torrent of bullets continues as long as your are targeting. Creatures that enter the area
+
+      for the first time on a turn or being their turn there must make a DC 14 Dexterity saving throw. On a failed save,
+      a
+
+      creature takes 12d4 radiant damage. On a success, a creature takes half as much damage. At the start of your turn,
+
+      you may choose to continue targeting, consuming another charge.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: geth-spitfire
+  quantity: 1
+  weight:
+    value: 6.3
+    units: kg
+  price:
+    value: 40000
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavyWeapon
+    baseItem: ''
+  damage:
+    base:
+      number: 12
+      denomination: 4
+      bonus: ''
+      types:
+        - radiant
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 0
+    long: null
+    reach: null
+    units: m
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  properties:
+    - two
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    IhYSvJjDpb8sc3hb:
+      _id: IhYSvJjDpb8sc3hb
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: geth-spitfire
+    heat: 0
+    slots: null
+    manufacturer: null
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!eWWyvBRy8zQahNJG'

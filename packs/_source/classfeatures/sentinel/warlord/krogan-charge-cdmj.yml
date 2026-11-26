@@ -1,0 +1,55 @@
+_id: cdMjm5VjDi5taZDh
+name: Krogan Charge
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, if you move 6 meters before your Power Slam, increase the damage die of both the
+
+      power damage and the weapon damage by one. If you move 10 meters before your Power Slam, in addition
+
+      to the damage die increase, your attack can crit on a roll of 19 or 20, if a roll of 19 would allow you to hit the
+      enemy's AC.</p>
+
+      <p>This movement needs to be in a straight line.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: krogan-charge
+  requirements: Warlord 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: krogan-charge
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cdMjm5VjDi5taZDh'

@@ -1,0 +1,63 @@
+_id: YCpc349ID3eE2mWq
+name: Sacrifice
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>When a creature you can see hits a target, other than you, within 2 meters of you with an attack,
+      you can use your reaction to reduce the damage the target takes by 1d10 + your proficiency bonus
+      (to a minimum of 0 damage). You suffer the reduced damage instead and the target gains Avatar’s Inspiration.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: avatar-sacrifice
+  requirements: Prothean
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: A6EwExbl0PW0gAaP
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.y0e4vAlafczyT3dq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: avatar-sacrifice
+    species: prothean
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!YCpc349ID3eE2mWq'

@@ -1,0 +1,83 @@
+_id: PhCVj1V8FRWHRFM7
+name: Fake It 'til You Make It
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>You mimic confidence, competence and an optimistic mindset, which you hope help you realize those qualities in
+
+      your real life. You gain the following benefits:</p>
+
+      <ul>
+
+      <li>Increase your Charisma score by 1, to a maximum of 20.</li>
+
+      <li>If you fail a saving throw or ability check, or miss with an attack roll, you spend a hit die to roll d4 and
+
+      add it to the total, possibly changing the outcome. Once you use this feature, you can’t use it again until you
+
+      finish a short or long rest.</li>
+
+      <li>You have advantage on Charisma (Deception) and Charisma (Performance) checks when trying to convince a
+      creature you
+
+      can accomplish something without a problem.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fake-it-til-you-make-it
+  requirements: Human or Batarian
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 7g783p3pr7N6EJeb
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 1
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fake-it-til-you-make-it
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!PhCVj1V8FRWHRFM7'

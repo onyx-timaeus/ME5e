@@ -1,0 +1,55 @@
+_id: h4fbVq1P7qoRMz5y
+name: Stunning Swarm
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>You can summon additional swarms and multiple stings can briefly stun enemies.</p>
+      <ul>
+      <li>When you use your Seeker Swarm trait, you summon five swarms instead of three.</li>
+      <li>Whenever a creature suffers damage from two or more of your seeker swarms simultaneously,
+      it must succeed on a Constitution saving throw or become stunned until the end of its next
+      turn. The DC of the saving throw is equal to 8 + your proficiency bonus + the number of
+      simultaneous seekers swarms that hit the target.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: stunning-swarm
+  requirements: Awakened Collector
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: stunning-swarm
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!h4fbVq1P7qoRMz5y'

@@ -1,0 +1,196 @@
+_id: Ok75Ap8U8kEIc5JI
+name: Disciple
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: <p>On a hit, the target must make a Constitution saving throw (DC 8) or becomes <em>stunned</em>.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: disciple
+  quantity: 1
+  weight:
+    value: 1.8
+    units: kg
+  price:
+    value: 35000
+    denomination: cr
+  rarity: rare
+  type:
+    value: shotgun
+    baseItem: ''
+  damage:
+    base:
+      number: 2
+      denomination: 4
+      bonus: ''
+      types:
+        - bludgeoning
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 4
+    long: 8
+    reach: null
+    units: m
+  uses:
+    max: '4'
+    spent: 0
+    recovery: []
+  properties:
+    - two
+    - hipFire
+    - recoil
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    6OiU0ZCO4JlbCmlJ:
+      _id: 6OiU0ZCO4JlbCmlJ
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    C6k6oWpjYevGcz0p:
+      _id: C6k6oWpjYevGcz0p
+      type: utility
+      name: Reload
+      img: icons/commodities/tech/power-cell.webp
+      sort: 2
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags:
+        me5e:
+          reload: true
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: disciple
+    heat: 4
+    slots: 2
+    manufacturer: asari
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Ok75Ap8U8kEIc5JI'

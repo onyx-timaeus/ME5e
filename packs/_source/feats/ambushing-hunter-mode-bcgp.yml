@@ -1,0 +1,72 @@
+_id: bcgPtKGBehQA2Dey
+name: Ambushing Hunter Mode
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>Geth were designed as lethal weapons and can activate subroutines to enhance their lethality.</p>
+
+      <p>As an action, you can activate Ambushing Hunter Mode, gaining the following benefits for 1 minute:</p>
+
+      <ul>
+
+      <li>Your movement speed increases by 2 meters.</li>
+
+      <li>You become invisible until ambushing hunter mode ends or until you make an attack, cast a power, use a grenade
+      or
+
+      mine, or fire a heavy weapon.</li>
+
+      <li>Once per turn, you can deal an extra damage to one creature you hit with an attack if you have advantage on
+      the attack
+
+      roll. The attack must be made with a melee or ranged weapon. You don't need advantage on the attack roll if
+
+      another enemy of the target is within 2 meters of it, that enemy isn't incapacitated, and you don't have
+
+      disadvantage on the attack roll. The extra damage is equal to Xd6 where X is your proficiency bonus.</li>
+
+      </ul>
+
+      <p>You may use this feat once per long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: ambushing-hunter-mode
+  requirements: Geth
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: ambushing-hunter-mode
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!bcgPtKGBehQA2Dey'

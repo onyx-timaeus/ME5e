@@ -1,0 +1,74 @@
+_id: hYNctMqJViemWSoJ
+name: Blood Dragon Curiass
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Originally created for Earth's Urban Combat Championship league, this set of armor has undergone as much or
+      more field testing than those of modern militaries. It uses a unique, proprietary power cell that costs as much as
+      a EUCC rookie's contract. The armor's microframe computer adapts to any top-tier omni-tool, kinetic barrier, or
+      biotic amp, giving breathtaking and error-free performance. The chest and shoulder piece bears the logo of the
+      Edmonton Blood Dragons, and the inside of the armor bears the signatures of the entire team.</em></p><ul>
+
+      <li>20 shields (regen 10).</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> blood-dragon</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: blood-dragon-curiass
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 70300
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 20
+      regen: 10
+    set: blood-dragon
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: blood-dragon-curiass
+    manufacturer: armax-arsenal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!hYNctMqJViemWSoJ'

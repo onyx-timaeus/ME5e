@@ -1,0 +1,60 @@
+_id: S8CTMjlV3Z4oN764
+name: Blue Box Ejection
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>You have taken the necessary precautions to protect your blue box, should your hardware fail.
+      Gain the following (if you have selected the Hologram hardware, your Emitter gains the following instead):</p>
+      <ul>
+      <li>Your blue box is a Tiny object that weighs a few kgs (~5lbs). It is equipped with some basic optic
+      input, aural output devices, and a walking speed of 6 meters.</li>
+      <li>Instead of making a death saving throw you may eject your blue box from your hardware. While
+      ejected you can see and speak, but can take no other action except the Help, Hide, or Dash action.
+      Whenever you would suffer damage you take 1 death saving throw failure instead. If you suffer three
+      death saving throw failures, your blue box is irreparable and you die.</li>
+      <li>You can be reinstalled in a replacement hardware with 8 hours of work and a DC 15 Intelligence
+      (Electronics) check. The cost and/or availability of the replacement hardware is at the GM’s
+      discretion.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bluebox-ejection
+  requirements: Unshackled AI
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bluebox-ejection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!S8CTMjlV3Z4oN764'

@@ -1,0 +1,134 @@
+_id: csw49Dg7tWwqxSE6
+name: Decoy
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Summon a holographic copy of yourself at a location within range. Until the power ends, the decoy moves with
+      you and
+
+      mimics your actions. You can use your action to dismiss the decoy. Each time a creature targets you with an attack
+
+      during the power's duration, it must first make a Wisdom (Perception) check. On a failure, a creature attacks
+
+      the decoy. On a success, the creature ignores the decoy, attacks you, and no longer needs to pass the Wisdom check
+      to
+
+      target you.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Explosive.</strong> As an action, you can detonate your Decoy. Each creature
+      within 4m of the decoy must make a Dexterity saving throw. On a failed save, a creature takes 3d6 thunder damage
+      or half as much on a successful one.</li><li><strong>Improved Decoy.</strong> Your decoy becomes so life-like that
+      creatures have disadvantage on the Wisdom (Perception) check.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: decoy
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: false
+  range:
+    value: '12'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    ZWvGFfnqC1IFV9e8:
+      _id: ZWvGFfnqC1IFV9e8
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: decoy
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - tracker
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!csw49Dg7tWwqxSE6'

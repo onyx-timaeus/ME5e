@@ -1,0 +1,82 @@
+_id: VgF1FYiaH7fT4ukY
+name: Tech Strike
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting from 3rd level, once per turn during a Melee Weapon attack, spending a minimum of 1 Tech Point, you
+      can use your omni-tool to enhance your wielded weapon's strike, limited to your Tech Point limit.</p>
+
+      <p>You may only have one Tech Strike program installed to your omni-tool per short or long rest.</p>
+
+      <p>Like Melee Weapon attacks, this bonus damage also bypasses shields, but the damage dice from Tech Strike does
+      not double on a critical hit. Additionally, you are immune to all detonation effects of any primes that are caused
+      by your Tech Strike.</p>
+
+      <p>The Tech Strike can be upcasted, spending additional Tech Points to add 1d8 of the chosen strike's element to
+      the attack's damage, per Tech Point spent. The total amount of Tech Points spent for Tech Strike cannot pass
+      beyond your Tech Point Limit. Upcasting does not increase the Blazing Strike's extra damage on the creature's next
+      turn.</p>
+
+      <h3>Tech Strike Programs</h3>
+
+      <p><strong>Frostbite Strike:</strong> Your attack adds 2d8 Cold Damage, and the creature's movement is reduced by
+      6 meters
+
+      for its next turn. The attack also inflicts the <em>primed (cold)</em> condition until the end of your next
+      turn.</p>
+
+      <p><strong>Blazing Strike</strong>: Your attack adds 2d8 Fire Damage, and your attack ignites the creature's wound
+      for an extra
+
+      1d8 fire damage on its next turn. The attack also inflicts the <em>primed (fire)</em> condition until the end of
+      your next turn.</p>
+
+      <p><strong>Storm Strike</strong>: Your attack adds 2d8 Lightning Damage, then the lightning will arc to another
+      creature within 2 meters
+
+      of your choosing for half of the bonus lightning damage result. The attack also inflicts the <em>primed
+      (lightning)</em>
+
+      condition until the end of your next turn.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tech-strike
+  requirements: Engi Knight 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tech-strike
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!VgF1FYiaH7fT4ukY'

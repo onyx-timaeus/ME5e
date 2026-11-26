@@ -1,0 +1,135 @@
+_id: UxWUvrnseeW92ib2
+name: Turbocharge
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Activate a subroutine that temporarily vents weapon heat through your armor to improve thermal clip efficiency
+      and
+
+      weapon damage. Until the end of your turn, a ranged weapon you're holding gains Burst Fire, the heat cost for
+      making
+
+      a Burst Fire attack is reduced by 1 heat, and you may make a Burst Fire attack as an Attack action.</p>
+
+      <p>You must finish a short or long rest before using Turbocharge again.</p><h3>Advanced Options</h3><p><em>When
+      you learn this power you may instead learn one advanced version.</em></p><ul><li><strong>Improved Damage.</strong>
+      +2 damage with the turbocharged weapon</li><li><strong>Improved Accuracy.</strong> The DC of the Dexterity saving
+      throw is increased to 18</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: turbocharge
+  activation:
+    type: bonus
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: turn
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    t8VunsbjEb2YuEyA:
+      _id: t8VunsbjEb2YuEyA
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: turbocharge
+    classes:
+      - soldier
+      - tracker
+    tags:
+      - buff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!UxWUvrnseeW92ib2'

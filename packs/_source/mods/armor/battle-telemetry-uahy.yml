@@ -1,0 +1,55 @@
+_id: UahYMSu1F9mAZ1U7
+name: Battle Telemetry
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Battle telemetry systems increase the efficiency of your biotic amplifiers and omni-tool.</em></p><p>You
+      regain 1d4 worth of power slots or tech points when you take a short rest.</p><p><strong>Mod slot:</strong> Armor
+      (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: battle-telemetry
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 30000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: battle-telemetry
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!UahYMSu1F9mAZ1U7'

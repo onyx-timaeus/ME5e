@@ -1,0 +1,173 @@
+_id: k4uj4qaO2tkPQz5y
+name: Artisan
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Insight, Persuasion</p>
+
+      <p><strong>Tool Proficiencies</strong>. One artisan tool based on your trade (see table below)</p>
+
+      <p><strong>Equipment</strong>. A set of artisan's tools based on your trade and 1,500 credits</p>
+
+      <p><strong>Feature: Renowned Among Peers</strong>. As an established artisan of your craft, you can rely on
+      certain benefits. Fellow practitioners
+
+      of your trade know of you and will provide you with lodging and food if necessary. When in larger cities, you can
+      always
+
+      find and are welcome in trade shows and can usually find deep discounts for offering nothing but your wisdom to
+      up-and-coming
+
+      artisans of your trade. As long as you remain in a city, you can easily find work, providing up to 500 credits a
+      day.</p>
+
+      <p><strong>Trade</strong>. Each artisan has special skills in a trade. Choose the trade, or roll on the table
+      below.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Trade</th>
+
+      <th>Artisan Tool</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Armorsmith</td>
+
+      <td>Armorsmith's Workbench</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Brewer</td>
+
+      <td>Brewer's Supplies</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Chemist</td>
+
+      <td>Chemist's Supplies</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Cook</td>
+
+      <td>Cook's Utensils</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Mechanic</td>
+
+      <td>Tinker's Tools or starship system (power core)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Painter</td>
+
+      <td>Painter's Supplies</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>Tailor</td>
+
+      <td>Tailor's Tools</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>Weaponsmith</td>
+
+      <td>Weaponsmith's Workbench</td>
+
+      </tr>
+
+      </tbody>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>Use the Guild Artisan / Guild Merchant background's suggested characteristics in the D&amp;D Player's Handbook,
+      pg. 132-133</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: artisan
+  advancement:
+    - _id: 0JeASPYugHqYb0Dd
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:ins
+          - skills:per
+        choices: []
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '1500'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: artisan
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!k4uj4qaO2tkPQz5y'

@@ -1,0 +1,192 @@
+_id: HiFDsMTC7POV0qr9
+name: Cryo Blast
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Fire a mass of supercooled, subatomic particles that explode in a 2-meter-radius sphere centered on a point
+      within
+
+      range. Each creature within the sphere has its movement reduced by 4 meters until the start of your next turn and
+      must make a
+
+      Strength saving throw. On a failed saved, a creature becomes <em>frozen</em> until the start of your next turn.
+
+      A target with shield points has advantage on this saving throw.</p>
+
+      <p>If the blast strikes a body of water or a liquid that is principally water (not including water-based
+      creatures), it
+
+      freezes the liquid to a depth of 2.4 meters over an area 12 meters. This ice lasts for 1 minute. Creatures that
+      were
+
+      swimming on the surface of frozen water are trapped in the ice. A trapped creature can use an action to make a
+      Strength
+
+      check against your power save DC to break free.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      radius of the blast increases
+
+      by 2 meters for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Ice Lance.</strong> Transform the blast into a deadly
+      lance. Make a ranged power attack dealing 1d8 cold and 2d4 piercing damage. It deals an additional 1d8 and 2d4 for
+      each slot level above the 1st.</li><li><strong>Frigid Air.</strong> The blast creates a pocket of frigid air that
+      lasts until the end of your next turn. Each creature that enters the frozen space for the first time on a turn or
+      ends its turn there becomes primed cold until the end of its next turn and takes 2d6 cold damage.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cryo-blast
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '48'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '2'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    lE2e5rKKG8R4t1QC:
+      _id: lE2e5rKKG8R4t1QC
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: TpLykfIhYpRYhokC
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: TpLykfIhYpRYhokC
+    name: 'Cryo Blast: Frozen'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - frozen
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!HiFDsMTC7POV0qr9.TpLykfIhYpRYhokC'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cryo-blast
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - tracker
+      - explorer
+    tags:
+      - debuff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!HiFDsMTC7POV0qr9'

@@ -1,0 +1,50 @@
+_id: 7hDrfjold8A9qIGV
+name: Electromagnetic Blast
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>You know the Overload power and it doesn’t count against your powers known or
+      prepared. Once per long rest, you may cast a 1-tech-point version of it. Wisdom
+      is your powercasting modifier for it.</p>
+      <p>You cannot learn an advancement for it, but you may prepare another version of
+      Overload with advancements as you class permits.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: electromagnetic-blast
+  requirements: Ascendant
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: electromagnetic-blast
+    species:
+      - exaltation-ascendant
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!7hDrfjold8A9qIGV'

@@ -1,0 +1,193 @@
+_id: 6Ztd58UTzZ9XbeYz
+name: Dark Channel
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Make a ranged power attack on a creature you can see within range. On a hit, you plague the target with a
+      persistent,
+
+      damaging biotic field. The creature is <em>primed (necrotic)</em> and takes 1d6 necrotic damage and 1d6
+
+      necrotic damage at the start of your turn while you maintain the power. If the creature dies, dark channel
+      transfers to
+
+      the nearest hostile creature within 12 meters of the target.</p>
+
+      <p>The damage increases by 1d6 when you reach the 5th level (2d6), 11th level (3d6) and 17th level
+      (4d6).</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Cripple.</strong> If the affected creature would make a saving throw or attack
+      roll, as a reaction you may increase the severity of Dark Channel. The affected creature must roll a d4 and
+      subtract the number rolled from the attack roll or saving throw.</li><li><strong>Improved Damage.</strong>
+      Increase the damage die type to d10</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: dark-channel
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '48'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 0
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - primes
+  activities:
+    kGdlYrxhlL2QHr42:
+      _id: kGdlYrxhlL2QHr42
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: GwgnhiE7OVenFdM7
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 1
+            denomination: 6
+            bonus: ''
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+effects:
+  - _id: GwgnhiE7OVenFdM7
+    name: Primed (Necrotic)
+    img: systems/me5e/icons/me5e/primed-necrotic.svg
+    changes: []
+    statuses:
+      - primedNecrotic
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!6Ztd58UTzZ9XbeYz.GwgnhiE7OVenFdM7'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: dark-channel
+    primes: necrotic
+    classes:
+      - adept
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!6Ztd58UTzZ9XbeYz'

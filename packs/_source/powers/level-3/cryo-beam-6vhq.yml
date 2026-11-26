@@ -1,0 +1,201 @@
+_id: 6vhQO5twrXahres4
+name: Cryo Beam
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Blast a continuous stream of liquid hydrogen from your omni-tool in an 8 meters long by 2 meters wide line.
+      Each creature in the beam
+
+      must make a Strength saving throw. On a failed save, a creature takes 5d8 cold damage and then becomes
+      <em>frozen</em>
+
+      until the start of your next turn. On a successful save, a creature takes half as much damage and isn't frozen by
+      this power.
+
+      Creatures with at least 1 shield point have advantage on this saving throw.</p>
+
+      <p>A creature must also make the saving throw when it enters the beam's space for the first time on a turn or ends
+      its turn there.</p>
+
+      <p>At the start of your turn, you may spend your action and 1 additional tech point to continue casting the beam.
+      Your
+
+      movement speed is 2 meters while casting it in this manner. The power ends if you become incapacitated.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the
+      damage increases by 2d8
+
+      and the length of the beam increases by 2 meters for each slot level above 3rd.</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Brittle Freeze.</strong> Shields no longer provide advantage on the saving throw.
+      On a successful save, a creature is <em>primed (cold)</em> until the end of your next turn.</li><li><strong>Frozen
+      Ground.</strong> Cryo beam leaves a patch of ice on the ground that lasts for 1 minute. The ground is considered
+      difficult terrain.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cryo-beam
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: line
+      size: '8'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    p7ZHSQyAtjKH37i6:
+      _id: p7ZHSQyAtjKH37i6
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: 0H0qFwONCGUxTn3C
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 5
+            denomination: 8
+            bonus: ''
+            types:
+              - cold
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: 0H0qFwONCGUxTn3C
+    name: 'Cryo Beam: Frozen'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - frozen
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!6vhQO5twrXahres4.0H0qFwONCGUxTn3C'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cryo-beam
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!6vhQO5twrXahres4'

@@ -1,0 +1,129 @@
+_id: Oux8VMXcV6G9wFwj
+name: Slow Fall
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>When you or a creature within 12 meters of you falls, choose up to five falling creatures within range. Create
+      a negative mass
+
+      effect field around each creature, slowing the rate of descent to 24 meters per round. If the creature lands
+      before the power
+
+      ends, it takes no Falling damage and can land on its feet, and the power ends for that creature.</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Improved Duration.</strong> Increase the duration to 5
+      minutes</li><li><strong>Navigate.</strong> As you fall, you can direct your fall by 2 meters in any direction
+      except up. You may do this once per round.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: slow-fall
+  activation:
+    type: reaction
+    value: 1
+    condition: when you or a creature within <me-distance length="30" abbr /> of you falls
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '12'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 0
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    rQfPuioBDHFrVkUQ:
+      _id: rQfPuioBDHFrVkUQ
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: 1
+        condition: when you or a creature within <me-distance length="30" abbr /> of you falls
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: slow-fall
+    classes:
+      - adept
+      - vanguard
+    tags:
+      - movement
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Oux8VMXcV6G9wFwj'

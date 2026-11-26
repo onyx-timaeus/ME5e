@@ -1,0 +1,51 @@
+_id: SAtK5WgBt6S4eV7r
+name: Tripedal Combat
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>Due to their massive size, Elcor can only use one forelimb to use objects. You cannot wield more than one
+      weapon or object (such as a riot shield) at a time and you must stow your weapon to use items
+      (such as grenades and medi-gel) or interact with objects.</p>
+      <p>However, you ignore the heavy and two-handed property of all weapons and when you deal damage
+      with a weapon that has the versatile property, you deal damage as if you were attacking with two hands.
+      Additionally, you may cast powers while wielding a weapon.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tripedal-combat
+  requirements: Elcor
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tripedal-combat
+    species:
+      - elcor
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!SAtK5WgBt6S4eV7r'

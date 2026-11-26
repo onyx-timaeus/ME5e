@@ -1,0 +1,72 @@
+_id: H5qogI0pN8WhsuGq
+name: Partisan Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Batarian State Arms developed a line of armor meant to protect Batarian soldiers for alien diseases and
+      infections.</em></p><ul>
+
+      <li>15 shields (regen 5).</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      partisan</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: partisan-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 36000
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 15
+      regen: 5
+    set: partisan
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: partisan-armor
+    manufacturer: batarian-state-arms
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!H5qogI0pN8WhsuGq'

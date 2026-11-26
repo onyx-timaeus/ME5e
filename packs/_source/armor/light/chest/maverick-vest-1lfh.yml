@@ -1,0 +1,74 @@
+_id: 1lFH1jtkn8F7lbN4
+name: Maverick Vest
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>There's nothing elegant about this patchwork hardsuit. It mixes various materials and technology from the
+      Heleus Cluster and its microframe computer runs a jumble of barely linked programs. Despite this, or because of
+      it, the armor is highly effective in combat, with targeting and thermal distribution systems second to
+      none.</em></p><ul>
+
+      <li>+2 grenade capacity.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2, grenade +2</p><p><strong>Armor set:</strong>
+      maverick</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: maverick-vest
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 31875
+    denomination: cr
+  rarity: rare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 5
+      regen: 5
+    set: maverick
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: maverick-vest
+    manufacturer: nexus-exiles
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1lFH1jtkn8F7lbN4'

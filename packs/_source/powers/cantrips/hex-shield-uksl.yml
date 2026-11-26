@@ -1,0 +1,133 @@
+_id: ukSlA8VS7RpwrV30
+name: Hex Shield
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Toss a portable shield generator onto the ground in front of you. It generates 2-meter tall and wide,
+      hexagon-shaped shield
+
+      with 5 AC and 50 shield points.</p>
+
+      <p>As long as the Hex Shield has shield points, it provides full cover to creatures behind it.</p>
+
+      <p>Hex shield regains all shield points when you finish a long rest.</p><h3>Advanced Options</h3><p><em>When you
+      learn this power you may instead learn one advanced version.</em></p><ul><li><strong>Hearty Shield.</strong>
+      Increase the shield's hit points to 100.</li><li><strong>Large Shield.</strong> The Shield covers a 4 meters wide
+      area.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hex-shield
+  activation:
+    type: bonus
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: line
+      size: '2'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: '50'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    9ZFpiMJWdBojklcg:
+      _id: 9ZFpiMJWdBojklcg
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hex-shield
+    classes:
+      - soldier
+    tags:
+      - protection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ukSlA8VS7RpwrV30'

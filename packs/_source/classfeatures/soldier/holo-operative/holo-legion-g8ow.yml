@@ -1,0 +1,60 @@
+_id: G8OWxOuMw0awNweM
+name: Holo-Legion
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 18th level, you can use your bonus action to create two holograms with your Hologram ability, and you can
+      have a
+
+      total of two holograms active at once. If you try to create a third hologram, the oldest one you have is
+      destroyed.
+
+      Anything that could be done from one hologram's position can be done from either position.</p>
+
+      <p>In addition, when you roll initiative and don't have a use of Holo Fury remaining,
+
+      you regain one use of Holo Fury. If you have two holograms out,
+
+      Holo Fury allows you to make an additional extra attack on your attack action.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: holo-legion
+  requirements: Holo-Operative 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: holo-legion
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!G8OWxOuMw0awNweM'

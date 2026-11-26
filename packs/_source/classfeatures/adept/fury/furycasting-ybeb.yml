@@ -1,0 +1,56 @@
+_id: yBEBViGg7lzF986o
+name: Furycasting
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 2nd level, you can focus your biotic abilities to make them more powerful, but you sacrifice distance to
+      your
+
+      target to do it. When you cast a power that deals damage, if it isn't already a melee power attack, you may chose
+      to
+
+      turn it into a melee power attack. If you do so, the attack bypasses shields, and you gain +1 to the damage
+
+      roll of the power per damage die rolled.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: furycasting
+  requirements: Fury 2
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 2
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: furycasting
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!yBEBViGg7lzF986o'

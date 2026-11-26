@@ -1,0 +1,214 @@
+_id: mIGn77UcFD3UIgnV
+name: Krogan
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Age</dt><dd>Krogan can live well over a thousand years due to their natural
+      hardiness.</dd><dt>Alignment</dt><dd>Krogan are highly predisposed towards chaos, as their culture is violent,
+      selfish, and brutal. While evil is more common among krogan, those of good and neutral alignments do exist among
+      them. Good krogan especially find it difficult to thrive in Tuchanka and krogan
+      society.</dd><dt>Size</dt><dd>Krogan stand at over 2 meters tall (~7') and weigh close to 400 pounds. Your size is
+      Medium.</dd><dt>Speed</dt><dd>Your speed is not reduced by wearing armor.</dd></dl><p>The krogan are a species of
+      large reptilian bipeds native to the planet Tuchanka, a world known for its harsh
+
+      environments, scarce resources, and an overabundance of vicious predators. The krogan managed to not only survive
+      on their
+
+      unforgiving homeworld but actually thrived in the extreme conditions. Unfortunately, as krogan society became more
+
+      technologically advanced, so did their weaponry. The end result is that they destroyed their homeworld in a
+      nuclear war
+
+      that reduced their species into primitive warring tribes.</p>
+
+      <h3>Biologically Impervious</h3>
+
+      <p>Krogan biology reflects the conditions from where they come. The krogan are armored nearly head to toe in
+      thick, chitinous
+
+      plates which protect the krogan from the hazards of their homeland. They possess a hump which can store water and
+      nutrients,
+
+      for the resources in Tuchanka are scarce.</p>
+
+      <p>Curiously, the krogan also possess redundant organs; a second set of major organs in case of failure or injury.
+      These
+
+      traits make krogan exceptionally difficult to kill, but perhaps what makes krogan so dangerous is an adaptation
+      known as &quot;Blood Rage.&quot;</p>
+
+      <h3>Blood Rage</h3>
+
+      <p>The blood rage is a legendary state of pure violence. When krogan enter a blood rage, they become nearly
+      mindless
+
+      killing machines, fighting through all injury and even death. Blood rage is due to an enormous flood of adrenaline
+      and
+
+      suppression of serotonin, which numbs the krogan to all pain. This state, combined with their plated hide, and
+      redundant
+
+      organs, allows the krogan to defeat creatures many times his size or power.</p>
+
+      <h3>Climb Atop the Dead</h3>
+
+      <p>Krogan's value one thing above all else: strength. Krogan society is built upon this hierarchy, where the
+      strong rule
+
+      and the weak perish. They live in clans lead by a Warlord, and those clans constantly war for resources and for
+      power.
+
+      Even within these clans, treachery and distrust run rampant. Krogan often fight for dominance within these clans
+      and
+
+      will sacrifice their clan for personal gain without a second thought. Females are considered prizes and trophies
+      and
+
+      live in clans separate from the males.</p>
+
+      <h3>Rites and Rituals</h3>
+
+      <p>The krogan culture is steeped in rituals. When a krogan is born, he suffers the Rite of Life. When he wishes to
+      join his
+
+      first clan, he undergoes the Rite of Passage. If he wishes to be considered for breeding, he must take the Rite of
+
+      Honor. When facing a new enemy, the Rite of Firsts is invoked.</p>
+
+      <p>A krogan clan also has a shaman, who has endured the Rite of Insight. The rituals endured by a shaman are
+      lengthy and
+
+      torturous; most krogan who attempt the rite perish. Those who survive become the most respected member of their
+      clan
+
+      and are rarely challenged. The shaman is a clan's spiritual leader and guide and is believed to see into the
+      spirit world itself.</p>
+
+      <h3>Krogan Names</h3>
+
+      <p>Krogan names are fairly simple: a clan name followed by a given name, which is normally bestowed upon them by
+      their father.</p>
+
+      <p><strong>Male Names</strong>: Archuk, Brood, Charr, Drax, Fortak, Grunt, Guld, Jarrod Nax, Okeer, Skarr, Strux,
+      Uvenk, Wreav, Wrex</p>
+
+      <p><strong>Female Names</strong>: Bakara, Chormi, Derge, Hazka, Jonde Kesh, Khorga, Kherake, Morda, Tegash, Vruxa,
+      Zrogoga</p>
+
+      <p><strong>Clan Names</strong>: Garbon, Gatatog, Jorgal, Khutarum, Nakmor, Srarkan, Traash, Urdnot, Verbok,
+      Weryloc, Wudark</p>
+
+      <p></p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: krogan
+  advancement:
+    - _id: Y7sqF2ka8cjPrhSG
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 1
+          dex: 0
+          con: 2
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: UIcbzd9ZTvcCQAKp
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: Krogan stand at over 2 meters tall (~7') and weigh close to 400 pounds. Your size is Medium.
+    - _id: oI1GzdstQtfLcIko
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.lryAklBqg5NINNaI
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.JD1KJmV184loFrm0
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.o6JzbSBvXijKE2I3
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.2qU51sW8thkZ24tv
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.mvZaqWLrqkfP35Zf
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.c06ZP4uEpf91Zcjz
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: RkwiuZqVs5pdwAG3
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: krogan
+    galaxy: milky_way
+    group: primary
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!mIGn77UcFD3UIgnV'

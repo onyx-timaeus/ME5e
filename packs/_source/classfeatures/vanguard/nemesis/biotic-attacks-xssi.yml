@@ -1,0 +1,53 @@
+_id: xsSIEis4qVCPZ6nQ
+name: Biotic Attacks
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 6th level, you choose one biotic cantrip you know and one biotic power of 1st level you know.
+
+      You may cast either power as an attack.</p>
+
+      <p>By spending 8 hours training, you can exchange one or both of the powers you chose for different powers of the
+      same levels.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-attacks
+  requirements: Nemesis 6
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 6
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-attacks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!xsSIEis4qVCPZ6nQ'

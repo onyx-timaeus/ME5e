@@ -1,0 +1,185 @@
+_id: KX015JLufwRiG6Gh
+name: Flare
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Rapidly altering the mass of air particles creates radioactive projectiles that seek out the targets and
+      explode. Choose
+
+      up to 4 creatures that you can see within range. Each creature must make a Constitution saving throw. On a failed
+      save,
+
+      a creature is <em>blinded</em> until the end of your next turn and takes radiant damage equal to 6d12. On a
+
+      successful save, a creature takes half damage but suffers no other negative effect.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 5th level, increase the
+      damage by 2d12.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Improved Blind.</strong> Each creature is blinded no matter the result of its
+      saving throw.</li><li><strong>Heat seeking flare.</strong> Instead of choosing 4 targets, you may instead choose
+      1. If you do so, the target has disadvantage on the saving throw. Increase the damage by 4d12.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: flare
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '60'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 4
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - detonates
+  activities:
+    jjC1pKjcrOLzdFLQ:
+      _id: jjC1pKjcrOLzdFLQ
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: dS4HcSj6fyw67Xfs
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 6
+            denomination: 12
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: dS4HcSj6fyw67Xfs
+    name: 'Flare: Blinded'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - blinded
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!KX015JLufwRiG6Gh.dS4HcSj6fyw67Xfs'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: flare
+    classes:
+      - adept
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!KX015JLufwRiG6Gh'

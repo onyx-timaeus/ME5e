@@ -1,0 +1,129 @@
+_id: geOVgxv9vD6DuT2z
+name: Warp Gunner
+type: subclass
+img: icons/magic/movement/trail-streak-impact-blue.webp
+system:
+  description:
+    value: >-
+      <p>Your combat doctrine eschews heavier biotic assaults in favour of complimenting your shooting and your weapon
+
+      skills. Your shots are even deadlier, and the biotic energies permeating your guns can rip other people
+      apart.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.biAkGdWoyE88MdWP]{Biotic
+      Bullets}</li><li>6th: @UUID[Compendium.me5e.classfeatures.Item.KPSWjMk7VhYRearo]{Warp Burst}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.Xc7TLwlPQsQbT2xG]{Gun Frenzy}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.q5XUpo19HIG0j6M6]{Tear Apart}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.MTUwDJXaNNWE4xqg]{Unstable Warp}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.1dr71PZ2qABAeq4b]{Vaporizer}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: warp-gunner
+  classIdentifier: vanguard
+  advancement:
+    - _id: LVQeNf3rP1us8Kfg
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.biAkGdWoyE88MdWP
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: LiXq3W8a3MHRyQ68
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.KPSWjMk7VhYRearo
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: FyEDtrV0Nm8vxob0
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Xc7TLwlPQsQbT2xG
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.q5XUpo19HIG0j6M6
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 3uCeVNrwHefO28JA
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.MTUwDJXaNNWE4xqg
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: NuUnUjIgvBUaXLBB
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.1dr71PZ2qABAeq4b
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: warp-gunner
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!geOVgxv9vD6DuT2z'

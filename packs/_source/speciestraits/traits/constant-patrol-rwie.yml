@@ -1,0 +1,82 @@
+_id: rWIEqDVMDy3nIGJ7
+name: Constant Patrol
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Constantly monitoring battlefields has made you keenly aware of when combat is about to break out. You can add
+      your
+
+      proficiency bonus to your initiative rolls.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: constant-patrol
+  requirements: Recon
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects:
+  - _id: QrTfWs6N0hS3FBpd
+    name: Constant Patrol
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.init.bonus
+        mode: 2
+        value: '@prof'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!rWIEqDVMDy3nIGJ7.QrTfWs6N0hS3FBpd'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: constant-patrol
+    species:
+      - military-doctrine-recon
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!rWIEqDVMDy3nIGJ7'

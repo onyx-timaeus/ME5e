@@ -1,0 +1,48 @@
+_id: dfX303FC5ug1aFV1
+name: Savage Attacks
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>When you score a critical hit with a melee weapon attack, you can roll one of
+      the weapon’s damage dice one additional time and add it to the extra damage
+      of the critical hit.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: savage-attacks
+  requirements: 'Variant: Behemoth'
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: savage-attacks
+    species:
+      - behemoth
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!dfX303FC5ug1aFV1'

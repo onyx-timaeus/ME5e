@@ -1,0 +1,104 @@
+_id: l7L5Op4cnWs0paS4
+name: Holo Fury
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, when you take the Attack action and have a Hologram out, you can make an additional attack from
+      the
+
+      hologram's position. When you gain the Extra Attack feature, you can make one attack in addition to your standard
+
+      number of attacks per turn (at 5th level, you can attack three times per action. At 11th, 4 times, and at 20th, 5
+      times).</p>
+
+      <p>You can use this feature a number of times equal to your proficiency modifier. You regain all uses of this
+      feature when you take a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: holo-fury
+  requirements: Holo-Operative 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '@prof'
+    spent: 0
+    recovery: []
+  activities:
+    iBi5wPZetG3tmc2f:
+      _id: iBi5wPZetG3tmc2f
+      type: utility
+      name: Holo Fury
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: holo-fury
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!l7L5Op4cnWs0paS4'

@@ -1,0 +1,131 @@
+_id: xH5PbHw0ZsvfT6ua
+name: Biotic Jump
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Your powercasting ability determines how far you can jump.</p>
+
+      <p><strong>Long Jump</strong>. When you make a long jump, you cover a number of 0 meters up to your powercasting
+      ability score. If jumping
+
+      over an obstacle, subtract 2 meters of distance per 4 meters of the obstacle's height.</p>
+
+      <p><strong>High Jump</strong>. When you make a high jump, you leap into the air a number of 0 meters equal to 2 +
+      your powercasting modifier.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one
+      advanced version.</em></p><ul><li><strong>Hover.</strong> At any point during your jump, you can end your movement
+      and hover in place. At the start of your next turn, you float to the ground, taking half your movement for that
+      turn.</li><li><strong>Safe Landing.</strong> When landing in Difficult Terrain, you automatically succeed on your
+      Dexterity (Acrobatics) check to remain standing. Additionally, if you would land within an area that causes a
+      Dexterity saving throw, you have advantage on the save.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-jump
+  activation:
+    type: reaction
+    value: 1
+    condition: which you take when you jump as part of your movement
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 0
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    7alWMQu79dpOFrnk:
+      _id: 7alWMQu79dpOFrnk
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: 1
+        condition: which you take when you jump as part of your movement
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-jump
+    classes:
+      - adept
+      - vanguard
+    tags:
+      - buff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!xH5PbHw0ZsvfT6ua'

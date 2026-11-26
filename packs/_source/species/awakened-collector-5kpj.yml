@@ -1,0 +1,157 @@
+_id: 5kpj7jbiYNXaPUJr
+name: Awakened Collector
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Homeworld</dt><dd>Artificial planet on the edge of the Tartarus Debris
+      Field</dd><dt>Biotic Potential</dt><dd>All</dd><dt>Age</dt><dd>Little is known about collector lifespans, but
+      general speculation is that they have slightly longer lifespans than Protheans, between 400 and 500
+      years.</dd><dt>Alignment</dt><dd>The results of years of indoctrination by Harbinger can have varied results on
+      awakened collector individuals. Their alignment varies, but they tend towards lawful
+      neutral.</dd><dt>Size</dt><dd>Like protheans, collectors are slightly taller than humans, but generally never
+      taller than 2 meters (6'5"). Your size is Medium.</dd><dt>Skin</dt><dd>Shades of brown with hints of
+      green</dd><dt>Eyes</dt><dd>Yellow, Green, Black, and Brown</dd></dl><p>The Collectors are an enigmatic species
+      that live beyond the Omega 4 Relay, a mass relay within the same system as
+
+      Omega, in the Terminus Systems. They are rarely seen in the Terminus itself, let alone Citadel space, and are
+
+      generally regarded as a myth by Citadel citizens. Definite sightings of Collectors have been made on Omega every
+      few centuries.</p>
+
+      <h3>Genetic Modification</h3>
+
+      <p>Collectors are former Protheans that have been completely subjugated by their Reaper masters. Their DNA shows
+      signs of
+
+      &quot;extensive genetic rewrite&quot; including three fewer chromosomes, reduced heterochromatin structure, and
+      the elimination
+
+      of superfluous &quot;junk&quot; sequences.</p>
+
+      <h3>The Awakening</h3>
+
+      <p>When the Reaper-killer known as Leviathan fought the Collectors, it severed their connection to Harbinger with
+      a
+
+      thrall device. Most Collector forces died as a result, but a few survived. Now, these rare individuals fight for
+      the
+
+      memory of their people, a proud species broken by the Reapers.</p>
+
+      <h3>Collector Names</h3>
+
+      <p>Collector communication mostly consists of insectoid chirps and trills and little is known about the meaning of
+      their names (if any).</p>
+
+      <p><strong>Collector Names</strong>: Ci’h Ci’z, E’e’e’e’eht, Eep’p Ip, Giii’iiig, Hhheeek, Ih Ih Ih, Khyck, Tch
+      Tch, ‘uhk ‘uhk, Wir H’h’h, Ywt’Ywt, Zzzk</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: awakened-collector
+  advancement:
+    - _id: txwqpqSjKycAMnJj
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 2
+          con: 0
+          int: 0
+          wis: 1
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: MR3n5hHSW7BKuHlx
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: >-
+        Like protheans, collectors are slightly taller than humans, but generally never taller than 2 meters (6'5").
+        Your size is Medium.
+    - _id: kpMuIgCpkrmBoqet
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.FUldR08F407kZWAZ
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.usl80D6r53Eh9fZD
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.elseC1VT3DuQMrFY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: DZjclUFLiD2mown4
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+          - languages:standard:collector
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: awakened-collector
+    galaxy: milky_way
+    group: villainous
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5kpj7jbiYNXaPUJr'

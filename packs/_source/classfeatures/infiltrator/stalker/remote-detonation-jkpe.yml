@@ -1,0 +1,102 @@
+_id: jKPEYjeBtlNgH0Gh
+name: Remote Detonation
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You've also gotten the knack for triggering traps with more control on when they go off and how.</p>
+
+      <p>At 3rd level, any Grenade, Mine or explosive object (GM's discretion) within short range of your equipped
+      ranged
+
+      weapon that is not being carried by a creature, you may use a Bonus Action or Attack to detonate the
+
+      object with an increased explosion radius of 2 meters. If you are currently hidden this turn,
+
+      you will remain hidden with your current Stealth result without needing to roll a new Stealth check.</p>
+
+      <p>Remote Detonation does not cost heat to use, however your equipped weapon's heat must be higher than 0.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: remote-detonation
+  requirements: Stalker 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    WW0PkPsdeFZGLsDS:
+      _id: WW0PkPsdeFZGLsDS
+      type: utility
+      name: Remote Detonation
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: remote-detonation
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!jKPEYjeBtlNgH0Gh'

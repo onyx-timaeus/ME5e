@@ -1,0 +1,165 @@
+_id: 8fuwgFH8Jux7vBaI
+name: Ballistic Blades
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Fire a salvo of blades at a target creature or object you can see within range. Make a ranged weapon attack,
+      you add
+
+      your proficiency bonus to this roll. On a hit, the target takes 2d12 piercing damage.</p>
+
+      <p>You must spend a short or long rest reloading the armguard before you can this ability again.</p>
+
+      <p>This feature's damage increases by 2d12 when you reach 5th level (4d12), 11th level (6d12), 17th level
+      (8d12)</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Bleeding Blades.</strong> On a hit, the target takes an additional 3d12 damage at
+      the start of its next turn due to blood loss. This damage bypasses shields.</li><li><strong>Exploding
+      blades.</strong> On a hit, the target takes an additional 1d12 thunder damage and must pass a Constitution saving
+      throw (DC 8 + proficiency bonus) or becomes stunned until the end of your next turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: ballistic-blades
+  activation:
+    type: action
+    value: 1
+    condition: Replaces one attack
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '12'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    Qs9SZlmr9h4Mij1s:
+      _id: Qs9SZlmr9h4Mij1s
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: Replaces one attack
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: dex
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 2
+            denomination: 12
+            bonus: ''
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: ballistic-blades
+    classes:
+      - infiltrator
+      - soldier
+      - vanguard
+      - tracker
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!8fuwgFH8Jux7vBaI'

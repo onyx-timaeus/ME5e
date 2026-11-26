@@ -1,0 +1,53 @@
+_id: n9goG94YKLv275Sa
+name: Unstable Power
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, the energies within you are becoming harder and harder to contain as your power grows. Whenever
+      you take
+
+      damage or fail a saving throw while your barrier is active, you may choose to roll on the Biotic Wrath table and
+
+      immediately produce the new effect, this will replace your current Biotic Wrath effect.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: unstable-power
+  requirements: Ravager 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: unstable-power
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!n9goG94YKLv275Sa'

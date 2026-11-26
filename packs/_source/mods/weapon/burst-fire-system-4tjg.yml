@@ -1,0 +1,57 @@
+_id: 4TjgtBIWxZU3ZgwJ
+name: Burst Fire System
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Augment the weapons firing system to automatic.</em></p><p>The weapon gains 6 heat and the Burst Fire
+      attribute, but you have a -2 penalty with attack rolls and you reduce any damage done by 1 die type (d4s become a
+      d2).</p><p><strong>Mod slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: burst-fire-system
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 13000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: burst-fire-system
+    mod:
+      type: weapon
+      placement: ammo
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!4TjgtBIWxZU3ZgwJ'

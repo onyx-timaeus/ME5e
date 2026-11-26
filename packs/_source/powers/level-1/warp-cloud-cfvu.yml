@@ -1,0 +1,185 @@
+_id: cfVUXdAyZkCJuNBD
+name: Warp Cloud
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Target a point within range, creating a highly-concentrated warp field in a 2-meter cube. A creature takes
+
+      4d4 necrotic damage when it enters the power area for the first time on a turn or starts its turn there. A
+      creature
+
+      within the cloud is <em>primed (necrotic)</em>.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 2nd level or higher, the
+      damage increases by 4d4
+
+      for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Burst.</strong> As a bonus action, you can end this power and force
+      each creature within 2 meters of the cloud to make a Dexterity saving throw. A creature takes 4d4 force damage on
+      a failed save or half as much on a successful one. This damage increases by 4d4 force damage per power
+      level.</li><li><strong>Shift.</strong> As a bonus action, you can move this cube of warp energy up to 4 meters in
+      any direction you choose. It can pass through solid objects, but you can only control it's movement while you have
+      line of sight.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: warp-cloud
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '24'
+    units: m
+    special: ''
+  target:
+    template:
+      type: cube
+      size: '2'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - primes
+  activities:
+    J6SMfXT6uycIWrog:
+      _id: J6SMfXT6uycIWrog
+      type: damage
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: x0wb0XU5msSMLkSA
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        critical:
+          allow: false
+        parts:
+          - number: 4
+            denomination: 4
+            bonus: ''
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 4
+              formula: ''
+effects:
+  - _id: x0wb0XU5msSMLkSA
+    name: Primed (Necrotic)
+    img: systems/me5e/icons/me5e/primed-necrotic.svg
+    changes: []
+    statuses:
+      - primedNecrotic
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!cfVUXdAyZkCJuNBD.x0wb0XU5msSMLkSA'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: warp-cloud
+    primes: necrotic
+    classes:
+      - adept
+      - vanguard
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cfVUXdAyZkCJuNBD'

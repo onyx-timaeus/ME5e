@@ -1,0 +1,104 @@
+_id: M37O3BxXFQMioiyz
+name: Freedom Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Cerberus designed freedom armor to look and feel like standard clothing while providing protection to their
+      agents.</em></p><ul>
+
+      <li>+1 AC</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: freedom-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 27200
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects:
+  - _id: MG2Dk6to2Pjpt4LX
+    name: Freedom Armor
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!M37O3BxXFQMioiyz.MG2Dk6to2Pjpt4LX'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: freedom-armor
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!M37O3BxXFQMioiyz'

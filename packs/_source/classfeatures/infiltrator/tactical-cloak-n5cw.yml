@@ -1,0 +1,106 @@
+_id: N5cWR1D8fOrKuKgr
+name: Tactical Cloak
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>As an action, you activate your tactical cloak, becoming <em>invisible</em>. Tactical cloak lasts 1 minute or
+
+      until you make an attack, cast a power, use a grenade or mine, or fire a heavy weapon.</p>
+
+      <p>Once you have used tactical cloak the maximum number of times for your Infiltrator level,
+
+      you must finish a short rest before you can use it again. You may use tactical cloak 2 times at 1st level, 3 at
+      6th, 4 at 11th,
+
+      and 5 at 18th.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tactical-cloak
+  requirements: Infiltrator 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '@scale.infiltrator.tactical-cloak'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    QPezzwQW6y5Eoy86:
+      _id: QPezzwQW6y5Eoy86
+      type: utility
+      name: Tactical Cloak
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tactical-cloak
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!N5cWR1D8fOrKuKgr'

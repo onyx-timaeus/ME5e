@@ -1,0 +1,103 @@
+_id: Cd7o2EzLW5xvMAU1
+name: Humor
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <ul>
+
+      <li>Your Charisma score increases by 1.</li>
+
+      <li>You gain proficiency in either the Performance or Persuasion skill (your choice).</li>
+
+      <li>You may use your bonus action to end the charmed or frightened condition on any other creature
+
+      that can hear you. A creature that has the charmed or frightened condition removed in this way gains Avatar’s
+      Inspiration.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: avatar-humor
+  requirements: Prothean
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: n7V1HErJ5K57RtTQ
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 1
+        cap: 1
+        locked: []
+      value: {}
+    - _id: LPb3Pi7dSpVLAJaw
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - skills:prf
+              - skills:per
+      value:
+        chosen: []
+    - _id: f43OLs7LtvdA22qX
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.y0e4vAlafczyT3dq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: avatar-humor
+    species: prothean
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Cd7o2EzLW5xvMAU1'

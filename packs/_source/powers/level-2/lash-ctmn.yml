@@ -1,0 +1,229 @@
+_id: CtMnJjcznoVTQ9mT
+name: Lash
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Make a ranged power attack on a target you can see within range. On a hit, the target takes 4d8 force damage
+      and becomes
+
+      <em>grappled</em>. While grappled the creature is <em>primed (force)</em>. To escape the grapple,
+
+      the creature must succeed on a contested Strength (Athletics) check against your Constitution. This power also
+      ends if
+
+      the creature is hit with a detonating attack or if you move more than 24 meters away from the target.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 3rd or higher, the damage
+      increases by 2d8 for each
+
+      slot level above the 2nd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one
+      advanced version.</em></p><ul><li><strong>Improved Grapple.</strong> The grappled creature has disadvantage when
+      trying to escape.</li><li><strong>Improved Damage.</strong> Increase the damage die type to d12.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lash
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '24'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 2
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - primes
+  activities:
+    VQxVGNto0UBLucje:
+      _id: VQxVGNto0UBLucje
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: vX1fbu0V48kaSnFB
+        - _id: 2bsuc77SoRRazPh6
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 4
+            denomination: 8
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+effects:
+  - _id: vX1fbu0V48kaSnFB
+    name: 'Lash: Grappled'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - grappled
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!CtMnJjcznoVTQ9mT.vX1fbu0V48kaSnFB'
+  - _id: 2bsuc77SoRRazPh6
+    name: Primed (Force)
+    img: systems/me5e/icons/me5e/primed-force.svg
+    changes: []
+    statuses:
+      - primedForce
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!CtMnJjcznoVTQ9mT.2bsuc77SoRRazPh6'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lash
+    primes: force
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - damage
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!CtMnJjcznoVTQ9mT'

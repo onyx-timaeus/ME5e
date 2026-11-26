@@ -1,0 +1,52 @@
+_id: 2D7J7oy1Az7scECB
+name: Shock Cavalry
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>Disrupting the frontlines is your best tactic.</p>
+      <p>If you or your beast hit a creature with an attack after moving at least 8 meters, and the one
+      hitting the target is within 6 meters of the target, that creature must then make a Wisdom saving
+      throw against your Powercasting saving throw or become frightened for 1 minute. The creature can retry the saving
+      throw at the end of each of his turns, ending the effect on a success.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: shock-cavalry
+  requirements: Outrider 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: shock-cavalry
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2D7J7oy1Az7scECB'

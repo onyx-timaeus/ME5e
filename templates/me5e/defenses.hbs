@@ -1,0 +1,52 @@
+{{!-- ME5e defenses: shields, barrier, tech armor, tech points. Inserted after hit points. --}}
+{{#with system.me5e}}
+<div class="me5e-defenses {{#if ../isNPC}}npc{{/if}}">
+    <div class="me5e-defense shields" data-tooltip="ME5E.Defense.ShieldsHint">
+        <div class="label roboto-condensed-upper">
+            <span>{{ localize "ME5E.Defense.Shields" }}</span>
+            <span class="regen" data-tooltip="ME5E.Defense.Regen">
+                <i class="fas fa-rotate" inert></i> {{ shields.regen }}
+            </span>
+        </div>
+        <div class="meter progress" role="meter" aria-valuemin="0" aria-valuenow="{{ shields.value }}"
+             aria-valuemax="{{ shields.max }}" style="--bar-percentage: {{ shields.pct }}%">
+            <div class="label">
+                <input type="number" name="system.me5e.shields.value" value="{{ shields.value }}" min="0"
+                       max="{{ shields.max }}" step="1" {{#unless @root.editable}}disabled{{/unless}}>
+                <span class="separator">&sol;</span>
+                <span class="max">{{ shields.max }}</span>
+            </div>
+        </div>
+    </div>
+    <div class="me5e-defense barrier" data-tooltip="ME5E.Defense.BarrierHint">
+        <div class="label roboto-condensed-upper"><span>{{ localize "ME5E.Defense.Barrier" }}</span></div>
+        <div class="value">
+            <input type="number" name="system.me5e.barrier.value" value="{{ barrier.value }}" min="0" step="1"
+                   {{#unless @root.editable}}disabled{{/unless}}>
+            <span class="die">{{ barrier.die }}</span>
+        </div>
+    </div>
+    <div class="me5e-defense tech-armor" data-tooltip="ME5E.Defense.TechArmorHint">
+        <div class="label roboto-condensed-upper"><span>{{ localize "ME5E.Defense.TechArmor" }}</span></div>
+        <div class="value">
+            <input type="number" name="system.me5e.techArmor.value" value="{{ techArmor.value }}" min="0" step="1"
+                   {{#unless @root.editable}}disabled{{/unless}}>
+        </div>
+    </div>
+    {{#with @root.system.spells.tech}}
+    {{#if max}}
+    <div class="me5e-defense tech-points" data-tooltip="ME5E.Tech.PointsHint">
+        <div class="label roboto-condensed-upper">
+            <span>{{ localize "ME5E.Tech.Points" }}</span>
+            <span class="limit" data-tooltip="ME5E.Tech.Limit">&le; {{ limit }}</span>
+        </div>
+        <div class="value">
+            <input type="number" name="system.spells.tech.value" value="{{ value }}" min="0" max="{{ max }}" step="1"
+                   {{#unless @root.editable}}disabled{{/unless}}>
+            <span class="separator">&sol;</span><span class="max">{{ max }}</span>
+        </div>
+    </div>
+    {{/if}}
+    {{/with}}
+</div>
+{{/with}}

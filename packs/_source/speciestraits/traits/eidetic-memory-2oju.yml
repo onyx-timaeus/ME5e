@@ -1,0 +1,47 @@
+_id: 2oJUcO1qLjVM39MR
+name: Eidetic Memory
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>You can recall memories in intricate detail, including details from all your senses. Distant or inconsequential
+      memories require a DC 14 Wisdom check. On a failure, you can only recall details from one or two senses.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: eidetic-memory
+  requirements: Drell
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: eidetic-memory
+    species:
+      - drell
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2oJUcO1qLjVM39MR'

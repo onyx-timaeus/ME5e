@@ -1,0 +1,109 @@
+_id: QQrv1qBhlYNaLVH0
+name: Omni-Shield
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 3rd level, you've mastered the omni-shield. As a bonus action, create a large kinetic shield out
+
+      of your omni-tool. You can end Omni-shield at any point as a free action.</p>
+
+      <p>While Omni-Shield is deployed you cannot use another omni-* melee weapon. Instead, gain the following:</p>
+
+      <ul>
+
+      <li>+1 AC.</li>
+
+      <li>If a creature within 2 meters of you is attacked, you may use your reaction to impose disadvantage on that
+      attack.</li>
+
+      <li>You can make a melee weapon attack with your omni-shield. You are proficient with this attack and add your
+      powercasting modifier to the attack and damage rolls.
+
+      On a hit, it deals 1d12 bludgeoning damage and you may shove the creature 2 meters.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: omni-shield-1
+  requirements: Guardian 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    HA4ZczOm1rNusEmC:
+      _id: HA4ZczOm1rNusEmC
+      type: utility
+      name: Activate Omni-Shield
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: omni-shield-1
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!QQrv1qBhlYNaLVH0'

@@ -1,0 +1,56 @@
+_id: Y6jXyV2GiDoB8Lkd
+name: Autogel
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Microprocessors in this interface monitor vital functions and release small localized doses of medi-gel to
+      accelerate the healing process. Manually timed heavy doses of medi-gel can be released in response to major
+      trauma.</em></p><p>When you lose hit points, as a reaction, you may expend a charge of medi-gel.</p><p><strong>Mod
+      slot:</strong> Armor (legs)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: autogel
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 8000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: autogel
+    mod:
+      type: armor
+      placement: legs
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Y6jXyV2GiDoB8Lkd'

@@ -1,0 +1,54 @@
+_id: 3eI9h4up0Y6GhJ8w
+name: Shield Feedback
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, you can redirect some power from your cannon back into your omni-tool and shields. When you use
+      your
+
+      action to cast a power, your shield recovers an amount of shield points equal to the level of the power. If you
+      cast
+
+      a cantrip, it instead regains points equal to the number of die rolled in the cantrip.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: shield-feedback
+  requirements: Artillerist 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: shield-feedback
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3eI9h4up0Y6GhJ8w'

@@ -1,0 +1,100 @@
+_id: iWZCin7MhyHenN2n
+name: Tactical Sweep
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you learn the Tactical Scan combat power. If you already know the Tactical Scan combat power, you
+
+      instead learn one advancement for it. Instead of only one target, you can target up to your Intelligence modifier
+
+      enemies when you use Tactical Scan, and you can make your Insight check using your Intelligence modifier for this
+      power
+
+      only. You only receive your bonuses from Tactical Scan against one enemy at a time, but you can switch
+
+      who that enemy is as a bonus action, without the need to recast the power.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tactical-sweep
+  requirements: Migrant Marine 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    q1Sl7lUto2zcOxpM:
+      _id: q1Sl7lUto2zcOxpM
+      type: utility
+      name: Tactical Sweep
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tactical-sweep
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!iWZCin7MhyHenN2n'

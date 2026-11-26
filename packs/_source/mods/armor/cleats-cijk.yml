@@ -1,0 +1,54 @@
+_id: CIJk7OBcMIQ0HOdo
+name: Cleats
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Copper microfilaments in your boots ground you and abate electrical shock.</em></p><p>Resistance to
+      lightning.</p><p><strong>Mod slot:</strong> Armor (legs)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cleats
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 15000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cleats
+    mod:
+      type: armor
+      placement: legs
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!CIJk7OBcMIQ0HOdo'

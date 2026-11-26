@@ -1,0 +1,129 @@
+_id: NEW62OivZ5sya887
+name: Guidance
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Tap into the VI of a willing creature. Once within the next 10 minutes, the target can roll a d6 and add the
+      number
+
+      rolled to one ability check, saving throw, or attack roll of its choice. It can roll the die before or after
+      making the roll.</p>
+
+      <p>You may only have guidance active on a single target.</p><h3>Advanced Options</h3><p><em>When you learn this
+      power you may instead learn one advanced version.</em></p><ul><li><strong>Multi-Tap.</strong> Guidance can be
+      active on up to 3 different targets.</li><li><strong>Improved Tap.</strong> Increase the die type to d10</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: guidance
+  activation:
+    type: bonus
+    value: 1
+    condition: ''
+  duration:
+    value: '10'
+    units: minute
+    concentration: false
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    xDcU4AO4E5n10cs2:
+      _id: xDcU4AO4E5n10cs2
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: guidance
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - explorer
+    tags:
+      - buff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!NEW62OivZ5sya887'

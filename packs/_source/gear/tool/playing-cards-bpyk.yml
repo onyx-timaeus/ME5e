@@ -1,0 +1,50 @@
+_id: bpyK3RdTZX7EucfD
+name: Playing Cards
+type: tool
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: |-
+      <p>A deck of cards used to play a variety of different card games. A human deck would allow you to play games like
+      Solitaire and Skyllian-5 Poker.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: playing-cards
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 10
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: kit
+    baseItem: ''
+  ability: int
+  proficient: null
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: playing-cards
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!bpyK3RdTZX7EucfD'

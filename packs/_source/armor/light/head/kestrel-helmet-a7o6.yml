@@ -1,0 +1,105 @@
+_id: a7o6X3XaOeTwEQOM
+name: Kestrel Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Kestrel armor system's helmet forgoes traditional transparent visors in favor of a reinforced faceplate
+      with an internal heads-up display. The display connects to redundant micro cameras to allow naturalistic vision
+      inside the well-padded interior.</em></p><ul>
+
+      <li>+2 AC</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: kestrel-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 46750
+    denomination: cr
+  rarity: rare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects:
+  - _id: MP4j1cX2k4VDXylo
+    name: Kestrel Helmet
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!a7o6X3XaOeTwEQOM.MP4j1cX2k4VDXylo'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: kestrel-helmet
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!a7o6X3XaOeTwEQOM'

@@ -1,0 +1,101 @@
+_id: FLF6uncT517AX4X2
+name: Strobe
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 17th level, when you roll initiative, you can chose to spend a use of Inspiration to blast the battlefield
+      in a
+
+      dazzling display of lights and sound. When you do so, your enemies within 20 meters of you have
+
+      disadvantage on their Initiative rolls. If all enemies affected roll single digit numbers, your party gains a
+      surprise round.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: strobe
+  requirements: Techno 17
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: max(@abilities.cha.mod, 1)
+    spent: 0
+    recovery: []
+  activities:
+    3kYoQRN0eNqaIQfM:
+      _id: 3kYoQRN0eNqaIQfM
+      type: utility
+      name: Strobe
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 17
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: strobe
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!FLF6uncT517AX4X2'

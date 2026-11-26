@@ -1,0 +1,166 @@
+_id: kFZJuFsecuiOWAdm
+name: Heavy Charge
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Choose a creature or object within range and use the target's mass to pull yourself to its location
+
+      (this movement does not provoke opportunity attacks). Each creature within 4 meters of the target must make
+      Dexterity saving
+
+      throw, taking 4d10 force damage on a failed save, or half as much on a successful one.</p>
+
+      <p>You may transport any number of creatures or objects with you to the target location. To
+
+      do so, each creature or object must be within 2 meters of you when you cast this power and the total weight of all
+      creatures and
+
+      objects cannot exceed twice your carrying capacity. A creature transported this way must be willing and of your
+
+      size or smaller and the target location must have an unoccupied space for the creature to be transported to. A
+      creature or
+
+      object brought with you automatically passes the Dexterity saving throw and takes no damage.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 3rd level or higher, the
+      damage increases by 2d10
+
+      for each slot level above 2nd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Stutter Step.</strong> This power's range is decreased to 12 meters,
+      but you may cast this power twice as part of the same action, choosing a different target for each cast. Each cast
+      consumes power slots as normal.</li><li><strong>Heavy Step.</strong> You can transport Large or smaller creatures
+      and objects as long as the total weight does not exceed four times your carrying capacity.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: heavy-charge
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '4'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 2
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - detonates
+  activities:
+    G4TBuflnAHdSgovA:
+      _id: G4TBuflnAHdSgovA
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 4
+            denomination: 10
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: heavy-charge
+    classes:
+      - vanguard
+    tags:
+      - damage
+      - movement
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!kFZJuFsecuiOWAdm'

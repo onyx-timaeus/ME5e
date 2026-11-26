@@ -1,0 +1,93 @@
+_id: uBa8Okrd3U4YDiSk
+name: Engineering Knowledge
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>You gain proficiency in one tool of your choice from the following: Amorsmith’s Workbench, Tailor’s Tools,
+      Tinker’s
+
+      Tools, or Weaponsmith’s Workbench.</p>
+
+      <p>Additionally, you gain proficiency in one skill and expertise in another skill from the following: Electronics,
+
+      Engineering, Investigation, or Science.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: engineering-knowledge
+  requirements: Engineering Corps
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: MImF1s6dVg8GNWwD
+      type: Trait
+      level: 0
+      title: Expertise
+      configuration:
+        mode: expertise
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - skills:ele
+              - skills:eng
+              - skills:inv
+              - skills:sci
+      value:
+        chosen: []
+    - _id: 20JUkWfYpfD0xNWN
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:armorsmith
+              - tool:tailor
+              - tool:tinker
+              - tool:weaponsmith
+          - count: 1
+            pool:
+              - skills:ele
+              - skills:eng
+              - skills:inv
+              - skills:sci
+      value:
+        chosen: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: engineering-knowledge
+    species:
+      - military-doctrine-engineering-corps
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!uBa8Okrd3U4YDiSk'

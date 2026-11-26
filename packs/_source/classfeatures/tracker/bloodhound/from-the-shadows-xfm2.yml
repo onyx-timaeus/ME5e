@@ -1,0 +1,52 @@
+_id: Xfm2cFcqsbPgetV3
+name: From the Shadows
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>The first time you make an attack or cast a single target power against a creature, it does not automatically
+      reveal
+
+      your position. Make a Dexterity (Stealth) check contested by the targets Wisdom (Perception) check. On a success,
+      you remain hidden.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: from-the-shadows
+  requirements: Bloodhound 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: from-the-shadows
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Xfm2cFcqsbPgetV3'

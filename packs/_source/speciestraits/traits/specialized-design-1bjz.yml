@@ -1,0 +1,78 @@
+_id: 1BjZhiI5RA7j43xK
+name: Specialized Design
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>You gain expertise in one skill of your choice. You also gain proficiency in one tool and one weapon of your
+      choice.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: specialized-design
+  requirements: Trooper
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 7Oirp50RGF32mMtO
+      type: Trait
+      level: 0
+      title: Expertise
+      configuration:
+        mode: expertise
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - skills:*
+      value:
+        chosen: []
+    - _id: krwEhuJ2colqvdYU
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - tool:*
+          - count: 1
+            pool:
+              - weapon:*
+      value:
+        chosen: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: specialized-design
+    species:
+      - mobile-platform-trooper
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1BjZhiI5RA7j43xK'

@@ -1,0 +1,52 @@
+_id: wTc8P56jlYfLDoXk
+name: Nerve Cluster Strikes
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 17th level, your unarmed strikes critically succeed on a roll of 18 or higher. In addition, your Body Blow
+      strikes
+
+      can critically succeed on a roll of 16 or higher. These attacks are only considered critical successes if they
+      would hit the target's AC.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: nerve-cluster-strikes
+  requirements: Brawler 17
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 17
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: nerve-cluster-strikes
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!wTc8P56jlYfLDoXk'

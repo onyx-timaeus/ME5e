@@ -1,0 +1,54 @@
+_id: eGExDKIGIbRKHFWf
+name: Combat Powers
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 2nd level, you know one combat power of your choice from the tracker power list. You learn additional combat
+      powers
+
+      of your choice at higher levels, as shown in the Combat Powers column of the Tracker table.</p>
+
+      <p>Instead of learning a new combat power, you may instead learn the advanced version of a combat power you
+      already know.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: combat-power-tacker
+  requirements: Tracker 2
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 2
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: combat-power-tacker
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!eGExDKIGIbRKHFWf'

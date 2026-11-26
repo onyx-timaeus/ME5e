@@ -1,0 +1,144 @@
+_id: ZU3Xqo5AODvcuNeO
+name: Biotic Wall
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>With an immense positive charge, create an invisible mass effect field that acts as a wall at a point you
+      choose within
+
+      range. The wall appears in any orientation you choose, as a horizontal or vertical barrier or at an angle. It can
+      be free
+
+      floating or resting on a solid surface. You can form it into a hemispherical dome or a sphere with a radius of up
+      to 4 meters,
+
+      or you can shape a flat surface made up of ten 4-meter-by-4-meter- panels.
+
+      Each panel must be contiguous with another panel. In any form, the wall is 0.4 meters thick.
+
+      It lasts for the duration. If the wall cuts through a creature's space when it appears, the
+
+      creature is pushed to one side of the wall (your choice which side).</p>
+
+      <p>Nothing can physically pass through the wall. It is immune to all damage.</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Lifting Wall.</strong> If a creature comes within 2 meters of the wall, you can
+      use your reaction to make a pocket of negatively charged space near the creature's location. It must pass a
+      Strength saving throw or become lifted until the end of your next turn.</li><li><strong>Shifting Wall.</strong> As
+      a bonus action, you can either move the wall up to 6 meters in any direction, rotate the wall up to 180 degrees,
+      or reshape the wall within the parameters listed above.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-wall
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '10'
+    units: minute
+    concentration: true
+  range:
+    value: '48'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    yOoFfe4MrR7xF2VU:
+      _id: yOoFfe4MrR7xF2VU
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-wall
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ZU3Xqo5AODvcuNeO'

@@ -1,0 +1,148 @@
+_id: w4boxkZhbAVdmbMG
+name: Sawblade
+type: weapon
+img: icons/weapons/swords/sword-guard-steel-blue.webp
+system:
+  description:
+    value: |-
+      <p>When you hit an organic target with an attack, it takes an additional 2d6 damage at the start of its
+      turn due to blood loss (this damage bypasses shields).</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sawblade
+  quantity: 1
+  weight:
+    value: 1.8
+    units: kg
+  price:
+    value: 35500
+    denomination: cr
+  rarity: rare
+  type:
+    value: melee
+    baseItem: ''
+  damage:
+    base:
+      number: 1
+      denomination: 10
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: null
+    long: null
+    reach: null
+    units: m
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  properties:
+    - two
+    - bypassShields
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    5qpnap5XXf8BVs0f:
+      _id: 5qpnap5XXf8BVs0f
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sawblade
+    heat: 0
+    slots: 2
+    manufacturer: ''
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!w4boxkZhbAVdmbMG'

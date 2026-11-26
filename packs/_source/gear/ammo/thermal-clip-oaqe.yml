@@ -1,0 +1,76 @@
+_id: OAQe6cjnxmSwZVjt
+name: Thermal Clip
+type: consumable
+img: icons/commodities/tech/power-cell.webp
+system:
+  description:
+    value: >-
+      <blockquote><blockquote><p>It was discovered that, in an age of kinetic barriers, most firefights were won by the
+      side who could put the most
+
+      rounds downrange the fastest. As such, detachable heat sinks, known as thermal clips, were adopted first by the
+      geth,
+
+      and shortly thereafter by organic arms manufacturers. Ammunition may never be a concern with modern arms, but the
+
+      availability of thermal clips is; weapons without thermal clips have nowhere to disperse their heat and are
+      incapable of
+
+      firing. Luckily, thermal clips litter modern battlefields and can be obtained from fallen enemies or found around
+      the
+
+      environment.</p>
+
+      </blockquote><p><strong>Use.</strong> You use a thermal clip when you take the <nuxt-link
+      to="/manual/combat#actions-in-combat">Reload</nuxt-link> action.</p>
+
+      <aside class="notable"><p>Because thermal clips are so easily attainable, GMs might find it more manageable to
+      simply not keep track of
+
+      thermal clips and assume players will always have a steady supply available to them.</p>
+
+      </aside>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: thermal-clip
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 10
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: ammo
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: thermal-clip
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!OAQe6cjnxmSwZVjt'

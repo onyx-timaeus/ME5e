@@ -1,0 +1,200 @@
+_id: nXW0F1TskMH7fOVH
+name: Venom Shotgun
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: |-
+      <p>Use a bonus action to charge the weapon before firing, consuming 2 heat. It deals an additional<br>
+      2d10 thunder damage. Instead of making a ranged weapon attack, target a creature that makes a
+      Dexterity saving throw (DC13). On a successful save, it takes half as much damage.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: venom-shotgun
+  quantity: 1
+  weight:
+    value: 5.9
+    units: kg
+  price:
+    value: 61000
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: shotgun
+    baseItem: ''
+  damage:
+    base:
+      number: 2
+      denomination: 10
+      bonus: ''
+      types:
+        - thunder
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 10
+    long: 20
+    reach: null
+    units: m
+  uses:
+    max: '4'
+    spent: 0
+    recovery: []
+  properties:
+    - two
+    - hipFire
+    - spc
+    - recoil
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    McSNDbcyoEzcVmtW:
+      _id: McSNDbcyoEzcVmtW
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    fWc7uixKw6TGvf2q:
+      _id: fWc7uixKw6TGvf2q
+      type: utility
+      name: Reload
+      img: icons/commodities/tech/power-cell.webp
+      sort: 2
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags:
+        me5e:
+          reload: true
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: venom-shotgun
+    heat: 4
+    slots: 2
+    manufacturer: special-tasks-group
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!nXW0F1TskMH7fOVH'

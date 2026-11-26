@@ -1,0 +1,1098 @@
+/**
+ * n7.world (Mass Effect 5e v1.4.4) → Foundry compendium source converter.
+ *
+ * Reads `utils/n7/data/*.json` and writes YAML into `packs/_source/<pack>/` plus the generated
+ * powercasting tables `module/me5e/tables.mjs`. Run with `npm run build:n7`, then `npm run build:db`.
+ *
+ * Content is converted for play: advancement (hit points, proficiencies, features, subclasses,
+ * ASIs, scale values, powercasting), power activities (attacks, saves, damage, healing, scaling),
+ * uses & recovery, weapon heat, armor placement & shields, simple trait effects. Feature text that
+ * the n7 data only describes in prose stays as description — nothing is invented.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import {
+  ABILITY, ACTIVATION, ARMOR_PROF, DAMAGE_TYPE, DURATION, RARITY, RECOVERY, ROOT, SKILL, TEMPLATE, TOOL,
+  WEAPON_PROF, WEAPON_PROPERTY, WEAPON_TYPE, cleanHTML, effect, id, item, kilograms, link, load, metres,
+  resetPack, slug, source, stats, text, uuid, write
+} from "./lib.mjs";
+
+const PACKS = ["classes", "subclasses", "classfeatures", "species", "speciestraits", "powers", "feats",
+  "backgrounds", "weapons", "armor", "gear", "mods", "rules"];
+
+const DATA = {
+  classes: load("classes"), subclasses: load("subclasses"), features: load("class-features"),
+  species: load("species"), traits: load("traits"), powers: load("powers"), feats: load("feats"),
+  backgrounds: load("backgrounds"), weapons: load("weapons"), armor: load("armor"), mods: load("mods"),
+  gear: load("gear"), conditions: load("conditions"), manual: load("manual"), manualIndex: load("manual-index"),
+  weaponProperties: load("weapon-properties"), progression: load("character-progression"),
+  supplement: load("supplement")
+};
+
+const report = { counts: {}, warnings: [] };
+const warn = msg => report.warnings.push(msg);
+const count = pack => report.counts[pack] = (report.counts[pack] ?? 0) + 1;
+const emit = (pack, doc, subdir) => { write(pack, doc, subdir); count(pack); return doc; };
+const ordinal = n => `${n}${["th", "st", "nd", "rd"][((n % 100) - 20) % 10] || ["th", "st", "nd", "rd"][n % 100] || "th"}`;
+const capital = s => s ? s[0].toUpperCase() + s.slice(1) : s;
+
+const IMG = {
+  adept: "icons/magic/control/silhouette-hold-change-blue.webp",
+  engineer: "icons/tools/hand/wrench-steel-grey.webp",
+  experiment: "icons/magic/life/heart-cross-strong-flame-purple-orange.webp",
+  explorer: "icons/tools/navigation/map-chart-tan.webp",
+  infiltrator: "icons/magic/perception/silhouette-stealth-shadow.webp",
+  musician: "icons/tools/instruments/harp-yellow-teal.webp",
+  sentinel: "icons/equipment/shield/heater-steel-boss-blue.webp",
+  soldier: "icons/weapons/guns/rifle-brown.webp",
+  tracker: "icons/creatures/mammals/wolf-howl-moon-black.webp",
+  vanguard: "icons/magic/movement/trail-streak-impact-blue.webp",
+  feature: "icons/sundries/documents/document-sealed-signatures-red.webp",
+  species: "icons/environment/people/group.webp",
+  trait: "icons/magic/symbols/runes-star-pentagon-blue.webp",
+  biotic: "icons/magic/control/energy-stream-link-blue.webp",
+  tech: "icons/magic/lightning/bolt-strike-blue.webp",
+  combat: "icons/skills/ranged/target-bullseye-arrow-blue.webp",
+  feat: "icons/sundries/books/book-red-exclamation.webp",
+  background: "icons/environment/settlement/city-street.webp",
+  weapon: "icons/weapons/guns/gun-pistol-flintlock-metal.webp",
+  melee: "icons/weapons/swords/sword-guard-steel-blue.webp",
+  armor: { head: "icons/equipment/head/helm-barbute-steel.webp", chest: "icons/equipment/chest/breastplate-banded-steel.webp",
+    arms: "icons/equipment/hand/gauntlet-armored-steel.webp", legs: "icons/equipment/feet/boots-armored-steel.webp",
+    body: "icons/equipment/chest/breastplate-layered-steel-blue.webp" },
+  mod: "icons/commodities/tech/circuit-board.webp",
+  gear: "icons/commodities/tech/cog-brass.webp",
+  clip: "icons/commodities/tech/power-cell.webp",
+  grenade: "icons/weapons/thrown/grenade-round.webp",
+  medigel: "icons/consumables/potions/vial-cork-empty.webp",
+  rules: "icons/sundries/books/book-embossed-blue.webp"
+};
+
+/* -------------------------------------------- */
+/*  Shared builders                             */
+/* -------------------------------------------- */
+
+/** A blank-ish activity of the given type. */
+function activity(type, key, data={}) {
+  const _id = id("activity", key, type).slice(0, 16);
+  return {
+    _id, type, name: data.name ?? "", img: data.img ?? "", sort: data.sort ?? 0,
+    activation: { type: data.activation ?? "", value: data.activationValue ?? null, condition: data.condition ?? "", override: false },
+    consumption: { targets: data.consume ?? [], scaling: { allowed: data.scaling ?? false, max: "" }, spellSlot: data.spellSlot ?? true },
+    description: { chatFlavor: "" },
+    duration: { units: "inst", concentration: false, override: false },
+    effects: data.effects ?? [],
+    range: { override: false },
+    target: { prompt: true, override: false, template: { contiguous: false, units: "m" }, affects: { choice: false } },
+    uses: { spent: 0, recovery: [], max: "" },
+    visibility: { level: { min: null, max: null } },
+    flags: data.flags ?? {},
+    ...data.extra
+  };
+}
+
+/** Item uses from an n7 resource definition. */
+function uses(resource, { scale }={}) {
+  if ( !resource ) return { max: "", spent: 0, recovery: [] };
+  const recovery = [];
+  const period = RECOVERY[resource.reset];
+  if ( period ) recovery.push({ period, type: "recoverAll" });
+  const m = resource.max;
+  let max = "1";
+  if ( scale ) max = scale;
+  else if ( !m ) max = "1";
+  else if ( m.type === "flat" ) max = String(m.value);
+  else if ( m.type === "proficiency" ) max = "@prof";
+  else if ( m.type === "mod" ) max = `max(@abilities.${m.value}.mod, ${m.min ?? 1})`;
+  else if ( m.type === "powercastingMod" ) max = "max(@attributes.spell.mod, 1)";
+  else if ( m.type === "level" ) max = `max(floor(@classes.${m.value}.levels * ${m.multiplier ?? 1}), ${m.min ?? 1})`;
+  else if ( m.type === "progressive" ) max = `@scale.${m.limit}.${slug(resource.id)}`;
+  else max = "1";
+  return { max, spent: 0, recovery };
+}
+
+/** Activation type for a feature mechanic. */
+const featureActivation = type => ({ action: "action", "bonus-action": "bonus", reaction: "reaction" }[type] ?? "");
+
+/* -------------------------------------------- */
+/*  Class features                              */
+/* -------------------------------------------- */
+
+const featureIds = {};
+
+/**
+ * Convert a class or subclass feature.
+ * @param {object} f
+ * @returns {object}
+ */
+function convertFeature(f) {
+  const _id = id("classfeature", f.id);
+  featureIds[f.id] = { _id, name: f.name, level: f.level };
+  const klass = DATA.classes.find(c => c.id === f.klass);
+  const subclass = f.subclass ? DATA.subclasses.find(s => s.id === f.subclass) : null;
+  const isBarrier = f.id.startsWith("barrier-");
+  const identifier = isBarrier ? "barrier" : f.id;
+
+  const mechanics = f.mechanics ?? [];
+  const usable = mechanics.find(m => ["action", "bonus-action", "reaction"].includes(m.type) || m.resource);
+  let itemUses = uses(usable?.resource);
+  const activities = {};
+  let effects = [];
+
+  if ( isBarrier ) {
+    itemUses = { max: `@scale.${f.klass}.barrier-uses`, spent: 0, recovery: [{ period: "sr", type: "recoverAll" }] };
+    const a = activity("utility", f.id, {
+      name: "Raise Barrier", activation: "bonus", condition: "or action",
+      consume: [{ type: "itemUses", target: "", value: "1", scaling: {} }]
+    });
+    activities[a._id] = a;
+  } else if ( f.id === "tech-armor" ) {
+    itemUses = { max: "2", spent: 0, recovery: [{ period: "lr", type: "recoverAll" }] };
+    const a = activity("utility", f.id, {
+      name: "Activate Tech Armor", activation: "bonus", condition: "or reaction to taking damage",
+      consume: [{ type: "itemUses", target: "", value: "1", scaling: {} }]
+    });
+    const o = activity("save", `${f.id}-overload`, {
+      name: "Overload Tech Armor", activation: "action", sort: 1,
+      extra: {
+        damage: { onSave: "half", parts: [{ custom: { enabled: true, formula: "@me5e.techArmor.value" }, types: ["force"], number: null, denomination: null, bonus: "", scaling: { mode: "" } }] },
+        save: { ability: ["con"], dc: { calculation: "spellcasting", formula: "" } },
+        target: { prompt: true, override: true, template: { type: "radius", size: "4", units: "m", contiguous: false }, affects: { type: "creature", choice: false } }
+      }
+    });
+    activities[a._id] = a;
+    activities[o._id] = o;
+  } else if ( usable && (featureActivation(usable.type) || usable.resource) ) {
+    const hasUses = itemUses.max && usable.resource;
+    const a = activity("utility", f.id, {
+      name: usable.name ?? f.name, activation: featureActivation(usable.type) || "action",
+      consume: hasUses ? [{ type: "itemUses", target: "", value: "1", scaling: {} }] : []
+    });
+    activities[a._id] = a;
+  }
+
+  // Simple passive mechanics as Active Effects.
+  effects = traitEffects(_id, f.name, mechanics);
+
+  const requirements = subclass ? `${subclass.name} ${f.level}` : `${klass?.name ?? capital(f.klass)} ${f.level}`;
+  const doc = item({
+    _id, name: f.name, type: "feat", img: IMG.feature, effects,
+    flags: { me5e: { n7: f.id } },
+    system: {
+      description: { value: cleanHTML(f.html), chat: "" },
+      source: source(!!(subclass?.author || klass?.homebrew), subclass?.author ?? klass?.author),
+      identifier, requirements,
+      type: { value: "class", subtype: f.id.startsWith("fighting-style") ? "fightingStyle" : "" },
+      uses: itemUses, activities, properties: [], advancement: [],
+      prerequisites: { level: f.level, items: [], repeatable: false }
+    }
+  });
+  return emit("classfeatures", doc, subclass ? `${f.klass}/${f.subclass}` : f.klass);
+}
+
+/* -------------------------------------------- */
+/*  Trait / mechanic effects                    */
+/* -------------------------------------------- */
+
+/**
+ * Turn simple n7 mechanics into Active Effect changes.
+ * @param {string} itemId
+ * @param {string} name
+ * @param {object[]} mechanics
+ * @returns {object[]}
+ */
+function traitEffects(itemId, name, mechanics=[]) {
+  const changes = [];
+  const ADD = 2;
+  const UPGRADE = 4;
+  for ( const m of mechanics ) {
+    const note = m.note ?? "";
+    switch ( m.type ) {
+      case "resistance":
+        if ( m.value && (m.value !== "fall") ) changes.push({ key: "system.traits.dr.value", mode: ADD, value: DAMAGE_TYPE(m.value) });
+        break;
+      case "immunity":
+        changes.push({ key: "system.traits.di.value", mode: ADD, value: DAMAGE_TYPE(m.value) });
+        break;
+      case "vulnerability":
+        changes.push({ key: "system.traits.dv.value", mode: ADD, value: DAMAGE_TYPE(m.value) });
+        break;
+      case "condition-immunity":
+        if ( m.value && (m.value !== "disease") ) changes.push({ key: "system.traits.ci.value", mode: ADD, value: m.value });
+        break;
+      case "sense":
+        if ( m.distance && ["darkvision", "blindsight", "tremorsense", "truesight"].includes(m.sense) ) {
+          changes.push({ key: `system.attributes.senses.ranges.${m.sense}`, mode: UPGRADE, value: String(metres(m.distance)) });
+        }
+        break;
+      case "ac":
+        if ( m.bonus?.type === "flat" ) changes.push({ key: "system.attributes.ac.bonus", mode: ADD, value: `+${m.bonus.value}` });
+        break;
+      case "hp":
+        if ( m.bonus?.type === "level" ) changes.push({ key: "system.attributes.hp.bonuses.level", mode: ADD, value: String(m.bonus.multiplier ?? 1) });
+        break;
+      case "initiative":
+        if ( m.effect?.type === "bonus" && (m.effect.bonus?.type === "proficiency") ) {
+          changes.push({ key: "system.attributes.init.bonus", mode: ADD, value: "@prof" });
+        } else if ( m.effect?.type === "disadvantage" ) {
+          changes.push({ key: "flags.me5e.initiativeDisadvantage", mode: 5, value: "true" });
+        }
+        break;
+      case "speed-bonus":
+        for ( const v of m.value ?? [] ) {
+          if ( m.bonus?.type === "flat" ) changes.push({ key: `system.attributes.movement.${v}`, mode: ADD, value: String(metres(m.bonus.value)) });
+        }
+        break;
+      default:
+        break;
+    }
+    void note;
+  }
+  if ( !changes.length ) return [];
+  return [effect(itemId, "passive", { name, img: IMG.trait, changes, transfer: true })];
+}
+
+/* -------------------------------------------- */
+/*  Powers                                      */
+/* -------------------------------------------- */
+
+const powerIds = {};
+const POWER_SCHOOL = { biotic: "bio", tech: "tec", combat: "cbt" };
+const POWER_METHOD = { biotic: "spell", tech: "tech", combat: "atwill" };
+
+/** Damage part from an n7 damage entry. */
+function damagePart(d, { scaleNumber=0, scaleMode="" }={}) {
+  const type = DAMAGE_TYPE(d.type);
+  const bonus = [];
+  if ( d.mod === "pc" ) bonus.push("@mod");
+  else if ( d.mod ) bonus.push(`@abilities.${d.mod}.mod`);
+  if ( d.bonus?.type === "flat" ) bonus.push(String(d.bonus.value));
+  if ( typeof d.dieCount === "object" ) {
+    // Barrier-tick based dice (Nova): formula driven.
+    return { custom: { enabled: true, formula: `@me5e.barrier.value${d.dieType ? `d${d.dieType}` : "d8"}` }, types: [type], number: null, denomination: null, bonus: "", scaling: { mode: "" } };
+  }
+  if ( !d.dieCount ) {
+    return { custom: { enabled: true, formula: bonus.join(" + ") || "0" }, types: [type], number: null, denomination: null, bonus: "", scaling: { mode: "" } };
+  }
+  return {
+    number: d.dieCount, denomination: d.dieType, bonus: bonus.join(" + "), types: [type],
+    custom: { enabled: false, formula: "" },
+    scaling: scaleNumber ? { mode: scaleMode || "whole", number: scaleNumber, formula: "" } : { mode: "", number: null, formula: "" }
+  };
+}
+
+/**
+ * Convert a power.
+ * @param {object} p
+ * @returns {object}
+ */
+function convertPower(p) {
+  const _id = id("power", p.id);
+  powerIds[p.id] = { _id, name: p.name };
+  const base = p.mechanics?.[0] ?? {};
+  const second = p.mechanics?.[1];
+  const html = cleanHTML(p.html);
+  const plain = text(html).toLowerCase();
+
+  const properties = new Set();
+  if ( base.concentration ) properties.add("concentration");
+  if ( base.detonates ) properties.add("detonates");
+  if ( base.primes ) properties.add("primes");
+  if ( /bypass(es)? (your |its |their |the target's )?shields|damage bypasses shields/.test(plain) ) properties.add("bypassShields");
+
+  const cast = base.castingTime ?? {};
+  const activation = { type: ACTIVATION[cast.unit] ?? "action", value: cast.length ?? 1, condition: cast.reaction ?? (cast.unit === "attack" ? "Replaces one attack" : "") };
+  const duration = base.duration ?? {};
+  const range = base.range ?? {};
+  const aoe = range.aoe && range.aoe.type ? range.aoe : null;
+  const target = aoe
+    ? { template: { type: TEMPLATE[aoe.type] ?? "sphere", size: String(metres(aoe.size)), units: "m", contiguous: false }, affects: { type: "creature", count: "", choice: false } }
+    : { template: { type: "", size: "", units: "m", contiguous: false }, affects: { type: "creature", count: "1", choice: false } };
+
+  // Scaling: damage increment between the first two mechanic levels.
+  const parts = (base.damage || []).filter(Boolean);
+  const nextParts = second?.damage ?? [];
+  const isCantrip = p.level === 0;
+  const scaled = parts.map((d, i) => {
+    const next = nextParts[i];
+    const delta = (next?.dieCount && (typeof d.dieCount === "number")) ? next.dieCount - d.dieCount : 0;
+    return damagePart(d, { scaleNumber: delta > 0 ? delta : (isCantrip && delta === 0 ? 0 : 0), scaleMode: "whole" });
+  });
+  const healing = scaled.filter(d => ["healing", "temphp"].includes(d.types[0]));
+  const shields = scaled.filter(d => d.types[0] === "shields");
+  const damage = scaled.filter(d => !["healing", "temphp", "shields"].includes(d.types[0]));
+
+  // Conditions applied by the power → status effects the activity can apply.
+  const conditions = (base.conditions || []).filter(c => typeof c === "string");
+  const effects = [];
+  const effectRefs = [];
+  for ( const condition of conditions ) {
+    const status = condition === "cold" ? "frozen" : condition;
+    const e = effect(_id, `status-${status}`, { name: `${p.name}: ${capital(status)}`, statuses: [status], transfer: false });
+    effects.push(e);
+    effectRefs.push({ _id: e._id });
+  }
+  if ( base.primes ) {
+    const status = `primed${capital(base.primes)}`;
+    const e = effect(_id, `primed-${base.primes}`, {
+      name: `Primed (${capital(base.primes)})`, statuses: [status], transfer: false,
+      img: `systems/me5e/icons/me5e/primed-${base.primes}.svg`
+    });
+    effects.push(e);
+    effectRefs.push({ _id: e._id });
+  }
+
+  // Resource (combat powers & similar) → item uses.
+  const itemUses = base.resource && base.resource.reset && !["cast"].includes(base.resource.reset)
+    ? uses(base.resource) : { max: "", spent: 0, recovery: [] };
+  const consume = itemUses.max ? [{ type: "itemUses", target: "", value: "1", scaling: {} }] : [];
+  const spellSlot = p.type !== "combat";
+
+  let act;
+  const common = {
+    name: "", activation: activation.type, activationValue: activation.value, condition: activation.condition,
+    consume, spellSlot, effects: effectRefs
+  };
+  const extraTarget = { target: { prompt: true, override: false, template: { contiguous: false, units: "m" }, affects: { choice: false } } };
+  if ( base.attack ) {
+    const atk = base.attack;
+    act = activity("attack", p.id, {
+      ...common,
+      extra: {
+        attack: {
+          ability: atk.mod ?? "", bonus: "", critical: { threshold: null }, flat: false,
+          type: { value: atk.type === "melee" ? "melee" : "ranged", classification: atk.wp === "weapon" ? "weapon" : "spell" }
+        },
+        damage: { critical: { bonus: "" }, includeBase: false, parts: damage },
+        ...extraTarget
+      }
+    });
+  } else if ( base.dc && base.dc.save && (base.dc.save !== "Special") ) {
+    const calc = base.dc.mod ? base.dc.mod : "spellcasting";
+    act = activity("save", p.id, {
+      ...common,
+      extra: {
+        damage: { onSave: damage.length ? "half" : "none", parts: damage },
+        save: { ability: [base.dc.save], dc: { calculation: calc, formula: base.dc.base && !base.dc.proficient ? String(base.dc.base) : "" } },
+        ...extraTarget
+      }
+    });
+  } else if ( healing.length || shields.length ) {
+    const part = (healing[0] ?? shields[0]);
+    act = activity("heal", p.id, {
+      ...common,
+      extra: { healing: { ...part, types: [shields.length ? "shields" : part.types[0]] }, ...extraTarget }
+    });
+  } else if ( damage.length ) {
+    act = activity("damage", p.id, { ...common, extra: { damage: { critical: { allow: false }, parts: damage }, ...extraTarget } });
+  } else {
+    act = activity("utility", p.id, { ...common, extra: extraTarget });
+  }
+  act.name = "Cast";
+  const activities = { [act._id]: act };
+  // Powers that both protect and hurt (e.g. B.E.C. Field) get a second, damage-only activity.
+  if ( (act.type === "heal") && damage.length ) {
+    const extra = activity("damage", `${p.id}-damage`, {
+      name: "Damage", activation: "special", spellSlot: false, sort: 1,
+      extra: { damage: { critical: { allow: false }, parts: damage }, ...extraTarget }
+    });
+    activities[extra._id] = extra;
+  }
+
+  const doc = item({
+    _id, name: p.name, type: "spell", img: IMG[p.type] ?? IMG.biotic, effects,
+    flags: { me5e: { n7: p.id, primes: base.primes || undefined, classes: p.classes ?? [], tags: p.tags ?? [] } },
+    system: {
+      description: { value: html + advancementsHTML(p), chat: "" },
+      source: source(!!p.author, p.author),
+      identifier: p.id,
+      activation,
+      duration: { value: duration.length ? String(duration.length) : "", units: DURATION[duration.unit] ?? "inst", concentration: !!base.concentration },
+      range: (range.short === 0) ? { value: null, units: "self", special: "" }
+        : (range.short === 1 || range.short === 5) ? { value: null, units: "touch", special: "" }
+          : { value: String(metres(range.short)), units: "m", special: "" },
+      target,
+      uses: itemUses,
+      level: p.level,
+      school: POWER_SCHOOL[p.type] ?? "bio",
+      method: POWER_METHOD[p.type] ?? "spell",
+      prepared: 0,
+      materials: { value: "", consumed: false, cost: 0, supply: 0 },
+      properties: [...properties],
+      activities
+    }
+  });
+  if ( !doc.flags.me5e.primes ) delete doc.flags.me5e.primes;
+  return emit("powers", doc, p.level === 0 ? "cantrips" : `level-${p.level}`);
+}
+
+/** Advanced options of a power as a description section. */
+function advancementsHTML(p) {
+  if ( !p.advancements?.length ) return "";
+  const rows = p.advancements.map(a => `<li><strong>${a.name}.</strong> ${cleanHTML(a.text)}</li>`).join("");
+  return `<h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced version.</em></p><ul>${rows}</ul>`;
+}
+
+/* -------------------------------------------- */
+/*  Weapons                                     */
+/* -------------------------------------------- */
+
+const itemIds = {};
+
+function convertWeapon(w) {
+  const _id = id("weapon", w.id);
+  itemIds[w.id] = { _id, pack: "weapons", name: w.name };
+  const type = WEAPON_TYPE[w.type] ?? "melee";
+  const ranged = type !== "melee";
+  const props = new Set((w.properties ?? []).map(p => WEAPON_PROPERTY[p]).filter(Boolean));
+  const html = cleanHTML(w.html);
+  if ( /bypass(es)? shields/i.test(text(html)) ) props.add("bypassShields");
+  if ( /cannot be reduced by using barrier ticks/i.test(text(html)) ) props.add("bypassBarrier");
+  const heat = Number(w.heat) || 0;
+  const consume = heat ? [{ type: "itemUses", target: "", value: "1", scaling: {} }] : [];
+
+  const activities = {};
+  const attack = activity("attack", w.id, {
+    name: "Attack", activation: "action", consume, spellSlot: false,
+    extra: {
+      attack: { ability: "", bonus: "", critical: { threshold: null }, flat: false, type: { value: ranged ? "ranged" : "melee", classification: "weapon" } },
+      damage: { critical: { bonus: "" }, includeBase: true, parts: [] }
+    }
+  });
+  activities[attack._id] = attack;
+  if ( props.has("burstFire") && heat ) {
+    const burst = activity("save", `${w.id}-burst`, {
+      name: "Burst Fire", activation: "action", sort: 1, spellSlot: false,
+      consume: [{ type: "itemUses", target: "", value: "3", scaling: {} }],
+      extra: {
+        damage: { onSave: "none", parts: [{ number: w.damage?.dieCount ?? 1, denomination: w.damage?.dieType ?? 6, bonus: "", types: [DAMAGE_TYPE(w.damage?.type ?? "piercing")], custom: { enabled: false, formula: "" }, scaling: { mode: "" } }] },
+        save: { ability: ["dex"], dc: { calculation: "", formula: "8 + @abilities.dex.mod + @prof" } },
+        target: { prompt: true, override: true, template: { type: "cube", size: "4", units: "m", contiguous: false }, affects: { type: "creature", choice: false } }
+      }
+    });
+    activities[burst._id] = burst;
+  }
+  if ( heat && !props.has("vented") ) {
+    const reload = activity("utility", `${w.id}-reload`, {
+      name: "Reload", activation: "action", sort: 2, spellSlot: false, img: IMG.clip,
+      flags: { me5e: { reload: true } }
+    });
+    activities[reload._id] = reload;
+  }
+
+  const doc = item({
+    _id, name: w.name, type: "weapon", img: ranged ? IMG.weapon : IMG.melee,
+    flags: { me5e: { n7: w.id, heat, slots: w.slots ?? null, manufacturer: w.manufacturer ?? null } },
+    system: {
+      description: { value: html, chat: "" },
+      source: source(), identifier: w.id,
+      quantity: 1, weight: { value: kilograms(w.weight ?? 0), units: "kg" },
+      price: { value: w.cost ?? 0, denomination: "cr" },
+      rarity: RARITY[w.rarity] ?? "common",
+      type: { value: type, baseItem: "" },
+      damage: {
+        base: { number: w.damage?.dieCount ?? 1, denomination: w.damage?.dieType ?? 6, bonus: "", types: [DAMAGE_TYPE(w.damage?.type ?? "piercing")], custom: { enabled: false, formula: "" }, scaling: { mode: "", number: null, formula: "" } },
+        versatile: { number: null, denomination: null, bonus: "", types: [], custom: { enabled: false, formula: "" }, scaling: { mode: "", number: null, formula: "" } }
+      },
+      range: ranged ? { value: metres(w.range?.short), long: metres(w.range?.long), reach: null, units: "m" } : { value: null, long: null, reach: props.has("rch") ? 4 : null, units: "m" },
+      uses: heat ? { max: String(heat), spent: 0, recovery: [] } : { max: "", spent: 0, recovery: [] },
+      properties: [...props], proficient: null, equipped: false, identified: true, attunement: "",
+      activities
+    }
+  });
+  return emit("weapons", doc, w.type);
+}
+
+/* -------------------------------------------- */
+/*  Armor                                       */
+/* -------------------------------------------- */
+
+const PLACEMENT = { head: "head", chest: "chest", arms: "arms", legs: "legs", body_armor: "body" };
+
+function convertArmor(a) {
+  const _id = id("armor", a.id);
+  itemIds[a.id] = { _id, pack: "armor", name: a.name };
+  const placement = PLACEMENT[a.placement] ?? "";
+  const mech = a.mechanics ?? [];
+  const sh = mech.find(m => m.type === "shields");
+  const effects = traitEffects(_id, a.name, mech.filter(m => ["ac", "resistance", "speed-bonus", "sense", "initiative"].includes(m.type)));
+  const caps = mech.filter(m => /-capacity$/.test(m.type)).map(m => `${m.type.replace("-capacity", "").replace("-", " ")} +${m.value}`);
+  let html = cleanHTML(a.html);
+  if ( a.flavor ) html = `<p><em>${a.flavor}</em></p>${html}`;
+  if ( caps.length ) html += `<p><strong>Capacity:</strong> ${caps.join(", ")}</p>`;
+  if ( a.set ) html += `<p><strong>Armor set:</strong> ${a.set}</p>`;
+  const doc = item({
+    _id, name: a.name, type: "equipment", img: IMG.armor[placement] ?? IMG.armor.body, effects,
+    flags: { me5e: { n7: a.id, manufacturer: a.manufacturer ?? null } },
+    system: {
+      description: { value: html, chat: "" },
+      source: source(), identifier: a.id, quantity: 1, weight: { value: 0, units: "kg" },
+      price: { value: a.cost ?? 0, denomination: "cr" }, rarity: RARITY[a.rarity] ?? "common",
+      type: { value: a.type, baseItem: "" },
+      armor: { value: null, dex: null, magicalBonus: null },
+      equipped: false, identified: true, attunement: "", proficient: null, properties: [],
+      strength: null, uses: { max: "", spent: 0, recovery: [] }, activities: {},
+      me5e: { placement, shields: { capacity: sh?.capacity?.value ?? 0, regen: sh?.regen?.value ?? 0 }, set: a.set || "" }
+    }
+  });
+  return emit("armor", doc, `${a.type}/${placement}`);
+}
+
+/* -------------------------------------------- */
+/*  Gear & mods                                 */
+/* -------------------------------------------- */
+
+function convertGearEntry(g, parent=null) {
+  const _id = id("gear", g.id);
+  itemIds[g.id] = { _id, pack: "gear", name: g.name };
+  const type = g.type ?? parent?.type;
+  const html = cleanHTML(g.html);
+  const mech = (g.mechanics ?? [])[0];
+  const common = {
+    description: { value: html, chat: "" }, source: source(), identifier: g.id, quantity: 1,
+    weight: { value: kilograms(g.weight ?? 0), units: "kg" }, price: { value: g.cost ?? 0, denomination: "cr" },
+    rarity: RARITY[g.rarity ?? parent?.rarity] ?? "common", identified: true, properties: []
+  };
+  let doc;
+  if ( ["ammo", "grenade", "medi_gel", "omni_gel"].includes(type) ) {
+    const activities = {};
+    if ( type === "grenade" && mech ) {
+      const dmg = (mech.damage ?? []).map(d => damagePart(d));
+      const dc = Number(text(html).match(/DC (\d+)/)?.[1] ?? 12);
+      const save = text(html).match(/DC \d+ (\w+) saving/)?.[1]?.toLowerCase();
+      const a = activity("save", g.id, {
+        name: "Throw", activation: "action", spellSlot: false,
+        consume: [{ type: "itemUses", target: "", value: "1", scaling: {} }],
+        extra: {
+          damage: { onSave: "half", parts: dmg },
+          save: { ability: [ABILITY[save] ?? "dex"], dc: { calculation: "", formula: String(dc) } },
+          target: { prompt: true, override: false, template: { contiguous: false, units: "m" }, affects: { choice: false } }
+        }
+      });
+      activities[a._id] = a;
+    } else if ( type === "medi_gel" ) {
+      const a = activity("heal", g.id, {
+        name: "Apply", activation: "action", spellSlot: false,
+        consume: [{ type: "itemUses", target: "", value: "1", scaling: {} }],
+        extra: { healing: { number: 1, denomination: 4, bonus: "", types: ["healing"], custom: { enabled: false, formula: "" }, scaling: { mode: "" } } }
+      });
+      activities[a._id] = a;
+    }
+    doc = item({
+      _id, name: g.name, type: "consumable",
+      img: type === "ammo" ? IMG.clip : type === "grenade" ? IMG.grenade : IMG.medigel,
+      flags: { me5e: { n7: g.id } },
+      system: { ...common, type: { value: type === "ammo" ? "ammo" : "trinket", subtype: "" },
+        uses: { max: "1", spent: 0, recovery: [], autoDestroy: true }, activities }
+    });
+  } else if ( type === "tool" ) {
+    doc = item({ _id, name: g.name, type: "tool", img: IMG.gear, flags: { me5e: { n7: g.id } },
+      system: { ...common, type: { value: "kit", baseItem: TOOL[g.id] ?? "" }, ability: "int", proficient: null, activities: {} } });
+  } else if ( type === "heavy_weapon" ) {
+    const dmg = (mech?.damage ?? [])[0];
+    const w = { id: g.id, name: g.name, type: "heavy_weapon", html: g.html, cost: g.cost, weight: g.weight, rarity: g.rarity,
+      damage: dmg ?? { dieCount: 1, dieType: 10, type: "fire" }, range: mech?.range ?? { short: 150, long: 0 }, heat: null, properties: ["two-handed"] };
+    return convertWeapon(w);
+  } else {
+    doc = item({ _id, name: g.name, type: "equipment", img: IMG.gear, flags: { me5e: { n7: g.id, type } },
+      system: { ...common, type: { value: "trinket", baseItem: "" }, armor: { value: null, dex: null, magicalBonus: null },
+        equipped: false, attunement: "", uses: { max: "", spent: 0, recovery: [] }, activities: {} } });
+  }
+  return emit("gear", doc, type ?? "misc");
+}
+
+function convertGear(g) {
+  if ( g.subsets?.length ) return g.subsets.forEach(s => convertGearEntry({ ...s, type: g.type }, g));
+  return convertGearEntry(g);
+}
+
+function convertMod(m) {
+  const _id = id("mod", m.id);
+  let html = cleanHTML(m.html);
+  if ( m.flavor ) html = `<p><em>${m.flavor}</em></p>${html}`;
+  const where = [m.type === "armor" ? `Armor (${m.placement ?? "any"})` : `Weapon${m.availability ? ` (${[].concat(m.availability).join(", ")})` : ""}`];
+  html += `<p><strong>Mod slot:</strong> ${where.join(", ")}</p>`;
+  const doc = item({
+    _id, name: m.name, type: "loot", img: IMG.mod, flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.availability ?? null } } },
+    system: {
+      description: { value: html, chat: "" }, source: source(), identifier: m.id, quantity: 1,
+      weight: { value: 0, units: "kg" }, price: { value: m.cost ?? 0, denomination: "cr" },
+      rarity: RARITY[m.rarity] ?? "common", identified: true, properties: [], type: { value: "gear", subtype: "" }
+    }
+  });
+  emit("mods", doc, m.type);
+}
+
+/* -------------------------------------------- */
+/*  Species                                     */
+/* -------------------------------------------- */
+
+const traitIds = {};
+
+/** Trait advancement from proficiency mechanics. */
+function proficiencyAdvancements(key, mechanics=[]) {
+  mechanics = mechanics.map(m => ({ ...m, limit: Array.isArray(m.limit) ? m.limit : (typeof m.limit === "string" ? [m.limit] : null) }));
+  const adv = [];
+  const grants = [];
+  const choices = [];
+  for ( const m of mechanics ) {
+    if ( m.type === "skill" && SKILL[m.value] ) grants.push(`skills:${SKILL[m.value]}`);
+    else if ( m.type === "tool" && TOOL[m.value] ) grants.push(`tool:${TOOL[m.value]}`);
+    else if ( m.type === "armor" && ARMOR_PROF[m.value] ) grants.push(`armor:${ARMOR_PROF[m.value]}`);
+    else if ( m.type === "weapon" && WEAPON_PROF[m.value] ) grants.push(`weapon:${WEAPON_PROF[m.value]}`);
+    else if ( m.type === "skill-choice" || (m.type === "prof-choice" && (!m.profType || m.profType === "skill")) ) {
+      const pool = m.limit ? m.limit.map(s => SKILL[s]).filter(Boolean).map(s => `skills:${s}`) : ["skills:*"];
+      choices.push({ count: m.selections ?? 1, pool });
+    } else if ( m.type === "tool-choice" ) {
+      const pool = m.limit ? m.limit.map(t => TOOL[t]).filter(Boolean).map(t => `tool:${t}`) : ["tool:*"];
+      choices.push({ count: m.selections ?? 1, pool });
+    } else if ( m.type === "weapon-choice" ) {
+      choices.push({ count: m.selections ?? 1, pool: ["weapon:*"] });
+    } else if ( m.type === "expertise-choice" ) {
+      const pool = m.limit ? m.limit.map(s => SKILL[s]).filter(Boolean).map(s => `skills:${s}`) : ["skills:*"];
+      adv.push({ _id: id("adv", key, "expertise", adv.length).slice(0, 16), type: "Trait", level: 0, title: "Expertise",
+        configuration: { mode: "expertise", allowReplacements: false, grants: [], choices: [{ count: m.selections ?? 1, pool }] }, value: { chosen: [] } });
+    }
+  }
+  if ( grants.length || choices.length ) {
+    adv.push({ _id: id("adv", key, "trait").slice(0, 16), type: "Trait", level: 0, title: "",
+      configuration: { mode: "default", allowReplacements: false, grants, choices }, value: { chosen: [] } });
+  }
+  return adv;
+}
+
+/** Ability score advancement from asi mechanics. */
+function asiAdvancement(key, mechanics=[]) {
+  const fixed = { str: 0, dex: 0, con: 0, int: 0, wis: 0, cha: 0 };
+  let points = 0;
+  let cap = 1;
+  let locked = [];
+  let any = false;
+  for ( const m of mechanics ) {
+    if ( m.type === "asi" && m.ability in fixed ) { fixed[m.ability] += m.amount ?? 1; any = true; }
+    else if ( m.type === "asi-choice" ) {
+      points += m.total ?? 1;
+      cap = m.max ?? 1;
+      if ( Array.isArray(m.limit) ) locked = Object.keys(fixed).filter(k => !m.limit.includes(k));
+      any = true;
+    }
+  }
+  if ( !any ) return [];
+  return [{ _id: id("adv", key, "asi").slice(0, 16), type: "AbilityScoreImprovement", level: 0, title: "",
+    configuration: { points, fixed, cap, locked }, value: {} }];
+}
+
+/** Convert a species trait (shared across species). */
+function convertTrait(t) {
+  const _id = id("speciestrait", t.id);
+  traitIds[t.id] = { _id, name: t.name };
+  const advancement = [...proficiencyAdvancements(t.id, t.mechanics), ...asiAdvancement(t.id, t.mechanics)];
+  const doc = item({
+    _id, name: t.name, type: "feat", img: IMG.trait, effects: traitEffects(_id, t.name, t.mechanics),
+    flags: { me5e: { n7: t.id, species: t.species ?? [] } },
+    system: {
+      description: { value: cleanHTML(t.html), chat: "" }, source: source(), identifier: t.id,
+      requirements: (t.species ?? []).map(s => DATA.species.find(x => x.id === s)?.name ?? s).join(", "),
+      type: { value: "race", subtype: "" }, uses: uses(t.mechanics?.find(m => m.resource)?.resource), activities: {},
+      advancement, properties: []
+    }
+  });
+  if ( !doc.system.uses.max || !t.mechanics?.some(m => m.resource) ) doc.system.uses = { max: "", spent: 0, recovery: [] };
+  emit("speciestraits", doc, "traits");
+}
+
+/** ItemGrant advancement for traits linked to a species/subspecies id. */
+function traitGrant(key, speciesId) {
+  const traits = DATA.traits.filter(t => t.species?.includes(speciesId));
+  if ( !traits.length ) return [];
+  return [{ _id: id("adv", key, "grant").slice(0, 16), type: "ItemGrant", level: 0, title: "Traits",
+    configuration: { items: traits.map(t => ({ uuid: uuid("speciestraits", traitIds[t.id]._id), optional: false })), optional: false,
+      spell: { ability: [], preparation: "", uses: { max: "", per: "" } } }, value: {} }];
+}
+
+/** Movement from speed mechanics (ft → m). */
+function movement(mechanics=[]) {
+  const mv = { walk: null, swim: null, climb: null, fly: null, burrow: null, units: "m", hover: false };
+  for ( const m of mechanics ) {
+    if ( m.type === "speed" && (m.speed in mv) ) mv[m.speed] = metres(m.distance);
+  }
+  return mv;
+}
+
+/** Subspecies / variant options as race-type features that carry their own advancement. */
+function convertSubspecies(s) {
+  const _id = id("subspecies", s.id);
+  traitIds[s.id] = { _id, name: s.name };
+  const advancement = [...asiAdvancement(s.id, s.mechanics), ...proficiencyAdvancements(s.id, s.mechanics), ...traitGrant(s.id, s.id)];
+  const parent = DATA.species.find(x => x.id === s.species);
+  const doc = item({
+    _id, name: s.name, type: "feat", img: IMG.trait, effects: traitEffects(_id, s.name, s.mechanics),
+    flags: { me5e: { n7: s.id, species: s.species } },
+    system: {
+      description: { value: cleanHTML(s.html), chat: "" }, source: source(), identifier: s.id,
+      requirements: parent?.name ?? s.species, type: { value: "race", subtype: "" },
+      uses: { max: "", spent: 0, recovery: [] }, activities: {}, advancement, properties: []
+    }
+  });
+  emit("speciestraits", doc, `options/${s.species}`);
+}
+
+/** Convert a species (or a full variant like Lystheni / Behemoth). */
+function convertSpecies(sp) {
+  const _id = id("species", sp.id);
+  const sizeText = text(sp.size ?? "");
+  const size = /Your size is Small/i.test(sizeText) ? "sm" : /Your size is Large/i.test(sizeText) ? "lg" : "med";
+  const parent = sp.species ? DATA.species.find(x => x.id === sp.species) : null;
+  const options = DATA.species.filter(x => (x.type === "subspecies") && (x.species === sp.id));
+  const advancement = [
+    ...asiAdvancement(sp.id, sp.mechanics),
+    { _id: id("adv", sp.id, "size").slice(0, 16), type: "Size", level: 0, title: "", configuration: { sizes: [size] }, value: { size: "" }, hint: sizeText },
+    ...proficiencyAdvancements(sp.id, sp.mechanics),
+    ...traitGrant(sp.id, sp.id),
+    ...(parent ? traitGrant(sp.id + "-parent", parent.id).map(a => ({ ...a, title: `${parent.name} Traits` })) : [])
+  ];
+  const lang = languages(sp.language ?? parent?.language);
+  if ( lang.length ) advancement.push({ _id: id("adv", sp.id, "lang").slice(0, 16), type: "Trait", level: 0, title: "Languages",
+    configuration: { mode: "default", allowReplacements: false, grants: lang, choices: [] }, value: { chosen: [] } });
+  if ( options.length ) {
+    advancement.push({ _id: id("adv", sp.id, "subspecies").slice(0, 16), type: "ItemChoice", level: 0,
+      title: sp.subspecies?.name ?? "Options",
+      configuration: { choices: { 0: { count: 1, replacement: false } }, allowDrops: false, type: "feat",
+        pool: options.map(o => ({ uuid: uuid("speciestraits", traitIds[o.id]._id) })),
+        spell: { ability: [], preparation: "", uses: { max: "", per: "" } }, restriction: { type: "race", subtype: "" } },
+      value: { added: {}, replaced: {} } });
+  }
+  const synthetic = ["geth", "unshackled-ai"].includes(sp.id) || ["geth", "unshackled-ai"].includes(sp.species);
+  let html = cleanHTML(sp.html);
+  const info = [["Homeworld", sp.homeworld], ["Biotic Potential", sp.bioticPotential], ["Age", sp.age], ["Alignment", sp.alignment],
+    ["Size", sp.size], ["Speed", sp.speedColor], ["Skin", sp.skinColor], ["Eyes", sp.eyeColor]].filter(([, v]) => v);
+  if ( info.length ) html = `<dl class="me5e-species-info">${info.map(([k, v]) => `<dt>${k}</dt><dd>${cleanHTML(v)}</dd>`).join("")}</dl>${html}`;
+  if ( sp.subspecies?.html ) html += `<h3>${sp.subspecies.name}</h3>${cleanHTML(sp.subspecies.html)}`;
+  if ( parent ) html = `<p><em>Variant of @UUID[${uuid("species", id("species", parent.id))}]{${parent.name}}.</em></p>${html}`;
+
+  const doc = item({
+    _id, name: parent ? `${parent.name}: ${sp.name}` : sp.name, type: "race", img: IMG.species,
+    flags: { me5e: { n7: sp.id, galaxy: sp.galaxy ?? null, group: sp.group ?? null } },
+    system: {
+      description: { value: html, chat: "" }, source: source(), identifier: sp.id,
+      advancement, movement: movement(sp.mechanics?.length ? sp.mechanics : parent?.mechanics),
+      senses: { darkvision: null, blindsight: null, tremorsense: null, truesight: null, units: "m", special: "" },
+      type: { value: synthetic ? "synthetic" : "humanoid", subtype: "", custom: "" }
+    }
+  });
+  emit("species", doc, parent ? "variants" : "");
+}
+
+/** Map a species' language line to config keys. */
+function languages(str="") {
+  const s = text(str).toLowerCase();
+  const out = ["languages:standard:common"];
+  const map = { "as": "asari", "asá": "asari", bat: "batarian", drell: "drell", elcor: "elcor", hanar: "hanar", khel: "khelish",
+    krog: "krogan", salar: "salarian", turian: "turian", volus: "volus", vorcha: "vorcha", yahg: "yahg", shelesh: "shelesh",
+    kett: "kett", tch: "collector", prothean: "prothean" };
+  for ( const [k, v] of Object.entries(map) ) if ( s.startsWith(k) || s.includes(` ${k}`) ) out.push(`languages:standard:${v}`);
+  return [...new Set(out)];
+}
+
+/* -------------------------------------------- */
+/*  Subclasses                                  */
+/* -------------------------------------------- */
+
+const subclassIds = {};
+
+function convertSubclass(sc) {
+  const _id = id("subclass", sc.id);
+  subclassIds[sc.id] = { _id, name: sc.name };
+  const features = DATA.features.filter(f => f.subclass === sc.id).sort((a, b) => a.level - b.level);
+  const byLevel = Object.groupBy(features, f => f.level);
+  const advancement = Object.entries(byLevel).map(([level, fs]) => ({
+    _id: id("adv", sc.id, "grant", level).slice(0, 16), type: "ItemGrant", level: Number(level), title: "Features",
+    configuration: { items: fs.map(f => ({ uuid: uuid("classfeatures", featureIds[f.id]._id), optional: false })), optional: false,
+      spell: { ability: [], preparation: "", uses: { max: "", per: "" } } }, value: {}
+  }));
+  const list = features.map(f => `<li>${ordinal(f.level)}: ${link("classfeatures", featureIds[f.id]._id, f.name)}</li>`).join("");
+  const doc = item({
+    _id, name: sc.name, type: "subclass", img: IMG[sc.klass] ?? IMG.feature,
+    flags: { me5e: { n7: sc.id } },
+    system: {
+      description: { value: `${cleanHTML(sc.html)}${list ? `<h3>Features</h3><ul>${list}</ul>` : ""}`, chat: "" },
+      source: source(!!sc.author, sc.author), identifier: sc.id, classIdentifier: sc.klass, advancement,
+      spellcasting: { progression: "none", ability: "", preparation: {} }
+    }
+  });
+  emit("subclasses", doc, sc.klass);
+}
+
+/* -------------------------------------------- */
+/*  Classes                                     */
+/* -------------------------------------------- */
+
+const tables = { biotic: {}, tech: {}, sentinel: [] };
+
+/** Collect powercasting tables from the class's powercasting feature. */
+function powercasting(klass) {
+  const f = DATA.features.find(x => x.klass === klass.id && !x.subclass && x.id === `powercasting-${klass.id}`);
+  const m = f?.mechanics?.find(x => String(x.type).startsWith("powercasting-"));
+  if ( !m ) return null;
+  const ability = Array.isArray(m.mod) ? m.mod[0] : (m.mod ?? klass.primaryAbility?.[0] ?? "");
+  if ( m.type === "powercasting-slots" ) {
+    const levels = Object.keys(m.slots).sort();
+    tables.biotic[klass.id] = Array.from({ length: 20 }, (_, i) => {
+      const row = levels.map(l => m.slots[l][i] ?? 0);
+      while ( row.length && !row.at(-1) ) row.pop();
+      return row;
+    });
+    return { progression: klass.id, ability };
+  }
+  if ( m.type === "powercasting-points" ) {
+    tables.tech[klass.id] = Array.from({ length: 20 }, (_, i) => [m.points[i] ?? 0, m.limit[i] ?? 0]);
+    return { progression: klass.id, ability };
+  }
+  if ( m.type === "powercasting-pact" ) {
+    const slots = klass.progression.columns?.find(c => c.label === "power_slots")?.values ?? m.numSlots;
+    tables.sentinel = Array.from({ length: 20 }, (_, i) => [slots[i] ?? 0, m.slotLevel[i] ?? 1]);
+    return { progression: klass.id, ability };
+  }
+  return null;
+}
+
+/** Scale value advancements from class table columns. */
+function scaleValues(klass) {
+  const columns = [...(klass.progression?.columns ?? [])];
+  const supp = DATA.supplement[klass.id]?.columns ?? {};
+  for ( const [label, values] of Object.entries(supp) ) {
+    if ( !columns.some(c => c.label === label) ) columns.push({ label, values });
+  }
+  const SKIP = new Set(["features", "power_slots_by_power_level", "power_slots", "power_level"]);
+  const out = [];
+  for ( const col of columns ) {
+    if ( SKIP.has(col.label) || !Array.isArray(col.values) ) continue;
+    const identifier = col.label.replace(/_/g, "-");
+    const isDice = col.values.some(v => typeof v === "string" && /^\d*d\d+$/.test(v));
+    const scale = {};
+    let prev;
+    col.values.slice(0, 20).forEach((v, i) => {
+      const key = JSON.stringify(v);
+      if ( key === prev ) return;
+      prev = key;
+      if ( isDice ) {
+        if ( !v ) return;
+        const [n, d] = v.split("d");
+        scale[i + 1] = { number: Number(n) || 1, faces: Number(d) };
+      } else scale[i + 1] = { value: Number(v) || 0 };
+    });
+    out.push({
+      _id: id("adv", klass.id, "scale", identifier).slice(0, 16), type: "ScaleValue", title: capital(col.label.replace(/_/g, " ")),
+      configuration: { identifier, type: isDice ? "dice" : "number", scale, distance: { units: "" } }, value: {}
+    });
+  }
+  return out;
+}
+
+/** Build the class progression table for the description. */
+function classTable(klass, features) {
+  const headers = ["Level", "Prof", "Features"];
+  const cols = (klass.progression?.columns ?? []).filter(c => c.label !== "features" && Array.isArray(c.values) && !Array.isArray(c.values[0]));
+  for ( const [label, values] of Object.entries(DATA.supplement[klass.id]?.columns ?? {}) ) {
+    if ( !cols.some(c => c.label === label) && !Array.isArray(values[0]) ) cols.push({ label, values });
+  }
+  headers.push(...cols.map(c => capital(c.label.replace(/_/g, " "))));
+  const rows = [];
+  for ( let lvl = 1; lvl <= 20; lvl++ ) {
+    const prof = DATA.progression.find(p => p.level === lvl)?.profBonus ?? 2;
+    const names = features.filter(f => f.level === lvl).map(f => link("classfeatures", featureIds[f.id]._id, f.name));
+    if ( klass.progression?.subclass?.includes(lvl) ) names.push("Subclass feature");
+    if ( klass.progression?.abi?.includes(lvl) ) names.push("Ability Score Improvement");
+    rows.push(`<tr><td>${ordinal(lvl)}</td><td>+${prof}</td><td>${names.join(", ") || "—"}</td>${cols.map(c => `<td>${c.values[lvl - 1] || "—"}</td>`).join("")}</tr>`);
+  }
+  return `<table><thead><tr>${headers.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`;
+}
+
+function convertClass(klass) {
+  const _id = id("class", klass.id);
+  const features = DATA.features.filter(f => (f.klass === klass.id) && !f.subclass).sort((a, b) => a.level - b.level);
+  const profs = klass.profs ?? {};
+  const adv = [];
+  const A = (type, level, configuration, extra={}) => adv.push({
+    _id: id("adv", klass.id, type, level, adv.length).slice(0, 16), type, level, title: extra.title ?? "",
+    configuration, value: extra.value ?? {}, ...(extra.classRestriction ? { classRestriction: extra.classRestriction } : {})
+  });
+  adv.push({ _id: id("adv", klass.id, "hp").slice(0, 16), type: "HitPoints", configuration: {}, value: {}, title: "Hit Points" });
+
+  const trait = (grants, choices, title, restriction="primary") => A("Trait", 1,
+    { mode: "default", allowReplacements: false, grants, choices }, { title, value: { chosen: [] }, classRestriction: restriction });
+  trait((profs["saving-throw"]?.has ?? []).map(s => `saves:${s}`), [], "Saving Throws");
+  const armor = (profs.armor?.has ?? []).map(a => `armor:${ARMOR_PROF[a]}`).filter(a => !a.endsWith("undefined"));
+  if ( armor.length ) trait(armor, [], "Armor");
+  const wGrants = (profs.weapon?.has ?? []).map(w => `weapon:${WEAPON_PROF[w]}`);
+  const wChoices = profs.weapon?.choices ? [{ count: profs.weapon.choices.count, pool: profs.weapon.choices.items.map(w => `weapon:${WEAPON_PROF[w]}`) }] : [];
+  if ( wGrants.length || wChoices.length ) trait(wGrants, wChoices, "Weapons");
+  const tGrants = (profs.tool?.has ?? []).map(t => `tool:${TOOL[t]}`).filter(t => !t.endsWith("undefined"));
+  const tChoices = profs.tool?.choices ? [{ count: profs.tool.choices.count, pool: profs.tool.choices.items.map(t => `tool:${TOOL[t]}`).filter(t => !t.endsWith("undefined")) }] : [];
+  if ( tGrants.length || tChoices.length ) trait(tGrants, tChoices, "Tools");
+  const sGrants = (profs.skill?.has ?? []).map(s => `skills:${SKILL[s]}`);
+  const sPool = (profs.skill?.choices?.items ?? []).filter(Boolean).map(s => SKILL[s]).filter(Boolean).map(s => `skills:${s}`);
+  trait(sGrants, sPool.length ? [{ count: profs.skill.choices.count, pool: sPool }] : [], "Skills");
+
+  const byLevel = Object.groupBy(features, f => f.level);
+  for ( const [level, fs] of Object.entries(byLevel) ) {
+    A("ItemGrant", Number(level), {
+      items: fs.map(f => ({ uuid: uuid("classfeatures", featureIds[f.id]._id), optional: false })), optional: false,
+      spell: { ability: [], preparation: "", uses: { max: "", per: "" } }
+    }, { title: "Features" });
+  }
+  adv.push(...scaleValues(klass));
+  const subclassLevel = klass.progression?.subclass?.[0] ?? 3;
+  A("Subclass", subclassLevel, {}, { title: "Subclass" });
+  for ( const level of klass.progression?.abi ?? [] ) {
+    A("AbilityScoreImprovement", level, { points: 2, fixed: { str: 0, dex: 0, con: 0, int: 0, wis: 0, cha: 0 }, cap: 2, locked: [] });
+  }
+
+  const casting = powercasting(klass);
+  const subclasses = DATA.subclasses.filter(s => s.klass === klass.id);
+  const prof = (k, label) => profs[k]?.text ? `<p><strong>${label}:</strong> ${profs[k].text}</p>` : "";
+  const equip = (klass.startingEquipment ?? []).map(e => `<li>${e.text}</li>`).join("");
+  const html = [
+    klass.homebrew ? `<aside class="notable"><p><strong>Homebrew</strong> class by ${klass.author}.</p></aside>` : "",
+    `<p><em>${klass.snippet ?? ""}</em></p>`, cleanHTML(klass.html),
+    `<h3>Hit Points</h3><p><strong>Hit Dice:</strong> 1d${klass.hitDie} per ${klass.name.toLowerCase()} level<br><strong>Hit Points at 1st Level:</strong> ${klass.hitDie} + your Constitution modifier<br><strong>Hit Points at Higher Levels:</strong> 1d${klass.hitDie} (or ${klass.hitDie / 2 + 1}) + your Constitution modifier per level after 1st</p>`,
+    `<h3>Proficiencies</h3>${prof("armor", "Armor")}${prof("weapon", "Weapons")}${prof("tool", "Tools")}${prof("saving-throw", "Saving Throws")}${prof("skill", "Skills")}`,
+    equip ? `<h3>Starting Equipment</h3><ul>${equip}</ul>` : "",
+    `<h2>${klass.name} Progression</h2>`, classTable(klass, features),
+    subclasses.length ? `<h2>Subclasses</h2><ul>${subclasses.map(s => `<li>${link("subclasses", subclassIds[s.id]._id, s.name)}${s.author ? ` <em>(homebrew, ${s.author})</em>` : ""}</li>`).join("")}</ul>` : ""
+  ].join("");
+
+  const doc = item({
+    _id, name: klass.name, type: "class", img: IMG[klass.id] ?? IMG.feature,
+    flags: { me5e: { n7: klass.id } },
+    system: {
+      description: { value: html, chat: "" }, source: source(!!klass.homebrew, klass.author), identifier: klass.id,
+      levels: 1, hd: { denomination: `d${klass.hitDie}`, spent: 0, additional: "" }, advancement: adv,
+      spellcasting: casting ? { progression: casting.progression, ability: casting.ability, preparation: { formula: "" } } : { progression: "none", ability: "", preparation: {} },
+      primaryAbility: { value: klass.primaryAbility ?? [], all: false },
+      startingEquipment: [], wealth: ""
+    }
+  });
+  emit("classes", doc);
+}
+
+/* -------------------------------------------- */
+/*  Feats & backgrounds                         */
+/* -------------------------------------------- */
+
+function convertFeat(f) {
+  const _id = id("feat", f.id);
+  const advancement = [...asiAdvancement(f.id, f.mechanics), ...proficiencyAdvancements(f.id, f.mechanics)];
+  const prereq = f.prerequisite ?? f.prereq;
+  let html = cleanHTML(f.html);
+  if ( f.note ) html = `<p><em>${f.note}</em></p>${html}`;
+  const doc = item({
+    _id, name: f.name, type: "feat", img: IMG.feat, effects: traitEffects(_id, f.name, f.mechanics),
+    flags: { me5e: { n7: f.id } },
+    system: {
+      description: { value: html, chat: "" }, source: source(), identifier: f.id,
+      requirements: typeof prereq === "string" ? text(prereq) : "", type: { value: "feat", subtype: "" },
+      uses: { max: "", spent: 0, recovery: [] }, activities: {}, advancement, properties: [],
+      prerequisites: { level: null, items: [], repeatable: false }
+    }
+  });
+  emit("feats", doc);
+}
+
+function convertBackground(b) {
+  const _id = id("background", b.id);
+  const advancement = proficiencyAdvancements(b.id, b.mechanics).map(a => ({ ...a, level: 0 }));
+  const doc = item({
+    _id, name: b.name, type: "background", img: IMG.background, flags: { me5e: { n7: b.id } },
+    system: {
+      description: { value: cleanHTML(b.html), chat: "" }, source: source(), identifier: b.id, advancement,
+      startingEquipment: [], wealth: b.startingCredits ? String(b.startingCredits) : ""
+    }
+  });
+  emit("backgrounds", doc);
+}
+
+/* -------------------------------------------- */
+/*  Rules journal                               */
+/* -------------------------------------------- */
+
+function convertRules() {
+  const index = DATA.manualIndex;
+  const pages = id("journal", "manual");
+  const byId = Object.fromEntries(DATA.manual.map(m => [m.id, m]));
+  const order = [];
+  const walk = node => {
+    if ( Array.isArray(node) ) return node.forEach(walk);
+    if ( node && typeof node === "object" ) {
+      if ( node.id && byId[node.id] && !order.includes(node.id) ) order.push(node.id);
+      Object.values(node).forEach(walk);
+    } else if ( typeof node === "string" && byId[node] && !order.includes(node) ) order.push(node);
+  };
+  walk(index);
+  for ( const m of DATA.manual ) if ( !order.includes(m.id) ) order.push(m.id);
+  const journal = (key, name, entries) => {
+    const _id = id("journal", key);
+    return {
+      _id, name, img: IMG.rules, folder: null, sort: 0, ownership: { default: 0 }, flags: {}, categories: [],
+      pages: entries.map((e, i) => {
+        const pid = id("page", key, e.id);
+        return {
+          _id: pid, name: e.title ?? e.name, type: "text", sort: (i + 1) * 100000, ownership: { default: -1 }, flags: {},
+          title: { show: true, level: 1 }, text: { format: 1, content: cleanHTML(e.html) }, system: {}, image: {}, video: { controls: true, volume: 0.5 },
+          src: null, category: null, _stats: stats(), _key: `!journal.pages!${_id}.${pid}`
+        };
+      }),
+      _stats: stats(), _key: `!journal!${_id}`
+    };
+  };
+  void pages;
+  const manual = journal("manual", "Mass Effect 5e — Player's Manual", order.map(k => byId[k]));
+  emit("rules", manual);
+  const conditions = journal("conditions", "Conditions", DATA.conditions.map(c => ({ ...c, title: c.name })));
+  emit("rules", conditions);
+  const props = journal("weapon-properties", "Weapon Properties", DATA.weaponProperties.map(c => ({ ...c, title: c.name })));
+  emit("rules", props);
+  const license = journal("license", "License & Credits", [{
+    id: "credits", title: "License & Credits",
+    html: fs.readFileSync(path.join(ROOT, "utils/n7/credits.html"), "utf8")
+  }]);
+  emit("rules", license);
+}
+
+/* -------------------------------------------- */
+/*  Run                                         */
+/* -------------------------------------------- */
+
+PACKS.forEach(resetPack);
+
+// Order matters: features & items first so classes / species can link to them.
+DATA.features.forEach(convertFeature);
+DATA.powers.forEach(convertPower);
+DATA.weapons.forEach(convertWeapon);
+DATA.armor.forEach(convertArmor);
+DATA.gear.forEach(convertGear);
+DATA.mods.forEach(convertMod);
+DATA.traits.forEach(convertTrait);
+DATA.species.filter(s => s.type === "subspecies").forEach(convertSubspecies);
+DATA.species.filter(s => s.type !== "subspecies").forEach(convertSpecies);
+DATA.subclasses.forEach(convertSubclass);
+DATA.classes.forEach(convertClass);
+DATA.feats.forEach(convertFeat);
+DATA.backgrounds.forEach(convertBackground);
+convertRules();
+
+// Generated powercasting tables consumed by module/me5e/spellcasting.mjs.
+const tablesFile = path.join(ROOT, "module/me5e/tables.mjs");
+fs.writeFileSync(tablesFile, `/**
+ * GENERATED by utils/n7/import-n7.mjs from the n7.world class data — do not edit by hand.
+ *   biotic:   class identifier → [level 1..20] → slots per power level (1st, 2nd, …)
+ *   tech:     class identifier → [level 1..20] → [tech points, tech point limit]
+ *   sentinel: [level 1..20] → [number of slots, slot level]
+ */
+export default ${JSON.stringify(tables, null, 2)};
+`);
+
+const reportFile = path.join(ROOT, "utils/n7/import-report.json");
+fs.writeFileSync(reportFile, JSON.stringify(report, null, 2));
+console.log("n7 import:", report.counts);
+if ( report.warnings.length ) console.log(`${report.warnings.length} warnings → utils/n7/import-report.json`);

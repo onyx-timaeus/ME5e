@@ -1,0 +1,82 @@
+_id: ATEq3mAZy6DTM8NS
+name: Demolitions
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Demolitions experts focus on both the combative application of explosive but also can support in construction,
+      mining,
+
+      and colonization efforts.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: military-doctrine-demolitions
+  requirements: Turian
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: Aq7O9SKNwF2xBEqo
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 1
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: WmkpTzhx7MSmoxZ4
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.5zWCZ3lUAD6raDub
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.brdi46kdirnC8abs
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: military-doctrine-demolitions
+    species: turian
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ATEq3mAZy6DTM8NS'

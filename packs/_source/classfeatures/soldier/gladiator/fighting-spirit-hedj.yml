@@ -1,0 +1,105 @@
+_id: HEDJUvHP1LVECCDp
+name: Fighting Spirit
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 3rd level, your intensity in battle can shield you and help you strike true. As a bonus action on
+
+      your turn, you can give yourself advantage on weapon attack rolls until the end of the current turn. When you do
+      so,
+
+      you also gain 5 temporary hit points. The number of temporary hit points increases when you reach certain levels
+      in this
+
+      class, increasing to 10 at 10th level and 15 at 15th level.</p>
+
+      <p>You can use this feature three times, and you regain all expended uses of it when you finish a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-spirit
+  requirements: Gladiator 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '3'
+    spent: 0
+    recovery: []
+  activities:
+    pppTl6w43gmmWNnj:
+      _id: pppTl6w43gmmWNnj
+      type: utility
+      name: Fighting Spirit
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-spirit
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!HEDJUvHP1LVECCDp'

@@ -1,0 +1,65 @@
+_id: cvC2YwiR02lp4dQm
+name: Twice as Bright
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>You gain proficiency in two skills of your choice and two tools or kits of your choice.</p>
+      <p>Whenever you make an ability check with one of the chosen skills or tools from
+      Twice as Bright, roll a d4, and add the number rolled to the check’s total.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: twice-as-bright
+  requirements: Salarian
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: WDfqOXMARKmxBoo5
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - skills:*
+          - count: 2
+            pool:
+              - tool:*
+      value:
+        chosen: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: twice-as-bright
+    species:
+      - salarian
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cvC2YwiR02lp4dQm'

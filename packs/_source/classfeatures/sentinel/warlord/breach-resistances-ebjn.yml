@@ -1,0 +1,55 @@
+_id: EBjnVSy025Ciw4db
+name: Breach Resistances
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 7th level, the added force of your melee strikes from your Power Slam sunders armor under it's blows. While
+      you
+
+      have Tech Armor active, whenever you hit an enemy with a power and melee attack from Power Slam, you ignore their
+
+      resistances, and treat immunities as resistance for that attack only. If your enemy has no
+
+      resistances, then, for 1 minute after your attack lands, they lose 1 point of AC.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: breach-resistances
+  requirements: Warlord 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: breach-resistances
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!EBjnVSy025Ciw4db'

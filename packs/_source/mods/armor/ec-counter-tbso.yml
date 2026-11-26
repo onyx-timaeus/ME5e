@@ -1,0 +1,57 @@
+_id: TbsO3bLapJeCA7Bs
+name: EC Counter
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Uses an electrical conduit to automatically counter-attack melee combatants.</em></p><p>Whenever you are
+      hit with a melee attack, the attacking creature takes 2d4 lightning damage and must succeed on a DC 10
+
+      Constitution saving throw or becomes stunned until the start of your next turn. This effect can only happen once
+      per round (every 6 seconds).</p><p><strong>Mod slot:</strong> Armor (arms)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: ec-counter
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 22000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: ec-counter
+    mod:
+      type: armor
+      placement: arms
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!TbsO3bLapJeCA7Bs'

@@ -1,0 +1,111 @@
+_id: Jygorh63Qt3NPDu6
+name: Brawler
+type: subclass
+img: icons/magic/perception/silhouette-stealth-shadow.webp
+system:
+  description:
+    value: >-
+      <p>Who needs weapons? Training has given you plenty of ways to beffudle and defeat your enemies using only your
+      body's natural capabilities.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.jwykhaJAn03zLUAe]{Body Blow}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.ZMFXYZLQyqr7d5fI]{Martial Arts}</li><li>9th:
+      @UUID[Compendium.me5e.classfeatures.Item.o5R6GLfIbwklpee0]{Grab and Toss}</li><li>13th:
+      @UUID[Compendium.me5e.classfeatures.Item.s3wba4mwlFRLyNE8]{Reflexive Attacks}</li><li>17th:
+      @UUID[Compendium.me5e.classfeatures.Item.wTc8P56jlYfLDoXk]{Nerve Cluster Strikes}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: brawler
+  classIdentifier: infiltrator
+  advancement:
+    - _id: C1Bg2OZ4SENS62JR
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.jwykhaJAn03zLUAe
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.ZMFXYZLQyqr7d5fI
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: sGvcjKr5v4v2jbc8
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.o5R6GLfIbwklpee0
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: GNGq4uxa5525UwPK
+      type: ItemGrant
+      level: 13
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.s3wba4mwlFRLyNE8
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: iJeDftboKjHAt7dP
+      type: ItemGrant
+      level: 17
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.wTc8P56jlYfLDoXk
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: brawler
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Jygorh63Qt3NPDu6'

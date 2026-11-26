@@ -1,0 +1,73 @@
+_id: MDtzDGxeN0SJgmf6
+name: Delumcore Overlay
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Developed by Delumcore Systems, a VI inside this headgear enhances aim when targeting an enemy's vulnerable
+      points.</em></p><ul>
+
+      <li>You roll one additional weapon damage die when determining the extra damage for a critical hit
+
+      with a ranged weapon attack.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: delumcore-overlay
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 14450
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: delumcore-overlay
+    manufacturer: delumcore-systems
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!MDtzDGxeN0SJgmf6'

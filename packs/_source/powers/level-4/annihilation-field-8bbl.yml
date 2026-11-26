@@ -1,0 +1,193 @@
+_id: 8bblw1gz9gOAWZb3
+name: Annihilation Field
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Spin a field of dark energy originating from you in a 4-meter-radius sphere.
+
+      For the duration, the field moves with you and reduces your walking speed by half.</p>
+
+      <p>Each creature within the sphere must make a Constitution saving throw. A creature takes 12d6 necrotic damage on
+      a failed
+
+      save or half as much damage on a successful one. A creature must also make the saving throw when it enters the
+      field's
+
+      space for the first time on a turn or ends its turn there.</p>
+
+      <p>Any creature within the sphere is <em>primed (necrotic)</em>. This condition ends immediately if the
+
+      creature leaves the sphere.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 5th level, increase the
+      radius by 4 meters.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one
+      advanced version.</em></p><ul><li><strong>Disorient.</strong> Creatures that fail the Constitution saving throw
+      have disadvantage on their next attack roll.</li><li><strong>Phasic.</strong> Annihilation Field's damage bypasses
+      shields.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: annihilation-field
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '4'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 4
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - primes
+  activities:
+    LY1U2DDOvuX0NCIO:
+      _id: LY1U2DDOvuX0NCIO
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: 3nVD3gCdXdxTEBb4
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 12
+            denomination: 6
+            bonus: ''
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: 3nVD3gCdXdxTEBb4
+    name: Primed (Necrotic)
+    img: systems/me5e/icons/me5e/primed-necrotic.svg
+    changes: []
+    statuses:
+      - primedNecrotic
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!8bblw1gz9gOAWZb3.3nVD3gCdXdxTEBb4'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: annihilation-field
+    primes: necrotic
+    classes:
+      - adept
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!8bblw1gz9gOAWZb3'

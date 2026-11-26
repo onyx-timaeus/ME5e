@@ -1,0 +1,59 @@
+_id: 2ebvm2U1qVMa15gY
+name: Biotic Recovery
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You have learned to regain some of your biotic energy by meditating and calming your mind. Once per day when
+      you finish
+
+      a short rest, you can choose expended power slots to recover. The power slots can have a combined level that is
+      equal
+
+      to or less than half your adept level (rounded up), and none of the slots can be 3rd level or higher.</p>
+
+      <p>For example, if you’re a 4th-level adept, you can recover up to two levels worth of power slots. You can
+      recover either
+
+      a 2nd-level power slot or two 1st-level power slots.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-recovery
+  requirements: Adept 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-recovery
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2ebvm2U1qVMa15gY'

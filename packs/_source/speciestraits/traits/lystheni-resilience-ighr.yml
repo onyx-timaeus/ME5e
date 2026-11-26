@@ -1,0 +1,78 @@
+_id: IGHRx6M9zA8Wq5xB
+name: Lystheni Resilience
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: <p>You have advantage on saving throws against poison, and you have resistance against poison damage.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lystheni-resilience
+  requirements: Lystheni
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects:
+  - _id: iWF8az7TtpFB2e3k
+    name: Lystheni Resilience
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: poison
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!IGHRx6M9zA8Wq5xB.iWF8az7TtpFB2e3k'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lystheni-resilience
+    species:
+      - lystheni
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!IGHRx6M9zA8Wq5xB'

@@ -1,0 +1,446 @@
+_id: oQvPdMa1MY5sRikW
+name: Veteran
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Athletics, Perception</p>
+
+      <p><strong>Tool Proficiencies</strong>. One gaming set and one starship system</p>
+
+      <p><strong>Equipment</strong>. An insignia of rank, a trophy taken from a fallen enemy, a gaming set, a set of
+      common clothes, a military uniform,
+
+      and 1,000 credits</p>
+
+      <p><strong>Feature: Military Rank</strong>. You have a military rank from your career as a soldier. Soldiers loyal
+      to your former military
+
+      organization still recognize your authority and influence, and they defer to you if they are of a lower rank. You
+      can
+
+      invoke your rank to exert influence over other soldiers and requisition simple equipment for temporary use. You
+      can also
+
+      usually gain access to friendly military encampments and fortresses where your rank is recognized.</p>
+
+      <p><strong>Specialty</strong>. During your time as a soldier, you had a specific role to play in your unit or
+      army. Roll a d8 or choose
+
+      from the options in the table below to determine your role:</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Role</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Infantry</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Medic</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Officer</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Pilot</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Quartermaster</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Scout</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>Spy</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>Communications</td>
+
+      </tr>
+
+      </tbody>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>The horrors of war combined with the rigid discipline of military service leave their mark on all soldiers,
+
+      shaping their ideals, creating strong bonds, and often leaving them scarred and vulnerable to fear, shame, and
+      hatred.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I’m always polite and respectful.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I’m haunted by memories of war. I can’t get the images of violence out of my mind.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I’ve lost too many friends, and I’m slow to make new ones.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I’m full of inspiring and cautionary tales from my military experience relevant to almost every combat
+      situation.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I can stare down a reaper without flinching.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I enjoy being strong and like breaking things.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I have a crude sense of humor.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>I face problems head-on. A simple, direct solution is the best path to success.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Greater Good. Our lot is to lay down our lives in defense of others. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Responsibility. I do what I must and obey just authority. (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Independence. When people follow orders blindly, they embrace a kind of tyranny. (Chaotic)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Might. In life as in war, the stronger force wins. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Live and Let Live. Ideals aren’t worth killing over or going to war for. (Neutral)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Nation. My city, nation, or species are all that matter. (Any)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I would still lay down my life for the people I served with.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Someone saved my life on the battlefield. To this day, I will never leave a friend behind.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>My honor is my life.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I’ll never forget the crushing defeat my company suffered or the enemies who dealt it.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Those who fight beside me are those worth dying for.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I fight for those who cannot fight for themselves.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>The monstrous enemy we faced in battle still leaves me quivering with fear.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I have little respect for anyone who is not a proven warrior.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I made a terrible mistake in battle that cost many lives — and I would do anything to keep that mistake
+      secret.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>My hatred of my enemies is blind and unreasoning.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I obey the law, even if the law causes misery.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I’d rather eat my armor than admit when I’m wrong.</td>
+
+      </tr>
+
+      </tbody>
+
+      <p></p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: veteran
+  advancement:
+    - _id: Lodk6U3qmFs9uq62
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:gaming
+          - skills:ath
+          - skills:prc
+        choices:
+          - count: 1
+            pool: []
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '1000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: veteran
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!oQvPdMa1MY5sRikW'

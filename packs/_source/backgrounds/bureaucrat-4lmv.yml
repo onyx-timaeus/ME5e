@@ -1,0 +1,446 @@
+_id: 4lmvCJ1JebTEpVCV
+name: Bureaucrat
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><em>text based on <a href="https://www.dndbeyond.com/characters/backgrounds/2108-bureaucrat"
+      target="_blank">homebrew background by fromshus</a></em></p>
+
+      <p><strong>Skill Proficiencies</strong>. History, and one of either Deception, Investigation, Insight, Perception
+      or Persuasion.</p>
+
+      <p><strong>Equipment</strong>. A collection of fine outfits for professional and formal settings and 5,000
+      credits</p>
+
+      <h3>Choose one of the following features</h3>
+
+      <p><strong>Feature: Political Connections</strong>. Your knowledge of how bureaucracies function lets you gain
+      access to the records and inner
+
+      workings of almost any government you encounter (so long as the government is allied with your own). You know who
+      the
+
+      movers and shakers are, whom to go to for the favors you seek.</p>
+
+      <p><strong>Alternate Feature: Detail Oriented</strong>. You are precise, efficient and organized. By habit, you
+      keep careful notes and are able to
+
+      keep track of many different pieces of information, and you can recall details that others may have forgotten.
+
+      In addition, you are a well of esoteric information, gaining Advantage on Intelligence (History) checks directly
+
+      related to your area of expertise.</p>
+
+      <p><strong>Area of Expertise</strong>. Civilizations depend on an extensive bureaucracy to manage their affairs.
+      Some bureaucrats are more
+
+      specialized than others, but you likely worked in one of a few important fields. Choose the field that you worked
+      in as
+
+      a bureaucrat, or roll on the table below.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Area of Expertise</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Finance/Trade/Taxation</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Civil/Military Engineering</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Civil/Criminal Law</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Census and Archives</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Diplomacy, Intergalactic Law</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Military Administration/Logistics</td>
+
+      </tr>
+
+      </tbody>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>Bureaucrats are practical, sometimes to a fault, and are often viewed as boring and officious. They are
+      generally intelligent
+
+      and tend toward order and lawfulness, though there are always exceptions.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Hygiene is more important than most people realize. I hate getting dirty and don't like dirty people.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I hoard information and have more books, journal subscriptions and star maps than is strictly necessary.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I often correct others' grammar or choice of words when they speak.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I don't speak very much, but I am always listening.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I can speak at length on certain topics and jump at any chance to do so.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>It takes a lot of mental energy to be as organized as I am and I resent those who don't appreciate that.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I am always eager to solve a puzzle and get bored if I'm not challenged intellectually.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>I keep a journal in which, among other things, I record slights against me and my negative thoughts about
+      others.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Order: The world is in harmony when things are put to their proper use and in their proper place.
+      (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Knowledge: Reliable information and education are the keys to prosperity. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Remembrance: The future is uncertain, but by keeping records of history we can avoid the mistakes of the past.
+      (Neutral)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Opportunism: There are always loopholes in any system, no matter how complex, and the challenge is to find
+      them. (Chaotic)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Oppression: Laws are a tool and they must be ruthlessly enforced to keep the herd in check. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Connections: Being connected is the best way to get ahead in life. (Any)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I am an envoy on a special mission for my employer.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I am in possession of a potentially damning secret regarding the illegal activities of a powerful person.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I care more about finding the truth above all other things. Transparency is my highest priority.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>The law does not necessarily mean justice. I oppose those who use the law to extract anything but
+      justice.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I seek to help those in need by teaching law, literacy, and good management.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I may not be from a well-known lineage of my species, but with my knowledge of governance, I can become a
+      powerful leader.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I am a creature of habit and get very anxious when my routine is interrupted.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I am more disorganized than I like to admit and often lose track of my things.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I have an obsessive habit that others find strange, amusing or irritating.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I tend to overthink everything and make situations more complex than they need to be.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I dislike ambiguity and have trouble making decisions if there are no clear rules to guide me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I adhere to the letter of the law even if it is illogical to do so.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bureaucrat
+  advancement:
+    - _id: zVR53MI530uhjp20
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:his
+        choices:
+          - count: 1
+            pool:
+              - skills:dec
+              - skills:inv
+              - skills:ins
+              - skills:prc
+              - skills:per
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '5000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bureaucrat
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!4lmvCJ1JebTEpVCV'

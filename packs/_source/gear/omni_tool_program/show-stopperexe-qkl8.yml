@@ -1,0 +1,264 @@
+_id: QKl8iVEqOWj40u4f
+name: Show_Stopper.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>This suite of programs contains a subset of holographic displays. A full suite has 20 displays. A used program
+      is usually
+
+      missing 1d20 − 1 displays.</p>
+
+      <p>The creator of this program, a human hacker, known as Gahri Gi'gax, wrote a randomization algorithm into its
+      use. You can use
+
+      an action to activate a display at random from the program, spawning a holographic image within 12 meters
+
+      of you.</p>
+
+      <p>The image of one or more creatures forms over the targeted area and remains until dipowered. The holographic
+      creature
+
+      appears real, of the appropriate size, and behaves as if it were a real creature except that it can do no harm.
+      While
+
+      you are within 48 meters of the hologram and can see it, you can use an action to move it anywhere within
+
+      12 meters of the initial location. Any physical interaction with the hologram reveals it to be an
+
+      illusion because objects pass through it. Someone who uses an action to visually inspect the creature identifies
+      it as a
+
+      hologram with a successful DC 15 Intelligence (Investigation) check. The creature then appears translucent.</p>
+
+      <p>The hologram lasts 1 hour or until you cancel the display. At which point, the display removes itself from the
+      suite.
+
+      Once you have used all of the displays, the program deletes itself from your omni-tool.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>1d20</th>
+
+      <th>Illusion</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>An asari dancer</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>2 hanar</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>3 belligerent Krogan</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>A batarian with 3 varren on leashes</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>A pod crab</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>6 zombies</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>7 dwarves</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>8 pyjaks wearing fez hats</td>
+
+      </tr>
+
+      <tr>
+
+      <td>9</td>
+
+      <td>A drell assassin</td>
+
+      </tr>
+
+      <tr>
+
+      <td>10</td>
+
+      <td>A large fantasy dragon</td>
+
+      </tr>
+
+      <tr>
+
+      <td>11</td>
+
+      <td>A swarm of beetles</td>
+
+      </tr>
+
+      <tr>
+
+      <td>12</td>
+
+      <td>A wizard</td>
+
+      </tr>
+
+      <tr>
+
+      <td>13</td>
+
+      <td>An elcor</td>
+
+      </tr>
+
+      <tr>
+
+      <td>14</td>
+
+      <td>A yahg</td>
+
+      </tr>
+
+      <tr>
+
+      <td>15</td>
+
+      <td>3 gas bags</td>
+
+      </tr>
+
+      <tr>
+
+      <td>16</td>
+
+      <td>A white tiger</td>
+
+      </tr>
+
+      <tr>
+
+      <td>17</td>
+
+      <td>A unicorn</td>
+
+      </tr>
+
+      <tr>
+
+      <td>18</td>
+
+      <td>An armored knight</td>
+
+      </tr>
+
+      <tr>
+
+      <td>19</td>
+
+      <td>Tyrannosaurus Rex</td>
+
+      </tr>
+
+      <tr>
+
+      <td>20</td>
+
+      <td>Gahri Gi'gax</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: show-stopper-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: show-stopper-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!QKl8iVEqOWj40u4f'

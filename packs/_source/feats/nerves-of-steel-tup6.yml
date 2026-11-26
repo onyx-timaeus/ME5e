@@ -1,0 +1,62 @@
+_id: Tup6tU6Vewg124yz
+name: Nerves of Steel
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>You are resistant to becoming frightened and stunned.</em></p><p>Traveling the galaxy has exposed you to
+      violence and cruelty, been deceived and seen almost every trick in the book. Not
+
+      much can make you flinch anymore. You gain the following benefits and features:</p>
+
+      <ul>
+
+      <li>You have advantage on all saving throws made to resist becoming charmed, frightened, and stunned.</li>
+
+      <li>While charmed, frightened, or stunned, you can use a bonus action on your turn to repeat the saving throw to
+      end the
+
+      effect. This saving throw is not made with advantage.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: nerves-of-steel
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: nerves-of-steel
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Tup6tU6Vewg124yz'

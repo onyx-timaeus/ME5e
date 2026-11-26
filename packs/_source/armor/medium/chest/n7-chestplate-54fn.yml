@@ -1,0 +1,75 @@
+_id: 54FnoTdr3fdiitvY
+name: N7 Chestplate
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Interlocking plates of thick, ablative ceramic plates. Designed to be light, effective, and easily
+      repaired.</em></p><ul>
+
+      <li>10 shields (regen 5).</li>
+
+      <li>You are considered proficient with this armor even if you lack proficiency with medium
+
+      armor.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> n-7</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: n-7-chestplate
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 40250
+    denomination: cr
+  rarity: rare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 10
+      regen: 5
+    set: n-7
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: n-7-chestplate
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!54FnoTdr3fdiitvY'

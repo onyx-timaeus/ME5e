@@ -1,0 +1,132 @@
+_id: q2vNg4KEey8nBGXo
+name: Supply Pylon
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>By 18th level, you can call in a 2 meters tall by 0.8 meters wide supply pylon to a location within 4 meters.
+      At the start of your next turn, the pylon arrives. If any creature is
+
+      standing in the targeted location, the creature must make a Dexterity saving throw with advantage.
+
+      On a failed save, a creature takes 4d8 bludgeoning damage and is knocked prone.</p>
+
+      <p>The pylon contains 5 resources from the following list, which you choose when you call the pylon:</p>
+
+      <ul>
+
+      <li>1 heavy weapon ammo charges</li>
+
+      <li>10 thermal clips</li>
+
+      <li>A battery capable to quickly recharging your Omni-tool, recovering 5 tech points</li>
+
+      <li>A stim pack capable of staving off biotic fatigue, recovering 5 levels worth of power slots</li>
+
+      <li>4 enhanced medi-gel</li>
+
+      <li>2 Mk II Frag grenades</li>
+
+      <li>2 Mk II Lift Grenades</li>
+
+      <li>2 Mk IV Flashbang</li>
+
+      <li>2 Mk IV Smoke grenades</li>
+
+      </ul>
+
+      <p>Once the pylon has landed, friendly creatures (including you) within melee range of the pylon can use their
+      action to collect
+
+      one of the resources you chose.</p>
+
+      <p>Once you use this feature, you cannot use it again until you finish a long rest and restock the pylon with 5
+      omni-gel.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: supply-pylon
+  requirements: Medic 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities:
+    SBFKAQpwtAyyIs7j:
+      _id: SBFKAQpwtAyyIs7j
+      type: utility
+      name: Supply Pylon
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: supply-pylon
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!q2vNg4KEey8nBGXo'

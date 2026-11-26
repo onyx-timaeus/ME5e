@@ -1,0 +1,73 @@
+_id: H7QLU4gT7JThca7S
+name: Crisis Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Crisis Armor is manufactured by Jormangund Technology, a rising star of post-contact human industry. The
+      armor is lightweight but provides incredible protection.</em></p><ul>
+
+      <li>Required STR is 14 instead of 16. You are considered proficient with this armor even if you lack
+
+      proficiency with heavy armor.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: crisis-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 183600
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: crisis-armor
+    manufacturer: jormangund-technology
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!H7QLU4gT7JThca7S'

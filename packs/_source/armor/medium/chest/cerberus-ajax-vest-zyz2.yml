@@ -1,0 +1,74 @@
+_id: ZyZ20FkFDRc92Frk
+name: Cerberus Ajax Vest
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Among Cerberus soldiers, Ajax armor is favored by those brave or unlucky enough to lead charges to break
+      enemy formations. Its role is to keep the wearer standing and shooting as long as possible. It offers some benefit
+      to omni-tool and biotic amp systems, but its main emphasis is boosting and recharging its kinetic barrier and
+      bleeding off weapon heat through coolant circulation in its gloves.</em></p><ul>
+
+      <li>20 shields.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong>
+      cerberus-ajax</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cerberus-ajax-vest
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 58500
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 20
+      regen: 5
+    set: cerberus-ajax
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cerberus-ajax-vest
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ZyZ20FkFDRc92Frk'

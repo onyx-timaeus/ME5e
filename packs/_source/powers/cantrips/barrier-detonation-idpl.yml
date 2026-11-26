@@ -1,0 +1,175 @@
+_id: IDpLya0uK48Bx5sR
+name: Barrier Detonation
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Expend all of your remaining barrier ticks to create a negative mass effect field in a 2-meter-radius sphere
+      originating from you.
+
+      Each Medium or smaller creature or object within the sphere must succeed on Strength saving throw or becomes
+
+      <em>lifted</em> until the end of your next turn. If you expend at least 4 barrier ticks, Large targets must make
+
+      the saving throw. Creatures with at least 1 shield point have advantage on this saving throw.</p>
+
+      <p>Increase the radius of the sphere by 2 meters at 5th level (4m), 11th level (6m), and 17th level
+      (8m).</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Shaped Lift.</strong> You may change the shape of the detonation into a cone,
+      cube, or cylinder. You may also shape it into a line, if you do, the line is twice as long as the sphere's radius
+      and 2 meters wide.</li><li><strong>Heavy Lift.</strong> Large creatures are effected. If you spend at least 4
+      barrier ticks, Huge creatures must make the saving throw.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: barrier-detonation
+  activation:
+    type: bonus
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: round
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '2'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 0
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    nuN3r2jGfgXBeDLX:
+      _id: nuN3r2jGfgXBeDLX
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: u5I25XWycmYJ3BYI
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: u5I25XWycmYJ3BYI
+    name: 'Barrier Detonation: Lifted'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - lifted
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!IDpLya0uK48Bx5sR.u5I25XWycmYJ3BYI'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: barrier-detonation
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!IDpLya0uK48Bx5sR'

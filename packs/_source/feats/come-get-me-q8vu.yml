@@ -1,0 +1,82 @@
+_id: Q8vuJ6ff8QUGB7qw
+name: Come Get Me
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>Draw the enemy fire.</em></p><p>Conventional wisdom in combat is to avoid being targeted. You prefer an
+      alternate school of thought, keeping enemies
+
+      focused on you and off of your less stalwart allies.</p>
+
+      <p>Increase your Charisma score by 1, to a maximum of 20.</p>
+
+      <p>As an action, you can make a feint to draw enemy attention. This feint may be a war cry, a loud insult, or a
+      different
+
+      distraction. All enemies within 8 meters must make a Wisdom saving throw (DC 8 + your proficiency bonus + your
+      Charisma modifier).
+
+      On a successful saving throw, a target is unaffected and is immune to this effect for the next 24 hours. On a
+      failed
+
+      saving throw, an enemy has disadvantage on attacking any creature except you for the next minute, or until
+
+      they make an attack against you. You may use this ability once per short or long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: come-get-me
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: R530qNYz7osOIEH5
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 1
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: come-get-me
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Q8vuJ6ff8QUGB7qw'

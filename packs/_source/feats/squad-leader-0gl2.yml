@@ -1,0 +1,62 @@
+_id: 0GL2NbkogL5bPo5M
+name: Squad Leader
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>Heal and inspire allies to overcome negative conditions.</em></p><p>You know just what to say in a tight
+      situation.</p>
+
+      <p>As a bonus action, you can inspire all allies within earshot to instantly roll a hit die and regain that many
+      hit
+
+      points. This does not expend a hit die from their pool. Allies immediately recover from the following
+
+      conditions: <em>charmed</em>, <em>frightened</em>, <em>incapacitated</em>,
+
+      <em>paralyzed</em>, <em>poisoned</em>, <em>prone</em>,
+
+      <em>restrained</em>, and <em>stunned</em>. You
+
+      may use this ability once per long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: squad-leader
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: squad-leader
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0GL2NbkogL5bPo5M'

@@ -1,0 +1,53 @@
+_id: 2SwPS78QvskBCAsP
+name: Shootdodge
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Also at 3rd level, you know that the key to winning a gunfight is staying mobile and having more shots down
+      range
+
+      than the other guy. When you use your Bonus Action to make an attack with a second weapon you are holding,
+
+      you also perform the Disengage action and can move 4 meters in any direction.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: shootdodge
+  requirements: Painkiller 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: shootdodge
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2SwPS78QvskBCAsP'

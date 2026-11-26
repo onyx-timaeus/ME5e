@@ -1,0 +1,363 @@
+_id: tKneTQRjQoGnDdxU
+name: Colonist
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Survival, plus your choice of one from among Medicine, Science, and
+      Vehicle Handling.</p>
+
+      <p><strong>Tool Proficiencies</strong>. Choose one from among an artisan tool, medical kit, tinker's tools,
+      vehicles (air), vehicles (land), or vehicles (water)</p>
+
+      <p><strong>Equipment</strong>. A set of clothes, 500 credits, and choose one tool among an artisan tool, a medical
+      kit, or tinker's tools.</p>
+
+      <p><strong>Feature: Colony's Bond</strong>. While within your colony, you can find a place to hide, rest, or
+      recuperate, unless you have shown yourself to be a danger to them.
+
+      They will shield you from the law or anyone else searching for you, though they will not risk their lives for
+      you.</p>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>A colonist is generally not far traveled and has lived most their life on a single planet. However, colonies
+      can vary in size,
+
+      governmental structure, and socioeconomic status. Colonists see their humble origins as a virtue, not a
+      shortcoming,
+
+      and their home communities remain very important to them.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I judge people by their actions, not their words.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>If someone is in trouble, I’m always ready to lend help.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>When I set my mind to something, I follow through no matter what gets in my way.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I have a strong sense of fair play and always try to find the most equitable solution to arguments.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I’m confident in my own abilities and do what I can to instill confidence in others.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Thinking is for other people. I prefer action.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I misuse long words in an attempt to sound smarter.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>I get bored easily. When am I going to get on with my destiny?</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Respect. People deserve to be treated with dignity and respect. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Fairness. No one should get preferential treatment before the law, and no one is above the law. (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Freedom. Tyrants must not be allowed to oppress the people. (Chaotic)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Might. If I become strong, I can take what I want — what I deserve. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Sincerity. There’s no good in pretending to be something I’m not. (Neutral)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Destiny. Nothing and no one can steer me away from my higher calling. (Any)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I have a family, but I have no idea where they are. They left me on a colony and I don't know why. One day, I
+      hope to find out.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I worked the land, I love the land, and I will protect the land from abuse.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>A official once gave me a horrible beating, and I will take my revenge on any bully I encounter.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>My tools are symbols of my past life, and I carry them so that I will never forget my roots.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I protect those who cannot protect themselves.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I wish my childhood sweetheart had come with me to pursue my destiny.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>There is a dictator who rules my colony and will stop at nothing to see me killed.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I’m convinced of the significance of my destiny, and blind to my shortcomings and the risk of failure.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>The people who knew me when I was young know my shameful secret, so I can never go home again.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I have a weakness for the vices of the city, especially hard drink.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Secretly, I believe that things would be better if I ruled the galaxy.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I have trouble trusting in my allies.</td>
+
+      </tr>
+
+      </tbody>
+
+      <p></p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: colonist
+  advancement:
+    - _id: 04xEHZw36kz125tP
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:sur
+        choices:
+          - count: 1
+            pool:
+              - tool:medical
+              - tool:tinker
+          - count: 1
+            pool:
+              - skills:med
+              - skills:sci
+              - skills:veh
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '500'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: colonist
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!tKneTQRjQoGnDdxU'

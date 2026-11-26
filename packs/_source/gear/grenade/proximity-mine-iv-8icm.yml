@@ -1,0 +1,124 @@
+_id: 8IcMF6Pfy8i2tnr6
+name: Proximity Mine IV
+type: consumable
+img: icons/weapons/thrown/grenade-round.webp
+system:
+  description:
+    value: >-
+      Place a proximity mine within 2 meters. On your turn, you may use a bonus action to arm or disarm the mine, as
+      long as you are within 200 meters of it. While armed, if a creature moves within 2 meters of the mine, it
+      detonates and each creature within a 2-meter-radius sphere centred on the mine suffers 4d8 thunder damage. A
+      creature can spot the mine with a DC 15 Wisdom (Perception) check. Additionally, the mine has an AC 10 and
+      detonates when hit by a weapon attack roll.
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: proximity-mine-iv
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 3600
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities:
+    Xx10KoYyWhkBJdhu:
+      _id: Xx10KoYyWhkBJdhu
+      type: save
+      name: Throw
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 4
+            denomination: 8
+            bonus: ''
+            types:
+              - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: '15'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: proximity-mine-iv
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!8IcMF6Pfy8i2tnr6'

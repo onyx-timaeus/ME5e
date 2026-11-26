@@ -1,0 +1,163 @@
+_id: vy4dzkHZB0wYYVBb
+name: Noxious Gas
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>You fire a canister filled with toxic gas, creating a large cloud of greenish gas in an area within range. It
+      spreads
+
+      around corners and the area inside is heavily obscured. All creatures that start their turn inside the gas must
+      make a
+
+      Constitution saving throw, or take 2d6 acid damage. The cloud remains there for 1 minute, or until a strong wind
+
+      disperses it. When the power ends (You can do this at any time, even when it's not your turn) the canister stops
+
+      emitting gas and returns to you. You only have 1 canister, and can thus only have 1 gas cloud active at a
+      time.</p>
+
+      <p><strong>At Higher Levels</strong>. When cast at a higher level, the damage increases by 2d6, and the radius
+      increases by 2m for each level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Flammable.</strong> The cloud of Noxious gas becomes
+      flammable. If something that deals fire damage hits the cloud, it explodes, forcing all creatures inside the cloud
+      to make a Dexterity saving throw, dealing 3d6 fire damage on a fail, or half as much on a success, and priming
+      (fire) all creatures inside the cloud. The damage increases by 2d6 for each level above 1st.</li><li><strong>Gas
+      Visor.</strong> You found a way to see through the gas using a special program in your HUD. You have vision over
+      all creatures inside the gas, unbothered by the cloud. Additionally, creatures cannot hide from you inside the
+      cloud.</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: noxious-gas
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: false
+  range:
+    value: '24'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '8'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    AIcki5jsWTZQMZHs:
+      _id: AIcki5jsWTZQMZHs
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - acid
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: noxious-gas
+    classes:
+      - tracker
+      - sentinel
+      - infiltrator
+      - engineer
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!vy4dzkHZB0wYYVBb'

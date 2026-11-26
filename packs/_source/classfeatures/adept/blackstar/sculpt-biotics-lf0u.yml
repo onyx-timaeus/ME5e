@@ -1,0 +1,56 @@
+_id: lf0uYhaP4ImNcv83
+name: Sculpt Biotics
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 2nd level, you can create pockets of relative safety within the effects of your biotic powers. When
+      you
+
+      cast a biotic power that affects other creatures that you can see, you can choose a number of them equal to 1+ the
+
+      power's level. The chosen creatures automatically succeed on their saving throws against the power, and they take
+      no
+
+      damage if they would normally take half damage on a successful save.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sculpt-biotics
+  requirements: Blackstar 2
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 2
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sculpt-biotics
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lf0uYhaP4ImNcv83'

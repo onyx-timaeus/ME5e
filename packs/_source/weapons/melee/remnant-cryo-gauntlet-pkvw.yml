@@ -1,0 +1,147 @@
+_id: pKVw6p7DIyCJG2SH
+name: Remnant Cryo-Gauntlet
+type: weapon
+img: icons/weapons/swords/sword-guard-steel-blue.webp
+system:
+  description:
+    value: |-
+      <p>When you hit a target with this weapon it becomes primed (cold) until the end of your next turn and
+      must succeed on a DC 10 Strength saving throw or become frozen until the end of your next turn. If
+      you critically hit with this weapon, the target automatically fails its saving throw.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: remnant-cryo-gauntlet
+  quantity: 1
+  weight:
+    value: 3.2
+    units: kg
+  price:
+    value: 53500
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: melee
+    baseItem: ''
+  damage:
+    base:
+      number: 1
+      denomination: 6
+      bonus: ''
+      types:
+        - cold
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: null
+    long: null
+    reach: null
+    units: m
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  properties: []
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    e8vsoutrlU1KDtB6:
+      _id: e8vsoutrlU1KDtB6
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: remnant-cryo-gauntlet
+    heat: 0
+    slots: 1
+    manufacturer: remnant
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!pKVw6p7DIyCJG2SH'

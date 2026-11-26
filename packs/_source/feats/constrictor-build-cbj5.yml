@@ -1,0 +1,57 @@
+_id: cbj5rl7XnnbWkPwH
+name: Constrictor Build
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>Squeezing the life out of an enemy is just as satisfying as taking them down at range.</p>
+      <ul>
+      <li>When a creature attempts to break a grapple with you and succeeds, you can use your reaction to
+      force the creature to roll again. The creature must use the second result.</li>
+      <li>When a creature provokes an opportunity attack from you, you may instead use your reaction to
+      attempt to grapple the creature.</li>
+      <li>At the start of each of your turns, you can deal 1d4 bludgeoning damage to one creature
+      grappled by you (no action required).</li>
+      <li>Your movement is not halved when grappling a creature your size or smaller.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: constrictor-build
+  requirements: Yahg
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: constrictor-build
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cbj5rl7XnnbWkPwH'

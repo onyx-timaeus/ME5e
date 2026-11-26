@@ -1,0 +1,115 @@
+_id: li5V8NcuErU5Pi6t
+name: Bend Luck
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You've mastered the art of using small mass effect fields to slightly alter the outcome of other creature's
+      actions.
+
+      It might be a small burst under the muzzle of a gun to throw off the attacker's aim or a negative field around a
+
+      friendly creature as it leaps away from a grenade.</p>
+
+      <p>At 6th level, when another creature you can see makes an attack roll, an ability check, or a saving throw, you
+      can use
+
+      your reaction to roll 1d4 and apply the number rolled as a bonus or penalty (your choice) to the creature's roll.
+      You
+
+      can do so after the creature rolls but before any effects of the roll occur.</p>
+
+      <p>You can use Bend Luck a number of times equal to half of your Adept level (minimum 1). You regain all expended
+      uses
+
+      after a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bend-luck
+  requirements: Blackstar 6
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: max(floor(@classes.adept.levels * 0.5), 1)
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    7W8NpM7BpXgjDtAa:
+      _id: 7W8NpM7BpXgjDtAa
+      type: utility
+      name: Bend Luck
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 6
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bend-luck
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!li5V8NcuErU5Pi6t'

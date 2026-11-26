@@ -1,0 +1,54 @@
+_id: wdg17EcxENFjw4Zt
+name: Improved Boost
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 11th level, your tinkering with your weapon has turned it into a weapon of destruction when you wield it.
+      Your
+
+      Personal Armament deals 1d8 extra damage. The dame type can be Lightning or Necrotic, which you choose every time
+      you
+
+      complete a long rest. This damage can detonate primed targets.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: improved-boost
+  requirements: Explorer 11
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 11
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: improved-boost
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!wdg17EcxENFjw4Zt'

@@ -1,0 +1,130 @@
+_id: JuHjbxPqGUHb4gBR
+name: Hologram
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you can create a lifelike hologram of yourself within 6 meters of your current
+
+      location as a bonus action. The hologram stays active until you dismiss it (no action required), it is hit or you
+      try
+
+      and create another hologram. On your turn, you can command your hologram to move 10 meters in any
+
+      direction (no action required). If your hologram is more than 10 meters from you at the end
+
+      of your turn, it is automatically dismissed.</p>
+
+      <p>The hologram has an AC of 14+Your Proficiency Modifier, has 1 hit point, and is immune to all
+
+      conditions and priming. If it has to make a saving throw, it uses your modifiers for that saving throw.</p>
+
+      <ul>
+
+      <li>
+
+      <p>When you take the attack action on your turn, or cast a Combat Power that necessitates you aim or target
+
+      an area, you can make your attacks or draw that area from your hologram's position: the damage of the
+
+      attack turns to Lightning.</p>
+
+      </li>
+
+      <li>
+
+      <p>When a creature moves through the Hologram's threatened area (all adjacent squares to it), you can use your
+      reaction
+
+      to make an opportunity attack against the target. This attack deals 1d6+your strength or dexterity modifier
+      Lightning
+
+      damage, and is considered a melee attack.</p>
+
+      </li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hologram
+  requirements: Holo-Operative 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    DbN8CHvZsuYBXoou:
+      _id: DbN8CHvZsuYBXoou
+      type: utility
+      name: Hologram
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hologram
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!JuHjbxPqGUHb4gBR'

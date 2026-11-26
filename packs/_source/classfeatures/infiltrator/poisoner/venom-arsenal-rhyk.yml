@@ -1,0 +1,58 @@
+_id: rHyKMZ3cEKoYOZhQ
+name: Venom Arsenal
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you gain proficiency and expertise in the Poisoner's Kit. If you are already proficient in the
+      Poisoner's
+
+      Kit, gain Expertise for it and proficiency in another kit of your choice. If you have both, you gain proficiency
+      and
+
+      expertise on another kit of your choice. Additionally, you cannot poison yourself by accident when using the
+      poisoner's kit.</p>
+
+      <p>When you deal Poison damage, ignore resistance to Poison Damage. Treat Immunity to Poison damage as Resistance
+      to Poison damage.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: venom-arsenal
+  requirements: Poisoner 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: venom-arsenal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!rHyKMZ3cEKoYOZhQ'

@@ -1,0 +1,55 @@
+_id: y9pUSgqQoTorj432
+name: Quadrupedal
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>In addition, any climb that requires hands and feet is especially difficult for you because of your size and
+      weight.
+
+      When you make such a climb, each 0.4 meters of movement costs you
+
+      extra 1.6 m, instead of the normal extra 0.4 m.</p>
+
+      <p>Finally, a Medium or smaller creature can ride on your back if you allow it. In such a situation, you continue
+
+      to act independently, not as a controlled mount.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: quadrupedal
+  requirements: Elcor
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: quadrupedal
+    species:
+      - elcor
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!y9pUSgqQoTorj432'

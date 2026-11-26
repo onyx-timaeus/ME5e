@@ -1,0 +1,74 @@
+_id: r1lrvX5BQgLVs5zo
+name: Archon Visor
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Archon visor uses an efficient algorithm to balance processing power for omni-tools. A heads-up display
+      and voice command software allows users to micromanage the systems, reducing the cool-down period between energy
+      expenditures.</em></p><ul>
+
+      <li>As an action, gain 1d4 worth of power slots or tech points. You can’t use this property again
+
+      until you finish a long rest.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: archon-visor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 29750
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: archon-visor
+    manufacturer: devlon-industries
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!r1lrvX5BQgLVs5zo'

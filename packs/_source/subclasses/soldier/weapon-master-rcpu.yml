@@ -1,0 +1,125 @@
+_id: RcpuyWs5RoHSp2mf
+name: Weapon Master
+type: subclass
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p>Weapon masters train extensively in the art of a single weapon, giving them powerful advantages when using a
+      weapon of that type.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.z1RKi4U7HWZW3ZOD]{Weapon of Choice}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.wmLEvWEu46Fd1P7y]{Strafe}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.ttn7sk0uIzn1UaeN]{Weapon of Choice}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.rAZMfi41IH5X09hy]{Devastating Critical}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.OAf6Zj3YmuN3pcqi]{Weapon of Choice}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: weapon-master
+  classIdentifier: soldier
+  advancement:
+    - _id: 3ROObUQGGh1N0Sjo
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.z1RKi4U7HWZW3ZOD
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: lPQ4Oygg0mhtJNq6
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.wmLEvWEu46Fd1P7y
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 9n3BU5OkBTjeMKY9
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.ttn7sk0uIzn1UaeN
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: NBIPN2IloLdylOwm
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.rAZMfi41IH5X09hy
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: qV6I3xv87TeDsfHx
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.OAf6Zj3YmuN3pcqi
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: weapon-master
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!RcpuyWs5RoHSp2mf'

@@ -1,0 +1,135 @@
+_id: ZCkajMT4IO5MvxBU
+name: Guardian
+type: subclass
+img: icons/equipment/shield/heater-steel-boss-blue.webp
+system:
+  description:
+    value: >-
+      <p>Guardians support and buff party members by utilizing different AI packages from their Tech Armor ability and
+      protecting them with their Omni-Shield. They're also one of the most skilled classes, gaining the Expertise
+      feature twice.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.5kciOV8TljhtP2qb]{Expertise}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.QQrv1qBhlYNaLVH0]{Omni-Shield}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.ZTtDtSiYFM4JZZJ2]{Tech Aura}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.6Y4XY5sODEKJC6GE]{Expertise}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.dahE1rqtDRrM5OIN]{Sculpt Powers}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.iP3t2T1mBOnondMc]{Omni-Shield}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.Vwf3KyikuK7FOMI1]{Tech Aura}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.Nl571orRItZ06DwK]{Tech Aura}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: guardian
+  classIdentifier: sentinel
+  advancement:
+    - _id: lrccjhiFULVjhZ6C
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.5kciOV8TljhtP2qb
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.QQrv1qBhlYNaLVH0
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 1Iljdj1okcWeptec
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.ZTtDtSiYFM4JZZJ2
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: G30wJ9V4o9pNyaQy
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.6Y4XY5sODEKJC6GE
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.dahE1rqtDRrM5OIN
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: hedxpDn82zWzZic3
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.iP3t2T1mBOnondMc
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.Vwf3KyikuK7FOMI1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: k5gwc9oKrZjOiZS3
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Nl571orRItZ06DwK
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: guardian
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ZCkajMT4IO5MvxBU'

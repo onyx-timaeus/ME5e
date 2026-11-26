@@ -1,0 +1,164 @@
+_id: lP3XtL69HtUThsSx
+name: P.A.W.
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: |-
+      <p>The P.A.W. does not use thermal clips. Instead, use a d6 to track the &quot;heat&quot;. Whenever you make a
+      ranged attack with the weapon, spin down the die 1 face. Every round that you don't fire the weapon,
+      spin the die up 1 face. If you ever spin down the die to 0, the weapon jams and cannot be fired
+      again this combat.</p>
+      <p>After successfully hitting a target with a ranged attack with this weapon, you may use your bonus
+      action to begin targeting. Until the targeting condition ends, you deal weapon damage to the target
+      at each of the following combat phases: the end of your turn, the beginning of the target's turn,
+      the end of the target's turn, and the beginning of your turn. Each time you deal damage, spin down
+      your heat dice. In addition to standard targeting rules, this targeting condition can end when this
+      weapon's heat becomes 0, when the targeted creature gains three-quarter or full cover, the target
+      uses an action and succeeds on an opposed Dexterity check (you may add your proficiency bonus if you
+      are proficient with this weapon type), or you use a bonus action on your turn to end the
+      condition.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: p-a-w
+  quantity: 1
+  weight:
+    value: 5
+    units: kg
+  price:
+    value: 59000
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: assaultRifle
+    baseItem: ''
+  damage:
+    base:
+      number: 2
+      denomination: 8
+      bonus: ''
+      types:
+        - force
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 24
+    long: 72
+    reach: null
+    units: m
+  uses:
+    max: '6'
+    spent: 0
+    recovery: []
+  properties:
+    - two
+    - spc
+    - vented
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    JyqSo4DWlx77xUlv:
+      _id: JyqSo4DWlx77xUlv
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: p-a-w
+    heat: 6
+    slots: 2
+    manufacturer: remnant
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lP3XtL69HtUThsSx'

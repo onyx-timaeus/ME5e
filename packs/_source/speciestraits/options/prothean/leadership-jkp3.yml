@@ -1,0 +1,67 @@
+_id: jkp38ZM4zreUO6uy
+name: Leadership
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <ul>
+      <li>You may use your bonus action to target a creature within 24 meters. Each other creature
+      that makes an attack roll against the target for the first time, gains Avatar’s Inspiration. Once you
+      use this ability, you can’t use it again until you roll initiative at the start of combat or until you
+      finish a short or long rest.</li>
+      <li>Creatures can apply their Avatar’s Inspiration die gained from you to damage rolls.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: avatar-leadership
+  requirements: Prothean
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: jWDnlNrnXjiysJbi
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.y0e4vAlafczyT3dq
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: avatar-leadership
+    species: prothean
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!jkp38ZM4zreUO6uy'

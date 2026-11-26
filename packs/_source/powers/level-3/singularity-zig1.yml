@@ -1,0 +1,180 @@
+_id: ziG17OA2mH4tAv3f
+name: Singularity
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Create a negative mass effect field in a 4-meter sphere at a target location within range. Each creature or
+      object within the
+
+      sphere's radius must succeed on a Strength saving throw or becomes lifted. Only Medium or smaller creature and
+      objects
+
+      are affected. Any creature or object that enters the sphere for the first time or ends its turn there must succeed
+      on a
+
+      Strength (Athletics) check or they are drawn into the sphere and become lifted. Creatures with at least 1 shield
+      point
+
+      have advantage on the Strength saving throw or Strength (Athletics) check.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, increase
+      the size of the sphere
+
+      by 4 meters per power slot above the 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Heavy Singularity.</strong> Creatures have
+      disadvantage when making the Strength saving throw or Strength (Athletics) check.</li><li><strong>Damage.</strong>
+      Any creature within singularity's radius is primed (necrotic) and takes 1d8 necrotic damage at the end of each of
+      your turns.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: singularity
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '4'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    9duUswI3Fk6Ql2YD:
+      _id: 9duUswI3Fk6Ql2YD
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: nJCqSnBatZaI2Es3
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: nJCqSnBatZaI2Es3
+    name: 'Singularity: Lifted'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - lifted
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!ziG17OA2mH4tAv3f.nJCqSnBatZaI2Es3'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: singularity
+    classes:
+      - adept
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ziG17OA2mH4tAv3f'

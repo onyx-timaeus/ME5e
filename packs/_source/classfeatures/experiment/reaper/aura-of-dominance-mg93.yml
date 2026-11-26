@@ -1,0 +1,57 @@
+_id: Mg93emuKqB6wb0ZY
+name: Aura of Dominance
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 6th level, your indoctrination works its way into the minds of people around you. It's a pervasive paranoia
+      that
+
+      slowly takes over other's cognitive behaviour. While within 10 meters of you, creatures reduce their movement
+
+      speed by 4 meters. Any creature that starts its turn frightened in this
+
+      space has its speed reduced to 0 instead. This area increases to encapsulate 20 meters at 12th level.</p>
+
+      <p>You become Indoctrinated 2.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: aura-of-dominance
+  requirements: Reaper 6
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 6
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: aura-of-dominance
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Mg93emuKqB6wb0ZY'

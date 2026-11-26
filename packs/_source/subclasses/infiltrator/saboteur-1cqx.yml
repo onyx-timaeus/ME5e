@@ -1,0 +1,110 @@
+_id: 1CqXX4A0nf28DL31
+name: Saboteur
+type: subclass
+img: icons/magic/perception/silhouette-stealth-shadow.webp
+system:
+  description:
+    value: >-
+      <p>Saboteurs are tech savvy infiltrators that use cloak and dagger tactics to control the outcome of
+      battles.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.jabcknJdV9c9YpWr]{Combat
+      Heuristics}</li><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.NFsGEr58V3ZuKFsM]{Saboteur's Touch}</li><li>9th:
+      @UUID[Compendium.me5e.classfeatures.Item.myXTI4h3LpCjjdHx]{Tactical Ambush}</li><li>13th:
+      @UUID[Compendium.me5e.classfeatures.Item.KaCAYlxcm72TuE2q]{Misdirection}</li><li>17th:
+      @UUID[Compendium.me5e.classfeatures.Item.ypo2Krih4jymog9u]{Saboteur's Reflexes}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: saboteur
+  classIdentifier: infiltrator
+  advancement:
+    - _id: pILzdjKG7ZgaW79P
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.jabcknJdV9c9YpWr
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.NFsGEr58V3ZuKFsM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: BhJxUi47TVRJw7p0
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.myXTI4h3LpCjjdHx
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: BdRRUA953xIS2QIj
+      type: ItemGrant
+      level: 13
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.KaCAYlxcm72TuE2q
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: wP58CjZbzpNylBT5
+      type: ItemGrant
+      level: 17
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.ypo2Krih4jymog9u
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: saboteur
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1CqXX4A0nf28DL31'

@@ -1,0 +1,73 @@
+_id: ignGI5VtzfEof0A7
+name: Serrice Adaptor Gauntlets
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>A pair of gauntlets that have micro fabricators in their frames. These can spread omni-gel through the rest
+      of the hardsuit, inuring the combatant to a type of damage.</em></p><ul>
+
+      <li>Every long rest, you can designate a type of damage except bludgeoning, piercing, or slashing. You
+
+      gain resistance to it until you take another long rest.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: serrice-adaptor-gauntlets
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 45050
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: serrice-adaptor-gauntlets
+    manufacturer: serrice-council
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ignGI5VtzfEof0A7'

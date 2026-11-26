@@ -1,0 +1,62 @@
+_id: 91J7EfSJ2rZ0ehMF
+name: Shadow Strike
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 13th level, whenever you activate Tactical Cloak you may teleport to a target location within 12 meters. You
+      must be able to see the location
+
+      and it cannot be occupied by a creature or object. This movement does not provoke an attack of opportunity.</p>
+
+      <p>When you arrive at the target location, you may use your reaction to make one melee attack on a creature or
+      object within
+
+      range. This attack can benefit from your Sneak Attack even if you have already used it this turn, but you can't
+      use your
+
+      Sneak Attack against the same target more than once in a turn.</p>
+
+      <p>The teleportation can be used to free you from movement impairing effects such as grapple, restrained, lifted,
+      etc.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: shadow-strike
+  requirements: Shadow 13
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 13
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: shadow-strike
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!91J7EfSJ2rZ0ehMF'

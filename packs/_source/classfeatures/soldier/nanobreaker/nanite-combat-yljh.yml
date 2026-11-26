@@ -1,0 +1,57 @@
+_id: YlJh1mm7K9Tl157Q
+name: Nanite Combat
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Also 3rd level, your hardening nanomachines let your bare handed attacks strike as hard as gunshots. Your
+      unarmed
+
+      strikes deal 1d8 damage when you're unarmored and not using a Riot Shield. You can chose to use your Strength or
+      your
+
+      Dexterity modifier for these attacks, but you must use the same modifier for both rolls.</p>
+
+      <p>You can use your bonus action when making an attack roll with unarmed strikes to make another unarmed
+      strike.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: nanite-combat
+  requirements: Nanobreaker 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: nanite-combat
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!YlJh1mm7K9Tl157Q'

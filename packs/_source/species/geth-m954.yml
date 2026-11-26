@@ -1,0 +1,247 @@
+_id: m9543ErWdVfyr0Pj
+name: Geth
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Age</dt><dd>Geth do not age, as they are constructs, and live as long as their
+      bodies are not destroyed.</dd><dt>Alignment</dt><dd>Your standard Geth platform is neutral good, wanting to
+      prosper and communicate with others, defending themselves only if threatened. Heretics are lawful evil, serving
+      the Reapers and slavishly accomplishing their will.</dd><dt>Size</dt><dd>Standard geth are around 2 meters tall
+      (6'5"). Your size is Medium.</dd><dt>Speed</dt><dd>Your speed is determined by your mobile platform chosen
+      below.</dd></dl><p>Former automatons build by the quarians to function as soldiers and laborers, geth are
+      constructs that have
+
+      unintentionally consciousness and sentience. Geth, meaning &quot;Servant of the People&quot; in the quarian
+      language of Khelish,
+
+      are fundamentally different than other constructs and are designed with humanoid thought and emotion in mind.
+
+      Geth think, feel, and experience the world in a totally unique way.</p>
+
+      <h3>The Morning War</h3>
+
+      <p>&quot;Does this unit have a soul?&quot; asked the geth. That question would change the relationship of quarians
+      and geth forever.
+
+      The quarians responded with an attempted termination of all geth. The newly sentient geth resisted the genocide of
+
+      their masters in a war dubbed &quot;the Morning War&quot;. As many geth were designed as tools of war, the
+      quarians were quickly
+
+      and easily defeated. Because the constructs were acting out of self-defense, when the enemy began retreating from
+      their
+
+      homeland of Rannoch, the geth did not pursue and allowed their masters to leave in peace.</p>
+
+      <h3>Incomprehensible Mind</h3>
+
+      <p>Geth minds are quite anomalous. As they were designed to follow predetermined steps and commands, and with
+      their minds
+
+      powered from a centralized network, their way of thinking is essentially unique and different than the chaotic
+      organic
+
+      minds of humanoids. Their thoughts can be compared to a program or process which systematically follows steps to
+      come
+
+      to a conclusion, run many times in different ways until the geth comes to a consensus of the correct course of
+      action.
+
+      Geth do not experience emotion or desire - not in the same way a humanoid does, anyway. Additionally, due to their
+
+      innate ability to network with other geth, geth see themselves as a unit of a larger and more complex whole and
+      even
+
+      the individual processes that make up a single geth as being equal constituents that contribute to that geth
+      unit.</p>
+
+      <h3>Beyond the Veil</h3>
+
+      <p>Geth primarily remain in the Perseus Veil: huge nebula of opaque gas and dust that separates geth space from
+      the
+
+      Terminus Systems. They live in peace, but some geth find themselves seeking knowledge of what is beyond their
+      realm.
+
+      The primary motivation of the geth who leave Rannoch is to acquire and compile information, though some geth
+      pursue other
+
+      quests.</p>
+
+      <h3>Geth Names</h3>
+
+      <p>Geth have no use for names among themselves but will adopt names for the sake of interacting with other
+      species.
+
+      However, the geth do not often see themselves as individuals. Many geth use plural pronouns such as &quot;us&quot;
+      and &quot;we&quot;.
+
+      As a result, the names geth take are normally synonyms or words for groups. Geth with individuality, especially
+      those
+
+      who have been separated from their kind for an extended time, do exist. Those geth still use words for names,
+      though
+
+      they give themselves a more personally fitting name.</p>
+
+      <p><strong>Geth Names</strong>: Armada, Army, Batallion, Brigade, Cabal, Caucus, Congregate, Coterie, Guild,
+      Horde, Host, Legion, Myriad, Phalanx, Proletariat, Throng, Troop, Union</p>
+
+      <p><strong>'Individual' Geth Names</strong>: Alpha, Apex, Beta, Centurion, Enigma, Eternity, Genesis, Obelisk,
+      Oblivion, Omega, Oracle, Pinnacle, Terminus, Vortex, Zenith</p>
+
+      <p></p><h3>Mobile Platform</h3><p>Your mobile platform is your “body”, a mechanical structure that your
+      consciousness inhabits. The platform provides
+
+      additional benefits based on its model. You can change your platform provided you have a new platform to inhabit
+
+      and spend 8 hours in an unconscious state as you transfer your programs from one platform to another.</p>
+
+      <aside class="notable"><p>Should your platform become damaged beyond repair, the persistence of your consciousness
+      is dependent
+
+      on numerous variables, such as the time since your most recent back-up, network availability to a hub,
+
+      and the location(s) of your consciousness’ storage. Work with your GM to decide if your consciousness
+
+      is recoverable and the process in which you will need to be loaded into a new platform.</p>
+
+      </aside>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: geth
+  advancement:
+    - _id: BB7427VODKvdYip9
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 2
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: J8EXfjkjSuil318R
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: Standard geth are around 2 meters tall (6'5"). Your size is Medium.
+    - _id: AlFlyktliEWEzaFc
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.uCmyWN09nlEQK1w3
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.D0bfaUgNSx1kjrLL
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.1lVo05398Jl5kgPJ
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.j2LMDXdalcE0kWBX
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.jI66JmFtDKEeBUyQ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: wZlmZWSFcvYR6CNr
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+    - _id: JHUk9X65YAlnNrYh
+      type: ItemChoice
+      level: 0
+      title: Mobile Platform
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.eCgCOgREjCEdfp61
+          - uuid: Compendium.me5e.speciestraits.Item.Ocrh7jAV7HZ6I9vr
+          - uuid: Compendium.me5e.speciestraits.Item.FIah4BHOVTrUhsPU
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
+  movement:
+    walk: null
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: synthetic
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: geth
+    galaxy: milky_way
+    group: villainous
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!m9543ErWdVfyr0Pj'

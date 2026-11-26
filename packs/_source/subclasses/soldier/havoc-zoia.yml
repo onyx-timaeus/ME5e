@@ -1,0 +1,127 @@
+_id: zoiARsBIwiKLGgwW
+name: Havoc
+type: subclass
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p>GUNS!!! GRENADES!!! EXPLOSIONS!!!</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.WkRSrKKxAkWEHOiL]{Advanced Weapon Holsters}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.eqjcrAB6xvh6sNQF]{Makeshift Grenades}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.54Km4Iv0Zbg44Pie]{Advanced Combat Powers}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.VR522xu39MNtuvVE]{Heavy Weapon Hack}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.Hfu2AJ6bNTcGoYct]{Makeshift Grenades}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.x3WpECxpEw6r5X7j]{Paint by Number}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: havoc
+  classIdentifier: soldier
+  advancement:
+    - _id: Pv1td1YPJZKKSlq4
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.WkRSrKKxAkWEHOiL
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.eqjcrAB6xvh6sNQF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: rMogM2YW1U3mv5yG
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.54Km4Iv0Zbg44Pie
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 3Aicgo2WpZkC4Sc0
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.VR522xu39MNtuvVE
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: vKRwQWdnBNbY1bcd
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Hfu2AJ6bNTcGoYct
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: oVuOL1TpEuFV1paN
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.x3WpECxpEw6r5X7j
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: havoc
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!zoiARsBIwiKLGgwW'

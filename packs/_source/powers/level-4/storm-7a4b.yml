@@ -1,0 +1,158 @@
+_id: 7a4B71mSKGlAJsbF
+name: Storm
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>An 8-meter-radius sphere of rapid shifting mass effect fields springs into existence centered on a point you
+      choose within
+
+      range, creating a dangerous whirlwind of debris and energy. The sphere remains for the power’s duration. Each
+      creature
+
+      in the sphere when it appears or that ends its turn there must succeed on a Strength saving throw. On a failed
+      save, a
+
+      creature takes 8d10 force damage or half as much on a successful one. The sphere’s space is difficult terrain.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 5th level, the damage
+      increases for each of its effects by 2d10.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Necrotic Bolts.</strong> Until the power ends, you can
+      use a bonus action on each of your turns to cause a bolt of necrotic energy to leap from the center of the sphere
+      toward one creature you choose within 24 meters of the center. Make a ranged power attack. You have advantage on
+      the attack roll if the target is in the sphere. On a hit, the target takes 4d10 necrotic damage. Necrotic bolts
+      can detonate primed targets.</li><li><strong>Growing Storm.</strong> While the power is maintained, the storm's
+      radius grows by 2 meters at the start of your turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: storm
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: '24'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '8'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 4
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    XNR5fodN925BH7fq:
+      _id: XNR5fodN925BH7fq
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 8
+            denomination: 10
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: storm
+    classes:
+      - adept
+    tags:
+      - damage
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!7a4B71mSKGlAJsbF'

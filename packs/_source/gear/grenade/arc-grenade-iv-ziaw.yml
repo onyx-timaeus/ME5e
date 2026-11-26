@@ -1,0 +1,121 @@
+_id: ziaW4aGRO64PEX5p
+name: Arc Grenade IV
+type: consumable
+img: icons/weapons/thrown/grenade-round.webp
+system:
+  description:
+    value: >-
+      Target an area within 12 meters. Each creature within 4 meters of the target must make a DC 15 Dexterity saving
+      throw. A creature takes 3d6 lightning damage on a failed save, or half as much damage on a successful one.
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: arc-grenade-iv
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 4100
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities:
+    pKe3cTbXf5V36mvp:
+      _id: pKe3cTbXf5V36mvp
+      type: save
+      name: Throw
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+              - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: '15'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: arc-grenade-iv
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ziaW4aGRO64PEX5p'

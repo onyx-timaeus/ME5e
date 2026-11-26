@@ -1,0 +1,71 @@
+_id: oWZYR31QK20VSw4k
+name: Electrogenesis Amp
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>You have trained with amplifying your electrogenesis to provide a boost to kinetic barrier devices.</p>
+      <ul>
+      <li>Increase your Constitution score by 1, to a maximum of 20.</li>
+      <li>As an action on your turn, you may use your electrogenesis trait and touch one creature. The
+      creature gains shield points (up to its maximum shield point capacity) equal 1d4 + your
+      Constitution modifier. You can apply this effect when you use your action to stabilize a
+      creature or remove the stunned condition.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: electrogenesis-amp
+  requirements: Angara
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 74Kt58s8UNoOhb7m
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 1
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: electrogenesis-amp
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!oWZYR31QK20VSw4k'

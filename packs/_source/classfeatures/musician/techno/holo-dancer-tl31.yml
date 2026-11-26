@@ -1,0 +1,112 @@
+_id: tl316oZtV5wveDLC
+name: Holo-Dancer
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you can use you Omni-tool to create a holographic copy of yourself to enhance your performances.
+      You can
+
+      spend a use of Inspiration to activate this feature as a bonus action. You create one clone at 3rd level,
+
+      another one at 11th level and a third one at 20th level.
+
+      In combat, the clones occupy the same space you do, but their movements are offset just enough
+
+      to confuse attackers.</p>
+
+      <p>When an attacker targets you, before they roll an attack, they must roll a dX, where X is the number of
+
+      Holo-Dancers currently active +1. If the attacker rolls a 1, they have targeted your actual body, and the
+
+      attack proceeds as normal. If they roll any other number, they targeted one of
+
+      your Holo Dancers. The Dancer absorbs the attack and vanishes.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: holo-dancer
+  requirements: Techno 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: max(@abilities.cha.mod, 1)
+    spent: 0
+    recovery: []
+  activities:
+    wIXq8Pu10K7UTDeO:
+      _id: wIXq8Pu10K7UTDeO
+      type: utility
+      name: Holo-Dancer
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: holo-dancer
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!tl316oZtV5wveDLC'

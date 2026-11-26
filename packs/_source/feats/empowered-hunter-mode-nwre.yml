@@ -1,0 +1,56 @@
+_id: Nwre1Sa4SYrY0mvB
+name: Empowered Hunter Mode
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>Geth were designed as lethal weapons and can activate subroutines to enhance their lethality.</p>
+      <p>As an action, you can activate Empowered Hunter Mode, gaining the following benefits for 1 minute:</p>
+      <ul>
+      <li>Your movement speed increases by 2 meters.</li>
+      <li>You gain a +1 bonus to power attack rolls and the DC of your powers increases by 1.</li>
+      <li>Increase the die type by 1 (max d12) for any damage rolls of powers you cast.
+      If the die type is already d12, add +1 for each d12 rolled instead of increasing the die type.</li>
+      </ul>
+      <p>Empowered Hunter Mode lasts 1 minute and you must finish a long rest before you can use this feat again.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: empowered-hunter-mode
+  requirements: Geth and the ability to cast one tech or biotic power
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: empowered-hunter-mode
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Nwre1Sa4SYrY0mvB'

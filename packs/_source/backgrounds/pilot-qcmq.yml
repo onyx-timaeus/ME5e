@@ -1,0 +1,422 @@
+_id: QcMQ525Y0bDL7rN3
+name: Pilot
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Perception, Vehicle Handling</p>
+
+      <p><strong>Tool Proficiencies</strong>. Choose two from among starship system (helm), starship system
+      (navigation), vehicles (air),
+
+      vehicles (land), vehicles (space), or vehicles (water)</p>
+
+      <p><strong>Equipment</strong>. A uniform, a collection of maps, 2,500 credits</p>
+
+      <p><strong>Feature: Ace</strong>.
+
+      You're an artist in the pilot seat, giving you the following benefits based on your selected proficiencies:</p>
+
+      <thead>
+
+      <tr>
+
+      <th>Proficiency</th>
+
+      <th>Benefit</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>Starship system (helm)</td>
+
+      <td>You're far traveled an have insight into customs and dangers of all planets connected to a major trade
+      route.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Starship system (navigation)</td>
+
+      <td>Your ship's range is increased by 1.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Vehicles (air)</td>
+
+      <td>You have advantage when making checks to fly through stormy weather.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Vehicles (land)</td>
+
+      <td>You have advantage when making checks to drive over difficult terrain.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>vehicles (space)</td>
+
+      <td>You have advantage when making checks and saving throws to avoid enemy fire.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Vehicles (water)</td>
+
+      <td>The time it takes to get from one location to another is reduced by 20%.</td>
+
+      </tr>
+
+      </tbody>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>The scale of a pilot's travels could be limited to a single planet, system, or across the entire galaxy. But
+      all pilots
+
+      are most comfortable on the move and never stay in one place very long, always seeking a new adventure or
+      experience.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>In my experience, its best do something first and ask for forgiveness later.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>When it comes to my preferred vehicle, there is no one better than myself at piloting it.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Actions speak louder than words. I don't waste my time in boasting or insulting others.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I will always give my opinion, even if others don't ask for it.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I see genuine quality is seemingly defunct transports and ships.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Once you've crossed me, you'll never gain my trust again.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>Though I'm a great pilot, I still get extremely nervous when I'm piloting vehicles.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>Safety first! I always triple check my systems before setting out.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Change. People come and go, life goes on. Better to enjoy the ride than try to stop it. (Chaotic)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Greater Good. I have the ability to improve the lives of those around me by transporting them to better places
+      or bringing them necessities. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Community. You meet a lot of interesting people when you travel, best to keep those connections. Never know
+      when you'll need a favor. (Any)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Honesty. The best way to survive is to be open, honest, and abide by the rule of wherever you end up for the
+      night. (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Greed. I'll get you where you want to go, but it's going to cost you... (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Renown. When I die I want children to think of me as the greatest pilot alive. (Neutral)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>My transport or ship is like my child.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I used to own a transport of ship that someone stole (or I lost due to debt). I will do anything to get it
+      back.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>My life goal is to visit every planet in the galaxy and write a book about my travels.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I'm wanted for a crime (that I did or didn't commit). I have to keep on the move to avoid being
+      prosecuted.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>My freedom is my most precious possession. I would give up my life before being shackled.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>The person who taught me my skills as a pilot is most important to me.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I will challenge anyone to a race.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I try to talk my way out of every situation, even when talking might make things worse.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I'll try anything once.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>If you ever touch my steering wheel, I will beat you senseless.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Running away is an option I use often.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I have a weakness for beautiful things.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: pilot
+  advancement:
+    - _id: XQkRBDENALlu0VJQ
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:prc
+          - skills:veh
+        choices:
+          - count: 2
+            pool:
+              - tool:shipHelm
+              - tool:shipNav
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '2500'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: pilot
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!QcMQ525Y0bDL7rN3'

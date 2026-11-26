@@ -1,0 +1,126 @@
+_id: cojPH8JlfOousejb
+name: Cain Trip Mine VIII
+type: consumable
+img: icons/weapons/thrown/grenade-round.webp
+system:
+  description:
+    value: >-
+      Launch a Cain Trip Mine to a point you can see within 24 meters. The mine affixes to a solid surface and projects
+      a 6-meter-long tripwire beam. When a creature or object passes through the tripwire, the mine detonates and each
+      creature within a 4-meter-radius sphere centred on the mine must make a DC 15 Dexterity saving throw. A creature
+      suffers 8d12 thunder damage on a failed save or half as much damage on a successful one. The mine can be found
+      with a DC 13 Wisdom (Perception) check and disarmed with a DC 18 Intelligence (Electronics) check. If a creature
+      fails to disarm the mine, it detonates. Additionally, the mine has an AC 10 and detonates when hit by a weapon
+      attack roll.
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cain-trip-mine-viii
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 12400
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities:
+    KF6wGOZ89C1RZ1Qp:
+      _id: KF6wGOZ89C1RZ1Qp
+      type: save
+      name: Throw
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 8
+            denomination: 12
+            bonus: ''
+            types:
+              - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: '15'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cain-trip-mine-viii
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cojPH8JlfOousejb'

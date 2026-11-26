@@ -1,0 +1,133 @@
+_id: Pc3FhhInYB1MmOO1
+name: Ravager
+type: subclass
+img: icons/magic/movement/trail-streak-impact-blue.webp
+system:
+  description:
+    value: >-
+      <p>Maybe it was an accident, maybe it was due to messing with their L3 implants. Whatever the reason, their
+      implants have
+
+      been damaged at some point in their life and has caused some strange side effects with their powers that can only
+      be
+
+      matched by their ferocity in battle. Ravagers are unpredictable once they power up for the bloodbath
+      ahead.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.UkkjJzWY87WrK0Rg]{Biotic
+      Awareness}</li><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.2Fu4VzpdpyDTqt81]{Biotic Wrath}</li><li>6th:
+      @UUID[Compendium.me5e.classfeatures.Item.lhfZJoAV5m3hwivE]{Bolstering Biotics}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.n9goG94YKLv275Sa]{Unstable Power}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.205GBS2uy7Z366GF]{Controlled Surge}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.QCXAyVpKvuNBWYDa]{Unlimited Power}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: ravager
+  classIdentifier: vanguard
+  advancement:
+    - _id: HmRKJIHjx7hKhr75
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.UkkjJzWY87WrK0Rg
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.2Fu4VzpdpyDTqt81
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 0HRch4Bsjjrf386v
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.lhfZJoAV5m3hwivE
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: xzpGtlcoC6stNhC7
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.n9goG94YKLv275Sa
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: u31FU7aWHUFtzCAf
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.205GBS2uy7Z366GF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: tG6rEzfAHX3dMn4W
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.QCXAyVpKvuNBWYDa
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: ravager
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Pc3FhhInYB1MmOO1'

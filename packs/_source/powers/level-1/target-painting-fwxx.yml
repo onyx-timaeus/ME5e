@@ -1,0 +1,143 @@
+_id: FwXXLuPwm0wGYXM6
+name: Target Painting
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Scan an 8-meter cube within range. Until the end of your next turn, any creature in the area when the power is
+      cast is
+
+      highlighted on all friendly creatures HUDs if it fails a Dexterity saving throw.</p>
+
+      <p>Any attack roll against an affected creature or object has advantage if the attacker can see it, and the
+      affected
+
+      creature or object can't benefit from being invisible.</p><h3>Advanced Options</h3><p><em>When you learn this
+      power you may instead learn one advanced version.</em></p><ul><li><strong>Heavy Weapon Sync.</strong> Information
+      about the painted targets sync with heavy weapon systems. Any creature that would make a saving throw to avoid
+      heavy weapon damage has disadvantage on the saving throw.</li><li><strong>Lasting Scan.</strong> Becomes a
+      concentration power with a duration of 1 minute.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: target-painting
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: round
+    concentration: false
+  range:
+    value: '36'
+    units: m
+    special: ''
+  target:
+    template:
+      type: cube
+      size: '8'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    5HD1WOWVhwPhDmbm:
+      _id: 5HD1WOWVhwPhDmbm
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: target-painting
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - tracker
+      - explorer
+    tags:
+      - debuff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!FwXXLuPwm0wGYXM6'

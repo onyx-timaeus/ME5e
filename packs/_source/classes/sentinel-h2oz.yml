@@ -1,0 +1,492 @@
+_id: H2ozPGy8yxCErAHs
+name: Sentinel
+type: class
+img: icons/equipment/shield/heater-steel-boss-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Sentinels are unique, bringing both tech and biotic abilities to the battlefield.</em></p><p>The Sentinel
+      is able to combine tech and biotics to manipulate the environment, disable and track enemies, or defend
+
+      the party. In addition to complete weapons training, Sentinels are equipped with an advanced shield that makes
+      taking
+
+      cover much less necessary and rushing their enemies much more productive.</p><h3>Hit Points</h3><p><strong>Hit
+      Dice:</strong> 1d10 per sentinel level<br><strong>Hit Points at 1st Level:</strong> 10 + your Constitution
+      modifier<br><strong>Hit Points at Higher Levels:</strong> 1d10 (or 6) + your Constitution modifier per level after
+      1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> Light Armor, Medium Armor, Heavy
+      Armor</p><p><strong>Weapons:</strong> Heavy Pistols and choose two from Assault Rifles, Melee, Shotguns, and
+      SMGs</p><p><strong>Tools:</strong> None</p><p><strong>Saving Throws:</strong> Charisma,
+      Constitution</p><p><strong>Skills:</strong> Choose three from Athletics, Engineering, Insight, Intimidation,
+      Medicine, Persuasion, Science, and Survival</p><h3>Starting Equipment</h3><ul><li>(a) M-3 Predator or (b) M-4
+      Shuriken or (c) M-8 Avenger</li><li>(a) Omni-Blade or (b) Omni-Hammer or (c) Monomolecular Blade or (d) Riot
+      Shield</li><li>(a) Stock Light Armor or (b) Stock Medium Armor or (c) Stock Heavy Armor</li></ul><h2>Sentinel
+      Progression</h2><table><thead><tr><th>Level</th><th>Prof</th><th>Features</th><th>Barrier uses</th><th>Barrier
+      ticks</th><th>Cantrips</th><th>Powers known</th><th>Power slots</th><th>Power
+      level</th></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.uiE7bmSbeVsziMIV]{Barrier},
+      @UUID[Compendium.me5e.classfeatures.Item.LBmx0D0az0NIwbaT]{Powercasting},
+      @UUID[Compendium.me5e.classfeatures.Item.lcgU9i9vjevxR9cR]{Tech
+      Armor}</td><td>2</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td></tr><tr><td>2nd</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.bdrBFztSl4P14GM9]{Fighting
+      Style}</td><td>2</td><td>3</td><td>2</td><td>3</td><td>2</td><td>1</td></tr><tr><td>3rd</td><td>+2</td><td>Subclass
+      feature</td><td>3</td><td>3</td><td>2</td><td>4</td><td>2</td><td>1</td></tr><tr><td>4th</td><td>+2</td><td>Ability
+      Score
+      Improvement</td><td>3</td><td>3</td><td>3</td><td>5</td><td>2</td><td>1</td></tr><tr><td>5th</td><td>+3</td><td>@UUID[Compendium.me5e.classfeatures.Item.E0UlYUD1EaCyon6y]{Extra
+      Attack}</td><td>3</td><td>4</td><td>3</td><td>6</td><td>2</td><td>2</td></tr><tr><td>6th</td><td>+3</td><td>—</td><td>4</td><td>4</td><td>3</td><td>7</td><td>2</td><td>2</td></tr><tr><td>7th</td><td>+3</td><td>Subclass
+      feature</td><td>4</td><td>4</td><td>3</td><td>8</td><td>2</td><td>2</td></tr><tr><td>8th</td><td>+3</td><td>Ability
+      Score
+      Improvement</td><td>4</td><td>4</td><td>3</td><td>9</td><td>2</td><td>2</td></tr><tr><td>9th</td><td>+4</td><td>—</td><td>4</td><td>5</td><td>3</td><td>10</td><td>2</td><td>3</td></tr><tr><td>10th</td><td>+4</td><td>Subclass
+      feature</td><td>4</td><td>5</td><td>4</td><td>10</td><td>2</td><td>3</td></tr><tr><td>11th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.AS6EQLAsJFA6MMkP]{L5t
+      Implant
+      (3rd-level)}</td><td>4</td><td>5</td><td>4</td><td>11</td><td>3</td><td>3</td></tr><tr><td>12th</td><td>+4</td><td>Ability
+      Score
+      Improvement</td><td>5</td><td>5</td><td>4</td><td>11</td><td>3</td><td>3</td></tr><tr><td>13th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.IFSK87IZ61ybEpEr]{L5t
+      Implant
+      (4th-level)}</td><td>5</td><td>6</td><td>4</td><td>12</td><td>3</td><td>3</td></tr><tr><td>14th</td><td>+5</td><td>Subclass
+      feature</td><td>5</td><td>6</td><td>4</td><td>12</td><td>3</td><td>3</td></tr><tr><td>15th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.ylVNvnZDVV3k5Uf6]{L5t
+      Implant
+      (4th-level)}</td><td>5</td><td>6</td><td>4</td><td>13</td><td>3</td><td>3</td></tr><tr><td>16th</td><td>+5</td><td>Ability
+      Score
+      Improvement</td><td>5</td><td>6</td><td>4</td><td>13</td><td>3</td><td>3</td></tr><tr><td>17th</td><td>+6</td><td>@UUID[Compendium.me5e.classfeatures.Item.oQG4X099Gs53jGai]{L5t
+      Implant
+      (5th-level)}</td><td>6</td><td>7</td><td>4</td><td>14</td><td>4</td><td>3</td></tr><tr><td>18th</td><td>+6</td><td>Subclass
+      feature</td><td>6</td><td>7</td><td>4</td><td>14</td><td>4</td><td>3</td></tr><tr><td>19th</td><td>+6</td><td>Ability
+      Score
+      Improvement</td><td>6</td><td>8</td><td>4</td><td>15</td><td>4</td><td>3</td></tr><tr><td>20th</td><td>+6</td><td>@UUID[Compendium.me5e.classfeatures.Item.mhJIe7y8Th4yIY6q]{Reset}</td><td>6</td><td>8</td><td>4</td><td>15</td><td>4</td><td>3</td></tr></tbody></table><h2>Subclasses</h2><ul><li>@UUID[Compendium.me5e.subclasses.Item.vNutfMLafisCSIRL]{Artillerist}
+      <em>(homebrew,
+      Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.DTcT0FFMrHrzm286]{Bastion}</li><li>@UUID[Compendium.me5e.subclasses.Item.5wFA1dQN1ltZVg42]{Field
+      Medic} <em>(homebrew,
+      Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.ZCkajMT4IO5MvxBU]{Guardian}</li><li>@UUID[Compendium.me5e.subclasses.Item.3mxmoVyzgO5h4X7o]{Juggernaut}</li><li>@UUID[Compendium.me5e.subclasses.Item.ZBfxq6bEbm29dm0d]{Warleader}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.j1olUmBEgCOGkX7L]{Warlord}
+      <em>(homebrew, Spagheddy)</em></li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sentinel
+  levels: 1
+  hd:
+    denomination: d10
+    spent: 0
+    additional: ''
+  advancement:
+    - _id: edd2CkcOgU5zA6w7
+      type: HitPoints
+      configuration: {}
+      value: {}
+      title: Hit Points
+    - _id: DnyNXj5iYjJoaNkd
+      type: Trait
+      level: 1
+      title: Saving Throws
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - saves:cha
+          - saves:con
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: 7M1WxjOrkaAUjbHf
+      type: Trait
+      level: 1
+      title: Armor
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+          - armor:med
+          - armor:hvy
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: zrLZttercB5ZX5lt
+      type: Trait
+      level: 1
+      title: Weapons
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:hp
+        choices:
+          - count: 2
+            pool:
+              - weapon:ar
+              - weapon:mel
+              - weapon:sg
+              - weapon:smg
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: SvNAoOcxlxA7fVwu
+      type: Trait
+      level: 1
+      title: Skills
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 3
+            pool:
+              - skills:ath
+              - skills:eng
+              - skills:ins
+              - skills:itm
+              - skills:med
+              - skills:per
+              - skills:sci
+              - skills:sur
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: knotseJgWl5AuusT
+      type: ItemGrant
+      level: 1
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.uiE7bmSbeVsziMIV
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.LBmx0D0az0NIwbaT
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.lcgU9i9vjevxR9cR
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: OOo5gQgO1jIuNpmr
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.bdrBFztSl4P14GM9
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: mBA57xsFcBWhaXbb
+      type: ItemGrant
+      level: 5
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.E0UlYUD1EaCyon6y
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: mdq4R8lcWeM2Qwr4
+      type: ItemGrant
+      level: 11
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.AS6EQLAsJFA6MMkP
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: XzpAEU4nw86Dbvi0
+      type: ItemGrant
+      level: 13
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.IFSK87IZ61ybEpEr
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: iZ6bolKgn19ToMdn
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.ylVNvnZDVV3k5Uf6
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: Q2JeDNVqsjq7SodC
+      type: ItemGrant
+      level: 17
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.oQG4X099Gs53jGai
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: ltZVbIAIVchOeva5
+      type: ItemGrant
+      level: 20
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.mhJIe7y8Th4yIY6q
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 2Rk9ReK9PaR18xUV
+      type: ScaleValue
+      title: Barrier uses
+      configuration:
+        identifier: barrier-uses
+        type: number
+        scale:
+          '1':
+            value: 2
+          '3':
+            value: 3
+          '6':
+            value: 4
+          '12':
+            value: 5
+          '17':
+            value: 6
+        distance:
+          units: ''
+      value: {}
+    - _id: W1B7HBy3AraOaXND
+      type: ScaleValue
+      title: Barrier ticks
+      configuration:
+        identifier: barrier-ticks
+        type: number
+        scale:
+          '1':
+            value: 3
+          '5':
+            value: 4
+          '9':
+            value: 5
+          '13':
+            value: 6
+          '17':
+            value: 7
+          '19':
+            value: 8
+        distance:
+          units: ''
+      value: {}
+    - _id: 6y7XQRL57BGNqnPu
+      type: ScaleValue
+      title: Cantrips
+      configuration:
+        identifier: cantrips
+        type: number
+        scale:
+          '1':
+            value: 2
+          '4':
+            value: 3
+          '10':
+            value: 4
+        distance:
+          units: ''
+      value: {}
+    - _id: gefz4jrkDyvsfECc
+      type: ScaleValue
+      title: Powers known
+      configuration:
+        identifier: powers-known
+        type: number
+        scale:
+          '1':
+            value: 2
+          '2':
+            value: 3
+          '3':
+            value: 4
+          '4':
+            value: 5
+          '5':
+            value: 6
+          '6':
+            value: 7
+          '7':
+            value: 8
+          '8':
+            value: 9
+          '9':
+            value: 10
+          '11':
+            value: 11
+          '13':
+            value: 12
+          '15':
+            value: 13
+          '17':
+            value: 14
+          '19':
+            value: 15
+        distance:
+          units: ''
+      value: {}
+    - _id: O436jUV1Cj043yTL
+      type: Subclass
+      level: 3
+      title: Subclass
+      configuration: {}
+      value: {}
+    - _id: Y8okqKcksTfJArz1
+      type: AbilityScoreImprovement
+      level: 4
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: 0uvigyT9GwGgsgar
+      type: AbilityScoreImprovement
+      level: 8
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: XEuh16VWsCwg6a1J
+      type: AbilityScoreImprovement
+      level: 12
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: JnUSKmt43vn5C6VH
+      type: AbilityScoreImprovement
+      level: 16
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: reV1G5PLMFlpvtvI
+      type: AbilityScoreImprovement
+      level: 19
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+  spellcasting:
+    progression: sentinel
+    ability: wis
+    preparation:
+      formula: ''
+  primaryAbility:
+    value:
+      - wis
+      - int
+    all: false
+  startingEquipment: []
+  wealth: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sentinel
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!H2ozPGy8yxCErAHs'

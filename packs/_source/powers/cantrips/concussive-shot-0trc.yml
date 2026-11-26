@@ -1,0 +1,191 @@
+_id: 0tRCxZ8YwS3ezDNV
+name: Concussive Shot
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Whenever you make a ranged weapon attack, you can expend a concussive shot charge to load a specialized thermal
+      clip into the weapon. When you do so, the ranged attack gains advantage. If the attack is successful, it deals an
+      additional 1d8 bludgeoning damage and medium-sized or smaller creatures must pass a Strength saving throw (DC 8 +
+      proficiency bonus + DEX modifier) or become prone.</p>
+
+      <p>You have 3 charges of Concussive Shot. You regain all of your charges when you finish a short rest.</p>
+
+      <p>The damage increases by 1d8 and charges increase by 1 when you reach the 5th level (2d8 and 4 charges), 11th
+      level (3d8 and 5 charges) and 17th level (4d8 and 6 charges).</p><h3>Advanced Options</h3><p><em>When you learn
+      this power you may instead learn one advanced version.</em></p><ul><li><strong>Stunning Shot.</strong> A creature
+      hit by concussive shot must make a Constitution saving throw instead of a Strength saving throw. On a failed save,
+      the creature is stunned until the end of its next turn.</li><li><strong>Improved Shot.</strong> Increase the bonus
+      damage of concussive shot to d12.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: concussive-shot
+  activation:
+    type: action
+    value: 1
+    condition: Replaces one attack
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: '3'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - detonates
+  activities:
+    4fGYn7dqSLY2ygiS:
+      _id: 4fGYn7dqSLY2ygiS
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: Replaces one attack
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: xlr7MTtMvcXlXEAj
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 1
+            denomination: 8
+            bonus: ''
+            types:
+              - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 1
+              formula: ''
+      save:
+        ability:
+          - str
+        dc:
+          calculation: dex
+          formula: ''
+effects:
+  - _id: xlr7MTtMvcXlXEAj
+    name: 'Concussive Shot: Prone'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - prone
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!0tRCxZ8YwS3ezDNV.xlr7MTtMvcXlXEAj'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: concussive-shot
+    classes:
+      - soldier
+      - tracker
+    tags:
+      - damage
+      - buff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0tRCxZ8YwS3ezDNV'

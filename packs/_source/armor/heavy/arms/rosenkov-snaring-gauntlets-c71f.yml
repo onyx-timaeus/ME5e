@@ -1,0 +1,73 @@
+_id: C71fo7X84Lk33JB3
+name: Rosenkov Snaring Gauntlets
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Arm pieces that were designed with trench warfare in mind, they have strong electromagnets that prove
+      especially useful when regulated by combat computers.</em></p><ul>
+
+      <li>You are immune to dropping your weapon if hit by any effect that would otherwise disarm
+
+      you.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: rosenkov-snaring-gauntlets
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 18000
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: rosenkov-snaring-gauntlets
+    manufacturer: rosenkov-materials
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!C71fo7X84Lk33JB3'

@@ -1,0 +1,73 @@
+_id: K9vViVB9Jmpbxn0G
+name: License & Credits
+img: icons/sundries/books/book-embossed-blue.webp
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags: {}
+categories: []
+pages:
+  - _id: hnw5dghmI2BEMijx
+    name: License & Credits
+    type: text
+    sort: 100000
+    ownership:
+      default: -1
+    flags: {}
+    title:
+      show: true
+      level: 1
+    text:
+      format: 1
+      content: >-
+        <h2>Mass Effect 5e for Foundry VTT</h2>
+
+        <p>An unofficial, fan-made game system. <strong>Not affiliated with, sanctioned or endorsed by Electronic Arts
+        Inc., BioWare, or Wizards of the Coast.</strong> Mass Effect and all related names are trademarks of their
+        respective owners and are used here for identification only, without permission.</p>
+
+
+        <h3>Rules content</h3>
+
+        <p>Rules text is converted from <a href="https://n7.world">Mass Effect 5e</a> (n7.world, v1.4.4) by Luke
+        Aeschleman, Hugh Thompson and contributors, from the public data repository <a
+        href="https://github.com/queryluke/masseffect-5e-data">queryluke/masseffect-5e-data</a>. The Open Game Content
+        of the Player's Manual is licensed under the Open Game License v1.0a (see <code>OGL.md</code> in the system
+        folder). Classes and subclasses marked as homebrew were written by their named authors for n7.world.</p>
+
+
+        <h3>Code</h3>
+
+        <p>The software is a fork of the <a href="https://github.com/foundryvtt/dnd5e">dnd5e system</a> by Atropos and
+        contributors, distributed under the MIT license. The ME5e layer (<code>module/me5e/</code>,
+        <code>utils/n7/</code>) is © Onyx Timaeus, MIT license.</p>
+
+
+        <h3>Artwork</h3>
+
+        <p>No artwork from Mass Effect games or wikis is included. Icons are Foundry VTT core icons or original SVGs in
+        <code>icons/me5e/</code>.</p>
+    system: {}
+    image: {}
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!journal.pages!K9vViVB9Jmpbxn0G.hnw5dghmI2BEMijx'
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!journal!K9vViVB9Jmpbxn0G'

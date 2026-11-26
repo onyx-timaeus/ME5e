@@ -1,0 +1,153 @@
+_id: 5Ph8Qhi4MEA5ggu1
+name: Electric Slash
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Fabricate an electrified whip that lashes out in front of you in an 8-meter cone. Each creature must make a
+      Constitution saving
+
+      throw. On a failed save, a creature takes 6d6 lightning damage or half as much damage on a successful one.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 3rd level or higher, the
+      damage increases by 2d6 for
+
+      each power slot above the 2nd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Shield Restore.</strong> If you are wearing armor, gain shield
+      points equal to half of your damage roll.</li><li><strong>Paralyze.</strong> Creatures that fail the saving throw
+      are paralyzed until the end of their next turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: electric-slash
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: cone
+      size: '8'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 2
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - detonates
+  activities:
+    8cx6ojc3gjQsm0UY:
+      _id: 8cx6ojc3gjQsm0UY
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 6
+            denomination: 6
+            bonus: ''
+            types:
+              - lightning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: electric-slash
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - tracker
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5Ph8Qhi4MEA5ggu1'

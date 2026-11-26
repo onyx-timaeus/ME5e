@@ -1,0 +1,106 @@
+_id: JDcLyFHIlB1B7MYF
+name: Banish
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>The prey could be hurt, it could be staggering, or it could be on its last legs, but you need to take it down
+      now.
+
+      The teachings given to you have allowed you to temporarily overcharge your weapon to burst down the prey before
+
+      it gets away or it calls for help.</p>
+
+      <p>At 17th level, you may use this feature to Attack two additional times on top of your regular Attack(s)
+
+      this turn. You may use this ability three times per long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: banish
+  requirements: Stalker 17
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '3'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    6K1yBaeOe4QJ0Vsu:
+      _id: 6K1yBaeOe4QJ0Vsu
+      type: utility
+      name: Banish
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 17
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: banish
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!JDcLyFHIlB1B7MYF'

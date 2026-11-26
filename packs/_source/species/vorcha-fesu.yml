@@ -1,0 +1,213 @@
+_id: feSurj3tjbv68pps
+name: Vorcha
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Age</dt><dd>Vorcha have extremely short lifespans and only live for 20 years.
+      They reach adulthood shortly after their first year.</dd><dt>Alignment</dt><dd>Most vorcha are chaotic evil or
+      almost always chaotic even if their morality is strengthened.</dd><dt>Size</dt><dd>Vorcha are taller on average
+      than humans (though they naturally slouch) and relatively slender. Your size is Medium.</dd></dl><p>The vorcha
+      originate from Heshtok, a small, hostile, overcrowded planet which has been largely stripped of natural
+
+      resources by successive generations of this fast-breeding, savage species. The lack of resources has resulted in a
+
+      tight-knit, clan-based society in which rival clans wage constant war against one another for control of scarce
+
+      resources. Even as their population grows, the vorcha constantly fight each other in fierce competition over basic
+
+      necessities. This incessant warfare has made each generation of vorcha stronger and more aggressive than that
+      which
+
+      preceded it, but their continual lack of resources has kept vorcha society extremely primitive.</p>
+
+      <h3>Non-differentiated cells</h3>
+
+      <p>The vorcha are known for a rather unique biology: they have clusters of non-differentiated cells, similar to
+      those found
+
+      on the planarian worm of Earth. These cells allow the vorcha limited regenerative abilities, as well as the
+      ability to
+
+      adapt quickly to its environment, such as developing thicker skin after being burned or increased musculature to
+      survive
+
+      in high gravity. When a vorcha is injured or in distress, these cells move to the affected area and rapidly
+
+      (~1 week) mature to specialized forms that will alleviate the issue.</p>
+
+      <h3>Clan Violence</h3>
+
+      <p>Vorcha society is built around combat. In fact, the vorcha use combat, both individually and in groups, as
+      their
+
+      default form of communication. The vorcha are a clan-based people who prefer living in communal environments with
+
+      others of their species to living alone or in the company of alien species. When a clan population grows too
+      large,
+
+      younger members will depart to start a new clan elsewhere. The vorcha are extremely aggressive, both against
+      rivals of
+
+      their own species and against any alien who stands in their way. Vorcha who have managed to escape their
+
+      homeworld have a tendency to occupy uninhabited areas of space stations or larger spaceships.</p>
+
+      <h3>Vorcha Names</h3>
+
+      <p>Like their lifespans, vorcha names are brutal and short.</p>
+
+      <p><strong>Male names</strong>: Besk, Drent, Dist, Flesk, Grank, Grote, Gryll, Jerst, Kreete, Shisk, Tirst,
+      Tregg,</p>
+
+      <p><strong>Female names</strong>: Ast, Brytt, Eesk, Fleeg, Ift, Ish, Keet, Kiv, Pash, Pritt, Shate, Tath</p>
+
+      <p></p><h3>Adaptation</h3><p>Your cells allow you to adapt to harsh environments. Choose one adaptation gain all
+      of its benefits.</p>
+
+      <p>You may gain additional adaptations if you spend the requisite amount of time in an environment. To gain the
+      benefit,
+
+      you must spend more than fifty percent of your time within the environment with little to no protection. At your
+      GM’s
+
+      discretion, you can gain additional adaptations at a faster rate or at character creation.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: vorcha
+  advancement:
+    - _id: nwTY5Y306ukMPbXB
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 2
+          con: 1
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: PVEWleaij3HDvADp
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: >-
+        Vorcha are taller on average than humans (though they naturally slouch) and relatively slender. Your size is
+        Medium.
+    - _id: W4E94aPJn0E3aYfp
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.y7gVO6PC5XuvEyc5
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.pNJ0w38bY9RclrLh
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.ZZELh9SVvXlIQD60
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: aE0lIBMybv9pNdRZ
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+    - _id: xaUjoLnY9gJTF8Mi
+      type: ItemChoice
+      level: 0
+      title: Adaptation
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.6c2qp44N9zBcoVUV
+          - uuid: Compendium.me5e.speciestraits.Item.LSHxkPFEDzHR7oMT
+          - uuid: Compendium.me5e.speciestraits.Item.umcOlEeIq2I60dz5
+          - uuid: Compendium.me5e.speciestraits.Item.orXGdtinXEZbYPzQ
+          - uuid: Compendium.me5e.speciestraits.Item.rfPye0OljAAHopXC
+          - uuid: Compendium.me5e.speciestraits.Item.cpsl0EafBAWhozhW
+          - uuid: Compendium.me5e.speciestraits.Item.45fZlTsiPnvattfk
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
+  movement:
+    walk: 16
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: vorcha
+    galaxy: milky_way
+    group: villainous
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!feSurj3tjbv68pps'

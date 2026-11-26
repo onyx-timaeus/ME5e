@@ -1,0 +1,110 @@
+_id: fh7ACXV2wC6S4INB
+name: Biotic Bubble
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 6th level, as an action, you can push out a Biotic Bubble. It occupies an 8-meter burst, centred
+
+      around you. Allies inside of the Bubble recharge their shields at the end of every turn, even if they don't
+
+      fulfill the requisites for recharging shields.</p>
+
+      <p>Additionally, when you cast powers while inside the Biotic Bubble, you add your Powercasting Modifier to their
+      damage
+
+      rolls. This benefit only applies to you.</p>
+
+      <p>Your Bubble lasts for 1 minute or until you leave it's area. You can use Bubble a number of times equal to your
+
+      powercasting modifier , and you regain all uses when you finish a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-bubble
+  requirements: Justicar 6
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: max(@attributes.spell.mod, 1)
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    HOsEagZKV0dbCF7e:
+      _id: HOsEagZKV0dbCF7e
+      type: utility
+      name: Biotic Bubble
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 6
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-bubble
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!fh7ACXV2wC6S4INB'

@@ -1,0 +1,75 @@
+_id: Rry51CU8pevJbZY2
+name: Scavenger Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Auto-Recycling Technical and Combat Interface Armor-a name only slightly less awkward in the original
+      turian-is better known as the Scavenger Hardsuit. Originally built by Armax Arsenal in the Milky Way, the
+      Scavenger incorporates quarian technology that allows the user to better analyze, interface, and integrate foreign
+      components.</em></p><ul>
+
+      <li>You have advantage on Intelligence (Investigation) and Intelligence (Science) rolls when analyzing
+
+      objects.</li>
+
+      </ul><p><strong>Armor set:</strong> scavenger</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: scavenger-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 48625
+    denomination: cr
+  rarity: rare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: scavenger
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: scavenger-helmet
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Rry51CU8pevJbZY2'

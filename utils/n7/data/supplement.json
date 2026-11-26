@@ -1,0 +1,32 @@
+{
+  "_source": "Class progression tables read from https://www.n7.world/classes/<class>/ on 2026-11-26. They are rendered on the site but are not part of the published JSON data for these homebrew classes.",
+  "musician": {
+    "columns": {
+      "tech_points": [2, 3, 4, 5, 7, 9, 11, 14, 16, 19, 22, 25, 27, 27, 30, 30, 34, 34, 40, 40],
+      "tech_point_limit": [1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4]
+    }
+  },
+  "tracker": {
+    "columns": {
+      "combat_powers": [0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4],
+      "tech_points": [2, 2, 3, 4, 6, 6, 7, 7, 11, 11, 13, 13, 15, 15, 17, 17, 20, 20, 23, 25],
+      "tech_point_limit": [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3],
+      "training_regimens": [0, 2, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10]
+    }
+  },
+  "explorer": {
+    "columns": {
+      "barrier_uses": [2, 2, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6],
+      "barrier_ticks": [3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 8, 8, 8, 9, 9, 9],
+      "power_slots_by_power_level": [
+        [2, 4, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
+        [0, 0, 0, 0, 2, 3, 4, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+      ]
+    }
+  },
+  "experiment": {
+    "columns": {
+      "exploit_die": ["", "1d4", "1d4", "1d4", "1d6", "1d6", "1d6", "1d6", "1d8", "1d8", "1d8", "1d8", "1d10", "1d10", "1d10", "1d10", "1d12", "1d12", "1d12", "1d12"]
+    }
+  }
+}

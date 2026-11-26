@@ -1,0 +1,59 @@
+_id: LpmNupjCSV2T1PTh
+name: A Beautiful Mine
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>You're an ace with explosives.</em></p><p>You know how to sculpt explosives into works of art.</p>
+
+      <ul>
+
+      <li>You have advantage on disarming landmines that you find.</li>
+
+      <li>Enemies who trigger your mines make their Dexterity saving throw at disadvantage.</li>
+
+      <li>You can sculpt the mine's explosion: Choose two 2-meter squares. Any creature within those squares takes no
+      damage from the mine's explosion.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: a-beautiful-mine
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: a-beautiful-mine
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!LpmNupjCSV2T1PTh'

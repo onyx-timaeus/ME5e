@@ -1,0 +1,181 @@
+_id: m6POmPL1yJKxIPNW
+name: Angara
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Homeworld</dt><dd>Havarl</dd><dt>Biotic
+      Potential</dt><dd>None</dd><dt>Age</dt><dd>Angara have a standard lifespan of about 150 years, although some have
+      been known to live past 200.</dd><dt>Alignment</dt><dd>Angara are emotional creatures and strongly community
+      oriented. Their emotion-driven tendencies make them often chaotic neutral or chaotic
+      good.</dd><dt>Size</dt><dd>Angara are slightly taller, on average, than humans, ranging from 174cm (5'8") to 204cm
+      (6'8"). Your size is Medium.</dd><dt>Skin</dt><dd>Blue, Mauve, Green, or
+      Tan</dd><dt>Eyes</dt><dd>Blue</dd></dl><p>The angara are warm-blooded mammals with relatively broad shoulders,
+      narrow waists and skin colors of blue or mauve,
+
+      sometimes shading into green or tan. They are the only known extant
+
+      sapient species native to the Heleus Cluster of the Andromeda galaxy, and arose on the planet Havarl. Their unique
+
+      physiology is dependant on sunlight and allows them to produce natural bioelectrical fields. The angara as a
+      people
+
+      are very free with their emotions, demonstrative and &quot;larger than life&quot;. If they love you they hug you,
+      if
+
+      they hate you or if you make them mad, they punch you.</p>
+
+      <h3>Creatures of the Sun</h3>
+
+      <p>The angara are dependant on electromagnetic radiation that is emitted from a sun to survive. Lack of real or
+      artificial
+
+      sunlight causes them to &quot;go dark&quot;, which weakens their immune systems and bio-energy significantly.
+      Prolonged lack of
+
+      sunlight can lead to a coma and then death. To supplement their sunlight intake when natural light is not readily
+
+      available, the angara make use of powerful ultraviolet lamps that give them both heat and light.</p>
+
+      <h3>Family Oriented</h3>
+
+      <p>While they have only one true mother and father, the angara share their parents with the community. Their
+
+      families are very large, consisting of multiple mothers and many siblings and cousins. This close-knit society
+
+      makes angara very mistrustful of other species.</p>
+
+      <p>While the angara have many different religions, all share the same basic tenet: that when an angara dies, he or
+      she is
+
+      reincarnated and the reincarnated soul stays in the family, making their lineage stronger.</p>
+
+      <h3>Angara Names</h3>
+
+      <p>Little is known about angaran names. But it is assumed that they do not use family names given the collective
+      nature
+
+      of their families.</p>
+
+      <p><strong>Male names</strong>: Afray De If, Dadh Qjavaf, Gorsa Afe Ol, Jahkis Tora Sje, Jef De Gan, Khahnos De
+      Ivraan, Kjojey Sheda Af,
+
+      Orvfiy Qirshae Ak, Nel Sja, Qos De Ivfre, Sihris De Or, Tashed De Kjerad, Val Gafa</p>
+
+      <p><strong>Female Names</strong>: Afihia De Xana, Avfaarian, Dhahfrin Sa, Fohfania, Hefrehal Ven, Inil Sefe,
+      Jalshaye, Janvfe Sje,
+
+      Nalvi Sjarshev, Noshfa Seme Tavfal, Oni Vor, Onne De Tiv, Ovih Qjana In, Sohnani Sirshav, Yihvref</p>
+
+      <p></p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: angara
+  advancement:
+    - _id: XTeu3eAg17da3Yut
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 1
+          int: 0
+          wis: 0
+          cha: 2
+        cap: 1
+        locked: []
+      value: {}
+    - _id: bF3a6sPoRI7401Cc
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: >-
+        Angara are slightly taller, on average, than humans, ranging from 174cm (5'8") to 204cm (6'8"). Your size is
+        Medium.
+    - _id: UT4mP0FPhEuY306a
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.ZWQq9hg05R8qj9up
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.3c6WKUe6zx9ps05f
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.g0HiGN0u2cqmxmkH
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.OXdOHc5nKKjtGsIL
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 8wxkG7YAYa1PianB
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+          - languages:standard:shelesh
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 12
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: angara
+    galaxy: andromeda
+    group: andromeda
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!m6POmPL1yJKxIPNW'

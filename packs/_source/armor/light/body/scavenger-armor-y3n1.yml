@@ -1,0 +1,80 @@
+_id: y3n1pMR8vfyU4I4Y
+name: Scavenger Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>The Auto-Recycling Technical and Combat Interface Armor-a name only slightly less awkward in the original
+      turian-is better known as the Scavenger Hardsuit. Originally built by Armax Arsenal in the Milky Way, the
+      Scavenger incorporates quarian technology that allows the user to better analyze, interface, and integrate foreign
+      components.</em></p><ul>
+
+      <li>+6 grenade capacity.</li>
+
+      <li>+8 Thermal clip capacity.</li>
+
+      <li>+4 medi-gel capacity.</li>
+
+      <li>You have 2 additional weapon slots (or increase your carry capacity by 20kg).</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +18, medi gel +8, grenade +8</p><p><strong>Armor set:</strong>
+      scavenger</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: scavenger-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 50000
+    denomination: cr
+  rarity: rare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: scavenger
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: scavenger-armor
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!y3n1pMR8vfyU4I4Y'

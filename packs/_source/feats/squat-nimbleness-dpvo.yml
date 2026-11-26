@@ -1,0 +1,123 @@
+_id: dPVOe3WzYQf0dhko
+name: Squat Nimbleness
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>You are uncommonly nimble for your species. You gain the following benefits:</p>
+      <ul>
+      <li>Increase your Strength or Dexterity score by 1 to a maximum of 20.</li>
+      <li>Increase your walking speed by 5 feet.</li>
+      <li>You gain proficiency in the Acrobatics or Athletics skill (your choice).</li>
+      <li>You have advantage on any Strength (Athletics) or Dexterity (Acrobatics) check you make to
+      escape from being grappled.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: squat-nimbleness
+  requirements: Volus
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: hRd0x6OtKKILn3r7
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 1
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked:
+          - con
+          - int
+          - wis
+          - cha
+      value: {}
+    - _id: tGQcr9pYmBrq4mX2
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - skills:acr
+              - skills:ath
+      value:
+        chosen: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects:
+  - _id: qjyB9G9iFyni3cW8
+    name: Squat Nimbleness
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.movement.walk
+        mode: 2
+        value: '2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!dPVOe3WzYQf0dhko.qjyB9G9iFyni3cW8'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: squat-nimbleness
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!dPVOe3WzYQf0dhko'

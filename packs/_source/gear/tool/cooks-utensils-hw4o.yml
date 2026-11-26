@@ -1,0 +1,48 @@
+_id: Hw4o23FnFCqPi13j
+name: Cook's Utensils
+type: tool
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: <p>A metal pot, knives, forks, a stirring spoon, and a ladle.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cooks-utensils
+  quantity: 1
+  weight:
+    value: 3.6
+    units: kg
+  price:
+    value: 1000
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: kit
+    baseItem: cook
+  ability: int
+  proficient: null
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cooks-utensils
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Hw4o23FnFCqPi13j'

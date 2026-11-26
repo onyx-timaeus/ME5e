@@ -1,0 +1,57 @@
+_id: hOeAl9LBP65z2uqb
+name: QR Jetpack
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>A better model of the standard jetpack that has a larger battery reserve, allowing for more uses before
+      recharging.</em></p><p>As a bonus action, activate the jetpack to gain a flying speed of 6 meters for 1 minute.
+      You
+
+      may use this 3 times per short rest.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: qr-jetpack
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 120000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: qr-jetpack
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!hOeAl9LBP65z2uqb'

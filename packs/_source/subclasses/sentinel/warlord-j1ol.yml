@@ -1,0 +1,128 @@
+_id: j1olUmBEgCOGkX7L
+name: Warlord
+type: subclass
+img: icons/equipment/shield/heater-steel-boss-blue.webp
+system:
+  description:
+    value: >-
+      <p>War is in your blood, through all of your hearts. You eat, sleep and eat battle. It is you, and you are
+      determined to prove that you are superior to whoever challenges you.</p>
+
+      <p><strong>Restricted to Krogan</strong>: This subclass is canonically only available to Krogan characters.
+      Consult with your GM about waiving this restriction.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.2Ob6aggbp1ChostJ]{Power Slam}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.EBjnVSy025Ciw4db]{Breach Resistances}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.cdMjm5VjDi5taZDh]{Krogan Charge}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.aJPcuwOeNyxqjm41]{Groundshaker}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.09Ct0WWknqRxzGAc]{Worldbreaker}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: warlord
+  classIdentifier: sentinel
+  advancement:
+    - _id: k9oVLQfkiMwyIJzw
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.2Ob6aggbp1ChostJ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 5eetZGR0NAvTLD2G
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.EBjnVSy025Ciw4db
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: p6I1tCdPYFeN1nGY
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.cdMjm5VjDi5taZDh
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 7rAWFYc6PZCA2Vpz
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.aJPcuwOeNyxqjm41
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: DI0OkBIwq9CPOM0m
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.09Ct0WWknqRxzGAc
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: warlord
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!j1olUmBEgCOGkX7L'

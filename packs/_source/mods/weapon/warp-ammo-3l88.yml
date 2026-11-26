@@ -1,0 +1,58 @@
+_id: 3L88QDArmG3l2Fg6
+name: Warp Ammo
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Fire tiny dark matter charges.</em></p><p>You may use a bonus action to toggle the following effect on or
+      off: damage type becomes necrotic damage. Successful ranged attacks detonate primed targets and a target with an
+      active barrier will have 2 barrier ticks removed and cannot benefit from the barriers damage reduction for this
+      attack.</p><p><strong>Mod slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: warp-ammo
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 20000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: warp-ammo
+    mod:
+      type: weapon
+      placement: ammo
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3L88QDArmG3l2Fg6'

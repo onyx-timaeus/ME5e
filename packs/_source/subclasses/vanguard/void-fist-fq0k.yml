@@ -1,0 +1,126 @@
+_id: Fq0K1Bfg9iUWg43Y
+name: Void Fist
+type: subclass
+img: icons/magic/movement/trail-streak-impact-blue.webp
+system:
+  description:
+    value: >-
+      <p>Biotics have been a part of you since the beggining of your life. You have accepted that fact. However, now
+      you've also trained with them enough that they are more powerfull than any other weapon. You have reached a point
+      where you've accepted your gift, and it takes you to new heights, both spiritual and
+      physical.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.MlISrowIGS4lzM7V]{Void
+      Body}</li><li>6th: @UUID[Compendium.me5e.classfeatures.Item.wSuixzJZYMqAQNT0]{Enlightened Fist}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.2Txc6INVt1kz6LE9]{Void Strike}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.oHznick32vekHKIy]{Event Horizon}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.WtyyfH4P12fcGy04]{Grasping Hand of the Universe}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: void-fist
+  classIdentifier: vanguard
+  advancement:
+    - _id: Vm6g9igS49dZ6muy
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.MlISrowIGS4lzM7V
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 7NL0IFk5FkL79jeT
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.wSuixzJZYMqAQNT0
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: OfIO4VUrXZY9TAvX
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.2Txc6INVt1kz6LE9
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: e7h4ZnRbzOXQypqV
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.oHznick32vekHKIy
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: gS8sJUy5qfGj1oDe
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.WtyyfH4P12fcGy04
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: void-fist
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Fq0K1Bfg9iUWg43Y'

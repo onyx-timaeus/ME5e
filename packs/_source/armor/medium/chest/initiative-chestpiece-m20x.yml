@@ -1,0 +1,106 @@
+_id: M20XcFoMnJBUsiTD
+name: Initiative Chestpiece
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Standard-issue Andromeda Initiative hardsuits are designed for exploration as much as combat, combining
+      jump-jets, high-grade external and internal sensors, and a variety of atmospheric filters with the usual kinetic
+      barrier generators and ceramic armor plating. Personnel equipped in these suits can enter and leave alien biomes
+      without fear of contamination or hostile wildlife.</em></p><ul>
+
+      <li>10 Shields (regen 5). +1 AC.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> initiative</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: initiative-chestpiece
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 41500
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 10
+      regen: 5
+    set: initiative
+effects:
+  - _id: lZDWLEHRu6eOdwjh
+    name: Initiative Chestpiece
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!M20XcFoMnJBUsiTD.lZDWLEHRu6eOdwjh'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: initiative-chestpiece
+    manufacturer: andromeda-initiative
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!M20XcFoMnJBUsiTD'

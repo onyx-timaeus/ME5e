@@ -1,0 +1,75 @@
+_id: tnCjSjgJM1a3kN5Z
+name: Assassin Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Elkoss Combine was commissioned by the Salarian Tactics Group to make a set of armor that would allow their
+      agents to remain unseen and unheard.</em></p><ul>
+
+      <li>As an action, you can activate a tactical cloak, becoming invisible. The cloak lasts 1 minute or
+
+      until you make an attack, cast a power, use a grenade or mine, or fire a heavy weapon. You may use
+
+      this feature once per short rest.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: assassin-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 52700
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: assassin-armor
+    manufacturer: elkoss-combine
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!tnCjSjgJM1a3kN5Z'

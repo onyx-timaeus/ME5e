@@ -1,0 +1,117 @@
+_id: J61TFFoxGFZhDFIh
+name: Bloodhound
+type: subclass
+img: icons/creatures/mammals/wolf-howl-moon-black.webp
+system:
+  description:
+    value: >-
+      <p>Nose to the ground, eye on the scanners, ears perked, all senses opened. Focusing on your surroundings, you
+      make sure that whatever target you selected doesn't get away once you have its
+      trail.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.1WWPIc1DYguBfHDe]{Bonus
+      Proficiencies}</li><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.Xfm2cFcqsbPgetV3]{From the
+      Shadows}</li><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.G586yQGgeDKaTBqj]{Recon Tracking}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.qdlDHKZhc6ApRGT5]{Giving Chase}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.Z9ahvcup1UC3lleM]{Shot in the Heel}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.urXzx4SpTHxcwK7e]{Bloodseeker}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.zGtbXkIb39Jt5417]{In for the Kill}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bloodhound
+  classIdentifier: tracker
+  advancement:
+    - _id: lJPiFwoVP868wIZf
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.1WWPIc1DYguBfHDe
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.Xfm2cFcqsbPgetV3
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.G586yQGgeDKaTBqj
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: SnX1e7iNTMT7UsRy
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.qdlDHKZhc6ApRGT5
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.Z9ahvcup1UC3lleM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: QLpgypjTk2RtVkks
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.urXzx4SpTHxcwK7e
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: oEF5mtCHaDFWjoKV
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.zGtbXkIb39Jt5417
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bloodhound
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!J61TFFoxGFZhDFIh'

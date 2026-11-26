@@ -1,0 +1,60 @@
+_id: lNYeqhwCSSIbZ6x6
+name: Combat Sensor
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Scanning radar that alerts you when enemies are within your vicinity.</em></p><p>While this weapon is
+      equipped, you have advantage on initiative rolls. In addition, you and any of your companions
+
+      within 12 meters of you can't be surprised, except when incapacitated. The sensor awakens you and your companions
+      within range if any of you are sleeping naturally when combat begins.</p><p><strong>Mod slot:</strong> Weapon
+      (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: combat-sensor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 20000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: combat-sensor
+    mod:
+      type: weapon
+      placement: body
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lNYeqhwCSSIbZ6x6'

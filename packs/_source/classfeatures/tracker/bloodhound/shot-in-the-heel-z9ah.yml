@@ -1,0 +1,101 @@
+_id: Z9ahvcup1UC3lleM
+name: Shot in the Heel
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>Starting at 7th level, you gain the ability to stop your target in its tracks.</p>
+      <p>When you hit a creature with an attack while you are hidden, that creature must make a Dexterity saving
+      throw against your powersave DC. On a fail, that creature's movement is reduced to 0 until the start of
+      its next turn. You can use this ability a number of times equal to your proficiency bonus,
+      and regain uses at the end of a short rest or long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: shot-in-the-heel
+  requirements: Bloodhound 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '@prof'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    ihfpTH3mKMbqBUwu:
+      _id: ihfpTH3mKMbqBUwu
+      type: utility
+      name: Shot in the Heel
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: shot-in-the-heel
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Z9ahvcup1UC3lleM'

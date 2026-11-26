@@ -1,0 +1,87 @@
+_id: fwl7av9Dx7NRIXZM
+name: Marrow Boost
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, you gain immunity to the poisoned condition and to poison damage. Additionally, whenever you
+
+      spend a hit die, you can add your Intelligence modifier to the number of hit points you recover for each hit die
+      roll.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: marrow-boost
+  requirements: Biohacker 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects:
+  - _id: 1c3MQFSdfzuHmQ4g
+    name: Marrow Boost
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.di.value
+        mode: 2
+        value: poison
+      - key: system.traits.ci.value
+        mode: 2
+        value: poisoned
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!fwl7av9Dx7NRIXZM.1c3MQFSdfzuHmQ4g'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: marrow-boost
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!fwl7av9Dx7NRIXZM'

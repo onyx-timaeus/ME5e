@@ -1,0 +1,80 @@
+_id: WmcYKMcgv1veKjJq
+name: Fast Learner
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>You are extremely apt to learn new skills. You gain the following benefits:</p>
+
+      <ul>
+
+      <li>Increase your Intelligence score by 1, to a maximum of 20.</li>
+
+      <li>If you spend at least 1 hour with a creature, you can learn from it a new proficiency. The interaction must be
+
+      peaceful and the creature must have the proficiency you are intending to learn. You can choose between the
+      following:
+
+      one tool proficiency, one skill proficiency, or proficiency with one specific weapon. You retain the proficiency
+      until
+
+      you decide to change it for another, using the same process. This is considered light activity.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fast-learner
+  requirements: Human, Batarian, or Salarian
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 0cPGLcS6RtAWP83A
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 1
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fast-learner
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!WmcYKMcgv1veKjJq'

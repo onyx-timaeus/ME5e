@@ -1,0 +1,56 @@
+_id: OVq8MV78hA9Dm30H
+name: Leadership
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Whenever a friendly creature you can see makes an attack roll or saving throw,
+
+      you may use your reaction to issue a special warning or command. The creature can add a d4 to its roll,
+
+      provided it can hear you.</p>
+
+      <p>You can use this trait between short or long rests a number of times equal to your Charisma modifier (minimum
+      once).</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: leadership
+  requirements: Combat Officer, Destined
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: max(@abilities.cha.mod, 1)
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: leadership
+    species:
+      - military-doctrine-combat-officer
+      - exaltation-destined
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!OVq8MV78hA9Dm30H'

@@ -1,0 +1,76 @@
+_id: 34bkEZuMbRP3DI9z
+name: Melee Gunner
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>Additional attack options in melee range</em></p><p>You've trained extensively in utilizing your gun as a
+      melee weapon.</p>
+
+      <ul>
+
+      <li>Increase your Strength score by 1, to a maximum of 20.</li>
+
+      <li>The damage of your gun strikes increases to 1d6.</li>
+
+      <li>You can engage in two-weapon fighting when wielding a two-handed ranged weapon if one of the attacks is a gun
+      strike or made with an omni-tool weapon.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: melee-gunner
+  requirements: Strength 13 or higher
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: VC2yVRVkSNOA4rQM
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 1
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: melee-gunner
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!34bkEZuMbRP3DI9z'

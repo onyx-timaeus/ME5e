@@ -1,0 +1,146 @@
+_id: 1Rrg8cIkXCpEFHB4
+name: First Aid
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Inject a friendly, organic creature with nanobots that reduce pain and heal internal injuries. The creature
+      gains hit points
+
+      equal to 1d8 + your powercasting ability modifier.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      healing increases
+
+      by 2d8 for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead
+      learn one advanced version.</em></p><ul><li><strong>Adaptive.</strong> The healed creature gains resistance to the
+      last damage type it suffered. This effect lasts for 1 minute.</li><li><strong>Improved Healing.</strong> Increase
+      the healing die type to d12</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: first-aid
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: touch
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    QfuiJZhmwi5znz7p:
+      _id: QfuiJZhmwi5znz7p
+      type: heal
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      healing:
+        number: 1
+        denomination: 8
+        bonus: '@mod'
+        types:
+          - healing
+        custom:
+          enabled: false
+          formula: ''
+        scaling:
+          mode: whole
+          number: 2
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: first-aid
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - tracker
+      - explorer
+    tags:
+      - heal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1Rrg8cIkXCpEFHB4'

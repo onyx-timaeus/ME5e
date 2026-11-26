@@ -1,0 +1,130 @@
+_id: Jc9FHjZTbXSrjGVW
+name: Incubus
+type: subclass
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p>If there is anything the Incubi despise, it’s mediocrity. Perfectionists to the extreme, the Incubi
+      continuously
+
+      strive to make their art better and better, most often at the expense of any unlucky soul that comes across their
+      path.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.kx8RYa3sS5kfTB0H]{Power from
+      Pain}</li><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.Kwwjzbiqy0PUJnWY]{Revel in Agony}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.RsEWVFn6TH7bFJqN]{Fearsome Reputation}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.23bIMREaDRgGdgqU]{Carnival of Carnage}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.1wZ2Oj33XnyFy1gX]{Further Pain}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.NylkIB8lTJSx5jvP]{Carnal Savagery}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: incubus
+  classIdentifier: soldier
+  advancement:
+    - _id: R5HeaRZqBlB0rqtO
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.kx8RYa3sS5kfTB0H
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.Kwwjzbiqy0PUJnWY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: b7HM377ZX2o7s0z4
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.RsEWVFn6TH7bFJqN
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: H2XHHC0NW2ZJcFTr
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.23bIMREaDRgGdgqU
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: SE1kAWJlFJLFqa0b
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.1wZ2Oj33XnyFy1gX
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: IFdexX5OzGHH6j5A
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.NylkIB8lTJSx5jvP
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: incubus
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Jc9FHjZTbXSrjGVW'

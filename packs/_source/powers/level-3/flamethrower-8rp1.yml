@@ -1,0 +1,195 @@
+_id: 8RP19VhZ71cMOoRQ
+name: Flamethrower
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Overload your omni-tool's acetylene torch, spewing flames in front of you. Each creature within an 8-meter cone
+      is
+
+      <em>primed (fire)</em> until the start of your next turn and must make a Dexterity saving throw. A creature
+
+      takes 6d10 fire damage on a failed save or half as much damage on a successful one.</p>
+
+      <p>At the start of your turn, you may spend your action and 1 additional tech point to continue casting this
+      power. Your
+
+      movement speed is 2 meters while casting it in this manner. The power ends if you become incapacitated.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the
+      damage increases by 2d10
+
+      for each slot level above 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Concentrated Burn.</strong> Increase the damage to d12 and the
+      distance to 12 meters, but the area-of-effect is now a 2-meter wide line instead of a
+      cone.</li><li><strong>Exhaust.</strong> The flames create a thick smoke in an 8-meter cube that must encompass the
+      cone. The area is considered heavily obscured until the end of your next turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: flamethrower
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: cone
+      size: '8'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - primes
+  activities:
+    35F9b14PaxDhOlxc:
+      _id: 35F9b14PaxDhOlxc
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: 0oSscJYMhRvpWo0E
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 6
+            denomination: 10
+            bonus: ''
+            types:
+              - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: 0oSscJYMhRvpWo0E
+    name: Primed (Fire)
+    img: systems/me5e/icons/me5e/primed-fire.svg
+    changes: []
+    statuses:
+      - primedFire
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!8RP19VhZ71cMOoRQ.0oSscJYMhRvpWo0E'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: flamethrower
+    primes: fire
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!8RP19VhZ71cMOoRQ'

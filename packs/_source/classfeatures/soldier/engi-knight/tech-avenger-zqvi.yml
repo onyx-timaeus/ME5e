@@ -1,0 +1,72 @@
+_id: zqViknpgDIY9vSYx
+name: Tech Avenger
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 7th level, you always have the B.E.C Field power prepared (it does not count against your Powers Known in
+      the Engi Knight Powers table). If you already have B.E.C Field known in your list of powers, you may learn another
+      Engineer Power.</p>
+
+      <p>Additionally, you may now have two Tech Strike programs installed at once.</p>
+
+      <p>You may choose one of the three Tech Strikes to focus your omni-tool's resource allocation to provide your
+      B.E.C Field Tech Power additional effects based on your chosen focus. You may change your Tech Strike focus at the
+      end of a long rest.</p>
+
+      <h4>Tech Avenger Focus Upgrade</h4>
+
+      <p><strong>Frostbite Strike</strong>: While your B.E.C Field is active, the attacking creature will also become
+      <em>primed (cold)</em> until the end of your next turn.</p>
+
+      <p><strong>Blazing Strike</strong>: While your B.E.C Field is active, the attacking creature will take fire damage
+      instead of cold damage and will also become <em>primed (fire)</em> until the end of your next turn.</p>
+
+      <p><strong>Storm Strike</strong>: While your B.E.C Field is active, the attacking creature will take lightning
+      damage instead of cold damage and will also become <em>primed (lightning)</em> until the end of your next
+      turn.</p>
+
+      <p>You have immunity on any detonations on primes caused by your B.E.C Field.</p>
+
+      <p>You will gain additional bonuses with your chosen Tech Strike Focus at 10th and 15th level.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tech-avenger
+  requirements: Engi Knight 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tech-avenger
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!zqViknpgDIY9vSYx'

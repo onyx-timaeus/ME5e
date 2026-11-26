@@ -1,0 +1,105 @@
+_id: 2udCBXPj57oGBWwX
+name: Pathfinder Chestpiece
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Pathfinder hardsuits are heavily modified from the Initiative suit baseline, foregoing certain scientific
+      instruments in favor of added combat capability. The role of a Pathfinder includes threat neutralization, and
+      improved stabilizers and targeting controls help ensure they can protect his or her team.</em></p><ul>
+
+      <li>+2 AC</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> pathfinder</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: pathfinder-chestpiece
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 56000
+    denomination: cr
+  rarity: rare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 5
+      regen: 5
+    set: pathfinder
+effects:
+  - _id: MYHcH3IhjihEMSJP
+    name: Pathfinder Chestpiece
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!2udCBXPj57oGBWwX.MYHcH3IhjihEMSJP'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: pathfinder-chestpiece
+    manufacturer: andromeda-initiative
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2udCBXPj57oGBWwX'

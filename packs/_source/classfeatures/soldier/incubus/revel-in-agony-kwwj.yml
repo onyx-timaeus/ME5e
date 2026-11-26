@@ -1,0 +1,65 @@
+_id: Kwwjzbiqy0PUJnWY
+name: Revel in Agony
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You do not just kill your enemies, no. You eviscerate them, drawing out their screams of pain. But much more
+      interesting
+
+      than the screams themselves, is the look on the face of that poor individual that you look dead in the eye as you
+      do it.</p>
+
+      <p>Also starting at 3rd level, whenever you score a critical hit or reduce a creature to 0 hit points, you can
+      select one
+
+      creature within 12 meters of you. That creature must make a Wisdom saving throw
+
+      (DC 8 + your proficiency bonus + your Charisma modifier). On a fail, the creature is frightened of you for
+
+      1 minute. The creature can retry the saving throw at the end of its turn, ending the effect on a success.</p>
+
+      <p>Additionally, you gain proficiency in the Performance and Intimidation skills. If you already have proficiency
+
+      in this skill, you add your proficiency bonus twice whenever you make an ability check with that skill.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: revel-in-agony
+  requirements: Incubus 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: revel-in-agony
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Kwwjzbiqy0PUJnWY'

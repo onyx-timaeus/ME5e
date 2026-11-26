@@ -1,0 +1,57 @@
+_id: 5bkkOI4bXyzBR5AP
+name: Explosive Ammo
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Fire exploding projectiles</em></p><p>You may use a bonus action to toggle the following effect on or off:
+      Successful ranged attacks deal an additional 1d8 thunder damage, but each attack drains 2 heat.</p><p><strong>Mod
+      slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: explosive-ammo
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 15000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: explosive-ammo
+    mod:
+      type: weapon
+      placement: ammo
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5bkkOI4bXyzBR5AP'

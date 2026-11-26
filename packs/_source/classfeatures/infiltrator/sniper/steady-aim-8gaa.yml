@@ -1,0 +1,118 @@
+_id: 8GAAUIJKFJFhtCyq
+name: Steady Aim
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At the 3rd level, your aim with a sniper rifle becomes deadly. As a bonus action on your turn, you can
+      overclock
+
+      your targeting system to take careful aim at a creature you can see that is within range of a sniper rifle you're
+      wielding.
+
+      Your ranged attacks with the sniper rifle gain two benefits against the target:</p>
+
+      <ul>
+
+      <li>The attacks ignore half and three-quarters cover.</li>
+
+      <li>On a hit, the weapon deals additional damage to the target equal to 2 + half your infiltrator level.</li>
+
+      </ul>
+
+      <br>
+
+      <p>This effect lasts 1 minute or until you use Steady Aim on a different target.</p>
+
+      <p>You can use this feature three times. You regain all expended uses of it when you finish a short or long
+      rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: steady-aim
+  requirements: Sniper 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '3'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    KoTudiwKcNZg4omP:
+      _id: KoTudiwKcNZg4omP
+      type: utility
+      name: Steady Aim
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: steady-aim
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!8GAAUIJKFJFhtCyq'

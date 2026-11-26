@@ -1,0 +1,197 @@
+_id: cXA57AQ3rv8AEuUO
+name: Pathfinder Observer
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: |-
+      <p>Whenever you make an attack roll with this weapon and miss, you gain a stacking +1 bonus to
+      subsequent attack rolls. Whenever you make an attack roll with this weapon and hit, your +1 bonus
+      resets to 0.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: pathfinder-observer
+  quantity: 1
+  weight:
+    value: 5.9
+    units: kg
+  price:
+    value: 39000
+    denomination: cr
+  rarity: rare
+  type:
+    value: sniperRifle
+    baseItem: ''
+  damage:
+    base:
+      number: 2
+      denomination: 8
+      bonus: ''
+      types:
+        - piercing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 120
+    long: 360
+    reach: null
+    units: m
+  uses:
+    max: '2'
+    spent: 0
+    recovery: []
+  properties:
+    - two
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    1dVwzUu4ckYwxgIK:
+      _id: 1dVwzUu4ckYwxgIK
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    Zb8jTN7q06dPh0v1:
+      _id: Zb8jTN7q06dPh0v1
+      type: utility
+      name: Reload
+      img: icons/commodities/tech/power-cell.webp
+      sort: 2
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags:
+        me5e:
+          reload: true
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: pathfinder-observer
+    heat: 2
+    slots: 2
+    manufacturer: andromeda-initiative
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!cXA57AQ3rv8AEuUO'

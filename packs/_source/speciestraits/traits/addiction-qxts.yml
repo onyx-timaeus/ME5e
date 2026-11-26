@@ -1,0 +1,131 @@
+_id: QxtSuTE6xlGn4uNM
+name: Addiction
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>All ardat-yakshi feel the urge to mate. Some choose to live in isolation to help reduce this urge, but it never
+      truly abates.</p>
+
+      <p>Addiction is measured in five levels. Once per day, you must make a DC 0 Constitution saving throw. Every day
+      you do
+
+      not mate, the DC of this saving throw increases by 5. On a failed save, your addiction level increases by 1.</p>
+
+      <p>You suffer the effect of your current addiction level as well as all lower levels. Mating with a creature
+      removes
+
+      all levels of addiction and resets the DC of your addiction saving throw to 0.</p>
+
+      <h5>Addiction Levels</h5>
+
+      <thead>
+
+      <tr>
+
+      <th>Level</th>
+
+      <th>Effect</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Disadvantage on initiative rolls</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Disadvantage on attack rolls</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Disadvantage on ability checks</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Disadvantage on saving throws</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>You can no longer distinguish friend from foe. Every creature is considered a hostile creature</td>
+
+      </tr>
+
+      </tbody>
+
+      <aside class="notable"><h4>Ardat-Yakshi mating</h4>
+
+      <p>Whether or not your Ardat-Yakshi can successfully mate is at your GMs discretion. A basic rule is that you must
+
+      have a viable mate (an organic creature with an Intelligence score of 3 or higher) and you must pass a
+
+      Charisma (Persuasion) or Charisma (Performance) check contested by the creature’s Wisdom (Insight).</p>
+
+      <p>Additionally, whether or not the target survives the mating is at the GMs discretion. GMs may have the mated
+
+      target roll a Constitution saving throw, apply a flat “unconscious for 1d4 hours”, suffer 1 level of exhaustion,
+
+      any combination, or adjudicate their own result.</p>
+
+      </aside>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: addiction
+  requirements: Ardat-Yakshi
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '50'
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: addiction
+    species:
+      - ardat-yakshi
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!QxtSuTE6xlGn4uNM'

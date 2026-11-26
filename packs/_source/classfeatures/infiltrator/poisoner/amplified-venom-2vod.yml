@@ -1,0 +1,86 @@
+_id: 2VoDufOOebar8leU
+name: Amplified Venom
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 13th level, your toxins are imperceptible to normal analysis. If you kill someone using Poison damage or a
+
+      poison outside of combat, that target doesn't show signs of being poisoned.</p>
+
+      <p>You now completely ignore Immunity to Poison damage, and are now able to poison Synthetic and Synthorganic
+      enemies.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: amplified-venom
+  requirements: Poisoner 13
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 13
+    items: []
+    repeatable: false
+effects:
+  - _id: m35m5YUQkMbyF0Ht
+    name: Amplified Venom
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.di.value
+        mode: 2
+        value: poison
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!2VoDufOOebar8leU.m35m5YUQkMbyF0Ht'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: amplified-venom
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2VoDufOOebar8leU'

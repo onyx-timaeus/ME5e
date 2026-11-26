@@ -1,0 +1,145 @@
+_id: 6vlCuRRP9Z4SJBPf
+name: Backlash
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Generate a frontal biotic aegis barrier with 15 hit points. If a creature you can see hits you with an attack
+      while the
+
+      aegis is active, including the triggering attack, split the damage equally between yourself and the aegis. If the
+      attack
+
+      is a ranged weapon attack from a non-heavy weapon, the portion of the damage that would be dealt to you is dealt
+      to the
+
+      attacking creature instead.</p>
+
+      <p>If the damage is an odd number, you may choose where the extra 1 damage is dealt.</p>
+
+      <p>If damage that would be dealt to the aegis is greater than its remaining hit points, deal any remaining damage
+      to yourself.</p>
+
+      <p>When the aegis drops to 0 hit points the power ends.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 3rd level or higher, the
+      aegis's hit points increase
+
+      by 10 for each slot level above the 2nd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Durable.</strong> Increase the aegis's hit points to
+      30.</li><li><strong>Counterstrike.</strong> If you cast Backlash as a reaction against a melee attack, gain an
+      attack of opportunity against the attacking creature.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: backlash
+  activation:
+    type: reaction
+    value: 1
+    condition: which you take when you are hit by an attack
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 2
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    hYQsmrHi7BGk7ch0:
+      _id: hYQsmrHi7BGk7ch0
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: 1
+        condition: which you take when you are hit by an attack
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: backlash
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - protection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!6vlCuRRP9Z4SJBPf'

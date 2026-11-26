@@ -1,0 +1,81 @@
+_id: Mi0UvD4HLK6EharF
+name: GUARDIAN Gauntlets
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Arm gauntlets that contain power cells that fuel a miniature version of a starship's standard GARDIAN point
+      defense lasers. - type: thermal-clip-capacity
+        value: 2
+      - type: medi-gel-capacity
+        value: 2
+      - type: reaction
+        shortDesc: When you are forced to make a saving throw from a heavy weapon attack that required targeting, you may use your reaction to reduce the damage done to you to 0.
+        resource:
+          reset: long</em></p><ul>
+      <li>When you are forced to make a saving throw from a heavy weapon attack that required targeting, you
+
+      may use your reaction to reduce the damage done to you to 0. You may use this feature once per long
+
+      rest.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: guardian-gauntlets
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 40800
+    denomination: cr
+  rarity: rare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: guardian-gauntlets
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Mi0UvD4HLK6EharF'

@@ -1,0 +1,159 @@
+_id: XdOpDIe0uw8VjZA3
+name: Havoc Strike
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Use a propulsion jet built into your leg armor to spring to a location within 10 meters and strike the ground
+      with violent force.
+
+      Each creature within a 2-meter radius of where you land must make a Dexterity saving throw (DC 8 + proficiency
+      bonus + STR modifier).
+
+      On a failed save, a creature takes 2d8 thunder damage or half as much on a successful one.</p>
+
+      <p>You can use this feature twice between short or long rests.</p>
+
+      <p>This feature's damage increases by 2d8 when you reach 5th level (4d8), 11th level (6d8), 17th level
+      (8d8).</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Improved Distance.</strong> You can jump up to 14
+      meters.</li><li><strong>Improved Radius.</strong> Increase the radius of the impact to 4 meters.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: havoc-strike
+  activation:
+    type: action
+    value: 1
+    condition: Replaces one attack
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '10'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '2'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: '2'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    96KGP4lTxV03BKT6:
+      _id: 96KGP4lTxV03BKT6
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: Replaces one attack
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+              - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: str
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: havoc-strike
+    classes:
+      - soldier
+      - vanguard
+      - tracker
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!XdOpDIe0uw8VjZA3'

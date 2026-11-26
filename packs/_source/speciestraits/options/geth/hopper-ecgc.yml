@@ -1,0 +1,84 @@
+_id: eCgCOgREjCEdfp61
+name: Hopper
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: <p>Hoppers are a specialized geth platform, used primarily for stealth attacks, cyberwarfare and sabotage.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: mobile-platform-hopper
+  requirements: Geth
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: n3RQNn0A6gJsTBan
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 1
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: pUTlcK95a7ojSJhC
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.btiAePkh89fBdGy1
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.VMGWr9MZoE4qjffa
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.Kmh1kXJv3phWh1Ee
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.syZJM9PuDPyWkEBo
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.F8TlvqrjdXQV76HQ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: mobile-platform-hopper
+    species: geth
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!eCgCOgREjCEdfp61'

@@ -1,0 +1,147 @@
+_id: 7fPJSgPbVwz6Q602
+name: Biotic
+type: subclass
+img: icons/magic/life/heart-cross-strong-flame-purple-orange.webp
+system:
+  description:
+    value: >-
+      <p>You were forcefully exposed to eezo, or had biotic nodes implanted into your nervous system. You are not quite
+      a biotic,
+
+      but you can manipulate Mass Effect fields in a crude, almost primal manner, that makes the difference merely
+      academic
+
+      to your allies, and non-existent to your enemies.</p><h3>Features</h3><ul><li>1st:
+      @UUID[Compendium.me5e.classfeatures.Item.HhcolO08IXJjJDVw]{Biotic Scar}</li><li>2nd:
+      @UUID[Compendium.me5e.classfeatures.Item.tZzXZBUNH8lPoYat]{Exploit: Pound}</li><li>6th:
+      @UUID[Compendium.me5e.classfeatures.Item.8hnSj0mDku3Ugbqa]{Biotic Furor}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.JVe4WfW9vT9xcUG5]{Exploit: Disrupt}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.kczBCgjVEEkjdObY]{Biotic Blitz}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.8xpZujieBY7i47oJ]{Primal Augments}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic
+  classIdentifier: experiment
+  advancement:
+    - _id: qnQH4wE55vl6rw1Z
+      type: ItemGrant
+      level: 1
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.HhcolO08IXJjJDVw
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 5DARb0Uwj2nehrxN
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.tZzXZBUNH8lPoYat
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: jT5N1xiio7svQaD1
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.8hnSj0mDku3Ugbqa
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: YVV9e77vtuMJM2TS
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.JVe4WfW9vT9xcUG5
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: Rxg2oSwMRnNAelo5
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.kczBCgjVEEkjdObY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 3GuYgxjqX96xANev
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.8xpZujieBY7i47oJ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!7fPJSgPbVwz6Q602'

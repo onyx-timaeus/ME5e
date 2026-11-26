@@ -1,0 +1,56 @@
+_id: GEWh0Bnv5aMGNtG8
+name: Assault Mastery
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 18th level, you are a walking siege engine. When you expend a power slot to cast a power while Tech Cannon
+      active,
+
+      it now counts as two levels higher than their actual level. In addition, once per short rest, you can cast two
+
+      powers with a single action. You take recoil damage equal to twice the level of your maximum power level. You
+      cannot
+
+      cast powers granted by your L5n Implant feature this way.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: assault-mastery
+  requirements: Artillerist 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: assault-mastery
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!GEWh0Bnv5aMGNtG8'

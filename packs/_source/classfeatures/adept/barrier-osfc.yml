@@ -1,0 +1,124 @@
+_id: OSfcow9e5AY6WDIU
+name: Barrier
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>As an action or bonus action, you create a biotic barrier around you that reduces incoming damage and fuels
+      certain
+
+      biotic abilities. You gain barrier ticks equal to the Barrier Ticks column shown on your class progression table.
+      Your total
+
+      barrier ticks cannot exceed the amount listed in the Barrier Ticks column of your class progression table, and any
+      barrier
+
+      ticks gained in excess of this number are lost.</p>
+
+      <p>Whenever you would take damage while barrier is active, remove 1 barrier tick and reduce the damage by 1d8.
+      Then, apply
+
+      any remaining damage to other hit pools like tech armor, shields, temporary hit points, or hit points.</p>
+
+      <p>Barrier lasts 1 minute. It ends early if you are knocked unconscious or have no barrier ticks remaining.
+
+      You can also end barrier at any time as a free action. When Barrier ends, you lose any remaining barrier
+      ticks.</p>
+
+      <p>Once you have used barrier the maximum number of times for your combined Adept, Explorer, Sentinel, and/or
+      Vanguard levels,
+
+      you must finish a short rest before you can use it again. You may use barrier 2 times at 1st level, 3 at 3rd, 4 at
+      6th,
+
+      5 at 12th, and 6 at 17th.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: barrier
+  requirements: Adept 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '@scale.adept.barrier-uses'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    EoRXGZ6jLr4KoiwN:
+      _id: EoRXGZ6jLr4KoiwN
+      type: utility
+      name: Raise Barrier
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: or action
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: barrier-adept
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!OSfcow9e5AY6WDIU'

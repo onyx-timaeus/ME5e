@@ -1,0 +1,56 @@
+_id: zGtbXkIb39Jt5417
+name: In for the Kill
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Once you've found your prey, it's all about finishing what you started.</p>
+
+      <p>Starting at 14th level, your beast gains the following ability. The first time after rolling initiative; If
+      your
+
+      beast hits a creature that has its speed reduced to 0, either by Shot in the Heel or by a condition, that attack
+      is
+
+      considered a critical hit.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: in-for-the-kill
+  requirements: Bloodhound 14
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: in-for-the-kill
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!zGtbXkIb39Jt5417'

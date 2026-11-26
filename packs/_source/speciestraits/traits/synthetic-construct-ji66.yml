@@ -1,0 +1,100 @@
+_id: jI66JmFtDKEeBUyQ
+name: Synthetic Construct
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>As a synthetic creature you gain the benefits and detriments of not being composed of biological material.
+      Your creature type is synthetic and you cannot be the target of any power, item, or feature that
+      indicates an organic target. You gain the following:</p>
+      <ul>
+      <li>You are immune to psychic and poison damage</li>
+      <li>You are immune to disease and the poisoned condition</li>
+      <li>You are vulnerable to lightning damage.</li>
+      <li>Being stabilized requires a successful DC 10 Intelligence (Engineering) or
+      Intelligence (Electronics) check instead of Wisdom (Medicine).</li>
+      <li>You do not need to eat, drink, or breathe.</li>
+      <li>You do not need to sleep.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: synthetic-construct
+  requirements: Geth, Unshackled AI
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects:
+  - _id: TLbLwnCDj7baO3Iv
+    name: Synthetic Construct
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.di.value
+        mode: 2
+        value: psychic
+      - key: system.traits.di.value
+        mode: 2
+        value: poison
+      - key: system.traits.ci.value
+        mode: 2
+        value: poisoned
+      - key: system.traits.dv.value
+        mode: 2
+        value: lightning
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!jI66JmFtDKEeBUyQ.TLbLwnCDj7baO3Iv'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: synthetic-construct
+    species:
+      - geth
+      - unshackled-ai
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!jI66JmFtDKEeBUyQ'

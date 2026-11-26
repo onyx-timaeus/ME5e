@@ -1,0 +1,70 @@
+_id: O5gG74UT8NZgFUwy
+name: Apex Augments
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 18th level, the true power of the Reaper's augmentations shows itself to you now. You now count as an
+      Indoctrinated
+
+      device for the purposes of Indoctrinating other people around you. In addition, your augments improve.
+
+      This only applies to your Main Augment.</p>
+
+      <p><strong>Apex Weaponry</strong>: Your weapon deals an additional 1d8 radiant damage. Whenever you damage an
+      enemy with your weapon,
+
+      that enemy takes half the damage you dealt again at the start of their next turn.</p>
+
+      <p><strong>Apex Processor</strong>: You gain proficiency in all saving throws. You regenerate hit points equal to
+      5 + your constitution
+
+      modifier each turn as long as you are below half your max hit points and still have at least one hit point.</p>
+
+      <p><strong>Apex Plating</strong>: You become resistant to Slashing, Piercing, Bludgeoning and Psychic damage. You
+      are
+
+      immune to critical hits.</p>
+
+      <p>You become Indoctrinated 5, and you are not immune to this Indoctrination level's negative effects.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: apex-augments
+  requirements: Reaper 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: apex-augments
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!O5gG74UT8NZgFUwy'

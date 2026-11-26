@@ -1,0 +1,49 @@
+_id: JD1KJmV184loFrm0
+name: Natural Armor
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>When you aren’t wearing armor, your AC is 12 + your Constitution modifier. You can use your natural armor to
+      determine your AC if the armor you wear would leave you with a lower AC. A held shield’s benefits apply
+      as normal while you use your natural armor.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: natural-armor
+  requirements: Krogan, Tank-Bred
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: natural-armor
+    species:
+      - krogan
+      - tankbred
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!JD1KJmV184loFrm0'

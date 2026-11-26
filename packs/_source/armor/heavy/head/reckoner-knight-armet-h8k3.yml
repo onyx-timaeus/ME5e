@@ -1,0 +1,79 @@
+_id: H8k351OEz9uDy888
+name: Reckoner-Knight Armet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Reckoner-Knight armor was originally worn by the winners of Earth's Urban Combat Championship 2186, the
+      Rhode Island Knights. A military-grade version of this equipment was presented to longtime Knight fans at the
+      Alliance's Rhode Island base, in thanks for their passionate (and vocal) support during the EUCC championship
+      matches. Beneath this armor's medieval-gothic facade lie a host of biofeedback systems intended to monitor the
+      wearer's health and combat performance. Micro-servos maximize damage done in close-quarters combat, while a
+      beefed-up power cell feeds energy into weapons systems to increase projectile velocity. Befitting gear originally
+      designed for a full-contact sport, a sophisticated shield system also offers the wearer solid protection from
+      incoming attacks.</em></p><ul>
+
+      <li>Whenever you lose hit points, you may use your reaction to expend one medi-gel (provided you have
+
+      any medi-gel remaining).</li>
+
+      </ul><p><strong>Armor set:</strong> reckoner-knight</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: reckoner-knight-armet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 29750
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: reckoner-knight
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: reckoner-knight-armet
+    manufacturer: armax-arsenal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!H8k351OEz9uDy888'

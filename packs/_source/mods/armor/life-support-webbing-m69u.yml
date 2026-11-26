@@ -1,0 +1,55 @@
+_id: m69uXS74qneu63V9
+name: Life Support Webbing
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>A net of micro-stimulants and medi-gel in order to increase the chances of survival for aid workers and
+      military personnel working in hostile environments.</em></p><p>Increases your maximum exhaustion by 1 level. At
+      the first level, you suffer no negative effects.</p><p><strong>Mod slot:</strong> Armor (legs)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: life-support-webbing
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 15000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: life-support-webbing
+    mod:
+      type: armor
+      placement: legs
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!m69uXS74qneu63V9'

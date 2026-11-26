@@ -1,0 +1,101 @@
+_id: ck9sOu2hiTW0g1jd
+name: Disruptor Field
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, your Power Armor can emit a field of electromagnetic radiation that helps divert attacks aimed
+      at it.
+
+      On your turn, you can chose to spend your bonus action activating the field. If you do so, attacks made against
+      you
+
+      have disadvantage until the beginning of your next turn.</p>
+
+      <p>If you activate this ability, you cannot attack twice with your Integrated Weaponry. If you have already
+
+      attacked twice with your Integrated Weaponry during this turn, you cannot activate Disruptor Field.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: disruptor-field
+  requirements: Armorer 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    6XaJa22yKGWoBdnz:
+      _id: 6XaJa22yKGWoBdnz
+      type: utility
+      name: Disruptor Field
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: disruptor-field
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ck9sOu2hiTW0g1jd'

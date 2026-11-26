@@ -1,0 +1,51 @@
+_id: qku7lTbu6G7QJkBX
+name: Esprit de Corps
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Your military training has taught you to work seamlessly as part of a team. Once per turn, you have advantage
+      on
+
+      an attack roll against a creature if at least one of your allies is within 2 meters of the creature and the
+
+      ally isn’t incapacitated.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: esprit-de-corps
+  requirements: Infantry
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: esprit-de-corps
+    species:
+      - military-doctrine-infantry
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qku7lTbu6G7QJkBX'

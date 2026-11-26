@@ -1,0 +1,53 @@
+_id: EMFHK4AgF5Ia6mDO
+name: Extended Grip
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>This grip adheres to any existing weapon providing additional power or reach.</em></p><p>The weapon loses
+      the Finesse and Light properties. Add the Two-handed, Reach, and Versatile properties.</p><p><strong>Mod
+      slot:</strong> Weapon (melee)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: extended-grip
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 8000
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: extended-grip
+    mod:
+      type: weapon
+      placement: grip
+      availability:
+        - melee
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!EMFHK4AgF5Ia6mDO'

@@ -1,0 +1,111 @@
+_id: YI0B3gQNfdG8XYp5
+name: Powercasting
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <h3>Preparing and casting powers</h3>
+
+      <p>The Engineer table shows how many tech points you have to cast your powers of 1st level and higher. To cast one
+      of these
+
+      engineer powers, you must expend a number of tech points equal to the power’s level or higher. You regain all
+
+      expended tech points when you finish a long rest.</p>
+
+      <p>You are limited in the number of tech points you can spend to cast a power as indicated in the Tech Point Limit
+      column
+
+      of the Engineer table.</p>
+
+      <p>For example, a 9th-level engineer can cast powers for 1, 2, or 3 tech points.</p>
+
+      <p>You prepare the list of engineer powers that are available for you to cast, choosing from the engineer power
+      list.
+
+      When you do so, choose a number of engineer powers equal to your Intelligence modifier + your engineer level
+
+      (minimum of one power).</p>
+
+      <p>You may prepare the advanced version of a power for the cost of 2 regular versions. Whenever you cast the
+      power,
+
+      you cast the advanced version of it. You may only prepare one advanced version for each power.</p>
+
+      <p>For example, if you are a 4th-level engineer with an Intelligence of 16, your list of prepared powers can be
+      one of the following:</p>
+
+      <ul>
+
+      <li>seven regular powers</li>
+
+      <li>one advanced power and five regular powers,</li>
+
+      <li>two advanced powers and three regular powers,</li>
+
+      <li>three advanced powers and one regular power</li>
+
+      </ul>
+
+      <br>
+
+      <p>You can also change your list of prepared powers when you finish a long rest. Preparing a new list of engineer
+      powers
+
+      requires time spent to program them into your omni-tool: at least 1 minute per power level for each power on your
+      list.</p>
+
+      <h3>Powercasting Ability</h3>
+
+      <p>Engineers use a highly modified Omni-tool that requires a keen intellect to maintain. As an engineer, you use
+      your
+
+      Intelligence whenever a power refers to your powercasting ability. In addition, you use your Intelligence modifier
+      when
+
+      setting the saving throw DC for a tech power you cast and when making an attack roll with one.</p>
+
+      <p><strong>Power save DC</strong> = 8 + your proficiency bonus + your Intelligence modifier</p>
+
+      <p><strong>Power attack modifier</strong> = your proficiency bonus + your Intelligence modifier</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: powercasting-engineer
+  requirements: Engineer 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: powercasting-engineer
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!YI0B3gQNfdG8XYp5'

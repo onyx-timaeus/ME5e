@@ -1,0 +1,107 @@
+_id: vZw0c0R0O4OP4TUd
+name: Cerberus Nightmare Boots
+type: equipment
+img: icons/equipment/feet/boots-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Nightmare armor is worn by Cerberus Phantoms expecting long-range conflicts. Powerful capacitors deliver
+      punishing energy to the Phantom's weapons, and circulating coolant in its gloves allows for more shots before a
+      given thermal clip overheats. The remaining energy focuses on shield strength and regeneration time to help
+      survivability.</em></p><ul>
+
+      <li>Walking speed increased by 6 meters.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong>
+      cerberus-nightmare</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cerberus-nightmare-boots
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 21950
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: legs
+    shields:
+      capacity: 0
+      regen: 0
+    set: cerberus-nightmare
+effects:
+  - _id: O36j5sc2APKlrjuB
+    name: Cerberus Nightmare Boots
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.movement.walk
+        mode: 2
+        value: '6'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!vZw0c0R0O4OP4TUd.O36j5sc2APKlrjuB'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cerberus-nightmare-boots
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!vZw0c0R0O4OP4TUd'

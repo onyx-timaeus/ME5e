@@ -1,0 +1,190 @@
+_id: qEM60l3aD2Ywi4dg
+name: Justice
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Using a special program installed on your omni-tool, a long grappling hook fires from it towards a creature.
+
+      Make a ranged weapon attack roll on a creature within range. On a hit against a Medium sized creature or smaller,
+
+      you pull your target to an empty space within 2 meters of you on the square closest to their
+
+      original location. On a hit against a Large sized creature or larger, pull yourself to the target to an empty
+      space
+
+      within 2 meters of the target closest to your original location. After the movement has
+
+      occurred, deal your equipped main hand melee weapon or equipped omni-weapon's damage + 2d6 bonus damage.</p>
+
+      <p>Justice also provides the following uses:</p>
+
+      <ul>
+
+      <li>Traverse to a higher elevated and empty 2 meters space within range that you can see and is not
+
+      currently obstructed (e.g. behind a glass pane)</li>
+
+      <li>Attach the omni-tool hook to a Small sized or smaller object that's not currently being carried by any
+      creature
+
+      and pull it to an empty space within 2 meters of you.</li>
+
+      </ul>
+
+      <p>You may use this omni-tool's grappling hook three times until the independent power supply runs out and you
+      must
+
+      spend a long rest to recharge the equipment in order to use them again.</p>
+
+      <p>This bonus damages increases at 5th level (4d6), 11th level (6d6) and 17th level (8d6).</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Brutal.</strong> You may pull yourself to the target creature instead of pulling
+      your target to you, if the creature is Medium sized or smaller. You may then also perform an Attack as a Bonus
+      Action after using this power on the same target.</li><li><strong>Neutralise.</strong> Your attack does not pull
+      anymore, instead you'll temporarily attach to your enemy with your Justice hook and send a high powered shock
+      through your omni-tool. The damage type of this attack changes to lightning and loses your equipped weapon's
+      damage. If this attack hits an organic creature, that creature must succeed on a Constitution saving throw (DC = 8
+      + Dexterity modifier + Proficiency bonus) or become stunned until the end of their next turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: justice
+  activation:
+    type: action
+    value: 1
+    condition: Replaces one attack
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '12'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: '3'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    gQ957R0aozIxoTMC:
+      _id: gQ957R0aozIxoTMC
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: Replaces one attack
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: dex
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - null
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: justice
+    classes:
+      - soldier
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qEM60l3aD2Ywi4dg'

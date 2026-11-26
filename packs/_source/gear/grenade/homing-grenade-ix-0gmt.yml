@@ -1,0 +1,122 @@
+_id: 0GMtcrI5Elj8ye8R
+name: Homing Grenade IX
+type: consumable
+img: icons/weapons/thrown/grenade-round.webp
+system:
+  description:
+    value: >-
+      Target a creature within 12 meters. The target creature suffers 7d6 thunder damage. Then, each other creature
+      within 2 meters of the target must make a DC 16 Dexterity saving throw. A creature takes 7d6 thunder damage on a
+      failed save, or half as much damage on a successful one.
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: homing-grenade-ix
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 7400
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities:
+    4tnrpRTGFB4CrDxp:
+      _id: 4tnrpRTGFB4CrDxp
+      type: save
+      name: Throw
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 7
+            denomination: 6
+            bonus: ''
+            types:
+              - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: '16'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: homing-grenade-ix
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0GMtcrI5Elj8ye8R'

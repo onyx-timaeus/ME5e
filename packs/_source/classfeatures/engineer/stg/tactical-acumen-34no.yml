@@ -1,0 +1,54 @@
+_id: 34NowhHblA5E3Zsb
+name: Tactical Acumen
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, when an enemy within 20 meters of you dies, your haptic feedback restores some
+
+      power to you omni-tool, granting you 1 Tech Point that must be spent before the end of your next turn. This
+      ability
+
+      triggers as many times as enemies die before your next turn, but all points not spent are lost at the end of your
+      next turn.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tactical-acumen
+  requirements: STG 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tactical-acumen
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!34NowhHblA5E3Zsb'

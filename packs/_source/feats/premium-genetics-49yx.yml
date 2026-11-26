@@ -1,0 +1,102 @@
+_id: 49yXxEmhin06dtdu
+name: Premium Genetics
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>Through additional bioengineering, you’ve put yourself through a second exaltation process which has kept a
+      valuable
+
+      genetic trait from the exalted species. Choose one species from the list below and gain the listed benefits.
+
+      In addition, you count as this species when meeting another feat’s prerequisite.</p>
+
+      <p><strong>Angara</strong>. Your Constitution score increases by 1, to a maximum of 20. Additionally, gain the
+      Electrogenesis trait.</p>
+
+      <p><strong>Asari</strong>. Your Wisdom score increases by 1, to a maximum of 20. Additionally, gain the Innate
+      Biotics trait.</p>
+
+      <p><strong>Awakened Collector</strong>. Your Dexterity score increases by 1, to a maximum of 20. Additionally,
+      gain the Wings trait.</p>
+
+      <p><strong>Batarian</strong>. Increase one ability score of your choice by 1, to a maximum of 20. Additionally,
+      gain the Four Eyes trait.</p>
+
+      <p><strong>Drell</strong>. Your Dexterity score increases by 1, to a maximum of 20. Additionally, gain the Burst
+      of Speed trait.</p>
+
+      <p><strong>Elcor</strong>. Your Strength score increases by 1, to a maximum of 20. Additionally, gain the Dense
+      Build trait.</p>
+
+      <p><strong>Hanar</strong>. Your Wisdom score increases by 1, to a maximum of 20. Additionally, gain the Amphibious
+      and Bioluminescence traits.</p>
+
+      <p><strong>Human</strong>. Increase two ability scores of your choice by 1 or one ability score of your choice by
+      2, to a maximum of 20.</p>
+
+      <p><strong>Krogan</strong>. Your Constitution score increases by 1, to a maximum of 20. Additionally, gain the
+      Blood Rage trait.</p>
+
+      <p><strong>Prothean</strong>. Your Wisdom score increases by 1, to a maximum of 20. Additionally, gain the
+      All-Seeing Eyes trait.</p>
+
+      <p><strong>Quarian</strong>. Increase your Intelligence or Constitution score by 1, to a maximum of 20.
+      Additionally, gain your choice of the following traits: Mind Shielding Unit, Burst of Speed, Darkvision, or
+      Toughness.</p>
+
+      <p><strong>Salarian</strong>. Your Intelligence score increases by 1, to a maximum of 20. Additionally, gain the
+      Amphibious and Photographic Memory traits.</p>
+
+      <p><strong>Turian</strong>. Increase your Dexterity or Constitution score by 1, to a maximum of 20. Additionally,
+      gain the Thulium Skin trait.</p>
+
+      <p><strong>Volus</strong>. Your Wisdom score increases by 1, to a maximum of 20. Additionally, gain the Lucky
+      trait.</p>
+
+      <p><strong>Vorcha</strong>. Your Dexterity score increases by 1, to a maximum of 20. Additionally, gain the
+      Non-Differentiated Cells trait.</p>
+
+      <p><strong>Yahg</strong>. Your Strength score increases by 1, to a maximum of 20. Additionally, gain the Predator
+      Eyes trait.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: premium-genetics
+  requirements: Kett
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: premium-genetics
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!49yXxEmhin06dtdu'

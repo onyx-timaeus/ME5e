@@ -1,0 +1,361 @@
+_id: ElR31YhNhnOZMzy6
+name: SysOp
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Electronics, Investigation</p>
+
+      <p><strong>Tool Proficiencies</strong>. Hacking tools and starship system (EWS)</p>
+
+      <p><strong>Equipment</strong>. Hacking tools, a bio-authentication encryption key for your omni-tool, a set of
+      common clothes, and 1,000
+
+      credits.</p>
+
+      <p><strong>Feature: Data Recovery</strong>. When data storage devices are wiped clean or damaged beyond repair,
+      you can always retrieve
+
+      some amount of data from the device.</p>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>A system operator (SysOp) is a catch-all term for people who monitor, maintain, and upgrade the plethora of
+      vital
+
+      systems that support civilized life. From entertainment to traffic to waste management, SysOps utilize either
+      Virtual
+
+      Intelligence software (VIs) or manually maintain code. Long hours of staring at code and constant need to keep
+      systems
+
+      up-to-date, running, and protected from security breaches typically make paranoid or uneasy individuals who
+      romanticize
+
+      seemingly mundane events, tasks, and social situations.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I'm always fantasizing about someone that I feel I have no chance with.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I constantly make jokes to hide my social awkwardness.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I always enjoy a good puzzle.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I am always reminding people that our systems are one computer worm away from bringing down the entire
+      galactic civilization.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I am always over-exaggerating.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I have very little patience and hate to repeat myself.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I believe VIs are living creatures and should have rights.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>Before I meet someone for the first time, I spend countless hours finding our everything I can about them on
+      the Exonet.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Aspiration. I’m determined to make something of myself. (Any)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Power. Society is one large system that needs to be fixed. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Structure. Progress is made by following rules and regulations. (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Friendship. Money and possessions aren't as important and someone who has your back. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Logic. Emotions are imperfect, every problem can be solved by using math and logic. (Neutral)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Freedom. I am a free spirit — no one tells me what to do. (Chaotic)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I want to create a true AI.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I have a collection of valuable pop-culture artifacts that are worth a fortune.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I want to make my family proud.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I stole secrets from a local government or organization. They're coming after me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>My laziness caused the death of innocent people. I will never make that mistake again.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I want full transparency from every government entity and organization.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I can be easily swayed with flattery and a pretty face.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I’m always trying to hack into secure systems, which often lands me in jail.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I'm certain no one could ever hack a system I've hardened.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I watch a LOT of (inclusive, ethically produced) porn.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I get very jealous of anyone who is better than me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Hmm...what? Oh sorry, I got lost in thought. Where are we?</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sysop
+  advancement:
+    - _id: KKc3XtV33Bp0z96X
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:hacking
+          - tool:shipEws
+          - skills:ele
+          - skills:inv
+        choices: []
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '1000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sysop
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ElR31YhNhnOZMzy6'

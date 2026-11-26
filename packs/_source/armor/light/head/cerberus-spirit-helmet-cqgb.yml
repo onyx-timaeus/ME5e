@@ -1,0 +1,75 @@
+_id: CQgBL8Idy4xfZ11P
+name: Cerberus Spirit Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Spirit armor is worn by Cerberus Phantoms fortunate enough to be biotic or for those who are skilled enough
+      to use highly technical attacks. The armor has small gains for shield strength and regeneration, but where it
+      truly shines is in its capacity to amplify biotic amps and omni-tools. These attacks hit significantly harder and
+      more often, allowing the Phantom to dismantle heavily-armored targets.</em></p><ul>
+
+      <li>When you roll a 1 or a 2 on a damage die for an attack you make with a biotic or tech power, you
+
+      can reroll the die and must use the new roll, even if the new roll is a 1 or a 2.</li>
+
+      </ul><p><strong>Armor set:</strong> cerberus-spirit</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cerberus-spirit-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 38250
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: cerberus-spirit
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cerberus-spirit-helmet
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!CQgBL8Idy4xfZ11P'

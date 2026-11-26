@@ -1,0 +1,110 @@
+_id: 1DcuMxAA51HQkRYO
+name: Drone
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>As an Action, spend 1 tech point to summon one of the following drones: assault, combat, defense, disruption,
+      recon, or rocket.
+
+      The stat blocks for the drones can be found in the <nuxt-link to="/bestiary">bestiary</nuxt-link>.</p>
+
+      <p>When summoned, the drone has additional hit points equal to twice your engineer level. Whenever the drone makes
+      a saving
+
+      throw, damage or healing roll, add your proficiency bonus to the roll. Whenever the drone attacks, apply your
+      proficiency bonus
+
+      instead of the drone's to the roll.</p>
+
+      <p>You have complete control over the drone. Any hacking attempts on the drone are rolled against your
+      Intelligence,
+
+      not the drone's. The drone has its own turn in the initiative order, which occurs immediately following your
+      turn.</p>
+
+      <p>The drone lasts 1 minute or until its hit points become 0 or lower.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: drone
+  requirements: Engineer 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    Mz1K59mPqF0AxAfY:
+      _id: Mz1K59mPqF0AxAfY
+      type: utility
+      name: Drone
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: drone
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1DcuMxAA51HQkRYO'

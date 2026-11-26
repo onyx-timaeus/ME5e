@@ -1,0 +1,183 @@
+_id: 3rwUYWFTLvE6b5LO
+name: Pheromone Spray
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>A spray of chemical pheromones lets you convince a beast that you mean it no harm. Choose an organic creature
+      that you can see
+
+      within range. It must see you and be capable of smelling. If the creature's Intelligence is 4 or higher, the power
+      fails.
+
+      Otherwise, the beast must succeed on a Wisdom saving throw or be <em>charmed</em> by you for the ability's
+      duration.
+
+      If you or one of your companions harms the creature, the effect ends.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 2nd level or higher, you can
+      affect one additional
+
+      creature for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Loyalty.</strong> If you successfully use this ability
+      on a creature for 30 days in a row, the creature develops a fierce, chemically-induced sense of loyalty to you and
+      remains charmed by you indefinitely.</li><li><strong>Aggression.</strong> You are able to modify the pheromone
+      cocktail to send creatures into a frenzy. When you use this ability, you may choose to frenzy creatures instead of
+      charming them. A creature that becomes frenzied must use its movement to move towards the nearest creature and
+      attack them if able. A frenzied creature may repeat its save at the end of each of its turns.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: pheromone-spray
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '24'
+    units: hour
+    concentration: false
+  range:
+    value: '12'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    Cm46d5HxHUcWomRR:
+      _id: Cm46d5HxHUcWomRR
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: W5wNnv3FtOqdt40O
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: W5wNnv3FtOqdt40O
+    name: 'Pheromone Spray: Charmed'
+    img: icons/svg/aura.svg
+    changes: []
+    statuses:
+      - charmed
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!3rwUYWFTLvE6b5LO.W5wNnv3FtOqdt40O'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: pheromone-spray
+    classes:
+      - engineer
+      - musician
+      - sentinel
+      - infiltrator
+      - tracker
+      - explorer
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3rwUYWFTLvE6b5LO'

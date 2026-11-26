@@ -1,0 +1,530 @@
+{
+  "id": "me5e",
+  "title": "Mass Effect 5e",
+  "description": "Mass Effect 5e (n7.world) for Foundry Virtual Tabletop: biotic, tech and combat powers, shields, barrier, tech armor, primers & detonators, weapon heat \u2014 built on the dnd5e engine. Unofficial fan project, not affiliated with EA or BioWare.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13.347",
+    "verified": "14"
+  },
+  "url": "https://github.com/onyx-timaeus/me5e",
+  "manifest": "https://github.com/onyx-timaeus/me5e/releases/latest/download/system.json",
+  "download": "https://github.com/onyx-timaeus/me5e/releases/download/v0.1.0/me5e.zip",
+  "authors": [
+    {
+      "name": "Onyx Timaeus",
+      "url": "https://github.com/onyx-timaeus",
+      "flags": {}
+    },
+    {
+      "name": "Atropos & dnd5e contributors (dnd5e engine)",
+      "url": "https://github.com/foundryvtt/dnd5e",
+      "flags": {}
+    }
+  ],
+  "esmodules": [
+    "me5e.mjs"
+  ],
+  "styles": [
+    "me5e.css"
+  ],
+  "documentTypes": {
+    "ActiveEffect": {
+      "enchantment": {}
+    },
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "details.biography.value",
+          "details.biography.public",
+          "bastion.description"
+        ]
+      },
+      "encounter": {
+        "htmlFields": [
+          "description.full",
+          "description.summary"
+        ]
+      },
+      "group": {
+        "htmlFields": [
+          "description.full",
+          "description.summary"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "details.biography.value",
+          "details.biography.public"
+        ]
+      },
+      "vehicle": {
+        "htmlFields": [
+          "details.biography.value",
+          "details.biography.public"
+        ]
+      }
+    },
+    "ChatMessage": {
+      "bastionAttack": {},
+      "bastionTurn": {},
+      "request": {},
+      "rest": {},
+      "turn": {},
+      "usage": {}
+    },
+    "Item": {
+      "weapon": {
+        "filePathFields": {
+          "activities.*.img": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "description.value",
+          "description.chat",
+          "unidentified.description"
+        ]
+      },
+      "equipment": {
+        "filePathFields": {
+          "activities.*.img": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "description.value",
+          "description.chat",
+          "unidentified.description"
+        ]
+      },
+      "consumable": {
+        "filePathFields": {
+          "activities.*.img": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "description.value",
+          "description.chat",
+          "unidentified.description"
+        ]
+      },
+      "tool": {
+        "filePathFields": {
+          "activities.*.img": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "description.value",
+          "description.chat",
+          "unidentified.description"
+        ]
+      },
+      "loot": {
+        "htmlFields": [
+          "description.value",
+          "description.chat",
+          "unidentified.description"
+        ]
+      },
+      "race": {
+        "filePathFields": {
+          "advancement.*.icon": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "advancement.*.hint",
+          "description.value",
+          "description.chat"
+        ]
+      },
+      "background": {
+        "filePathFields": {
+          "advancement.*.icon": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "advancement.*.hint",
+          "description.value",
+          "description.chat"
+        ]
+      },
+      "class": {
+        "filePathFields": {
+          "advancement.*.icon": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "advancement.*.hint",
+          "description.value",
+          "description.chat"
+        ]
+      },
+      "subclass": {
+        "filePathFields": {
+          "advancement.*.icon": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "advancement.*.hint",
+          "description.value",
+          "description.chat"
+        ]
+      },
+      "spell": {
+        "filePathFields": {
+          "activities.*.img": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "description.value",
+          "description.chat"
+        ]
+      },
+      "feat": {
+        "filePathFields": {
+          "activities.*.img": [
+            "IMAGE"
+          ],
+          "advancement.*.icon": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "advancement.*.hint",
+          "description.value",
+          "description.chat"
+        ]
+      },
+      "container": {
+        "htmlFields": [
+          "description.value",
+          "description.chat",
+          "unidentified.description"
+        ]
+      },
+      "backpack": {
+        "htmlFields": [
+          "description.value",
+          "description.chat",
+          "unidentified.description"
+        ]
+      },
+      "facility": {
+        "filePathFields": {
+          "activities.*.img": [
+            "IMAGE"
+          ]
+        },
+        "htmlFields": [
+          "description.value",
+          "description.chat"
+        ]
+      }
+    },
+    "JournalEntryPage": {
+      "class": {
+        "htmlFields": [
+          "details.value",
+          "details.additionalHitPoints",
+          "description.additionalTraits",
+          "description.additionalEquipment",
+          "description.subclass"
+        ]
+      },
+      "map": {},
+      "rule": {
+        "htmlFields": [
+          "tooltip"
+        ]
+      },
+      "spells": {},
+      "subclass": {
+        "htmlFields": [
+          "details.value"
+        ]
+      }
+    },
+    "RegionBehavior": {
+      "dnd5e.difficultTerrain": {},
+      "dnd5e.rotateArea": {}
+    }
+  },
+  "packs": [
+    {
+      "name": "classes",
+      "label": "Classes",
+      "system": "me5e",
+      "path": "packs/classes",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "subclasses",
+      "label": "Subclasses",
+      "system": "me5e",
+      "path": "packs/subclasses",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "classfeatures",
+      "label": "Class Features",
+      "system": "me5e",
+      "path": "packs/classfeatures",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "species",
+      "label": "Species",
+      "system": "me5e",
+      "path": "packs/species",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "speciestraits",
+      "label": "Species Traits & Options",
+      "system": "me5e",
+      "path": "packs/speciestraits",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "backgrounds",
+      "label": "Backgrounds",
+      "system": "me5e",
+      "path": "packs/backgrounds",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "feats",
+      "label": "Feats",
+      "system": "me5e",
+      "path": "packs/feats",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "powers",
+      "label": "Powers",
+      "system": "me5e",
+      "path": "packs/powers",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "weapons",
+      "label": "Weapons",
+      "system": "me5e",
+      "path": "packs/weapons",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armor",
+      "label": "Armor",
+      "system": "me5e",
+      "path": "packs/armor",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "gear",
+      "label": "Gear",
+      "system": "me5e",
+      "path": "packs/gear",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "mods",
+      "label": "Mods",
+      "system": "me5e",
+      "path": "packs/mods",
+      "type": "Item",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rules",
+      "label": "Rules",
+      "system": "me5e",
+      "path": "packs/rules",
+      "type": "JournalEntry",
+      "private": false,
+      "banner": null,
+      "flags": {},
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Mass Effect 5e",
+      "sorting": "m",
+      "color": "#1b3a5c",
+      "packs": [
+        "rules"
+      ],
+      "folders": [
+        {
+          "name": "Characters",
+          "sorting": "m",
+          "color": "#21456d",
+          "packs": [
+            "classes",
+            "subclasses",
+            "classfeatures",
+            "species",
+            "speciestraits",
+            "backgrounds",
+            "feats"
+          ]
+        },
+        {
+          "name": "Powers",
+          "sorting": "m",
+          "color": "#3a2f7a",
+          "packs": [
+            "powers"
+          ]
+        },
+        {
+          "name": "Equipment",
+          "sorting": "m",
+          "color": "#2f5d50",
+          "packs": [
+            "weapons",
+            "armor",
+            "gear",
+            "mods"
+          ]
+        }
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json",
+      "flags": {}
+    },
+    {
+      "lang": "en",
+      "name": "English (ME5e)",
+      "path": "lang/en-me5e.json",
+      "flags": {}
+    }
+  ],
+  "media": [
+    {
+      "type": "setup",
+      "url": "systems/me5e/ui/me5e/dnd5e-repo.jpg",
+      "thumbnail": "systems/me5e/ui/me5e/dnd5e-thumbnail.jpg"
+    }
+  ],
+  "socket": true,
+  "grid": {
+    "distance": 2,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "attributes.hp",
+  "background": "systems/me5e/ui/me5e/dnd5e-background.webp",
+  "flags": {
+    "me5e": {
+      "sourceBooks": {
+        "ME5e PM": "ME5E.Source.PlayersManual",
+        "ME5e HB": "ME5E.Source.Homebrew"
+      }
+    },
+    "needsMigrationVersion": "5.3.0",
+    "compatibleMigrationVersion": "0.8"
+  },
+  "bugs": "https://github.com/onyx-timaeus/me5e/issues",
+  "readme": "https://github.com/onyx-timaeus/me5e/blob/main/README.md",
+  "license": "LICENSE.txt"
+}

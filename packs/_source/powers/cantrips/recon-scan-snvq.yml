@@ -1,0 +1,145 @@
+_id: snvq5dbTqyhI77RR
+name: Recon Scan
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Using a specially built radar, you sent a powered sonar pulse out in an area around you. When you do so, you
+      learn the
+
+      exact location of all Small and larger creatures and their numbers. Creatures that are revealed by the scan appear
+      as
+
+      moving blips on you and your allies' radars, continuing to reveal their location for 1 minute after being scanned.
+      Enemies
+
+      scanned this way have disadvantage on Dexterity (Stealth) checks, while you and your allies have advantage on
+      Wisdom (Perception) checks to find them.</p>
+
+      <p>You can use this ability 3 times. After that, the radar needs time to recharge, and it cannot be used until the
+      end of a long rest.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one
+      advanced version.</em></p><ul><li><strong>Combat Scan.</strong> You tweak your radar to be more precise. You may
+      still use Recon Scan in the standard way. Alternatively, you may use this advancement to target 1 creature within
+      range. On a success, you learn up to three of the following things of your choice about the creature: damage
+      Vulnerabilities it has, if any; damage Resistances, if it has any; its Armor Class, whether it can cast biotic,
+      tech or combat powers, its movement speed, and the types it has.</li><li><strong>Tracker's Senses.</strong> After
+      scanning the area, the pulse doesn't only scan living creatures, but will highlight footprints, no matter how
+      faint, and reveal them to the caster. When they do, you have advantage on Wisdom (Survival) checks to follow
+      creatures whose footprints are revealed by this, and you are able to identify any known species' footprints among
+      them, sentient or not, synthetic or organic.</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: recon-scan
+  activation:
+    type: action
+    value: 1
+    condition: Replaces one attack
+  duration:
+    value: '1'
+    units: minute
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '60'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: '3'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    OOV05u4Q86Ioeu7W:
+      _id: OOV05u4Q86Ioeu7W
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: Replaces one attack
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: recon-scan
+    classes:
+      - tracker
+    tags:
+      - debuff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!snvq5dbTqyhI77RR'

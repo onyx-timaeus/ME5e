@@ -1,0 +1,128 @@
+_id: 5JI1YrXIYJ6OZ8Ud
+name: Techno
+type: subclass
+img: icons/tools/instruments/harp-yellow-teal.webp
+system:
+  description:
+    value: >-
+      <p>You embrace modernity. Your music is loud and bombastic, cutting edge and hip. People flock to watch your
+      presentations,
+
+      and you've learned to integrate various displays of technical prowess that dazzle the mind, sometimes
+      forever.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.tl316oZtV5wveDLC]{Holo-Dancer}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.cGreUP91TgrrVLjA]{Feedback}</li><li>11th:
+      @UUID[Compendium.me5e.classfeatures.Item.6v4gG9TpvSOqxHkv]{Voice of the Night}</li><li>17th:
+      @UUID[Compendium.me5e.classfeatures.Item.FLF6uncT517AX4X2]{Strobe}</li><li>20th:
+      @UUID[Compendium.me5e.classfeatures.Item.KxuS7GJINgAmmxLz]{Inspire the Revolution}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: techno
+  classIdentifier: musician
+  advancement:
+    - _id: WUMsr6J4AE1U8cox
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.tl316oZtV5wveDLC
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: qDt1DSBGOZuqanE7
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.cGreUP91TgrrVLjA
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: NyjVYV4UIbKy0jb0
+      type: ItemGrant
+      level: 11
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.6v4gG9TpvSOqxHkv
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: DEZKx06lSA0QwVqo
+      type: ItemGrant
+      level: 17
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.FLF6uncT517AX4X2
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: NmdgiUULVLOX4H1q
+      type: ItemGrant
+      level: 20
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.KxuS7GJINgAmmxLz
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: techno
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5JI1YrXIYJ6OZ8Ud'

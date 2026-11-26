@@ -1,0 +1,135 @@
+_id: eH1NoRYdiRv7rjQG
+name: Omni-gel
+type: consumable
+img: icons/consumables/potions/vial-cork-empty.webp
+system:
+  description:
+    value: >-
+      <p>Omni-gel is a technological material that can be obtained by breaking down unwanted items, such as weapons,
+      armor, and
+
+      upgrades. Doing so will usually give an amount of omni-gel based on the item that was dismantled.</p>
+
+      <thead>
+
+      <tr>
+
+      <th style="text-align:left">Equipment</th>
+
+      <th style="text-align:center">Yield</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td style="text-align:left">Mods</td>
+
+      <td style="text-align:center">1</td>
+
+      </tr>
+
+      <tr>
+
+      <td style="text-align:left">Tools &amp; Kits</td>
+
+      <td style="text-align:center">1</td>
+
+      </tr>
+
+      <tr>
+
+      <td style="text-align:left">Heavy Pistols, SMGs, &amp; Melee Weapons</td>
+
+      <td style="text-align:center">3</td>
+
+      </tr>
+
+      <tr>
+
+      <td style="text-align:left">Helmets</td>
+
+      <td style="text-align:center">3</td>
+
+      </tr>
+
+      <tr>
+
+      <td style="text-align:left">Arm &amp; Leg Armor</td>
+
+      <td style="text-align:center">3</td>
+
+      </tr>
+
+      <tr>
+
+      <td style="text-align:left">Chest Armor</td>
+
+      <td style="text-align:center">6</td>
+
+      </tr>
+
+      <tr>
+
+      <td style="text-align:left">Assault Rifles, Shotguns, &amp; Sniper Rifles</td>
+
+      <td style="text-align:center">6</td>
+
+      </tr>
+
+      <tr>
+
+      <td style="text-align:left">Heavy Weapons</td>
+
+      <td style="text-align:center">10</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: omni-gel
+  quantity: 1
+  weight:
+    value: 0.5
+    units: kg
+  price:
+    value: 1000
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+    autoDestroy: true
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: omni-gel
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!eH1NoRYdiRv7rjQG'

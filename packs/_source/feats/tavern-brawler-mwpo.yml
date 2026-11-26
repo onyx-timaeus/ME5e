@@ -1,0 +1,67 @@
+_id: mwPoSMWcQ7oAwV3L
+name: Tavern Brawler
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: <p><em>+1 Strength or Constitution, improved improvised weapons</em></p><p>Player's Handbook, p. 170</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tavern-brawler
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 5peizri4kKoEc7n8
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 1
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked:
+          - dex
+          - int
+          - wis
+          - cha
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tavern-brawler
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!mwPoSMWcQ7oAwV3L'

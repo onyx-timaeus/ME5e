@@ -1,0 +1,55 @@
+_id: 673IeC5Pn2OavLR6
+name: Lock On
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Your nerves have become more steeled when holding your ground against a potential horde, allowing you to focus
+      your
+
+      aim better against the victims of your wrath.</p>
+
+      <p>At 15th level, whenever you're using Hold Your Ground or attacking with an SMG, all of your attacks this round
+
+      will gain a +1 to hit and +1d4 to damage rolls.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lock-on
+  requirements: Legionnaire 15
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 15
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lock-on
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!673IeC5Pn2OavLR6'

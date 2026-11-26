@@ -1,0 +1,106 @@
+_id: wFtMgY16B9hvzpsn
+name: Serrice Rimebane Armor
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Chest plating with auxiliary power cells that defrost spots of crystalline ice caused by cryo rounds on
+      impact.</em></p><ul>
+
+      <li>Resistance to cold damage.</li>
+
+      <li>Immunity from the frozen condition.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: serrice-rimebane-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 55250
+    denomination: cr
+  rarity: rare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects:
+  - _id: ERU4LViYBLDtrKif
+    name: Serrice Rimebane Armor
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: cold
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!wFtMgY16B9hvzpsn.ERU4LViYBLDtrKif'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: serrice-rimebane-armor
+    manufacturer: serrice-council
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!wFtMgY16B9hvzpsn'

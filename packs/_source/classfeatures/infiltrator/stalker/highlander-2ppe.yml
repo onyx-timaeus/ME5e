@@ -1,0 +1,102 @@
+_id: 2ppepqy5ijg6bWzS
+name: Highlander
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>The Night Stalkers always begin their development by having extra holsters to be easily attachable on their
+      armor of
+
+      choosing to carry more equipment to be out in the wilderness for longer.</p>
+
+      <p>At 3rd level, your maximum grenade capacity increases by 2.</p>
+
+      <p>As a Bonus Action, you may throw a Grenade or Mine to a point within 12 meters of you. This
+
+      Grenade or Mine is not primed to explode. It is treated as an explosive object, and may be detonated using your
+
+      Remote Detonation feature.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: highlander
+  requirements: Stalker 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    HMcE3wcclIP0mjFB:
+      _id: HMcE3wcclIP0mjFB
+      type: utility
+      name: Highlander
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: highlander
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2ppepqy5ijg6bWzS'

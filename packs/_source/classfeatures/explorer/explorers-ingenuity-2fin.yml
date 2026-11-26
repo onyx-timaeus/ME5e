@@ -1,0 +1,58 @@
+_id: 2FIn1hd4Lv0O0usy
+name: Explorer's Ingenuity
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Your quick thinking lets you apply creative solutions to incoming problems. At 3rd level, select one of your
+      saving
+
+      throws that isn't Intelligence. You may add your Intelligence modifier to that saving throw if you'd be affected
+      by an
+
+      effect you can see. At 7th, 11th, 15th and 19th level, you select another non-Intelligence saving throw to
+
+      apply your modifier to. At 11th level, you can spend a reaction to also grant this benefit to an ally within
+
+      10 meters of your position that you can see.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: explorers-ingenuity
+  requirements: Explorer 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: explorers-ingenuity
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2FIn1hd4Lv0O0usy'

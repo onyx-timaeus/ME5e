@@ -1,0 +1,50 @@
+_id: 6BAYnFLclk0ZjpgS
+name: Hacking Tools
+type: tool
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: |-
+      <p>A port-cable fabricator (includes schematics for all 238 Human USB standards!), a library of
+      security counter-measure scripts, and an air-gapped computer interface.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hacking-tools
+  quantity: 1
+  weight:
+    value: 0.5
+    units: kg
+  price:
+    value: 5000
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: kit
+    baseItem: hacking
+  ability: int
+  proficient: null
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hacking-tools
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!6BAYnFLclk0ZjpgS'

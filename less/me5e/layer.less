@@ -1,0 +1,112 @@
+/* ------------------------------------------ */
+/*  Mass Effect 5e layer                       */
+/* ------------------------------------------ */
+
+:root {
+  --me5e-shield: #3da9fc;
+  --me5e-barrier: #8a5cf6;
+  --me5e-tech: #f59e0b;
+  --me5e-panel: rgba(16, 32, 52, 0.08);
+}
+
+/* Defenses panel (character sidebar & NPC header) */
+.dnd5e2 .me5e-defenses {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 8px;
+  margin: 6px 0;
+
+  &.npc { margin-top: 4px; }
+
+  .me5e-defense {
+    background: var(--me5e-panel);
+    border-radius: 4px;
+    padding: 3px 6px;
+
+    .label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: var(--font-size-11);
+      gap: 4px;
+    }
+
+    .value, .meter .label {
+      display: flex;
+      align-items: baseline;
+      gap: 3px;
+      font-size: var(--font-size-14);
+    }
+
+    input[type="number"] {
+      width: 3.5em;
+      height: auto;
+      padding: 0 2px;
+      text-align: center;
+      background: transparent;
+      border: none;
+      border-bottom: 1px dashed var(--dnd5e-color-gold, #9f9275);
+      font-weight: bold;
+      &::-webkit-inner-spin-button { display: none; }
+    }
+
+    .regen, .limit, .die { opacity: 0.75; font-size: var(--font-size-11); }
+  }
+
+  .shields {
+    grid-column: 1 / -1;
+    .meter {
+      position: relative;
+      height: 22px;
+      border-radius: 3px;
+      background: rgba(0, 0, 0, 0.25);
+      overflow: hidden;
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: var(--bar-percentage, 0%);
+        background: linear-gradient(90deg, #1b6fb3, var(--me5e-shield));
+        transition: width 250ms ease;
+      }
+      .label {
+        position: relative;
+        justify-content: center;
+        height: 100%;
+        color: #fff;
+        input { color: #fff; border-bottom-color: rgba(255, 255, 255, 0.5); }
+      }
+    }
+  }
+
+  .barrier .value input { color: var(--me5e-barrier); }
+  .tech-armor .value input { color: var(--me5e-shield); }
+  .tech-points .value input { color: var(--me5e-tech); }
+}
+
+/* Chat: detonations & defense summaries */
+.me5e-detonation {
+  h3 { margin: 0 0 4px; font-size: var(--font-size-14); }
+  ol { margin: 0; padding-left: 1.2em; }
+  li { margin-bottom: 4px; }
+  img { vertical-align: middle; border: none; }
+  .hint { opacity: 0.7; font-size: var(--font-size-11); }
+}
+
+.me5e-defense-log ul {
+  margin: 0;
+  padding-left: 1.1em;
+  font-size: var(--font-size-12);
+}
+
+/* Species information list */
+.me5e-species-info {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 10px;
+  dt { font-weight: bold; }
+  dd { margin: 0; }
+}
+
+/* Item sheet armor fields */
+.me5e-armor-fields { margin-top: 8px; }

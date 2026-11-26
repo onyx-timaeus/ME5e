@@ -1,0 +1,55 @@
+_id: l6TeBj2He4PApDM4
+name: Voice Modulator
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Includes an advanced audio processing package that allows unprecedented clarity and resonance for spoken
+      communication.</em></p><p>+2 to Persuasion and Intimidation checks</p><p><strong>Mod slot:</strong> Armor
+      (head)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: voice-modulator
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 12000
+    denomination: cr
+  rarity: common
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: voice-modulator
+    mod:
+      type: armor
+      placement: head
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!l6TeBj2He4PApDM4'

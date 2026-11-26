@@ -1,0 +1,80 @@
+_id: CJK3rvSliG5dGO8u
+name: Rend
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>With months upon months of meditation, the Cardinal's own biotics manifest into their own set of unique blades
+
+      that come from free hands, like omni-weapons do.</p>
+
+      <p>At 3rd level, you gain the &quot;Cardinal Blades&quot;, a set of unique blades emitted from your own biotic
+      energy, coming from
+
+      your specially crafted gauntlets that have been passed down to you from within your clan, from generation to
+      generation.</p>
+
+      <h4>Cardinal Blades</h4>
+
+      <p><strong>Melee Weapon</strong></p>
+
+      <ul>
+
+      <li><em>Damage</em>: 1d10 Slashing</li>
+
+      <li><em>Range</em>: 2 meters</li>
+
+      <li><em>Properties</em>: Versatile (2d6), Finesse, Special</li>
+
+      </ul>
+
+      <p>On a killing blow with this weapon, you gain 1 Focus Point. You cannot raise your Focus Points past your
+      current
+
+      maximum with this weapon. Attacks with this weapon will add your current Focus Points to this melee weapon's
+
+      attack and damage rolls.</p>
+
+      <p>Like Omni-weapons, drawing one/them is a free action. Having this weapon equipped does not require a weapon
+      slot.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: rend
+  requirements: Cardinal 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: rend
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!CJK3rvSliG5dGO8u'

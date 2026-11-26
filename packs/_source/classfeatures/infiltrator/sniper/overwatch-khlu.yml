@@ -1,0 +1,107 @@
+_id: khLunHkQzBkwZrvp
+name: Overwatch
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 13th level, you've become attuned to monitoring the movements of the battlefield, taking advantage of
+
+      when enemies break cover.</p>
+
+      <p>At the end of each of your turns, you may ready the following action. Choose up to 5 creatures you can see that
+      are behind
+
+      half or three-quarter cover. Until the start of your next turn, if any of those creatures move into an area
+      providing
+
+      no cover, you may use your reaction to make a ranged weapon attack targeting that creature. This attack can
+      benefit from
+
+      your Sneak Attack even if you have already used it this turn, but you can't use your Sneak Attack against the same
+      target
+
+      more than once in a turn.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: overwatch
+  requirements: Sniper 13
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    tFxOmUcIVsCUQs0g:
+      _id: tFxOmUcIVsCUQs0g
+      type: utility
+      name: Overwatch
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 13
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: overwatch
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!khLunHkQzBkwZrvp'

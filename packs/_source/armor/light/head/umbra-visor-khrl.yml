@@ -1,0 +1,72 @@
+_id: KHRLWVTlcejsA3nF
+name: Umbra Visor
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>A next-generation night-vision device that assists targeting. By detecting the focal point of the wearer's
+      eyes and enhancing the image at that location, the visor helps direct a biotic power or a shot from an omni-tool
+      exactly where the wearer is looking.</em></p><ul>
+
+      <li>You gain a +2 bonus to power attack rolls and to the saving throw DCs of your powers.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: umbra-visor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 46750
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: umbra-visor
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!KHRLWVTlcejsA3nF'

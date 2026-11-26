@@ -1,0 +1,100 @@
+_id: 7mm0tpPFUdcQGFvg
+name: Biotic Split
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>At 11th level, when you cast a power that targets only one creature, you can target a second creature in range
+      with the same power. To be eligible, a power must be incapable of targeting more than one creature at the
+      power’s current level. You can only use Biotic Split once on a power when you cast it.</p>
+      <p>You may use this feature a number of times between short rests equal to your proficiency bonus.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-split
+  requirements: Adept 11
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '@prof'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    VV3xOyxEnImCIGM8:
+      _id: VV3xOyxEnImCIGM8
+      type: utility
+      name: Biotic Split
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 11
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-split
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!7mm0tpPFUdcQGFvg'

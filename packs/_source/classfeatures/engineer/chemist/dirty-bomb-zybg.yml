@@ -1,0 +1,121 @@
+_id: ZyBg6rPoCjHGXk2Q
+name: Dirty Bomb
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You devise a recipe and blueprint for an explosive full of all your best ideas, as well a special launcher for
+      it.
+
+      Starting at 18th level, you have created 1 Dirty Bomb, and gain the knowledge and capabilities to create more
+
+      with time and resources.</p>
+
+      <p>As an action, you fire off a heavy charge full of toxins at a point within 40 meters of you. It
+
+      explodes upon impact, creating a large cloud of toxic gas and raining down acidic rain upon all creatures in a
+
+      cylinder with a radius of 12 meters, and a height of 20 meters.</p>
+
+      <p>All creatures inside the area upon impact must make a Dexterity saving throw, taking 12d6 acid damage on a
+      fail,
+
+      or half as much on a success. Creatures starting their turn inside the cloud must make a Constitution saving
+      throw.
+
+      On a failure, they gain a level of exhaustion and take 5d6 poison damage.</p>
+
+      <p>Once you use this ability, you can create another Dirty Bomb at using 20 omni-gel and 24 hours of downtime. You
+      may only
+
+      carry one Dirty Bomb on you at a time.</p>
+
+      <p>If authorities catch you with the Dirty Bomb, you will be arrested for crimes against sentient life.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: dirty-bomb
+  requirements: Chemist 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities:
+    ScVvlLFB61hsu7OK:
+      _id: ScVvlLFB61hsu7OK
+      type: utility
+      name: Dirty Bomb
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: dirty-bomb
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ZyBg6rPoCjHGXk2Q'

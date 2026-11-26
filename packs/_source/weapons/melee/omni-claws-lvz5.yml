@@ -1,0 +1,149 @@
+_id: LvZ5VZe75vjKAf35
+name: Omni-Claws
+type: weapon
+img: icons/weapons/swords/sword-guard-steel-blue.webp
+system:
+  description:
+    value: |-
+      <p>Drawing the Omni-claws is a free action. Having these weapons equipped does not require a weapon slot.</p>
+      <p>These weapons come in a set of two, and are activated with the same free action.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: omni-claws
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 9000
+    denomination: cr
+  rarity: common
+  type:
+    value: melee
+    baseItem: ''
+  damage:
+    base:
+      number: 1
+      denomination: 6
+      bonus: ''
+      types:
+        - slashing
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: null
+    long: null
+    reach: null
+    units: m
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  properties:
+    - lgt
+    - fin
+    - spc
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    8l7o0wzBr8ZvUdB3:
+      _id: 8l7o0wzBr8ZvUdB3
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: omni-claws
+    heat: 0
+    slots: 0
+    manufacturer: ''
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!LvZ5VZe75vjKAf35'

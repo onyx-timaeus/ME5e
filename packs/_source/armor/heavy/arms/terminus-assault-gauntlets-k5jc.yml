@@ -1,0 +1,74 @@
+_id: K5JcIUOn6PLb3fMF
+name: Terminus Assault Gauntlets
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Terminus Armor is environmentally sealed with an independent air supply for use in space and extreme
+      planetary conditions. Its onboard microframe computer runs a suite of battle management software. To prevent
+      detection by passive thermal sensors, body heat is channeled to the base of the feet and dispersed into the
+      ground.</em></p><ul>
+
+      <li>+1 bonus to melee attack and damage rolls</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
+      terminus-assault</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: terminus-assault-gauntlets
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 21975
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: terminus-assault
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: terminus-assault-gauntlets
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!K5JcIUOn6PLb3fMF'

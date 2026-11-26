@@ -1,0 +1,134 @@
+_id: 5pl0U8jxqpQ59Vps
+name: Nanobreaker
+type: subclass
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p>Your body has been imrpoved by the use of nanotechnology. You can do things with your naked body people in
+      power armor
+
+      carrying heavy weapons would only dream off. And when they ask what that power is, all you need to is say...
+      &quot;Nanomachines, son.&quot;</p>
+
+      <p><strong>Restricted to Organics</strong>: This subclass is thematically only available to organic species.
+      Consult with your GM about waiving this restriction.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.bgVdSatmjm0AsQ8H]{Nanite Armor}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.YlJh1mm7K9Tl157Q]{Nanite Combat}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.ZlTBXvHj6QKoDCgu]{Nano Shielding}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.S64e9MBdaJkW0lo0]{Hardened}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.NwzIJU2hFrG7q841]{Tank Through}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.k1uMgSWs9bIaaAwY]{Nanite Apotheosis}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: nanobreaker
+  classIdentifier: soldier
+  advancement:
+    - _id: 99tHNtMPT6jXRFUr
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.bgVdSatmjm0AsQ8H
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.YlJh1mm7K9Tl157Q
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: C0vHGJmpbttVbPgW
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.ZlTBXvHj6QKoDCgu
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 4HVEmJ22S4RyMpRK
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.S64e9MBdaJkW0lo0
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: HQTbUGFjf12PJ39X
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.NwzIJU2hFrG7q841
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: RUAQIyF2HsAoimJx
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.k1uMgSWs9bIaaAwY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: nanobreaker
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5pl0U8jxqpQ59Vps'

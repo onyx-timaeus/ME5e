@@ -1,0 +1,60 @@
+_id: Mf0SMyxCwytMRNcC
+name: Amplify
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Your energies now adversely affect your victim's fortitude, allowing for other comrades to go in for the kill
+      with ease.</p>
+
+      <p>At 10th level, any creature you hit with Volt and they fail their dexterity saving throw, they will also be
+      afflicted
+
+      to take additional damage equal to your Wisdom modifier for the next 3 attacks against them. The maximum duration
+      this
+
+      effect can last is until the end of your next turn.</p>
+
+      <p>Additionally, your Volt may be upcasted by spending 2 Focus Points to cast the Volt version of Overload at 2nd
+      level.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: amplify
+  requirements: Cardinal 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: amplify
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Mf0SMyxCwytMRNcC'

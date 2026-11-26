@@ -1,0 +1,53 @@
+_id: NFsGEr58V3ZuKFsM
+name: Saboteur's Touch
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you always have the sabotage power prepared (it does not count against your list of prepared
+      powers). Preparing the advanced
+
+      version of the power counts as one power, not two.</p>
+
+      <p>You can cast sabotage as a bonus action or as a reaction to a ranged weapon attack you can see.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: saboteurs-touch
+  requirements: Saboteur 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: saboteurs-touch
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!NFsGEr58V3ZuKFsM'

@@ -1,0 +1,459 @@
+_id: vivoKP1RFkTa9oZ7
+name: Scholar
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Medicine, Science</p>
+
+      <p><strong>Equipment</strong>. A VI that assists in looking up, recalling, storing information. It is intelligent
+      enough to have conversations
+
+      with, providing a sounding board for your ideas and hypotheses. Additionally, you have 2,000 credits.</p>
+
+      <p><strong>Feature: Researcher</strong>. When you attempt to learn or recall information, if you do not know it
+      immediately, you often
+
+      know where and from whom you can obtain it. Usually, this information comes from the exonet or other learned
+      person or
+
+      creature, Your GM might rule that the knowledge you seek is secreted away in an almost inaccessible place, or that
+      it
+
+      simply cannot be found.</p>
+
+      <p><strong>Specialty</strong>. To determine the nature of your scholarly training, roll a d8 or choose from the
+      options in the table below.
+
+      You gain a tool proficiency based on your choice.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Field of Study</th>
+
+      <th>Proficiency</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Chemistry</td>
+
+      <td>Chemist's supplies or brewer's supplies</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Astronomy</td>
+
+      <td>Starship system (navigation)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Engineering</td>
+
+      <td>Tinker's tools</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Physics</td>
+
+      <td>Starship system (drive)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Computer Science</td>
+
+      <td>Starship system (EWS)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Biology</td>
+
+      <td>Medical kit</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>Philosophy</td>
+
+      <td>choose either one musical instrument or one gaming set</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>General Studies</td>
+
+      <td>choose either brewer's supplies, hacking tools, or starship system (SSC)</td>
+
+      </tr>
+
+      </tbody>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>Scholars are defined by their extensive studies, and their characteristics reflect this life of study. A
+      scholar values
+
+      knowledge highly — sometimes in its own right, sometimes as a means toward other ideals.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I use polysyllabic words that convey the impression of great erudition.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I’ve read every book about every scientific study — or I like to boast that I have.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I’m used to helping out those who aren’t as smart as I am, and I patiently explain anything and everything to
+      others.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>There’s nothing I like more than a good mystery.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I’m willing to listen to every side of an argument before I make my own judgment.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I … speak … slowly … when talking … to idiots, … which … almost … everyone … is … compared … to me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I am horribly, horribly awkward in social situations.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>I’m convinced that people are always trying to steal my secrets.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Knowledge. The path to power and self-improvement is through knowledge. (Neutral)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Beauty. What is beautiful points us beyond itself toward what is true. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Logic. Emotions must not cloud our logical thinking. (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>No Limits. Nothing should fetter the infinite possibility inherent in all existence. (Chaotic)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Power. Knowledge is the path to power and domination. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Self-Improvement. The goal of a life of study is the betterment of oneself. (Any)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>It is my duty to protect my students.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I have an ancient text or artifact that holds terrible secrets about the galaxy and must not fall into the
+      wrong hands.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I work to preserve a library, university, or specialized school.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>My life’s work is a series of articles related to a specific field.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I’ve been searching my whole life for the answer to a certain question.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I owe a powerful person a great debt for a piece of knowledge they provided.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I am easily distracted by the promise of information.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Most people scream and run when they see a thresher maw. I stop and take notes on its anatomy.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Unlocking an ancient mystery is worth the price of a civilization.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I overlook obvious solutions in favor of complicated ones.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I speak without really thinking through my words, invariably insulting others.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I can’t keep a secret to save my life, or anyone else’s.</td>
+
+      </tr>
+
+      </tbody>
+
+      <p></p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: scholar
+  advancement:
+    - _id: o6Dq7wwHunYl4htf
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - skills:med
+          - skills:sci
+        choices: []
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '2000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: scholar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!vivoKP1RFkTa9oZ7'

@@ -1,0 +1,141 @@
+_id: 4VK3iOPAn1QvEGBj
+name: Biotic Sphere
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>A shimmering barrier with 100 hit points extends out from you in a 6-meter sphere and moves with you, remaining
+      centered on
+
+      you and hedging out hostile creatures. If a hostile creature is within the sphere when you cast this power, it is
+      pushed
+
+      outside of the sphere's radius.</p>
+
+      <p>Any attack against a creature or targeted at a location within the sphere automatically hits the barrier
+      instead. The barrier
+
+      automatically fails any saving throws.</p>
+
+      <p>The barrier dissipates when it has 0 hit points. If an attack would deal more damage than the remaining hit
+      points of the
+
+      barrier, it soaks all of the damage and then dissipates.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 5th level, the barrier's
+      health increases by 50 hit points.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead
+      learn one advanced version.</em></p><ul><li><strong>Infuse Ammo.</strong> Friendly creatures inside the sphere add
+      1d6 force damage to all ranged weapon attacks against creatures outside of the sphere. This damage can detonate
+      primed targets.</li><li><strong>Armored.</strong> The sphere has resistance to bludgeoning, piercing, slashing,
+      and thunder damage, but only has 75 hit points.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-sphere
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '6'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 4
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    EXDInMb9byTICYp2:
+      _id: EXDInMb9byTICYp2
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-sphere
+    classes:
+      - adept
+    tags:
+      - protection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!4VK3iOPAn1QvEGBj'

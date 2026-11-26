@@ -1,0 +1,164 @@
+_id: nqDLVbwhIw1ZxINV
+name: Engi Knight
+type: subclass
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p>After the Morning War, the Geth were feared as the monsters in the darkness to Quarian children. One Quarian,
+      during
+
+      his pilgrimage was exposed to a video game called Galaxy of Fantasy, and was inspired to become the hero that
+      defended
+
+      the helpless against the Geth and beyond. He tinkered with his omni-tool for years to try and make his bladed
+      weapons
+
+      better than anything ever seen before, but two things were holding him back from realising the true potential of
+      his
+
+      vision; Power Optimisation and Stabilty.</p>
+
+      <p>It was impossible for a creature of flesh and bone to be able to master the fast corrections needed to stop his
+      Omni-tool
+
+      from overloading from extensive use, and a VI didn't seem to be enough for the task. In order to fix this problem,
+      he
+
+      had to turn to the most forbidden practices among his people; designing a new Artificial Intelligence for his
+      armor and
+
+      omni-tool.</p>
+
+      <p>&quot;While you were looking for gifts on your pilgrimage, I was studying the convergence of the blade and the
+      Omni-tool.&quot;</p>
+
+      <p>You can work with your GM to give your AI a personality if you wish, but given the amount of processing power
+      required
+
+      to optimise and stabilise your Omni-tool, it won't be any real assistance to tasks outside of combat, it'll just
+      be an
+
+      AI that can perform VI-level tasks or to simply talk to.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.dXvgQsBkvsEwO85o]{Powercasting}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.VgF1FYiaH7fT4ukY]{Tech Strike}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.zqViknpgDIY9vSYx]{Tech Avenger}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.FPc41uLM3Qp9rgQj]{Unnatural Reflexes}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.DvqvdJe1l3yl0Mfi]{Tech Obliteration}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.KNBiLOLBrOiQgMXu]{Tech Onslaught}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.JKxrifl5snMzGaqo]{Tech Annihilation}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: engi-knight
+  classIdentifier: soldier
+  advancement:
+    - _id: aKfCehM96qIxt27Q
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.dXvgQsBkvsEwO85o
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.VgF1FYiaH7fT4ukY
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: qj6mx5QhvwDZD3xY
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.zqViknpgDIY9vSYx
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.FPc41uLM3Qp9rgQj
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: swt98H6IwDmFJEVl
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.DvqvdJe1l3yl0Mfi
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: PXr9QxqbotBXI58B
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.KNBiLOLBrOiQgMXu
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: P1ptNQf7gLc1K6GB
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.JKxrifl5snMzGaqo
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: engi-knight
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!nqDLVbwhIw1ZxINV'

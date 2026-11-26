@@ -1,0 +1,330 @@
+_id: dXvgQsBkvsEwO85o
+name: Powercasting
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <h3>Casting powers</h3>
+
+      <p>The Engi Knight Powers table shows how many Tech Points you have to cast your powers of 1st level or higher. To
+      cast one
+
+      of these powers using the Engineer's power list, you must expend a number of Tech Points equal to the power's
+      level or
+
+      higher. You regain all expended Tech Points when you finish a long rest.</p>
+
+      <p>You are limited in the number of Tech Points you can spend to use a power as indicated in the Tech Point
+
+      Limit column of the Engi Knight table.</p>
+
+      <p>For example, a 9th level Engi Knight can cast powers for 1 or 2 Tech Points</p>
+
+      <h3>Powers Known of 1st Level and Higher</h3>
+
+      <p>Starting at 3rd level, you know two 1st-level powers of your choice from the Engineer power list. The Powers
+      Known
+
+      column of the Engi Knight table shows when you learn more Engineer powers of your choice. Each of these powers
+      must
+
+      be of a level for which you have Tech Points. For instance, when you reach 10th level in this subclass,
+
+      you can learn one new power of 1st or 2nd level.</p>
+
+      <p>Engi Knights cannot use advancements to Engineer Powers, nor can your choice of learned powers be changed after
+
+      learning them as your AI is utilising these abilities on the Soldier's behalf, not the Soldier
+
+      maintaining the Omni-tool like an Engineer would.</p>
+
+      <h3>Powercasting Ability</h3>
+
+      <p>Engi Knights use a modified Omni-tool, maintained by your onboard Armor/Suit AI. As a Engi Knight, you use your
+
+      Intelligence whenever a Tech Power refers to your Powercasting ability. In addition, you use your Intelligence
+
+      modifier when setting the saving throw DC for a Tech Power you cast and when making an attack roll with one.</p>
+
+      <p><strong>Power save DC</strong> = 8 + your proficiency bonus + your Intelligence modifier</p>
+
+      <p><strong>Power attack modifier</strong> = your proficiency bonus + your Intelligence modifier</p>
+
+      <h4>Engi Knight Powers</h4>
+
+      <thead>
+
+      <tr>
+
+      <th>Level</th>
+
+      <th>Powers Known</th>
+
+      <th>Tech Points</th>
+
+      <th>Tech Point Limit</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>3rd</td>
+
+      <td>2</td>
+
+      <td>2</td>
+
+      <td>1</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4th</td>
+
+      <td>3</td>
+
+      <td>3</td>
+
+      <td>1</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5th</td>
+
+      <td>3</td>
+
+      <td>3</td>
+
+      <td>1</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6th</td>
+
+      <td>3</td>
+
+      <td>3</td>
+
+      <td>1</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7th</td>
+
+      <td>4</td>
+
+      <td>6</td>
+
+      <td>1</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8th</td>
+
+      <td>5</td>
+
+      <td>6</td>
+
+      <td>1</td>
+
+      </tr>
+
+      <tr>
+
+      <td>9th</td>
+
+      <td>5</td>
+
+      <td>8</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>10th</td>
+
+      <td>6</td>
+
+      <td>10</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>11th</td>
+
+      <td>7</td>
+
+      <td>10</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>12th</td>
+
+      <td>7</td>
+
+      <td>10</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>13th</td>
+
+      <td>8</td>
+
+      <td>12</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>14th</td>
+
+      <td>9</td>
+
+      <td>12</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>15th</td>
+
+      <td>9</td>
+
+      <td>12</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>16th</td>
+
+      <td>10</td>
+
+      <td>14</td>
+
+      <td>2</td>
+
+      </tr>
+
+      <tr>
+
+      <td>17th</td>
+
+      <td>10</td>
+
+      <td>16</td>
+
+      <td>3</td>
+
+      </tr>
+
+      <tr>
+
+      <td>18th</td>
+
+      <td>10</td>
+
+      <td>16</td>
+
+      <td>3</td>
+
+      </tr>
+
+      <tr>
+
+      <td>19th</td>
+
+      <td>11</td>
+
+      <td>20</td>
+
+      <td>3</td>
+
+      </tr>
+
+      <tr>
+
+      <td>20th</td>
+
+      <td>12</td>
+
+      <td>20</td>
+
+      <td>3</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: powercasting-engi-knight
+  requirements: Engi Knight 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: powercasting-engi-knight
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!dXvgQsBkvsEwO85o'

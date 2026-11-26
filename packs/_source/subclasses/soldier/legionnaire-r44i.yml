@@ -1,0 +1,141 @@
+_id: R44IPNlTrwdmM5OR
+name: Legionnaire
+type: subclass
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p>Somewhere in the Attican Traverse, lies the hidden human majority colony of Crimsonbank. This colony invites
+      those
+
+      that want a life away from the Citadel and all, and a life of nothing but independence, fortune and glory with
+
+      challenging environmental conditions and dangerous wildlife.</p>
+
+      <p>The Legionnaires, known to few outside of the colony as the &quot;Legion of Judgement&quot; became the police
+      force
+
+      that maintained order within the colony. They rule with a fair but iron fist, organising hunts to find food
+
+      for the colony at a regular interval, while the rest patrol the streets to keep the peace. Legionnaires would only
+
+      leave if they got tired of the colony policing life, searching the stars for an even more glorious
+      purpose.</p><h3>Features</h3><ul><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.Ng31HNw03Z5Bv2v4]{Hold Your
+      Ground}</li><li>3rd: @UUID[Compendium.me5e.classfeatures.Item.yvjGt0sqJMpFEE3W]{Justice}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.vhuH5R8kgw1etKcG]{Judgement}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.tyD6Ld0tTPKCd7CK]{Combat Presence}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.673IeC5Pn2OavLR6]{Lock On}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.8f04OBA8FkbhY2cr]{Total Combat}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: legionnaire
+  classIdentifier: soldier
+  advancement:
+    - _id: wcJ9sHiO4f5NKZQh
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Ng31HNw03Z5Bv2v4
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.yvjGt0sqJMpFEE3W
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: n719aBRqRflhNbvK
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.vhuH5R8kgw1etKcG
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: y10LGS1Y7iYIZ8QJ
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.tyD6Ld0tTPKCd7CK
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: Hwzy95slQZWXZJgV
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.673IeC5Pn2OavLR6
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 6WGhoC5yhMBYVIkk
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.8f04OBA8FkbhY2cr
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: legionnaire
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!R44IPNlTrwdmM5OR'

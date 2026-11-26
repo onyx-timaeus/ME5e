@@ -1,0 +1,372 @@
+_id: HJrj5TVaR5Go2ukD
+name: Experiment
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Science and Survival.</p>
+
+      <p><strong>Tool Proficiencies</strong>. Tinker's tools and your choice of medical kit, disguise kit, or chemist's
+      supplies.</p>
+
+      <p><strong>Equipment</strong>. A set of common clothes, a trinket from your program of origin, tinker's tools, and
+      300 credits.</p>
+
+      <h3>Choose one of the following features</h3>
+
+      <p><strong>Feature: What Doesn't Kill You</strong>. You were the subject of experimentation in your youth, with
+      the goal of stripping
+
+      away the old you and turning you into a weapon. The program could have been funded by your species' government, a
+
+      shadow organization, or a single mad scientist who kidnapped you. It could have had the goal of turning you into
+      the
+
+      ultimate soldier, perhaps an unrivaled biotic, or even a genius tech engineer.</p>
+
+      <p>Regardless of the program's nature or success, you survived your difficult trials and came out tougher for it.
+      You've
+
+      been pushed to the edge of death before, so it doesn't scare you. Once per long rest, you can choose to make a
+      death
+
+      saving throw with advantage due to your strong drive to survive.</p>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>Experiments are all maladjusted to society, but not all experiments are unable to adapt. Most experiments
+      prefer to be loners
+
+      and come off as aloof or emotionless. Over time, with a close-knit group, some experiments tend to open up and
+      show a softer side.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I only have one friend I care about, the one who talks to me in my head.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I intentionally try to shock people with my behavior.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I rarely talk, but I'm always watching and listening.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I secretly hate being alone, but I'll never tell anyone.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I don't expect to live long, so I live life to the fullest.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Someone is watching me. I swear, I can sense these things.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I treat every child as if they were my own.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>I'll try anything once.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Desire: You only live once! (Chaotic)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Kindness: The Golden Rule is the only way to prevent more horrors like my past. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Power: I was designed to destroy, so that's what I'll do. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Neutrality: I have no predispositions or mental stereotypes. Everyone is equal in my eyes until proven
+      otherwise. (Neutral)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Order: My past was caused by those who bent the rules in their favor. I will never fight the law.
+      (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Purpose: I want to find a greater cause for my life. (Any)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I have a friend who did not escape the experimental program. I need to find out what happened to them.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>One of the scientists in my program gave me a toy that I never go anywhere without.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I will destroy every person who had any involvement with my program.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>After I escaped my program, someone adopted me and showed me how to survive in the world. I would lay down my
+      life for them.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I barely remember my time as an experiment. I'm desperately trying to find more information about it.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I secretly believe that I was a success and want to recreate the program that created me.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I have a phobia of large crowds.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I overreact when people insult me or don't listen to me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I am constantly worried about what might happen.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I hate all types of authority and actively seek to subvert it.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I have an addiction to a drug and can't cope without it.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I constantly brag about how powerful I am.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: experiment
+  advancement:
+    - _id: pGdkzl9k065uKBuj
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:tinker
+          - skills:sci
+          - skills:sur
+        choices:
+          - count: 1
+            pool:
+              - tool:medical
+              - tool:disguise
+              - tool:chemist
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '5000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: experiment
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!HJrj5TVaR5Go2ukD'

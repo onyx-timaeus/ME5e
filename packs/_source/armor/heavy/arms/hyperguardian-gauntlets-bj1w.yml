@@ -1,0 +1,76 @@
+_id: bj1wMRAylwRMFB9i
+name: HyperGuardian Gauntlets
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>HyperGuardian hardsuits were built by Kassa Fabrication as a civilian-friendly alternative to the Colossus
+      line intended for private security in heavy-fire situations or extreme environmental conditions. The Initiative
+      considered the bulky and unbreakable HyperGuardian a perfect choice for protecting vulnerable new
+      colonies.</em></p><ul>
+
+      <li>You are considered proficient with this armor even if you lack proficiency with heavy
+
+      armor.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
+      hyper-guardian</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hyper-guardian-gauntlets
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 54400
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: hyper-guardian
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hyper-guardian-gauntlets
+    manufacturer: kassa-fabrication
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!bj1wMRAylwRMFB9i'

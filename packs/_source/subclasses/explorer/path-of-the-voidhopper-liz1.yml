@@ -1,0 +1,118 @@
+_id: lIZ10CzhJUTm3kNn
+name: Path of the Voidhopper
+type: subclass
+img: icons/tools/navigation/map-chart-tan.webp
+system:
+  description:
+    value: >-
+      <p>You took the path of least resistance: the one which doesn't exist. As a Voidhopper, you focus your biotic
+      prowess
+
+      into the difficult yet awesome power of Blinking, rushing in between adversaries and leaving them confused as to
+      your
+
+      whereabouts.</p>
+
+      <p><strong>Addendum</strong>: Whenever a feature of the Voidhopper states you need to move half your speed, it
+      also means you
+
+      cannot end your movement in the same square that you started in.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.eGy7ttDU2IdOm0Ru]{Acceleration}</li><li>5th:
+      @UUID[Compendium.me5e.classfeatures.Item.MqY2gnXroA3wpdpM]{Momentum}</li><li>9th:
+      @UUID[Compendium.me5e.classfeatures.Item.n2BDWX4xuAHLd0Jr]{Intangible}</li><li>15th:
+      @UUID[Compendium.me5e.classfeatures.Item.yyc4MgdhSNHGyLfB]{Flickering Strikes}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: path-of-the-voidhopper
+  classIdentifier: explorer
+  advancement:
+    - _id: 0VTylebtZS77TB9F
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.eGy7ttDU2IdOm0Ru
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 9bpz993SuSaFkO3J
+      type: ItemGrant
+      level: 5
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.MqY2gnXroA3wpdpM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: CpWyM4oVZLoucXgf
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.n2BDWX4xuAHLd0Jr
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: qP3b3g92JWHjVv42
+      type: ItemGrant
+      level: 15
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.yyc4MgdhSNHGyLfB
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: path-of-the-voidhopper
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lIZ10CzhJUTm3kNn'

@@ -1,0 +1,63 @@
+_id: hfA1xQa7IXX1WhZ3
+name: Trace_Signal_Jammer.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>While this program is Activated, the user is hidden from long-range sensors. You cannot be targeted by any
+      tracking
+
+      device that functions by receiving a tracking device's signal, and targeting lasers cannot pinpoint your precise
+
+      location, giving you advantage on any saving throws against Heavy Weapons that require Targeting to fire.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: trace-signal-jammer-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: uncommon
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: trace-signal-jammer-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!hfA1xQa7IXX1WhZ3'

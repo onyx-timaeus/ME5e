@@ -1,0 +1,140 @@
+_id: w1Xs801JmJ5Ta2i9
+name: Trophy System
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Your omni-tool's trophy system detects incoming explosives that fires a small ordinance charge to preemptively
+      detonate
+
+      hostile explosives. As a reaction to an explosive projectile (grenade or rocket from a heavy weapon) that you can
+      see
+
+      within 6 meters of you, you may preemptively detonate it. If the blast would cause you to make a Dexterity saving
+      throw,
+
+      you have advantage on the save.</p>
+
+      <p>You may use this ability once per long rest.</p><h3>Advanced Options</h3><p><em>When you learn this power you
+      may instead learn one advanced version.</em></p><ul><li><strong>Advanced Notice.</strong> The triggering range
+      increases to 12 meters, and you may detonate the explosive at any point along its trajectory.</li><li><strong>Dual
+      Trophy.</strong> You may use your trophy system twice between long rests.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: trophy-system
+  activation:
+    type: reaction
+    value: 1
+    condition: when an explosive projectile is within <me-distance length="15" /> of you
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '6'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    0FASKE7x87lPiaDQ:
+      _id: 0FASKE7x87lPiaDQ
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: 1
+        condition: when an explosive projectile is within <me-distance length="15" /> of you
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: trophy-system
+    classes:
+      - infiltrator
+      - soldier
+      - tracker
+      - explorer
+    tags:
+      - protection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!w1Xs801JmJ5Ta2i9'

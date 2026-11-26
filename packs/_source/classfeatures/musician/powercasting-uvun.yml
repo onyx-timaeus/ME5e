@@ -1,0 +1,105 @@
+_id: uvunqLGOuS7QTeIz
+name: Powercasting
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <h3>Preparing and casting powers</h3>
+
+      <p>The Musician table shows how many tech points you have to cast your powers of 1st level and higher. To cast one
+      of
+
+      these musician powers, you must expend a number of tech points equal to the power’s level or higher. You regain
+
+      all expended tech points when you finish a long rest.</p>
+
+      <p>You are limited in the number of tech points you can spend to cast a power as indicated in the Tech Point Limit
+
+      column of the Musician table.</p>
+
+      <p>For example, a 9th-level musician can cast powers for 1, or 2 tech points.</p>
+
+      <p>You prepare the list of musician powers that are available for you to cast, choosing from the musician power
+      list.
+
+      When you do so, choose a number of musician powers equal to your Charisma modifier + your musician level (minimum
+      of one power).</p>
+
+      <p>You may prepare the advanced version of a power for the cost of 2 regular versions. You may only prepare one
+      advanced version for each power.</p>
+
+      <p>For example, if you are a 4th-level musician with a Charisma of 16, your list of prepared powers can be one of
+      the following:</p>
+
+      <ul>
+
+      <li>seven regular powers</li>
+
+      <li>one advanced power and five regular powers</li>
+
+      <li>two advanced powers and three regular powers</li>
+
+      <li>three advanced powers and one regular power</li>
+
+      </ul>
+
+      <br>
+
+      <p>You can also change your list of prepared powers when you finish a long rest. Preparing a new list of musician
+      powers
+
+      requires time spent to program them into your omni-tool: at least 1 minute per power level for each power on your
+      list.</p>
+
+      <h3>Powercasting Ability</h3>
+
+      <p>As a musician, you use your Charisma whenever a power refers to your powercasting ability. In addition, you use
+      your
+
+      Charisma modifier when setting the saving throw DC for a tech power you cast and when making an attack roll with
+      one.</p>
+
+      <p><strong>Power save DC</strong> = 8 + your proficiency bonus + your Charisma modifier</p>
+
+      <p><strong>Power attack modifier</strong> = your proficiency bonus + your Charisma modifier</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: powercasting-musician
+  requirements: Musician 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: powercasting-musician
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!uvunqLGOuS7QTeIz'

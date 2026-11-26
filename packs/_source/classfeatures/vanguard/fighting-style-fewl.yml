@@ -1,0 +1,80 @@
+_id: Fewl5E4DYqF0EXGm
+name: Fighting Style
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 1st level, choose a fighting style from the list below.</p>
+
+      <p><strong>Ambidextrous.</strong> When you engage in two-weapon fighting, you can add your ability modifier to the
+      damage of the second attack.</p>
+
+      <p><strong>Assault.</strong> When you make a Burst Fire attack, increase the DC by 2.</p>
+
+      <p><strong>Brawler.</strong> Add your proficiency bonus to your melee attack damage rolls.</p>
+
+      <p><strong>Carnage.</strong> When you roll a 1 or 2 on a damage die for an attack you make with a shotgun, you can
+      reroll the die and must use the new roll.</p>
+
+      <p><strong>Close-Quarters Shooter.</strong> When making a ranged attack while you are within 2 meters of a hostile
+
+      creature, you do not have disadvantage on the attack roll. Your ranged attacks ignore half-cover against targets
+      within 12 meters of you.</p>
+
+      <p><strong>Defense.</strong> +1 AC.</p>
+
+      <p><strong>The Free Hand.</strong> When holding no more than one light, non-two-handed weapon, you gain a +2 bonus
+      to hit with ranged power attacks.</p>
+
+      <p><strong>Protection.</strong> When a creature you can see attacks a target other than you that is within 2
+      meters
+
+      of you, you can use your reaction and expend one barrier tick to impose disadvantage on the attack roll. If the
+      attack
+
+      hits, the damage is reduced by your barrier tick roll.</p>
+
+      <p><strong>Sniper.</strong> If no hostile creature is within 12 meters of you, gain +2 to damage rolls on attacks
+
+      made with a sniper rifle.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-style-vanguard
+  requirements: Vanguard 1
+  type:
+    value: class
+    subtype: fightingStyle
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-style-vanguard
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Fewl5E4DYqF0EXGm'

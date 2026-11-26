@@ -1,0 +1,142 @@
+_id: JmlcZbyibwB0TjPD
+name: Nanite Cloud
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Deploy a cloud of fabricated nanites from your omni-tool that swarm and capture incoming energy from an attack,
+      lessening
+
+      its effect on you and storing it for your next attack. Until the end of your next turn, you gain resistance to the
+
+      triggering damage type, including against the triggering attack.</p>
+
+      <p>The next time you hit with a melee attack or single-target, tech power, the target takes an extra 4d6 damage of
+      the triggering
+
+      damage type, and the power ends.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 2nd level or higher, the
+      damage increases by 2d6
+
+      for each power slot about the 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead
+      learn one advanced version.</em></p><ul><li><strong>Nanite Grenade.</strong> While active, use a bonus action to
+      compress the nanites into a grenade. The grenade remains stable for 1 hour before becoming inert. The grenade has
+      a 12-meter range, 4-meter blast radius, DC 14 Dexterity saving throw and deals 4d6 damage of the triggering damage
+      type. The grenade deals and additional 2d6 damage for each power level beyond 1st.</li><li><strong>Aegis.</strong>
+      You may cast this power as a reaction when a creature within 2 meters of you takes acid, cold, fire, lightning, or
+      thunder damage. Choose up to 3 creatures including yourself within 2 meters of you to gain resistance to the
+      chosen damage type until the start of your next turn, including against the triggering attack.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: nanite-cloud
+  activation:
+    type: reaction
+    value: 1
+    condition: which you take when you would take acid, cold, fire, lightning, or thunder damage
+  duration:
+    value: '1'
+    units: round
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    P5WhIe3ddVCQ3YId:
+      _id: P5WhIe3ddVCQ3YId
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: 1
+        condition: which you take when you would take acid, cold, fire, lightning, or thunder damage
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: nanite-cloud
+    classes:
+      - engineer
+      - musician
+      - sentinel
+      - explorer
+    tags:
+      - protection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!JmlcZbyibwB0TjPD'

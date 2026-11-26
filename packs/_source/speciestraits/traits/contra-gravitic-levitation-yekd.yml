@@ -1,0 +1,98 @@
+_id: YEKD73P4o1KSr0Ah
+name: Contra-Gravitic Levitation
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>When not in water, you use a contra-gravitic levitation pack to move. It provides a
+
+      walking speed of 12 meters and you hover 1 meter from the ground, providing the following benefits:</p>
+
+      <ul>
+
+      <li>You are immune to becoming prone</li>
+
+      <li>You reduce falling damage by 4d6</li>
+
+      <li>You ignore any penalties caused by difficult terrain.</li>
+
+      </ul>
+
+      <p>However, when you suffer a critical hit, you must roll a d20. On a 1 or a 2, the device malfunctions and you
+      fall
+
+      to the ground. Your walking speed becomes 0 and you are considered prone. You or another creature can use
+
+      an Action to repair the pack with a successful DC 15 Intelligence (Engineering) check.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: contra-gravitic-levitation
+  requirements: Hanar
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects:
+  - _id: Z5eo6hZ6xeRbEbjf
+    name: Contra-Gravitic Levitation
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.ci.value
+        mode: 2
+        value: prone
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!YEKD73P4o1KSr0Ah.Z5eo6hZ6xeRbEbjf'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: contra-gravitic-levitation
+    species:
+      - hanar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!YEKD73P4o1KSr0Ah'

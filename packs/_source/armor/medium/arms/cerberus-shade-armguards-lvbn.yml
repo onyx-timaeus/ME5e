@@ -1,0 +1,74 @@
+_id: lvBnXfxCy7TRb10R
+name: Cerberus Shade Armguards
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Cerberus Shade armor is worn by Phantoms who need to be prepared for a wide variety of threats. Its
+      capacitors give modest boosts to shields and shield regeneration time. Many small improvements increase the
+      performance of biotic amps and omni-tools, heat management and kinetic coils for ranged weapons, and synthetic
+      muscle assistors for melee capability.</em></p><ul>
+
+      <li>+1 bonus to melee weapon attack and damage rolls</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
+      cerberus-shade</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cerberus-shade-armguards
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 20250
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: cerberus-shade
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cerberus-shade-armguards
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!lvBnXfxCy7TRb10R'

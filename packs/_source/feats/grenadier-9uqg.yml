@@ -1,0 +1,79 @@
+_id: 9uQGJ2PNAx6qL6J7
+name: Grenadier
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p><em>Additional grenades. Can throw grenades as an action for additional benefits.</em></p><ul>
+
+      <li>+2 grenade capacity</li>
+
+      <li><strong>Improvised Grenades</strong>. You can make grenades from scrap metal and scavenged materials. Acquire
+      1 frag grenade every long rest.
+
+      The Mark of the frag grenade is equal to your level divided by three, minimum 1.</li>
+
+      </ul>
+
+      <p>When you use a grenade, you may choose to make a ranged weapon attack (12/24m) on a creature instead of
+      choosing a target location.
+
+      Add your dexterity or strength modifier (your choice) and proficiency bonus to the attack roll. On a hit, the
+      grenade
+
+      deals bludgeoning damage equal to 1d4 + dexterity or strength modifier (same as used to make the ranged attack).
+      The target
+
+      also has disadvantage on the saving throw caused by the grenade. The grenade lands at the target's location.
+
+      On a miss, the grenade lands 2 meters beyond the target. On a critical miss, roll 2d4. The first die represents
+      the number of
+
+      spaces away from the target in which the grenade lands. The second die represents the direction (1 = North, 2=
+      East,
+
+      3 = South, 4 = West). E.g., 2 &amp; 2, the grenade would land 2 spaces east of the target. Once the grenade's
+      location is
+
+      determined, it resolves normally.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: grenadier
+  requirements: Dexterity or Strength 12 or higher
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: grenadier
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!9uQGJ2PNAx6qL6J7'

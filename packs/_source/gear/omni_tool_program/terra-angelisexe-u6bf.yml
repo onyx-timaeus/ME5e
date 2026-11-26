@@ -1,0 +1,78 @@
+_id: u6BfJbCH6nGMt7Hl
+name: Terra_Angelis.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p><em>Can only be used by humans</em></p>
+
+      <p>This is an experimental, Cerberus-funded VI was created in the pursuit of a perfect AI that will put the
+      protection of
+
+      humanity first and foremost. While it never achieved true AI status, this VI is highly advanced and
+      single-mindedly
+
+      devoted to protecting &amp; enabling humanity.</p>
+
+      <p>When you activate this program, designate one ranged weapon to install Terra Angelis onto. This weapon now has
+      +3 to
+
+      attack and damage rolls. The first time you attack with this weapon on each of your turns, you can choose to
+      transfer
+
+      some or all of the weapon's bonus to your AC, instead of using the bonus on any of your attacks for that turn
+
+      (i.e., add +2 to AC and +1 to attack/damage rolls). The adjusted bonuses remain until the start of your next turn,
+
+      although you must be wielding the weapon to gain the benefits.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: terra-angelis-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: terra-angelis-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!u6BfJbCH6nGMt7Hl'

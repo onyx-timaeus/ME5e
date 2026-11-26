@@ -1,0 +1,155 @@
+_id: GJzd5J52mcInDzBC
+name: Tracker Affinity
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Every tracker has an area of expertise when it comes to tracking prey. Starting at level 1, you gain features
+      relating
+
+      to a particular area that your tracker has spent a lot of time in, and has improved capabilities gained from that
+
+      terrain or while traveling in that terrain. Choose Arctic, Badlands, Desert, Jungle, Low-Gravity, Plains, Urban or
+      Volcanic.</p>
+
+      <p>Choose one of the available landscapes, gaining any bonuses from the selected affinity.</p>
+
+      <p>The affinity upgrades at level 6. At level 11, you may choose a second one, and at 14th level the second
+      affinity upgrades.</p>
+
+      <p>Where possible, these bonuses apply to your Beast as well.</p>
+
+      <h4>Tracker Affinity Table</h4>
+
+      <thead>
+
+      <tr>
+
+      <th>Landscape</th>
+
+      <th>Bonus</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>Arctic</td>
+
+      <td>You have advantage on Constitution saving throws against effects of extreme cold.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Badlands</td>
+
+      <td>You can go twice as long without food, and only need half as much time for a long rest.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Jungle</td>
+
+      <td>Capable at hiding in the lush flora of the jungle, you are able to take the hide action even if only Lightly
+      Obscured by foliage.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Mountains</td>
+
+      <td>You gain a climbing speed equal to half your walking speed, rounded down. If you already have a climbing
+      speed, increase it by 2m.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Low Gravity</td>
+
+      <td>While in Low-Gravity, it is not considered difficult terrain for you.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Plains</td>
+
+      <td>Your walking speed increases by 4m.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Swamps</td>
+
+      <td>You gain a swimming speed equal to your walking speed. If you already have a swimming speed, your swim speed
+      increases by 4m.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Urban</td>
+
+      <td>Used to moving through personal space, moving through allies is not difficult terrain, and do not give cover
+      to enemies.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Volcanic</td>
+
+      <td>You have advantage on Constitution saving throws against effects of extreme heat.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: tracker-affinity
+  requirements: Tracker 1
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 1
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: tracker-affinity
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!GJzd5J52mcInDzBC'

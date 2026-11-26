@@ -1,0 +1,54 @@
+_id: iz2br0Vh8B08Rjtv
+name: Bulwark
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 18th level, the benefit of Barricade extends to 4 meters around you, instead of only adjacent squares. In
+      addition,
+
+      when an ally is within Barricade's area of effect, they add your proficiency modifier to their physical saving
+      throws
+
+      (Strength, Dexterity, Constitution).</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bulwark
+  requirements: Warleader 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bulwark
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!iz2br0Vh8B08Rjtv'

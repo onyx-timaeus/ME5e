@@ -1,0 +1,68 @@
+_id: T0qKMO1JsdwAfDvP
+name: Quantum_Displacer.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>Your omni-tool is equipped with a highly experimental quantum device. You can spend a bonus action to designate
+
+      an open space within 60 meters, and instantly teleport there.</p>
+
+      <p>You project one invisibly small molecule into that space, which is quantum entangled with a molecule in your
+      armor.
+
+      Sending an energy current through the device will re-unite the molecules instantly, effectively teleporting you to
+      your
+
+      designated location. The device is then offline until the end of your next long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: quantum-displacer-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: quantum-displacer-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!T0qKMO1JsdwAfDvP'

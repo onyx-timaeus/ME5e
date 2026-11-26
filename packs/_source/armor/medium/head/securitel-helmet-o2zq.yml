@@ -1,0 +1,107 @@
+_id: o2zqGa4ONu6Rob0J
+name: Securitel Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Securitel Helmet was originally designed as riot-gear. It is covered in ablative plating, well-padded
+      to lessen damage from shocks, blows and bullet impacts. The helmet's emitters boost shielding in the rest of the
+      armor, while its onboard computers monitor the wearer's heart-rate and central nervous system.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      <li>Any critical hit against you becomes a normal hit</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: securitel-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 38250
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects:
+  - _id: LEn7r0HbmrvmxTIZ
+    name: Securitel Helmet
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!o2zqGa4ONu6Rob0J.LEn7r0HbmrvmxTIZ'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: securitel-helmet
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!o2zqGa4ONu6Rob0J'

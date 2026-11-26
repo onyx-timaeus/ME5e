@@ -1,0 +1,196 @@
+_id: 4YUEbk39greRUOhq
+name: Reave
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Hurl an orb of dark energy at one creature within range. Make a range power attack against the target. On a
+      hit, you
+
+      deal 2d10 necrotic damage and the target becomes <em>primed (necrotic)</em> until the end of your next turn.
+
+      The target also has disadvantage on their next attack, ability check, or saving throw. This disadvantage lasts one
+      minute
+
+      or until the target becomes incapacitated.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, increase
+      the damage by 2d10
+
+      for each level above the 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Area Reave.</strong> The orb becomes unstable and explodes when it
+      reaches the target. Hit or miss, the target and each creature within 2 meters of it must succeed on a Constitution
+      saving throw or take 2d6 necrotic damage. This damage increases by 2d6 for each power slot level above the
+      first.</li><li><strong>Immediate Detonation.</strong> When you hit a target with reave, it detonates the primed
+      condition at the end of your turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: reave
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '60'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - primes
+  activities:
+    ozs9IoVuv4H65RZQ:
+      _id: ozs9IoVuv4H65RZQ
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: EeTf1T4mhGClkCs7
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 2
+            denomination: 10
+            bonus: ''
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+effects:
+  - _id: EeTf1T4mhGClkCs7
+    name: Primed (Necrotic)
+    img: systems/me5e/icons/me5e/primed-necrotic.svg
+    changes: []
+    statuses:
+      - primedNecrotic
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!4YUEbk39greRUOhq.EeTf1T4mhGClkCs7'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: reave
+    primes: necrotic
+    classes:
+      - adept
+    tags:
+      - damage
+      - debuff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!4YUEbk39greRUOhq'

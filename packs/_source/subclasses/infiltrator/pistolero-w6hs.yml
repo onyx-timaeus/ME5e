@@ -1,0 +1,113 @@
+_id: W6hSHZFk1stxmEL4
+name: Pistolero
+type: subclass
+img: icons/magic/perception/silhouette-stealth-shadow.webp
+system:
+  description:
+    value: >-
+      <p>Sometimes a big iron at your hip is all you need to face down the horrors of the galaxy. You specialize in the
+      use of
+
+      small arms, particularly pistols, to make a name for yourself in the galaxy.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.DqCUNJixbKCKB13h]{At Your Hip}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.kT9K2Vjhe9yKysta]{Steady Hand}</li><li>9th:
+      @UUID[Compendium.me5e.classfeatures.Item.eoiQZ1AmdU2lNuRz]{Lightning Reload}</li><li>13th:
+      @UUID[Compendium.me5e.classfeatures.Item.zMRiNYfXDSAGiVRk]{Start Blastin'}</li><li>17th:
+      @UUID[Compendium.me5e.classfeatures.Item.w7H6FRqh8EFkFcV2]{Five Round Rapid}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: pistolero
+  classIdentifier: infiltrator
+  advancement:
+    - _id: fpTYz3OyaNlLTguS
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.DqCUNJixbKCKB13h
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.kT9K2Vjhe9yKysta
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 9jbefREmIB5xJBpO
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.eoiQZ1AmdU2lNuRz
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: XTHCBhopLEY2CH3l
+      type: ItemGrant
+      level: 13
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.zMRiNYfXDSAGiVRk
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: zwnFc5c5K2omMrRx
+      type: ItemGrant
+      level: 17
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.w7H6FRqh8EFkFcV2
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: pistolero
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!W6hSHZFk1stxmEL4'

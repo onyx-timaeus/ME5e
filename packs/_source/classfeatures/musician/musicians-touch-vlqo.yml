@@ -1,0 +1,51 @@
+_id: vLqO3L0uDZajoupC
+name: Musician's Touch
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>Music is your life, and you make sure the rest of the galaxy knows it.</p>
+      <p>At 2nd level, you can add double your Proficiency Modifier to your Performance skill. In addition,
+      choose Intimidation, Deception or Persuasion. When you make a skill check with the chosen skill, you can use your
+      Performance skill for the check instead. You can choose another skill at 10th level, and another at 15th.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: musicians-touch
+  requirements: Musician 2
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 2
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: musicians-touch
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!vLqO3L0uDZajoupC'

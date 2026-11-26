@@ -1,0 +1,61 @@
+_id: 3O8qBiPhiNso8WkE
+name: Supreme Trauma Suites
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 18th level, when you use Trauma Suite, you can now create 4 suites per use of Tech Armor. These are subject
+      to all
+
+      the normal limitations of the normal Trauma Suites. In addition, your Trauma Suite gains new properties.</p>
+
+      <ul>
+
+      <li>When an ally wearing a Trauma Suite takes damage, the ally can decide to pass on half of the damage they took
+      to another ally wearing a Trauma Suite. The ally takes that damage, and cannot diminish it with Barrier.</li>
+
+      <li>While all four of your Trauma Suites are deployed, your allies heal for 1d8 more damage whenever they heal hit
+      points.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: supreme-trauma-suite
+  requirements: Field Medic 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: supreme-trauma-suite
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3O8qBiPhiNso8WkE'

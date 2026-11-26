@@ -1,0 +1,56 @@
+_id: JFMRI4U02cfiahvS
+name: Saving Face
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Batarians are careful not to show weakness in front of their allies, for fear of losing status. If you miss
+      with an
+
+      attack roll or fail an ability check or a saving throw, you can gain a bonus to the roll equal to the number of
+      allies
+
+      you can see (maximum bonus of +5). Once you use this trait, you can't use it again until you finish
+
+      a short or long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: saving-face
+  requirements: Batarian
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: saving-face
+    species:
+      - batarian
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!JFMRI4U02cfiahvS'

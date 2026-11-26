@@ -1,0 +1,67 @@
+_id: 92yB0BW5xaPhKgA2
+name: Distortion_Veil.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>While this program is active, highly-synced, micro-holo projectors blur the user's visual image and
+      electromagnetic
+
+      presence on non-IFF'd sensors. This causes attack rolls against the user to have disadvantage. If the user takes
+      damage,
+
+      this property ceases to function until the start of their next turn (due to the projectors re-routing power and
+      re-compensating).
+
+      This property is suppressed while the user is incapacitated, restrained, or otherwise unable to move.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: distortion-veil-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: distortion-veil-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!92yB0BW5xaPhKgA2'

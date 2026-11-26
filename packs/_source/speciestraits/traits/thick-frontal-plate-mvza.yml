@@ -1,0 +1,50 @@
+_id: mvZaqWLrqkfP35Zf
+name: Thick Frontal Plate
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>Your frontal plate is a natural weapon, which you can use to make unarmed strikes. If you hit with it, you deal
+
+      bludgeoning damage equal to 1d6 + your Constitution modifier, instead of the damage normal for an unarmed
+      strike.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: thick-frontal-plate
+  requirements: Krogan, Tank-Bred
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: thick-frontal-plate
+    species:
+      - krogan
+      - tankbred
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!mvZaqWLrqkfP35Zf'

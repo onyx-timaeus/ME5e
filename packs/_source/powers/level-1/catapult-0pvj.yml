@@ -1,0 +1,160 @@
+_id: 0pVj2PURYIgF1EZ1
+name: Catapult
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Choose one Tiny object that is not being worn or carried within range. The object is thrown in a straight line
+      up to 36 meters in a direction you choose before falling to the ground, stopping early if it impacts against a
+      solid surface.</p>
+
+      <p>If the object would strike a creature, that creature must make a Dexterity saving throw. On a failed save, the
+      object strikes the creature and stops moving. When the object strikes something, the object and what it strikes
+      each take 3d10 bludgeoning damage.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the size
+      of the object increases by 1 (Small, Medium, Large, Huge) and the damage increases by 2d10, for each slot level
+      above 1st.</p>
+
+      <p>Disarm</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Disarm.</strong> You may target objects being carried. If the creature carrying
+      the object is unwilling, it must succeed on a STR saving throw, or the target is object by this
+      power.</li><li><strong>Counterstrike.</strong> When a creature you can see casts a power or makes an attack within
+      range, you may use your reaction to cast this power, flinging the object toward the creature. The creature
+      automatically fails its Dexterity saving throw. If the creature was casting a power, it must succeed on a
+      Constitution saving throw or the power fails (DC 10 or half the Catapult damage, whichever is higher). If the
+      creature was making an attack roll, it has disadvantage on the attack roll.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: catapult
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '16'
+    units: m
+    special: ''
+  target:
+    template:
+      type: line
+      size: '36'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    AIm1aJPVhxYk39yE:
+      _id: AIm1aJPVhxYk39yE
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+              - bludgeoning
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: catapult
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0pVj2PURYIgF1EZ1'

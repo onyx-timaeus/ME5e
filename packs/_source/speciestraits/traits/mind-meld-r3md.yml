@@ -1,0 +1,60 @@
+_id: r3mDa8OowTOsfKO8
+name: Mind Meld
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>As an action, you can attempt to transfer or receive thoughts from another organic creature within
+      2 meters. If the creature is unwilling, it must make a Wisdom saving throw equal to
+      8 + your proficiency bonus + your Wisdom modifier. If it fails, you can successfully begin the meld,
+      initially learning the surface thoughts of the creature -- what is most on its mind in that moment.
+      If you choose a creature that has an Intelligence of 3 or lower, the creature is unaffected.</p>
+      <p>If you have an active mind meld, you can attempt to probe deeper into the creature's mind as an Action.
+      If you do, you gain insight into its reasoning (if any), its emotional state, and something that looms
+      large in its mind (such as something it worries over, loves, or hates). Alternatively, you may use
+      your action to direct questions at the target creature to naturally shape the course of its thoughts.</p>
+      <p>Mind meld lasts 1 minute. An unwilling creature makes another Wisdom saving throw at the start of
+      each of its turns. On a successful save, the meld ends. Mind meld also ends if you attempt to mind
+      meld another creature or the creature is farther than 2 meters from you. You may also end the meld
+      as a free action on your turn.</p>
+      <p>You may use Mind Meld a number of times between long rests equal to your Wisdom modifier (minimum 1).</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: mind-meld
+  requirements: Asari, Ardat-Yakshi
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: max(@abilities.wis.mod, 1)
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: mind-meld
+    species:
+      - asari
+      - ardat-yakshi
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!r3mDa8OowTOsfKO8'

@@ -1,0 +1,53 @@
+_id: IW3YQ2q2bp0HUj24
+name: Energy Channel
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Divert power from your kinetic barrier into an electric discharge.</em></p><p>When you hit with a melee
+      attack with this weapon, you may deal 5 additional lightning damage and regain 5 shield points. You cannot use
+      this if you have 0 shield points.</p><p><strong>Mod slot:</strong> Weapon (melee)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: energy-channel
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 32000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: energy-channel
+    mod:
+      type: weapon
+      placement: strike
+      availability:
+        - melee
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!IW3YQ2q2bp0HUj24'

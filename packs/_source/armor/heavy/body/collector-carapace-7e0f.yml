@@ -1,0 +1,112 @@
+_id: 7e0FxhA9ye62NBGV
+name: Collector Carapace
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>The Collectors' chitinous armor is flexible and even tougher than ballistic fibers. Its organic
+      construction allows it to be self-healing, and the muscle-like tissue that assists movement ensures it is
+      comfortable to wear despite its weight. This suit was originally adapted out of salvaged Collector technology by
+      Cerberus and is incredibly difficult to find on the galactic market.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      <li>Increase walking speed by 4 meters.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      collector</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: collector-carapace
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 44750
+    denomination: cr
+  rarity: rare
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: collector
+effects:
+  - _id: PovBw7iidKjjxw9m
+    name: Collector Carapace
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.movement.walk
+        mode: 2
+        value: '4'
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!7e0FxhA9ye62NBGV.PovBw7iidKjjxw9m'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: collector-carapace
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!7e0FxhA9ye62NBGV'

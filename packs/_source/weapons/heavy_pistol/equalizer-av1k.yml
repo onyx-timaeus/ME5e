@@ -1,0 +1,226 @@
+_id: aV1KMkZrr4QqxLx1
+name: Equalizer
+type: weapon
+img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+system:
+  description:
+    value: |-
+      <p>When you hit a target beyond normal range, it takes half damage.</p>
+      <p>The Equalizer does not use thermal clips. Instead, use a d8 to track the &quot;heat&quot;. Whenever you make a
+      ranged attack with the weapon, spin down the die 1 face. Every round that you don't fire the weapon,
+      spin the die up 1 face. If you ever spin down the die to 0, the weapon jams and cannot be fired
+      again this combat. If you make a Burst Fire attack, spin down the die by 2.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: equalizer
+  quantity: 1
+  weight:
+    value: 1.8
+    units: kg
+  price:
+    value: 34500
+    denomination: cr
+  rarity: rare
+  type:
+    value: heavyPistol
+    baseItem: ''
+  damage:
+    base:
+      number: 1
+      denomination: 8
+      bonus: ''
+      types:
+        - force
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: 10
+    long: 30
+    reach: null
+    units: m
+  uses:
+    max: '8'
+    spent: 0
+    recovery: []
+  properties:
+    - doubleTap
+    - lgt
+    - burstFire
+    - vented
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    RqxP9uQxXg3IlIZ1:
+      _id: RqxP9uQxXg3IlIZ1
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+    Ic0EsWV3uQcF8BPt:
+      _id: Ic0EsWV3uQcF8BPt
+      type: save
+      name: Burst Fire
+      img: ''
+      sort: 1
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '3'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: true
+        template:
+          type: cube
+          size: '4'
+          units: m
+          contiguous: false
+        affects:
+          type: creature
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: none
+        parts:
+          - number: 1
+            denomination: 8
+            bonus: ''
+            types:
+              - force
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: 8 + @abilities.dex.mod + @prof
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: equalizer
+    heat: 8
+    slots: 1
+    manufacturer: remnant
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!aV1KMkZrr4QqxLx1'

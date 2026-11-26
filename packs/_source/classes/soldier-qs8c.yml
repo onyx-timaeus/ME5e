@@ -1,0 +1,460 @@
+_id: Qs8cZt2sLMxNmr7b
+name: Soldier
+type: class
+img: icons/weapons/guns/rifle-brown.webp
+system:
+  description:
+    value: >-
+      <p><em>Soldiers are pure combat specialists effective at taking down enemies with gunfire.</em></p><p>The Soldier
+      is a tough warrior, able to deal with a range of combat situations. The Soldier gets improved health and has the
+      widest selection of weapons. No one is tougher or more effective at taking down enemies with gunfire.</p><h3>Hit
+      Points</h3><p><strong>Hit Dice:</strong> 1d10 per soldier level<br><strong>Hit Points at 1st Level:</strong> 10 +
+      your Constitution modifier<br><strong>Hit Points at Higher Levels:</strong> 1d10 (or 6) + your Constitution
+      modifier per level after 1st</p><h3>Proficiencies</h3><p><strong>Armor:</strong> Light Armor, Medium Armor, Heavy
+      Armor</p><p><strong>Weapons:</strong> Assault Rifles, Heavy Pistols, Melee, Shotguns, SMGs, Sniper
+      Rifles</p><p><strong>Tools:</strong> None</p><p><strong>Saving Throws:</strong> Strength,
+      Dexterity</p><p><strong>Skills:</strong> Choose three from Acrobatics, Athletics, History, Intimidation, Medicine,
+      Perception, Persuasion, Stealth, Survival, Vehicle Handling</p><h3>Starting Equipment</h3><ul><li>(a) M-3 Predator
+      or (b) M-4 Shuriken or (c) M-8 Avenger or (d) M-92 Mantis or (e) M-23 Katana</li><li>(a) Omni-Blade or (b)
+      Omni-Hammer</li><li>(a) Stock Light Armor or (b) Stock Medium Armor or (c) Stock Heavy Armor</li></ul><h2>Soldier
+      Progression</h2><table><thead><tr><th>Level</th><th>Prof</th><th>Features</th><th>Combat
+      powers</th></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.mVZ6LSMIaX2Nc4Om]{Combat
+      Powers}, @UUID[Compendium.me5e.classfeatures.Item.NlwYhCblY51PD3U9]{Fighting
+      Style}</td><td>1</td></tr><tr><td>2nd</td><td>+2</td><td>@UUID[Compendium.me5e.classfeatures.Item.SzbxqweMtmeWOFOB]{Adrenaline
+      Rush}</td><td>1</td></tr><tr><td>3rd</td><td>+2</td><td>Subclass
+      feature</td><td>1</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score
+      Improvement</td><td>2</td></tr><tr><td>5th</td><td>+3</td><td>@UUID[Compendium.me5e.classfeatures.Item.7285W3Up1iNSKbIJ]{Extra
+      Attack}</td><td>2</td></tr><tr><td>6th</td><td>+3</td><td>Ability Score
+      Improvement</td><td>2</td></tr><tr><td>7th</td><td>+3</td><td>@UUID[Compendium.me5e.classfeatures.Item.LVMJw1WGQoTQswPn]{Tactical
+      Reload}, Subclass feature</td><td>2</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score
+      Improvement</td><td>3</td></tr><tr><td>9th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.3AnV7nzihBJHKWOF]{Indomitable}</td><td>3</td></tr><tr><td>10th</td><td>+4</td><td>Subclass
+      feature</td><td>3</td></tr><tr><td>11th</td><td>+4</td><td>@UUID[Compendium.me5e.classfeatures.Item.S1Mgd1EvDgWCZeSF]{Extra
+      Attack (2)}</td><td>3</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score
+      Improvement</td><td>4</td></tr><tr><td>13th</td><td>+5</td><td>@UUID[Compendium.me5e.classfeatures.Item.cBywjVooqOsDLgHr]{Indomitable
+      (2)}</td><td>4</td></tr><tr><td>14th</td><td>+5</td><td>Ability Score
+      Improvement</td><td>4</td></tr><tr><td>15th</td><td>+5</td><td>Subclass
+      feature</td><td>5</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score
+      Improvement</td><td>5</td></tr><tr><td>17th</td><td>+6</td><td>@UUID[Compendium.me5e.classfeatures.Item.SaKAq5tblmiXPBCb]{Adrenaline
+      Rush (2)}, @UUID[Compendium.me5e.classfeatures.Item.F46geX086gkqoSDP]{Indomitable
+      (3)}</td><td>5</td></tr><tr><td>18th</td><td>+6</td><td>Subclass
+      feature</td><td>6</td></tr><tr><td>19th</td><td>+6</td><td>Ability Score
+      Improvement</td><td>6</td></tr><tr><td>20th</td><td>+6</td><td>@UUID[Compendium.me5e.classfeatures.Item.7FybQrpJQHv7Dx0Z]{Extra
+      Attack
+      (3)}</td><td>6</td></tr></tbody></table><h2>Subclasses</h2><ul><li>@UUID[Compendium.me5e.subclasses.Item.krSechTcoE9ob0gJ]{Armiger}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.nqDLVbwhIw1ZxINV]{Engi Knight}
+      <em>(homebrew, Tech
+      Knight)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.elLkjkIu8u33OWuB]{Gladiator}</li><li>@UUID[Compendium.me5e.subclasses.Item.zoiARsBIwiKLGgwW]{Havoc}</li><li>@UUID[Compendium.me5e.subclasses.Item.R2nvl7IfXxSEIJoS]{Holo-Operative}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.Jc9FHjZTbXSrjGVW]{Incubus}
+      <em>(homebrew, Helios)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.R44IPNlTrwdmM5OR]{Legionnaire}
+      <em>(homebrew, Tech Knight)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.5nsdcep8PSINVtM5]{Migrant Marine}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.5pl0U8jxqpQ59Vps]{Nanobreaker}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.7nMW9detZvyPFFr8]{Painkiller}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.qYi6PvBPNF7iAI24]{Reaver/Enforcer}
+      <em>(homebrew, Spagheddy)</em></li><li>@UUID[Compendium.me5e.subclasses.Item.RcpuyWs5RoHSp2mf]{Weapon
+      Master}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: soldier
+  levels: 1
+  hd:
+    denomination: d10
+    spent: 0
+    additional: ''
+  advancement:
+    - _id: fi89jS51r3H5K5Tf
+      type: HitPoints
+      configuration: {}
+      value: {}
+      title: Hit Points
+    - _id: SioaoAf3dOS0sulJ
+      type: Trait
+      level: 1
+      title: Saving Throws
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - saves:str
+          - saves:dex
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: rbuse9sU9nc3jn8N
+      type: Trait
+      level: 1
+      title: Armor
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+          - armor:med
+          - armor:hvy
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: dxT2xZ74mqT6fTwS
+      type: Trait
+      level: 1
+      title: Weapons
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:ar
+          - weapon:hp
+          - weapon:mel
+          - weapon:sg
+          - weapon:smg
+          - weapon:sr
+        choices: []
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: IJ13PgLxOFlFAdgw
+      type: Trait
+      level: 1
+      title: Skills
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 3
+            pool:
+              - skills:acr
+              - skills:ath
+              - skills:his
+              - skills:itm
+              - skills:med
+              - skills:prc
+              - skills:per
+              - skills:ste
+              - skills:sur
+              - skills:veh
+      value:
+        chosen: []
+      classRestriction: primary
+    - _id: LPteLv1ZRHiDvejQ
+      type: ItemGrant
+      level: 1
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.mVZ6LSMIaX2Nc4Om
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.NlwYhCblY51PD3U9
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: wpwnUzytg74ZgIdt
+      type: ItemGrant
+      level: 2
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.SzbxqweMtmeWOFOB
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: T4XDAgK1y88pH4it
+      type: ItemGrant
+      level: 5
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.7285W3Up1iNSKbIJ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: z02hIhLioL1VL0QT
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.LVMJw1WGQoTQswPn
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: kh0S1uRZzK0Lgu5z
+      type: ItemGrant
+      level: 9
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.3AnV7nzihBJHKWOF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: w9ZjXQTLJMYqqHkC
+      type: ItemGrant
+      level: 11
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.S1Mgd1EvDgWCZeSF
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: cR47id9wgetV45Of
+      type: ItemGrant
+      level: 13
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.cBywjVooqOsDLgHr
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: SQ3ta30iXim0JiM5
+      type: ItemGrant
+      level: 17
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.SaKAq5tblmiXPBCb
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.F46geX086gkqoSDP
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: NxXGH5bObFHEFs9V
+      type: ItemGrant
+      level: 20
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.7FybQrpJQHv7Dx0Z
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 0k23sw1iinQ1fkjV
+      type: ScaleValue
+      title: Combat powers
+      configuration:
+        identifier: combat-powers
+        type: number
+        scale:
+          '1':
+            value: 1
+          '4':
+            value: 2
+          '8':
+            value: 3
+          '12':
+            value: 4
+          '15':
+            value: 5
+          '18':
+            value: 6
+        distance:
+          units: ''
+      value: {}
+    - _id: GuTSzmUg73H3MZ9F
+      type: Subclass
+      level: 3
+      title: Subclass
+      configuration: {}
+      value: {}
+    - _id: ZYOPdD7FumdivwVd
+      type: AbilityScoreImprovement
+      level: 4
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: brRoj2ZRMR34A29h
+      type: AbilityScoreImprovement
+      level: 6
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: Bmqt2AszM8zUcIeU
+      type: AbilityScoreImprovement
+      level: 8
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: sI67l1BtMzyUU7Gu
+      type: AbilityScoreImprovement
+      level: 12
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: ZVJYsWqYfQ80Ojnq
+      type: AbilityScoreImprovement
+      level: 14
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: bmTVM24hA6hyEWFr
+      type: AbilityScoreImprovement
+      level: 16
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+    - _id: mXjp9sIJU1WVoPe0
+      type: AbilityScoreImprovement
+      level: 19
+      title: ''
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+  primaryAbility:
+    value:
+      - dex
+      - str
+    all: false
+  startingEquipment: []
+  wealth: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: soldier
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Qs8cZt2sLMxNmr7b'

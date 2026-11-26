@@ -1,0 +1,358 @@
+_id: hRfGMwqXQqsRT0DR
+name: Doctor
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><em>text based on <a href="https://www.dndbeyond.com/characters/backgrounds/1789-doctor"
+      target="_blank">homebrew background by MFjones</a></em></p>
+
+      <p><strong>Skill Proficiencies</strong>. Medicine, Science</p>
+
+      <p><strong>Tool Proficiencies</strong>. Medical kit</p>
+
+      <p><strong>Equipment</strong>. A medical kit, a set of scrubs that are resistant to bodily fluids, 3,000
+      credits</p>
+
+      <p><strong>Feature: House Calls</strong>. Your talents make you highly sought after, particularly in regions or
+      communities with little
+
+      access to medicine. Those who recognize you as a doctor may request your services, and may offer you a reward in
+      return
+
+      should you choose to provide services for them. You might be able to receive free or discounted food and lodging
+
+      or gain access to normally off-limits locations by leveraging your position as a doctor if your services are
+      needed.</p>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>Doctors are defined by their ability to give medical treatment to the pained and wounded. All doctors are
+      united by their
+
+      desire to &quot;fix what is broken&quot;, although some view this ability as a means to an end instead of a gift
+      in and of itself.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I am sympathetic to anyone in pain.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I have a tendency to become focused on my work to the exclusion of everyone else.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I like to explain my theories of medicine to anyone who will listen.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I have seen too much horror to be affected by scenes of suffering.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I am skeptical of homeopathic methods and religion, and instead, I trust in the sciences.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>When someone is injured, I will drop all other responsibilities to tend to them.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I am constantly taking note of potential signs and symptoms in the people I meet.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>I take every opportunity I can get to wash my hands.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Empathy. All I care about is the benefits my skills bring to others. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Change. Those who seek to cure must be as adaptable as those who seek to harm. (Chaotic)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Respect. The sick and dying deserve to be treated with dignity. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Greed. Those in need of my services will pay through the nose to get them. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Efficiency. I must not let my emotions cloud my ability to do my job. (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Preservation. Life must be preserved by any means. (Any)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I'll always remember the place where I did my residency.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Nothing is more important than my patients.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I am working on a cure for the disease that decimated my home.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Someone I loved died of a genetic illness. I spend my life studying the prevention of genetic defects.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I am compiling my medical discoveries in a series of private articles, which I won't release until my
+      death.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I was involved in an illegal experiment and am afraid of being discovered.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I am haunted by the memories of every patient I could not save.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I use hard drink to numb myself to stress.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I am disgusted by the body's potential for filth and disease.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I have a terminal disease and am careless with my life.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I have a propensity to see my patients as opportunities instead of people.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I am hesitant to injure others, even in self-defense.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: doctor
+  advancement:
+    - _id: ZUMr5vXkpTXzbSqR
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:medical
+          - skills:med
+          - skills:sci
+        choices: []
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '3000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: doctor
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!hRfGMwqXQqsRT0DR'

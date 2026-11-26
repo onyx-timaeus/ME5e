@@ -1,0 +1,54 @@
+_id: 7QN27bNpdJZfqZpn
+name: Biotic Unconscious
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>Your innate biotics are extensions of your limbs, and you no longer think twice about them,
+      and can utilize them almost without thinking.</p>
+      <p>Whenever you cast one of the powers you selected for your Innate Biotics trait, you may use
+      your reaction to sustain the power for its full duration without the need for concentration
+      (you may cast a second Concentration power while this one is active, and you do not need to make
+      Constitution saving throws to maintain it when you suffer damage).</p>
+      <p>Once you use this feat, you must finish a long rest before you may use it again.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-unconscious
+  requirements: Asari
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-unconscious
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!7QN27bNpdJZfqZpn'

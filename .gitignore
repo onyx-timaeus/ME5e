@@ -1,0 +1,25 @@
+# Build Artifacts
+me5e.css
+me5e.css.map
+me5e-compiled*
+me5e.lock
+packs/*
+!packs/_source/
+dist/
+
+# IDE
+.idea/
+.nova/
+.vs/
+.vscode/
+*.code-workspace
+*.iml
+*.swp
+
+# Node Modules
+node_modules/
+
+# OS Specific
+.DS_Store
+me5e.zip
+utils/n7/import-report.json

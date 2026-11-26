@@ -1,0 +1,154 @@
+_id: P5lu2apK3IzZaEMT
+name: Salvo
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Create three glowing darts of plasma. Each dart hits a creature of your choice that you can see within range. A
+      dart
+
+      deals 1d4+1 radiant damage to its target. The darts all strike simultaneously and you can direct them to hit one
+
+      creature or several.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a power slot of 2nd level or higher, the
+      power creates two
+
+      more darts for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Exploding Salvo.</strong> Each dart deals an
+      additional 1d4 thunder damage.</li><li><strong>Blinding Salvo.</strong> When you cast salvo, you may create
+      phosphorous darts instead. The darts no longer deal damage and cannot detonate primed targets. Instead, each dart
+      explodes in a bright flash of light. Each creature hit by a dart must succeed on a Constitution saving throw or
+      becomes blinded until the end of your next turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: salvo
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '60'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - detonates
+  activities:
+    UikwfGGHFCZDKFvM:
+      _id: UikwfGGHFCZDKFvM
+      type: damage
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        critical:
+          allow: false
+        parts:
+          - number: 1
+            denomination: 4
+            bonus: '1'
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: salvo
+    classes:
+      - engineer
+      - musician
+      - infiltrator
+      - sentinel
+      - tracker
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!P5lu2apK3IzZaEMT'

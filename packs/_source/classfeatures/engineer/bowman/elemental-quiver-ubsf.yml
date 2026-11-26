@@ -1,0 +1,62 @@
+_id: uBSFU6ED576sb43B
+name: Elemental Quiver
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, you can blend other powers into your arrows. The power with which you have selected your
+
+      Engineer's Eficiency now affects some properties of your arrows. These choices are made per arrow,
+
+      and can be taken after the arrow hits (no action required).</p>
+
+      <p><strong>Incinerate</strong>: You can spend 1 tech point to Prime (Fire) your target, 1 tech point to give your
+      a -2 to any to hit rolls it makes until the end of it's next turn, or 1 tech point to detonate the Prime (Fire)
+      condition</p>
+
+      <p><strong>Cryo Blast</strong>: You can spend 1 tech point to Prime (Cold) your target, 1 tech point to halve your
+      target's movement speed, or 3 to give your target the Frozen condition</p>
+
+      <p><strong>Overload</strong>: You can spend 1 tech point to Prime (Lightning) your target, 1 tech point to deal
+      minimum damage to an adjacent target, or 3 to do both and Prime (Lightning) both targets.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: elemental-quiver
+  requirements: Bowman 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: elemental-quiver
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!uBSFU6ED576sb43B'

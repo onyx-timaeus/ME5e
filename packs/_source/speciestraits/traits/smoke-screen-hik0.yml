@@ -1,0 +1,52 @@
+_id: hiK0Xikk1qns1XSs
+name: Smoke Screen
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>As an action, you can create an 8-meter-radius sphere of smoke centered on you.
+      The sphere spreads around corners, and its area is heavily obscured. It lasts
+      for 1 minute or until a wind of moderate or greater speed (at least
+      16 kilometers per hour) disperses it.</p>
+      <p>You may use this twice between short or long rests.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: smoke-screen
+  requirements: Destined
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '2'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: smoke-screen
+    species:
+      - exaltation-destined
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!hiK0Xikk1qns1XSs'

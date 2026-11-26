@@ -1,0 +1,108 @@
+_id: 4JklD5ARaMTk5Fw3
+name: Andromeda Elite Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>This special-issue Andromeda Initiative helmet is custom designed for explorers who excel in the Initiative
+      training programs taken on prior to departing for Andromeda. Its Pathfinder-grade construction is strong enough to
+      protect the wearer from the dangers of unexplored space while remaining light enough to allow full
+      mobility.</em></p><ul>
+
+      <li>+2 AC.</li>
+
+      <li>+5 Shields and +5 Shield Regen</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: andromeda-elite-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 62050
+    denomination: cr
+  rarity: rare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects:
+  - _id: ocUHuXs68DfmaUDk
+    name: Andromeda Elite Helmet
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!4JklD5ARaMTk5Fw3.ocUHuXs68DfmaUDk'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: andromeda-elite-helmet
+    manufacturer: andromeda-initiative
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!4JklD5ARaMTk5Fw3'

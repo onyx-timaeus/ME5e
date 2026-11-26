@@ -1,0 +1,72 @@
+_id: g6jt6V3VJv3reQS0
+name: Heleus Helmet
+type: equipment
+img: icons/equipment/head/helm-barbute-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>This hardsuit is the ultimate product of Initiative research into Heleus Cluster species. Remnant power
+      sources supply angaran hardware in a frame made possible by kett bio-enhancements and Pathfinder implants. This
+      armor is unequivocally a combat suit, intended for the defense of Initiative and angaran colonies</em></p><ul>
+
+      <li>+1 to all damage rolls</li>
+
+      </ul><p><strong>Armor set:</strong> heleus</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: heleus-helmet
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 67750
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: head
+    shields:
+      capacity: 0
+      regen: 0
+    set: heleus
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: heleus-helmet
+    manufacturer: andromeda-initiative
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!g6jt6V3VJv3reQS0'

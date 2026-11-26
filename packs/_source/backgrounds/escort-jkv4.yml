@@ -1,0 +1,363 @@
+_id: jKv4sEYI5QgbOmUy
+name: Escort
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><em>text based on <a href="https://www.dndbeyond.com/characters/backgrounds/6174-courtesan"
+      target="_blank">homebrew background by Nostalgichipster</a></em></p>
+
+      <p><strong>Skill Proficiencies</strong>. Insight, Performance</p>
+
+      <p><strong>Tool Proficiencies</strong>. Disguise kit, one type of musical instrument</p>
+
+      <p><strong>Equipment</strong>. A musical instrument, a set of fine clothes, and 5,000 credits</p>
+
+      <p><strong>Feature: Seducer's Wiles</strong>. Your experiences with a variety of species have taught you how to
+      use your tempting looks and inviting
+
+      attitude to bring anyone of either gender in your embrace. You can call upon a humanoid that can see and hear you
+      and gain its attention
+
+      without it suspecting something (other than what you offer).</p>
+
+      <p><strong>Alternate Feature: Unrequited Love</strong>. At some point in your service, a patron became obsessed
+      with you, expressing their undying
+
+      love and vowing to protect you at all costs. Whenever you are in need, you can request this patron's aid. As long
+      as you feign
+
+      reciprocal feelings they will fulfill your request to the best of their abilities, even to the point of
+      sacrificing their life for you.</p>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>When creating an Escort, think about how they feel about their situation. Do they enjoy their work? Do they
+      hate it?
+
+      Is there a reason they're doing it? This can be useful in deciding how your Courtesan will act.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I am highly flamboyant; I like to exaggerate my movements and mannerisms.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>My speech is like a switch; I speak either very warmly or very coldly to anyone.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I am unafraid to get up-close and &quot;personal&quot; with most people or in most situations.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I keep silent about any shortcomings I may be experiencing. I can't stand being pitied.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I am extremely flirtatious, even with friends.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I prefer to leave things finished, rather than let bygones be bygones.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>I love being the center of attention and dislike those who take that from me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>I am quite hesitant to name my profession when asked about it.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Survival. Everyone uses everyone else to get what they want, why should I act any different? (Evil.)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Empathy. I use my position to help others in need when I can. (Good.)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Lust. I love the work I do, despite what any naysayers may call me. (Any.)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Reciprocity. I only care about the compensation for my services rendered. (Neutral.)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Etiquette. I know how to act in high society and never step out of line (Lawful.)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Pride. My body and soul are my own, I decide what I do with it, no one else. (Chaotic.)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I own or belong to an establishment to which I would protect with my life.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I want to free myself and my fellow escorts from this lifestyle.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>There is someone I'm waiting for so we can run away together.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I know a secret about one of my clients that could cost me my life if revealed.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>A client beat me severely leaving a horrible scar. I am biding my time, waiting to exact my revenge.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I have a child, and I would do anything for them.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I am highly skeptical when someone offers me something without asking for anything in return.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Despite my own ability to read people, I myself am very easily read by others.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I always do the bare minimum.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I think sex solves everything.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I am unreasonably attracted to a species that is not my own and find myself flustered when around beings of
+      that species.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I love presents or gifts, and cannot refuse one, even if I know doing so is a bad idea.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: escort
+  advancement:
+    - _id: iL478QPLzxq1HuQK
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:disguise
+          - tool:music
+          - skills:ins
+          - skills:prf
+        choices: []
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '5000'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: escort
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!jKv4sEYI5QgbOmUy'

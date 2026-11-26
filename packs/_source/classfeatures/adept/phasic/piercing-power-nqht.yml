@@ -1,0 +1,54 @@
+_id: nQhT9o3TCwWEU0sE
+name: Piercing Power
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, your powers can pierce through organic matter and keep going. When you cast a power and chose to
+      reduce
+
+      it's damage die size to make it bypass shields, the power also targets another target behind your primary target.
+
+      Alternatively, you can chose to instead make your power phase through solid non organic matter, allowing it to
+      bypass all cover.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: piercing-power
+  requirements: Phasic 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: piercing-power
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!nQhT9o3TCwWEU0sE'

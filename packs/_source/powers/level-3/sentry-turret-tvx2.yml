@@ -1,0 +1,136 @@
+_id: tvx2B8G5QeW0jGgC
+name: Sentry Turret
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>Construct a sentry turret (stats can be found in the bestiary) in an unoccupied space within 2 meters. You have
+      complete control over the turret. Any hacking
+
+      attempts on the turret are rolled against your Intelligence, not the turret's.</p>
+
+      <p>The turret has its own turn in the initiative order, which occurs immediately following your turn.</p>
+
+      <p>The turret lasts until its hit points become 0 or lower or until you use a bonus action to destroy it.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the
+      turret deals an additional
+
+      1d6 piercing and 1d6 radiant damage with its mass accelerator machinegun and gains 10 additional hit points for
+
+      each power slot above the 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Cryo Turret.</strong> The turret's mass accelerator machine gun
+      deals 7 (2d6) piercing and 7 (2d6) cold damage. Instead of flamethrower, the turret can innately cast cryo beam 5
+      times per day.</li><li><strong>Shields.</strong> The turret has 30 shield points (regen 0).</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sentry-turret
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: false
+  range:
+    value: null
+    units: touch
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    IOfU9u2eMYS0FJCf:
+      _id: IOfU9u2eMYS0FJCf
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sentry-turret
+    classes:
+      - engineer
+      - musician
+      - tracker
+    tags:
+      - summon
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!tvx2B8G5QeW0jGgC'

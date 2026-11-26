@@ -1,0 +1,62 @@
+_id: n67K7NIPBkKt2Rs6
+name: Poison Skin
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>You have taken steps to increase the potency of your skin’s natural toxin.</p>
+
+      <ul>
+
+      <li>Your skin produces a natural poison. A creature subjected to this poison suffers 1d4 poison damage and must
+      succeed
+
+      on a DC 13 Constitution saving throw or be poisoned for 1 hour.</li>
+
+      <li>A creature that takes piercing or slashing damage from an object coated with the poison is exposed to its
+      effects.</li>
+
+      <li>As a bonus action, you may coat a weapon you are wielding in your poison.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: poison-skin
+  requirements: Drell
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: poison-skin
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!n67K7NIPBkKt2Rs6'

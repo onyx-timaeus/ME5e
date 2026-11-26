@@ -1,0 +1,73 @@
+_id: KfxVZUYfgM6RPZxE
+name: Predator Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Standard issue armor for Turian infantry. The interlocking plates provide increased protection against
+      potentially fatal wounds.</em></p><ul>
+
+      <li>+4 thermal clip capacity.</li>
+
+      <li>Any critical hit against you becomes a normal hit</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +14, medi gel +4, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: predator-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 31450
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: predator-armor
+    manufacturer: armax-arsenal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!KfxVZUYfgM6RPZxE'

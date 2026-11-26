@@ -1,0 +1,55 @@
+_id: 6u5xYB436ifmUPUW
+name: Assault Hunter Mode
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>Geth were designed as lethal weapons and can activate subroutines to enhance their lethality.</p>
+      <p>As an action, you can activate Assault Hunter Mode, gaining the following benefits for 1 minute:</p>
+      <ul>
+      <li>Your movement speed increases by 2 meters.</li>
+      <li>Whenever you make a weapon attack, gain a +1 bonus to the roll.</li>
+      <li>You can attack one additional time whenever you take the Attack action on your turn.</li>
+      </ul>
+      <p>You may use this feat once per long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: assault-hunter-mode
+  requirements: Geth
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: assault-hunter-mode
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!6u5xYB436ifmUPUW'

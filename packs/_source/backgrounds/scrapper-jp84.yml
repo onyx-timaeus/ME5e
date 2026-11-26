@@ -1,0 +1,362 @@
+_id: JP84LklYcEIENWqN
+name: Scrapper
+type: background
+img: icons/environment/settlement/city-street.webp
+system:
+  description:
+    value: >-
+      <p><strong>Skill Proficiencies</strong>. Engineering, Survival</p>
+
+      <p><strong>Tool Proficiencies</strong>. Tinker's tools and your choice of either starship system (drive), starship
+      system (SSC),
+
+      or starship system (weapons)</p>
+
+      <p><strong>Equipment</strong>. Tinker's tools, a set of common clothes, 2 omni-gel, a backpack of mechanical
+      trinkets and scraps that can also carry
+
+      up to 10 omni-gel, and 500 credits.</p>
+
+      <p><strong>Feature: Another Alien's Trash...</strong>. You see value in mechanical junk, broken machines, and
+      antiquated equipment. Sometimes
+
+      you can repair an item to working conditions and sell it to a collector for a profit. You have exonet connections
+      and knowledge
+
+      of what collectors want. You also have encyclopedic knowledge about what gear, weapons, and devices contain
+
+      valuable or rare materials and you know how to salvage those materials from the containing items.</p>
+
+      <div class="hr"></div>
+
+      <h3>Suggested Characteristics</h3>
+
+      <p>Scrappers are hoarders, inventors, crafters, and tinkerers. To them, everything has value and can be reused or
+      repurposed.</p>
+
+      <thead>
+
+      <tr>
+
+      <th>d8</th>
+
+      <th>Personality Trait</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I prefer the company of VI and AI to organic beings.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I can't pass up the chance to root through someone's trash and look for &quot;valuables&quot;.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I often anthropomorphize machines and inanimate objects.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I'm constantly creating random objects out of junk.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I'm fairly naive about subjects other than electronics and engineering.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I'm a perfectionist and often destroy my creations if they're not perfect.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>7</td>
+
+      <td>Organic beings are nothing more than more complex machines. I am constantly observing them.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>8</td>
+
+      <td>Nothing is ever good enough. I can always give that gadget a bit more power.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Ideal</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>Invention. I create for the sake of creation, not for money or fame. (Any)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>Greed. You can break something that works perfectly and get paid to fix it. (Evil)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>Perfection. There is a correct way to do everything. (Lawful)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>Aspiration. I want to create something that changes the galaxy. (Neutral)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Protection. I must do everything possible to save perfectly good things from being discarded. (Good)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>Indifferent. Everything breaks and everyone dies. There isn't much point in trying to save things.
+      (Chaotic)</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Bond</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>My mentor left me a file with concepts, ideas, and techniques. Losing it would devastate me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I have a unique creation that I treasure more than my life.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>A dear friend died because of a failed experiment. I will honor them.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I want to learn more about a particular type of technology that fascinates me.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>Someone stole and profited from my invention. I want to see them brought to justice.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>I don't want my life to be discarded like a piece of junk.</td>
+
+      </tr>
+
+      </tbody>
+
+      <br>
+
+      <thead>
+
+      <tr>
+
+      <th>d6</th>
+
+      <th>Flaw</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>1</td>
+
+      <td>I constantly chide people for throwing things away and describe the numerous ways they could have reused the
+      item.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>2</td>
+
+      <td>I like to dismantle and reconstruct things that are in perfect working order (sometimes they break...)</td>
+
+      </tr>
+
+      <tr>
+
+      <td>3</td>
+
+      <td>I talk to myself, and I don’t make friends easily.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>4</td>
+
+      <td>I hate to shower and give off quite a funky smell.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>5</td>
+
+      <td>I don't really understand the concept of &quot;personal space.&quot;</td>
+
+      </tr>
+
+      <tr>
+
+      <td>6</td>
+
+      <td>It takes me hours to decide what I should take with me whenever I go out.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: scrapper
+  advancement:
+    - _id: 6ZRr4qyyVto6XDPh
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:tinker
+          - skills:eng
+          - skills:sur
+        choices:
+          - count: 1
+            pool:
+              - tool:shipDrive
+              - tool:shipSsc
+              - tool:shipWeapons
+      value:
+        chosen: []
+  startingEquipment: []
+  wealth: '500'
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: scrapper
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!JP84LklYcEIENWqN'

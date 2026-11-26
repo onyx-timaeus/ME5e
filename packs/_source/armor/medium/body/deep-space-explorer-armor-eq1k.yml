@@ -1,0 +1,111 @@
+_id: EQ1k2l4sbmxcl5fX
+name: Deep Space Explorer Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>The Andromeda Initiative's mission is one of discovery and exploration, as well as colonization. Readying
+      personnel to journey into harsh environments-and even the void of space was always part of the plan. Thus, the
+      Initiative's custom Deep Space Explorer (DSE) hardsuit is equipped with multiple environment seals, failsafes, a
+      hefty liquid oxygen supply, a formidable kinetic barrier generator, and an array of scientific instruments.
+      Although many were built, most were mysteriously lost en route to Andromeda.</em></p><ul>
+
+      <li>Resistance to cold and fire damage.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      deep-space-explorer</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: deep-space-explorer-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 56100
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: deep-space-explorer
+effects:
+  - _id: DlGV5j21wWvgg1FK
+    name: Deep Space Explorer Armor
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: cold
+      - key: system.traits.dr.value
+        mode: 2
+        value: fire
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!EQ1k2l4sbmxcl5fX.DlGV5j21wWvgg1FK'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: deep-space-explorer-armor
+    manufacturer: andromeda-initiative
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!EQ1k2l4sbmxcl5fX'

@@ -1,0 +1,51 @@
+_id: HKXrW54RwlFMioiV
+name: Blood Trail
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>When a creature is freshly wounded, you can almost taste the the meal of a fresh kill, pushing you to bring the
+      prey down as soon as possible.</p>
+      <p>At 13th level, you gain +2 to hit and +1d8 to damage rolls on all ranged weapon attacks on any creatures
+      that have already taken any damage between the end of your last turn and the start of this turn.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: blood-trail
+  requirements: Stalker 13
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 13
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: blood-trail
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!HKXrW54RwlFMioiV'

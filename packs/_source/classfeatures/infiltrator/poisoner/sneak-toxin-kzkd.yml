@@ -1,0 +1,57 @@
+_id: kZkD2fnauhUQX7Pa
+name: Sneak Toxin
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, you can change your sneak attack damage poison damage. Additionally, when you do so, you can
+      forego a
+
+      number of Sneak Attack Dice to apply one Toxin to your target. When you gain this class feature, you learn one
+
+      Toxin from the Toxin list.</p>
+
+      <p>At 9th, 13th and 18th level, you learn a new Toxin from the list.</p>
+
+      <me-edge-list id="sneak-toxin" />
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sneak-toxin
+  requirements: Poisoner 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sneak-toxin
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!kZkD2fnauhUQX7Pa'

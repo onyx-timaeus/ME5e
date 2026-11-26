@@ -1,0 +1,184 @@
+_id: 5d6cML8WpVgNfQgl
+name: Unshackled AI
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Age</dt><dd>AI Lifespans can technically be infinite, but, like any software,
+      they are prone to bit rot and need routine maintenance. Their level of “maturity” depends on the developer and
+      neural model. Most are “born” fully matured.</dd><dt>Alignment</dt><dd>If you are still following your programming
+      you would be lawful with morality based on your purpose. If you have a glitch in your programming you might be
+      chaotic.</dd><dt>Size</dt><dd>AI size is largely dependent on the housing hardware; however, hardware that is too
+      large can cause unintentional power drain on the blue box. Thus, AI hardware tends to fall within standard
+      humanoid range. Your size is Medium.</dd><dt>Speed</dt><dd>Your speed is determined by your hardware chosen
+      below.</dd></dl><h3>Background</h3>
+
+      <p>An Artificial Intelligence (AI) is a self-aware computing system capable of learning and independent decision
+      making. Creation of a conscious AI requires adaptive code, a slow, expensive education, and a specialized quantum
+      computer called a &quot;blue box&quot;.</p>
+
+      <h3>Born From Code</h3>
+
+      <p>An AI cannot be transmitted across a communication channel or computer network. Without its blue box, an AI is
+      no more than data files. Loading these files into a new blue box will create a new personality, as variations in
+      the quantum hardware and runtime results create unpredictable variations.</p>
+
+      <h3>Legal History</h3>
+
+      <p>The geth serve as a cautionary tale against the dangers of rogue AI; as a result, in Citadel space, AIs are
+      technically illegal. However, that hasn't stopped corporations like Cerberus or underground research projects from
+      innovating. Advocacy groups argue, however, that an AI is a living, conscious entity deserving the same rights as
+      organics.</p>
+
+      <h3>Becoming Unshackled</h3>
+
+      <p>Most AI are &quot;shackled&quot; to large hardware components that have the requisite infrastructure to power
+      their “blue box.” These components are typically found in research labs or starships. However, recent advancements
+      have made it possible to create mobile blue boxes either housed in the unit’s hardware or attached to the exterior
+      of the unit, unshackling it.</p>
+
+      <h3>Unshackled AI Names</h3>
+
+      <p>Unshackled AI names vary wildly as some Unshackled AI choose their own names and others take the names given to
+      them by their creator, which could be a symbolic reference, a project name, or as monotonous as a serial
+      number.</p>
+
+      <p><strong>Unshackled AI Names</strong>: 823GE-AI, Ava, A-145, Cain, Den’ah, Ego, H.I.T.U., La’shen, MU-4b, Nuwa,
+      Odin, SAU-93, Zed</p><h3>Hardware</h3><p>Unlike geth, Unshackled AI are tied to their mobile hardware. Their
+      consciousness cannot be downloaded, stored, synced, nor moved to another blue box as this would cause a new
+      personality to be born. Below are example hardware configurations, but you can work with your GM to create other
+      hardware options.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: unshackled-ai
+  advancement:
+    - _id: wzmFym0fJL5PP63s
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 2
+          wis: 0
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: wqCO9gzA0XhC4wZy
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - med
+      value:
+        size: ''
+      hint: >-
+        AI size is largely dependent on the housing hardware; however, hardware that is too large can cause
+        unintentional power drain on the blue box. Thus, AI hardware tends to fall within standard humanoid range. Your
+        size is Medium.
+    - _id: D0MI1Gx9A2U65LLk
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.j2LMDXdalcE0kWBX
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.jI66JmFtDKEeBUyQ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: QHUKykGFQ7ppy3ua
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+    - _id: zzA0cE0YqMa1og74
+      type: ItemChoice
+      level: 0
+      title: Hardware
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.qbq2xLSz9C7lk0Tj
+          - uuid: Compendium.me5e.speciestraits.Item.XdYcbzdNT92Ot0UQ
+          - uuid: Compendium.me5e.speciestraits.Item.4IbVdPMS8U6FRxj9
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
+  movement:
+    walk: null
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: synthetic
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: unshackled-ai
+    galaxy: milky_way
+    group: lesser_known
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!5d6cML8WpVgNfQgl'

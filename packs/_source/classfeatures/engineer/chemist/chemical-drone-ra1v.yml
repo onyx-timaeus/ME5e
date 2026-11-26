@@ -1,0 +1,55 @@
+_id: ra1VUKsRdAcx3q1T
+name: Chemical Drone
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Additionally when you pick this subclass at 2nd level, the chemical drone is added to your list of drones
+      available
+
+      for summoning as per your Drone ability.</p>
+
+      <p>The drone gains access to the same power you chose for Pick your Poison. If you prepared the power with an
+
+      advancement, your drone is considered to have that same advanced power.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: chemical-drone
+  requirements: Chemist 2
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 2
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: chemical-drone
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ra1VUKsRdAcx3q1T'

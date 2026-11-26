@@ -1,0 +1,50 @@
+_id: apva2SMl9FSHgdQE
+name: Burst of Speed
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>When you move on your turn in combat, you can double your speed until the end of the turn. Once you use this
+      trait,
+
+      you can’t use it again until you move 0 0 m on one of your turns.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: burst-of-speed
+  requirements: Drell, Muscular
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: burst-of-speed
+    species:
+      - drell
+      - cybernetic-augmentation-muscular
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!apva2SMl9FSHgdQE'

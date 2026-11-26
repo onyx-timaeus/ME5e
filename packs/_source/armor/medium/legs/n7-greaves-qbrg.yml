@@ -1,0 +1,75 @@
+_id: qBrGdJKjabffyJze
+name: N7 Greaves
+type: equipment
+img: icons/equipment/feet/boots-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Dual layer of fabric armor and kinetic padding beneath thick plates of ablative ceramic and lined with
+      additional kinetic barriers.</em></p><ul>
+
+      <li>+5 shield capacity.</li>
+
+      <li>You are considered proficient with this armor even if you lack proficiency with medium
+
+      armor.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong> n-7</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: n-7-greaves
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 34300
+    denomination: cr
+  rarity: rare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: legs
+    shields:
+      capacity: 5
+      regen: 0
+    set: n-7
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: n-7-greaves
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qBrGdJKjabffyJze'

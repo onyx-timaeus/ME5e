@@ -1,0 +1,53 @@
+_id: XsZ2n4nY3MfJ8JoS
+name: Hovering
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: |-
+      <p>You’ve strengthened your wings to allow you to maneuver more deftly and hover for short periods.</p>
+      <ul>
+      <li>Your flying speed becomes 16 meters.</li>
+      <li>At the end of your turn, if you are in the air, you can hover until the start of your next turn.
+      You can hover a number of times between short rests equal to your proficiency bonus.</li>
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hovering
+  requirements: Awakened Collector
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hovering
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!XsZ2n4nY3MfJ8JoS'

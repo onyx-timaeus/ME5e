@@ -1,0 +1,64 @@
+_id: sxqMIVlHNLBGwWGg
+name: Quad-wielding
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>Like Blasto himself, you’ve trained in the art of quad-wielding.</p>
+
+      <ul>
+
+      <li>When you engage in two-weapon fighting with a ranged weapon that has not made an attack this turn,
+
+      you can simultaneously make an attack with a second ranged weapon you are wielding that has not made an attack
+      this turn.
+
+      Make a single attack roll for both weapons, using the lower of the weapons’ ranges.</li>
+
+      <li>At the end of your turn, if you are wielding a ranged weapon that has not made an attack this turn, you may
+      use
+
+      your reaction to make an attack with that weapon.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: quad-wielding
+  requirements: Hanar
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: quad-wielding
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!sxqMIVlHNLBGwWGg'

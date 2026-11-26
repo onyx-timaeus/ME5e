@@ -1,0 +1,140 @@
+_id: DTcT0FFMrHrzm286
+name: Bastion
+type: subclass
+img: icons/equipment/shield/heater-steel-boss-blue.webp
+system:
+  description:
+    value: >-
+      <p>Bastion sentinels are battlefield leaders. They can easily turn the tides by calling out orders, inspiring
+      troops, and synchronizing troop movements.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.Ie3A2lpF8ASRJoEa]{Master Tactician}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.Ab7zceXEmBJK8QhT]{Tactical Focus}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.VQguYYQqU2sMB0Ru]{Additional Tactic}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.PmdMNwa6g2VVp8Q7]{Ever Ready}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.Q2nVDYWVlVieWBDd]{Tactical Focus Range}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.E3z3hps0Zalrp1yd]{Call the Shots}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.NfV3VvgnhOhaurJ1]{Tactical Focus Range}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.8LSU5WE3K1UANArO]{Additional Tactic}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.95QykAChsV7YrvxB]{Tactical Maneuvers}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.8RxDDVW0MtngvMwH]{Synchronized Assault}</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bastion
+  classIdentifier: sentinel
+  advancement:
+    - _id: HbhkGUH4aX0DGZ9S
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Ie3A2lpF8ASRJoEa
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.Ab7zceXEmBJK8QhT
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: DJ7uuR4tqQDP360U
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.VQguYYQqU2sMB0Ru
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.PmdMNwa6g2VVp8Q7
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.Q2nVDYWVlVieWBDd
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: 32G1abQw9TC53MlW
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.E3z3hps0Zalrp1yd
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.NfV3VvgnhOhaurJ1
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: SavxOmsApa3uNmQe
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.8LSU5WE3K1UANArO
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.95QykAChsV7YrvxB
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: P9IyOrZCU1rfPAnH
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.8RxDDVW0MtngvMwH
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bastion
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!DTcT0FFMrHrzm286'

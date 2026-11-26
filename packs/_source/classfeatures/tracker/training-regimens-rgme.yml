@@ -1,0 +1,62 @@
+_id: RGmeLdDC0gcefmUR
+name: Training Regimens
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>No one ever stops learning, least of all the pets in the employ of a skilled Tracker.</p>
+
+      <p>Starting at 2nd level, your pet is able to learn two training regimens, choosing from the list below.</p>
+
+      <p>If a regimen has prerequisites, you must meet them to learn it. You can learn the regimen at the same time that
+      you
+
+      meet its prerequisites. A level prerequisite refers to your level in this class.</p>
+
+      <p>You gain 2 training regimens at level 2, gaining another at levels 5, 7, 9, 11, 13, 15, 17 and 19.</p>
+
+      <p>When you gain a level in the Tracker class, you may replace one of the regimen you've taught your pet with
+      another.</p>
+
+      <me-edge-list id="training-regimens" />
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: training-regimens
+  requirements: Tracker 2
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 2
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: training-regimens
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!RGmeLdDC0gcefmUR'

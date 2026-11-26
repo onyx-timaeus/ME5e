@@ -1,0 +1,208 @@
+_id: qTRUhGZJRVrw4EBl
+name: Volus
+type: race
+img: icons/environment/people/group.webp
+system:
+  description:
+    value: >-
+      <dl class="me5e-species-info"><dt>Age</dt><dd>Most volus reach adulthood around their 50th year and live to be
+      around 200 years old.</dd><dt>Alignment</dt><dd>Volus society tends towards lawful as a whole, with clans fighting
+      over economic resources and aggressive negotiating. Even if they are chaotic individuals. They tend towards
+      neutral morality.</dd><dt>Size</dt><dd>Volus are between 90 and 150 centimeters (3-5 feet). Your size is
+      Small.</dd></dl><p>The volus are an associate species on the Citadel with their own embassy but are also a client
+      species of the turians. They
+
+      hail from Irune, which possesses a high-pressure greenhouse atmosphere able to support ammonia-based
+      biochemistry.</p>
+
+      <h3>Mysterious Biology</h3>
+
+      <p>The volus are unable to survive unprotected in an atmosphere more suitable to humans and other carbon-based
+      lifeforms,
+
+      and as such require pressurized, protective suits capable of providing the proper atmosphere. Traditional
+      nitrogen/oxygen
+
+      air mixtures are poisonous to them, and in the low pressure atmospheres tolerable to most species, their flesh
+      will actually
+
+      split open. Unlike quarians, who can withstand brief periods outside their suit, volus choose never to take theirs
+      off,
+
+      especially in the presence of other species. Therefore, little is known about their physiology. Despite
+      individuals distinctly
+
+      sounding like males or females to human listeners, volus genders are a mystery as well. The volus themselves
+      consider
+
+      the question both intrusive and hilariously irrelevant.</p>
+
+      <h3>Trade Warriors</h3>
+
+      <p>The volus homeworld Irune is remarkable for having done away with warfare as an institution of the state.
+      Instead,
+
+      volus romanticize a good bargain, haggling, and creative accounting. The fervent pursuit of economic wealth has
+
+      made volus a species of aggressive traders and industrialists with a keen grasp of exchange and finance.
+
+      Many of the galaxy's largest banks, holding corporations, and manufacturing cartels, such as the
+
+      Elkoss Combine, are owned or managed by volus. They also regulate the Citadel's complex galactic economy and were
+
+      responsible for the Unified Banking Act, which established the &quot;credit&quot; as the standard currency of
+      interstellar
+
+      trade.</p>
+
+      <p>Unlike most other species, volus are more comfortable with delayed gratification, especially when it comes to
+      spending
+
+      their credits. Fugacious and materialistic purchases are rarely made. Instead, volus like to invest or save their
+      money,
+
+      sometimes to a fault. In fact, the volus economy is largely bolstered by the large estates of wealthy volus who
+      never
+
+      spent a cred.</p>
+
+      <h3>Council Seat</h3>
+
+      <p>Despite their important contributions to the Citadel and galactic society, they have never been offered a seat
+      on the
+
+      Council. This is a source of anger for some volus, particularly the volus ambassador Din Korlack. Council species
+      need
+
+      to have provided some extraordinary service to the Citadel, such as the turians' military support during the
+
+      Krogan Rebellions. Council species also need to provide fleets, resources, and economic aid in case of disaster,
+
+      none of which the volus can currently supply. Therefore, the latest investment pursued by the volus is the
+      construction
+
+      of well-armed dreadnoughts.</p>
+
+      <h3>Volus Names</h3>
+
+      <p>Volus have two names but no family names. According to volus sensibilities, one cannot own a person, so using a
+      family
+
+      name would essentially be laying claim to their offspring.</p>
+
+      <p><strong>Names</strong>: Ano Vot, Berla Mon, Bovan Set, Ceron, Cihaan, Din Mark, Dovan Hal, Eppo Wen, Han Olar,
+      Jahleed,
+
+      Jahve Kormat, Kelan Vot, Kora Bos, Lona Osar, Levan Lih, Meeve Wen, Morten Sov, Olot For, Pitne Wit, Reema Po,
+      Tahluud, Vaner Jok</p>
+
+      <p></p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: volus
+  advancement:
+    - _id: z4232RHDSD55a4j0
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 0
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 1
+          wis: 2
+          cha: 0
+        cap: 1
+        locked: []
+      value: {}
+    - _id: eW0VgVi6NuTr64VB
+      type: Size
+      level: 0
+      title: ''
+      configuration:
+        sizes:
+          - sm
+      value:
+        size: ''
+      hint: Volus are between 90 and 150 centimeters (3-5 feet). Your size is Small.
+    - _id: g4h4R7gYc3EWqxYa
+      type: ItemGrant
+      level: 0
+      title: Traits
+      configuration:
+        items:
+          - uuid: Compendium.me5e.speciestraits.Item.qd5TJ53wSOmD0z9A
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.xx0GQaVk4RkXIfZH
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.kiXJlNP36bM1ZEAF
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.W0VRNesasMokctYf
+            optional: false
+          - uuid: Compendium.me5e.speciestraits.Item.14G9hC6zBPyZqoTC
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: gh8rvmGQLCrjsrZ9
+      type: Trait
+      level: 0
+      title: Languages
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - languages:standard:common
+        choices: []
+      value:
+        chosen: []
+  movement:
+    walk: 10
+    swim: null
+    climb: null
+    fly: null
+    burrow: null
+    units: m
+    hover: false
+  senses:
+    darkvision: null
+    blindsight: null
+    tremorsense: null
+    truesight: null
+    units: m
+    special: ''
+  type:
+    value: humanoid
+    subtype: ''
+    custom: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: volus
+    galaxy: milky_way
+    group: lesser_known
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qTRUhGZJRVrw4EBl'

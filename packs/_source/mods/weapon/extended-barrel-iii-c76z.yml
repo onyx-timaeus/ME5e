@@ -1,0 +1,55 @@
+_id: C76Z5eAmZb11vP51
+name: Extended Barrel III
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Lengthens barrel, creating greater bullet velocity and impact.</em></p><p>+3 on damage rolls made with this
+      weapon.</p><p><strong>Mod slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: extended-barrel-iii
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 25000
+    denomination: cr
+  rarity: veryRare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: extended-barrel-iii
+    mod:
+      type: weapon
+      placement: barrel
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!C76Z5eAmZb11vP51'

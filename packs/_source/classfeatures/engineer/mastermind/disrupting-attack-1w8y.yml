@@ -1,0 +1,53 @@
+_id: 1w8yLMqIMARi1lW8
+name: Disrupting Attack
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, you learn how to make your weapon strikes undercut a creature's resistance to your tech powers.
+
+      When you hit a creature with a weapon attack, that creature has disadvantage on the next saving throw it makes
+      against
+
+      a power you cast before the end of your next turn.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: disrupting-attack
+  requirements: Mastermind 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: disrupting-attack
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!1w8yLMqIMARi1lW8'

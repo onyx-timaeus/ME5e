@@ -1,0 +1,73 @@
+_id: bV3FBd21dpW2vhXb
+name: Blood Dragon Greaves
+type: equipment
+img: icons/equipment/feet/boots-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Originally created for Earth's Urban Combat Championship league, this set of armor has undergone as much or
+      more field testing than those of modern militaries. It uses a unique, proprietary power cell that costs as much as
+      a EUCC rookie's contract. The armor's microframe computer adapts to any top-tier omni-tool, kinetic barrier, or
+      biotic amp, giving breathtaking and error-free performance.</em></p><ul>
+
+      <li>+1 bonus to power attack rolls and power saving throw DCs.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong> blood-dragon</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: blood-dragon-greaves
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 32050
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: legs
+    shields:
+      capacity: 0
+      regen: 0
+    set: blood-dragon
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: blood-dragon-greaves
+    manufacturer: armax-arsenal
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!bV3FBd21dpW2vhXb'

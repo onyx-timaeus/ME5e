@@ -1,0 +1,76 @@
+_id: 45oWb0FJV2vTN1Oa
+name: Improved Style
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 9th level, you can choose another Fighting Style. Alternatively, you can select your fighting Style again,
+
+      which improves it in the following ways:</p>
+
+      <p><strong>Improved Ambidextrous</strong>: Whenever you make a reaction attack, you can make an attack with both
+      of your weapons. You can also reload two weapons with the same action.</p>
+
+      <p><strong>Improved Assault</strong>: When you make a Burst Fire attack, the DC of the saving throw increases by
+      an additional +1 per creature in the area of effect.</p>
+
+      <p><strong>Improved Brawler</strong>: Any enemy you hit with a melee attack has their speed halved for the rest of
+      the round. If you hit a target with an attack of opportunity with a melee weapon, their speed becomes 0
+      instead.</p>
+
+      <p><strong>Improved Carnage</strong>: When you reroll a die that landed on a 1 or a 2, you an roll twice and pick
+      the highest result.</p>
+
+      <p><strong>Improved Close Quarters Shooter</strong>: When making a ranged attack while you are within 2m of a
+      hostile creature, you now gain advantage on the attack roll against it. Your ranged attacks now igore full cover
+      against targets within 10m of you.</p>
+
+      <p><strong>Improved Defense</strong>: You gain an additional +1 AC while wearing armor.</p>
+
+      <p><strong>Improved Free Hand</strong>: You may benefit from the bonus of this style when wielding any weapon.</p>
+
+      <p><strong>Improved Protection</strong>: Your ally gains resistance to the damage type of the triggering
+      attack.</p>
+
+      <p><strong>Improved Sniper</strong>: Your bonus to damage becomes +4</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: improved-style
+  requirements: Path of War 9
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 9
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: improved-style
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!45oWb0FJV2vTN1Oa'

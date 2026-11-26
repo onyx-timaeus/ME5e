@@ -1,0 +1,114 @@
+_id: zri7GgsuSu7T8ptW
+name: Focus Points
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Through their meditation, their mental focus allows them to channel their own energy into offence and allow for
+
+      further more advanced abilities as they grow and master their gifts.</p>
+
+      <p>Starting at 3rd level, you gain a new resource called Focus Points that start at 0. Focus Points are used for
+      your
+
+      Cardinal Blades and other abilities at later levels.</p>
+
+      <p>As a Bonus Action, you may convert a number of Barrier Ticks into Focus Points up to your Constitution
+      Modifier.</p>
+
+      <p>Your maximum Focus Points start at 2. At 6th level, this maximum increases to 3, then to 4 at 10th, 5 at 14th
+      and 6
+
+      at 18th level.</p>
+
+      <p>Your focus Points reset to 0 on a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Tech Knight
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: focus-points
+  requirements: Cardinal 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '@scale.vanguard.cardinal-focus-points'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    aX4gD2Vm0rLGwjQ6:
+      _id: aX4gD2Vm0rLGwjQ6
+      type: utility
+      name: Focus Points
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: focus-points
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!zri7GgsuSu7T8ptW'

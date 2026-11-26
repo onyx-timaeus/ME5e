@@ -1,0 +1,57 @@
+_id: SwEXzBvFEGpGYEXw
+name: Combat Analytics
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 7th level, your scanning suite provides you with feedback against your enemies' fighting style, letting you
+      better
+
+      protect from their advances. Whenever an enemy you have marked with Tactical Sweep hits an attack against you, or
+
+      you fail a saving throw against them, you gain +1 to your AC or to the type of save that you failed.
+
+      This bonus stacks, up to a maximum of your Intelligence modifier (minimum +1). This bonus lasts until the
+
+      end of your next turn.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: combat-analytics
+  requirements: Migrant Marine 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: combat-analytics
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!SwEXzBvFEGpGYEXw'

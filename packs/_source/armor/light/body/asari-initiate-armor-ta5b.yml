@@ -1,0 +1,75 @@
+_id: TA5BmHgFzEtSjaGg
+name: Asari Initiate Armor
+type: equipment
+img: icons/equipment/chest/breastplate-layered-steel-blue.webp
+system:
+  description:
+    value: >-
+      <p><em>Standard issue armor for all Asari infantry. Build-in biotic amps provide a minor boost to biotic
+      powers.</em></p><ul>
+
+      <li>While wearing this armor, your cantrips are considered to be 1 step higher in their progression.
+
+      For example, a 1st level player casts a cantrip as if they were at the 5th level. 5th -&gt; 11th. 11th
+
+      -&gt; 17th. There is no additional effect at the 17th level.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: asari-initiate-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 42500
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: body
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: asari-initiate-armor
+    manufacturer: serrice-council
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!TA5BmHgFzEtSjaGg'

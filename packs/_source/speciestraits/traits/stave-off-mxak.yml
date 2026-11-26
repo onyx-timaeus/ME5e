@@ -1,0 +1,48 @@
+_id: MxakxDye5CX7WZXr
+name: Stave Off
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: |-
+      <p>If you spend one hour meditating each day, the DC of your Addiction saving throw does not increase.
+      You may meditate as part of a long rest. If you mate with another creature, replace this trait with the
+      Hunger trait from the Embrace disposition.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: stave-off
+  requirements: Chaste
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: stave-off
+    species:
+      - ay-disposition-chaste
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!MxakxDye5CX7WZXr'

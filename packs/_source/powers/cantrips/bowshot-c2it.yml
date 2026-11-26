@@ -1,0 +1,157 @@
+_id: C2ItLV3K7dmSBD4H
+name: Bowshot
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>You draw your Omni-Bow and shoot at a target you can see within range. Make a ranged power attack against a
+      target
+
+      within range. On a hit, your target takes 1d10 + Intelligence piercing damage. This power does not cost any Tech
+      Points.</p>
+
+      <p>As you gain levels, you can make more shots per turn. You shoot two arrows at 5th level,
+
+      three arrows at 11th level, and four arrows at 17th level.
+
+      You can direct the arrows at the same target or at different ones.</p><h3>Advanced Options</h3><p><em>When you
+      learn this power you may instead learn one advanced version.</em></p><ul><li><strong>Concussive Arrow.</strong>
+      You may chose to deal bludgeoning damage instead of piercing damage with your Bowshot. Targets hit by more than
+      one arrow have to make a Constitution save or be stunned until the end of their next round.</li><li><strong>Armor
+      Piercing Arrow.</strong> Your Bowshot power now has a range of 80 meters. Targets hit by more than one arrow lose
+      1 point of AC until the end of their next turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: bowshot
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '50'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 0
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    jV9O6xYvHMk2D58M:
+      _id: jV9O6xYvHMk2D58M
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 1
+            denomination: 10
+            bonus: '@abilities.int.mod'
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: bowshot
+    classes: []
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!C2ItLV3K7dmSBD4H'

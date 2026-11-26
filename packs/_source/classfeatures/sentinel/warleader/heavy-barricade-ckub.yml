@@ -1,0 +1,56 @@
+_id: Ckub2x5CkIN5WcWY
+name: Heavy Barricade
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, you can reroute the power from your shields or, in extreme cases, your own well being to power
+      the
+
+      Barricade. If the barricade would be hit, you can instead chose to take 1d4 damage to prevent it from being hit.
+      The
+
+      damage increases by 1d4 each time you use this feature per casting of Tech Barricade This damage does not bypass
+
+      shields, but cannot be reduced by Barrier.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: heavy-barricade
+  requirements: Warleader 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: heavy-barricade
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Ckub2x5CkIN5WcWY'

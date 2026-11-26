@@ -1,0 +1,69 @@
+_id: 3VZmW8iruzlG7HQe
+name: Hahne-Kedar Tactical Armor
+type: equipment
+img: icons/equipment/chest/breastplate-banded-steel.webp
+system:
+  description:
+    value: |-
+      <p><em>A chest plate that disperses weight in a way that makes carrying more equipment bearable.</em></p><ul>
+      <li>When wearing this armor, treat your Strength ability score as if it were 19 for the purposes of
+      carrying equipment (unless your score is higher, then no effect occurs).</li>
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: hahne-kedar-tactical-armor
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 15300
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: chest
+    shields:
+      capacity: 5
+      regen: 5
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: hahne-kedar-tactical-armor
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!3VZmW8iruzlG7HQe'

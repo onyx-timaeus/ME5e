@@ -1,0 +1,108 @@
+_id: HVQBmSBVjt4u0A4z
+name: Vengeance
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 7th level, you can overcome grievous injuries. When you would make a death
+
+      saving throw, you can instead spring back to your feet with a burst of adrenaline. You immediately stand up (if
+      you so
+
+      choose), and you regain hit points equal to half your hit point maximum. Then, you may draw any weapon you are
+      carrying,
+
+      choose a target a creature within that weapon's normal range, and make 2 attacks with the weapon.</p>
+
+      <p>If the target creature is the same one that reduced you to 0 or fewer hit points, you have advantage on both
+      attack rolls.</p>
+
+      <p>Once you use this feature, you can't use it again until you finish a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: vengeance
+  requirements: Gladiator 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities:
+    E4CYR6dzpyIto0yt:
+      _id: E4CYR6dzpyIto0yt
+      type: utility
+      name: Vengeance
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: vengeance
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!HVQBmSBVjt4u0A4z'

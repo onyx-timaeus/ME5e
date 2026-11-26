@@ -1,0 +1,102 @@
+_id: jz7r7iKPjzSu89Xu
+name: Farsight.exe
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 7th level, your hologram is advanced enough to send you an image feed of what it can see. While you have
+      your
+
+      hologram out, your omni-tool displays to you a feed of what your hologram is seeing, allowing you to
+
+      observe the world through it's &quot;senses&quot;.</p>
+
+      <p>You can also use an action to focus your senses and improve you hologram. When you do this, you are blinded and
+
+      deafened, but can see and hear normally from your hologram's position. In addition, when you do this,
+
+      your hologram can move up to 300 meters from your position, instead of 10 meters.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: farsight-exe
+  requirements: Holo-Operative 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    MluOvQQhV3w2wsa9:
+      _id: MluOvQQhV3w2wsa9
+      type: utility
+      name: Farsight.exe
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: farsight-exe
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!jz7r7iKPjzSu89Xu'

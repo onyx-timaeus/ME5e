@@ -1,0 +1,62 @@
+_id: 2Ob6aggbp1ChostJ
+name: Power Slam
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 3rd level, when you cast an offensive power (like Incinerate or Warp) or a biotic cantrip that does damage,
+      you can
+
+      transfer that power onto a melee weapon you are wielding. As part of that same action, you can swing your weapon
+      at
+
+      an adjacent opponent. If you miss, the power does nothing and you lose the power slot if you used one. If you hit,
+      the
+
+      target takes damage both from the weapon attack and the power discharged.</p>
+
+      <p>Even if the power affects multiple opponents or an area, when used like this, the power only affects the target
+      of the
+
+      melee attack.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: power-slam
+  requirements: Warlord 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: power-slam
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!2Ob6aggbp1ChostJ'

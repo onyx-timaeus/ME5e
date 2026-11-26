@@ -1,0 +1,57 @@
+_id: OIhMGa4ZgDRLddoo
+name: Lunge
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 7th level, when you start your turn without a creature within melee range and your Blade Armor is active,
+      you can
+
+      try to lunge at a creature you can see. Make an Athletics check, opposed by your target's own Athletics check.
+
+      If you succeed, you can move up to double your movement speed towards your target. If you fail, you move
+
+      only half your speed towards your target. If you end this movement adjacent to your target, you
+
+      gain advantage on your first melee attack against them this turn.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lunge
+  requirements: Reaver/Enforcer 7
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 7
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lunge
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!OIhMGa4ZgDRLddoo'

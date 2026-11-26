@@ -1,0 +1,74 @@
+_id: w0ga9gVicYC8jGAY
+name: Cerberus Nightmare Gloves
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>Nightmare armor is worn by Cerberus Phantoms expecting long-range conflicts. Powerful capacitors deliver
+      punishing energy to the Phantom's weapons, and circulating coolant in its gloves allows for more shots before a
+      given thermal clip overheats. The remaining energy focuses on shield strength and regeneration time to help
+      survivability.</em></p><ul>
+
+      <li>Equipped weapons have increased heat equal to twice the weapon's base heat.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
+      cerberus-nightmare</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: cerberus-nightmare-gloves
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 43200
+    denomination: cr
+  rarity: veryRare
+  type:
+    value: light
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: cerberus-nightmare
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: cerberus-nightmare-gloves
+    manufacturer: cerberus-skunkworks
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!w0ga9gVicYC8jGAY'

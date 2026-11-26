@@ -1,0 +1,149 @@
+_id: 9R8dqcuF4GUlkOwk
+name: Omni-Whip
+type: weapon
+img: icons/weapons/swords/sword-guard-steel-blue.webp
+system:
+  description:
+    value: |-
+      <p>Drawing the Omni-Whip is a free action. Having this weapon equipped does not require a weapon
+      slot.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: omni-whip
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 35000
+    denomination: cr
+  rarity: rare
+  type:
+    value: melee
+    baseItem: ''
+  damage:
+    base:
+      number: 2
+      denomination: 4
+      bonus: ''
+      types:
+        - lightning
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+    versatile:
+      number: null
+      denomination: null
+      bonus: ''
+      types: []
+      custom:
+        enabled: false
+        formula: ''
+      scaling:
+        mode: ''
+        number: null
+        formula: ''
+  range:
+    value: null
+    long: null
+    reach: 4
+    units: m
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  properties:
+    - fin
+    - rch
+    - spc
+  proficient: null
+  equipped: false
+  identified: true
+  attunement: ''
+  activities:
+    eWGMQfWOor6UClfr:
+      _id: eWGMQfWOor6UClfr
+      type: attack
+      name: Attack
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: omni-whip
+    heat: 0
+    slots: 0
+    manufacturer: cerberus
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!9R8dqcuF4GUlkOwk'

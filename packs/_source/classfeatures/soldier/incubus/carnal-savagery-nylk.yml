@@ -1,0 +1,114 @@
+_id: NylkIB8lTJSx5jvP
+name: Carnal Savagery
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You perfect your killing techniques, and become a spinning top of pain and death, racing across the
+      battlefield.</p>
+
+      <p>Starting at level 18, you gain a new ability. As an action, select one creature within 6 meters of
+
+      you. You move up to the creature at high speed, then make a melee weapon attack. Regardless of whether the
+
+      creature fulfills the conditions, it takes the bonus damage from Power From Pain. Afterwards,
+
+      select another creature within 6 meters of your new position, and repeat.</p>
+
+      <p>You can repeat this until you’ve attacked a number of creatures equal to your proficiency bonus. You cannot
+
+      target the same creature with this attack twice. Every time you hit with an attack from this action,
+
+      Revel in Carnage activates, regardless of whether you scored a critical hit or reduced it to 0 hit points.</p>
+
+      <p>You can use this action once. To regain the use of this action, you must complete a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: carnal-savagery
+  requirements: Incubus 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    fvKVkyTzkDGkfyA4:
+      _id: fvKVkyTzkDGkfyA4
+      type: utility
+      name: Carnal Savagery
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: carnal-savagery
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!NylkIB8lTJSx5jvP'

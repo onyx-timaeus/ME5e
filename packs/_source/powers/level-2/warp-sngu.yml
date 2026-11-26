@@ -1,0 +1,197 @@
+_id: SnGuhNJcI61XkDtB
+name: Warp
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Make a ranged power attack on an organic creature you can see within range. On a hit, you generate a rapidly
+      shifting mass
+
+      effect field inside the target dealing 3d10 necrotic damage. In addition,
+
+      the target is <em>primed (necrotic)</em> until the end of your next turn. This damage bypasses shields.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 3rd level or higher, the
+      damage increases by 2d10 for
+
+      each slot level above the 2nd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Internal Bleeding.</strong> The shifting causes internal bleeding.
+      At the start of each of your turns, the target suffers 1d6 damage from blood loss, bypassing its shields. This
+      effect ends if the creature uses medi-gel or if it or another creature passes a DC 10 Wisdom (Medicine) check to
+      stabilize the bleeding.</li><li><strong>Disorient.</strong> A target hit by warp must pass a Constitution saving
+      throw. On a failed save, the force of warp is so intense the target is stunned until the end of its next
+      turn.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: warp
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: '48'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 2
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - primes
+    - bypassShields
+  activities:
+    EqgbW6ZF2PBYzbVZ:
+      _id: EqgbW6ZF2PBYzbVZ
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: PxcPQKRNWkIxP3S5
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: spell
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 3
+            denomination: 10
+            bonus: ''
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+effects:
+  - _id: PxcPQKRNWkIxP3S5
+    name: Primed (Necrotic)
+    img: systems/me5e/icons/me5e/primed-necrotic.svg
+    changes: []
+    statuses:
+      - primedNecrotic
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!SnGuhNJcI61XkDtB.PxcPQKRNWkIxP3S5'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: warp
+    primes: necrotic
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!SnGuhNJcI61XkDtB'

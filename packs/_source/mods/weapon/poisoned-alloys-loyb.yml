@@ -1,0 +1,55 @@
+_id: Loybrg7Ukt1iBqjU
+name: Poisoned Alloys
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>For millenia, beings have been dipping their blades in poison, allowing the simplest wound to cripple their
+      enemy. With advancements in metalwork and weaponsmithing, now the blade can be infused with
+      poison.</em></p><p>Requires a melee weapon that deals slashing or piercing damage. When you hit with a melee
+      attack with this weapon, the target must make a DC 13 Constiution saving throw or become poisoned for 1
+      hour.</p><p><strong>Mod slot:</strong> Weapon (melee)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: poisoned-alloys
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 15000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: poisoned-alloys
+    mod:
+      type: weapon
+      placement: strike
+      availability:
+        - melee
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Loybrg7Ukt1iBqjU'

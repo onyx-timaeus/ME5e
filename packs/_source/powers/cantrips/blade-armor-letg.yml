@@ -1,0 +1,189 @@
+_id: leTgeVuO4LpcL8Ls
+name: Blade Armor
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>As a bonus action or as a reaction to taking damage, you reinforce your armor with razor-sharp blades that
+      damage
+
+      nearby enemies. Until the power ends, you AC increases by 2 but you are unable to Dodge and have disadvantage on
+      Dexterity
+
+      saving throws. You can use a bonus action to deactivate blade armor.</p>
+
+      <p>While blade armor is active, it is considered a melee weapon that deals 1d6 piercing damage. If a creature is
+      grappled by
+
+      you, you have advantage on attack rolls made with blade armor against the grappled creature.</p>
+
+      <p>You have advantage on your Strength (Athletics) to grapple and deal 1d6 piercing damage when you grapple the
+      target.
+
+      A creature that is grappled by you while blade armor is active takes 1d6 piercing damage each time it attempts to
+
+      escape from the grapple.</p>
+
+      <p>You must finish a long rest before you can use this ability again.</p>
+
+      <p>Blade armor's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), 17th level
+      (4d6).</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Poisoned Armor.</strong> Creatures hit by your blade armor must succeed on a DC
+      14 Constitution saving throw or become poisoned for 1 hour.</li><li><strong>Retribution.</strong> When a creature
+      within 2 meters of you hits you with a melee attack while blade armor is active, you may use your reaction to make
+      a melee weapon attack with blade armor against the creature.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: blade-armor
+  activation:
+    type: bonus
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    bjnEZE3VazG8QdUA:
+      _id: bjnEZE3VazG8QdUA
+      type: attack
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      attack:
+        ability: str
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: false
+        parts:
+          - number: 1
+            denomination: 6
+            bonus: '@abilities.str.mod'
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 1
+              formula: ''
+          - number: 1
+            denomination: 6
+            bonus: ''
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: blade-armor
+    classes:
+      - soldier
+    tags:
+      - damage
+      - protection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!leTgeVuO4LpcL8Ls'

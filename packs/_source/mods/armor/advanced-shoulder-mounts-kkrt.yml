@@ -1,0 +1,70 @@
+_id: KkRtMxaGLOte9lVU
+name: Advanced Shoulder Mounts
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Originally designed for Elcor battlesuits, these hydraulic mounts allow you to equip and fire ranged
+      weapons from your shoulder.</em></p><p>You must spend 10 minutes during a short rest to equip and calibrate one
+      two-handed ranged weapon or two ranged
+
+      weapons that do not have the two-handed property. This is considered light activity.</p>
+
+      <p>While you have one or more ranged weapons equipped in these mounts, you may make ranged attack
+
+      rolls with the weapons as normal, but you use your Intelligence modifier for the attack and damage
+
+      rolls. Additionally, the weapons cannot be dropped or removed against your will and do not take
+
+      up any of your armor’s weapon slots.</p>
+
+      <p>Reloading mounted weapons is no different than a weapon you are wielding.</p>
+
+      <p>Your armor can only have one <strong>shoulder mounts</strong> mod installed at once.</p><p><strong>Mod
+      slot:</strong> Armor (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: advanced-shoulder-mounts
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 30000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: advanced-shoulder-mounts
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!KkRtMxaGLOte9lVU'

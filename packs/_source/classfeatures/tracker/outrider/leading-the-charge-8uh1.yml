@@ -1,0 +1,53 @@
+_id: 8uH1fcSzk2WL4ldP
+name: Leading the Charge
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 10th level, you become able to inspire those around you to fearlessly charge into battle. After
+      rolling
+
+      initiative, select a number of allied creatures equal to up to your Charisma modifier (Minimum of 1). Until the
+
+      end of their next turn, those creatures have their movement speed doubled the first time they move.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: leading-the-charge
+  requirements: Outrider 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: leading-the-charge
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!8uH1fcSzk2WL4ldP'

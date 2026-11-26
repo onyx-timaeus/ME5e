@@ -1,0 +1,72 @@
+_id: SXxIWHbIIdJSkbhg
+name: Ride On!
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>You and your beast are of one mind, and perfectly adjusted to each others strengths, weaknesses, and weights.
+      Starting
+
+      at 3rd level, you gain the ability to mount creatures that are the same size as you. If the Beast casts a power
+      that
+
+      moves it, such as Charge, while its tracker is mounted atop him, the Tracker is moved with it to its new location
+
+      without being dismounted.</p>
+
+      <p>While mounted, you gain the following benefits:</p>
+
+      <ul>
+
+      <li>You may add your Charisma to your initiative checks.</li>
+
+      <li>When you use a bonus action to order your beast to take the Dash action, you may still command your beast to
+      attack.</li>
+
+      <li>Both you and your beast's attack deal an additional 1d8 damage when hitting an attack. This damage occurs once
+      per turn,
+
+      per creature. The damage increases to 2d8 at level 7, and 3d8 at level 14.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: ride-on
+  requirements: Outrider 3
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 3
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: ride-on
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!SXxIWHbIIdJSkbhg'

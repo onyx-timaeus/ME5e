@@ -1,0 +1,200 @@
+_id: m59cE8zpkeBGIINF
+name: Dark Sphere
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>Launch a slow-moving, 4-meter wide sphere of dark energy in a straight line. It moves 4 meters at the end of
+      each of your turns.
+
+      A creature caught in the sphere's path becomes <em>primed (necrotic)</em> until the end of its next turn and
+
+      must make a Constitution saving throw. On a failed save, a creature takes necrotic damage equal to 6d8, or half as
+      much on a successful one.</p>
+
+      <p>At the start of your turn, if the sphere has traveled 24 meters, it detonates and the power ends. Each creature
+      within
+
+      a 6-meter radius must make a Constitution saving throw. On a failed save a creature takes necrotic damage equal to
+
+      6d8 or half as much damage on a successful one. This damage detonates any primed targets.</p>
+
+      <p>You can use an action to detonate the sphere before it travels 24 meters. If you lose concentration while
+      casting the power,
+
+      it does not detonate.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the
+      damage increases by 2d8
+
+      for each slot level above 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Control.</strong> Before the sphere moves, you may change its
+      direction and speed. Its speed becomes 4 meters, 6 meters, or 8 meters.</li><li><strong>Amplify.</strong> Add 1d8
+      to the detonation damage for each 4 meters the sphere travels.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: dark-sphere
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '1'
+    units: minute
+    concentration: true
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '4'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 3
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+    - detonates
+    - primes
+  activities:
+    wh0a9kUwnwqCwI49:
+      _id: wh0a9kUwnwqCwI49
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: Djt3RfsoFZW1ei9i
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 6
+            denomination: 8
+            bonus: ''
+            types:
+              - necrotic
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects:
+  - _id: Djt3RfsoFZW1ei9i
+    name: Primed (Necrotic)
+    img: systems/me5e/icons/me5e/primed-necrotic.svg
+    changes: []
+    statuses:
+      - primedNecrotic
+    transfer: false
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!m59cE8zpkeBGIINF.Djt3RfsoFZW1ei9i'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: dark-sphere
+    primes: necrotic
+    classes:
+      - adept
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!m59cE8zpkeBGIINF'

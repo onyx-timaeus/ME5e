@@ -1,0 +1,53 @@
+_id: jBT2XHanSwxx2uXU
+name: Concentration Mod
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Biometric sensors and auto-targeting software adjust to the user's pulse and breath rate, assisting
+      aim.</em></p><p>If you reduce your speed to 0 for the turn, ranged attack rolls with this weapon score critical
+      hits on rolls of 19 &amp; 20.</p><p><strong>Mod slot:</strong> Weapon (sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: concentration-mod
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 12000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: concentration-mod
+    mod:
+      type: weapon
+      placement: body
+      availability:
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!jBT2XHanSwxx2uXU'

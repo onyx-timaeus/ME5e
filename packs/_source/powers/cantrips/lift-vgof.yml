@@ -1,0 +1,138 @@
+_id: vgofNKAows6yRUGX
+name: Lift
+type: spell
+img: icons/magic/control/energy-stream-link-blue.webp
+system:
+  description:
+    value: >-
+      <p>You can manipulate light objects with a series of mass effect fields. When you cast this cantrip, you can try
+      to move an
+
+      object that weighs up to 9 kg. If the object isn't being worn or carried, you automatically move it up to
+
+      12 meters in any direction, but not beyond the range of this power.</p>
+
+      <p>If the object is worn or carried by a creature, you must make an ability check with your powercasting ability
+      contested
+
+      by that creature's Strength check. If you succeed, you pull the object away from that creature and can move it up
+      to 12 meters
+
+      in any direction but not beyond the range of this power.</p><h3>Advanced Options</h3><p><em>When you learn this
+      power you may instead learn one advanced version.</em></p><ul><li><strong>Magician.</strong> You can exert fine
+      motor control over the object, such as manipulating a simple tool or removing an object from a
+      container.</li><li><strong>Improved Lift.</strong> You can manipulate an object that weighs up to 24.8
+      kg.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: lift
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '10'
+    units: minute
+    concentration: true
+  range:
+    value: '48'
+    units: m
+    special: ''
+  target:
+    template:
+      type: ''
+      size: ''
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: '1'
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 0
+  school: bio
+  method: spell
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - concentration
+  activities:
+    GL7L8kGUwXvT9LvQ:
+      _id: GL7L8kGUwXvT9LvQ
+      type: utility
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: lift
+    classes:
+      - adept
+      - sentinel
+      - vanguard
+      - explorer
+    tags:
+      - control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!vgofNKAows6yRUGX'

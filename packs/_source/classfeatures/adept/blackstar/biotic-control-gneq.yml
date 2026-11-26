@@ -1,0 +1,99 @@
+_id: gneQBMbHyzQVTJQi
+name: Biotic Control
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 14th level, you've increased your mastery with biotic powers that control the battlefield. Gain the
+      following
+
+      benefits to the powers below:</p>
+
+      <thead>
+
+      <tr>
+
+      <th>Power</th>
+
+      <th>Improvement</th>
+
+      </tr>
+
+      </thead>
+
+      <tbody>
+
+      <tr>
+
+      <td>Lift</td>
+
+      <td>When casting Lift, you are considered to have both advancement options.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Pull</td>
+
+      <td>When you cast Pull, you may target 2 creatures. Make a ranged power attack for each target.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Singularity</td>
+
+      <td>Large or smaller objects and creatures are affected by Singularity.</td>
+
+      </tr>
+
+      <tr>
+
+      <td>Stasis</td>
+
+      <td>Targets have disadvantage on their saving throw.</td>
+
+      </tr>
+
+      </tbody>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biotic-control
+  requirements: Blackstar 14
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biotic-control
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!gneQBMbHyzQVTJQi'

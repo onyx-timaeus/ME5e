@@ -1,0 +1,133 @@
+_id: iuCm33gFllf78RNX
+name: Biohacker
+type: subclass
+img: icons/tools/hand/wrench-steel-grey.webp
+system:
+  description:
+    value: >-
+      <p>Your experiments with machines have transcended beyond just electronics and weapons. To you, the ultimate
+      expression of
+
+      technology, and your love letter to what you do, comes from within. You learned how to improve your own body to be
+      the
+
+      ultimate expression of your technological expertise.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.746Hb2v3KRSRisjE]{Brain Boost}</li><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.CY4OksyQ6cSUn2PQ]{Metabolic Boost}</li><li>6th:
+      @UUID[Compendium.me5e.classfeatures.Item.hz3zV3io5tiBFd5o]{Muscular Boost}</li><li>10th:
+      @UUID[Compendium.me5e.classfeatures.Item.fwl7av9Dx7NRIXZM]{Marrow Boost}</li><li>14th:
+      @UUID[Compendium.me5e.classfeatures.Item.Z8GXrdB15TEgTOGM]{Improved Muscular Boost}</li><li>18th:
+      @UUID[Compendium.me5e.classfeatures.Item.KHZv9LPKrqfdY2w6]{Peak Performance}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: biohacker
+  classIdentifier: engineer
+  advancement:
+    - _id: hhuKrsRYj7DgV1sJ
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.746Hb2v3KRSRisjE
+            optional: false
+          - uuid: Compendium.me5e.classfeatures.Item.CY4OksyQ6cSUn2PQ
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: wN3YxyuW56B6QDQf
+      type: ItemGrant
+      level: 6
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.hz3zV3io5tiBFd5o
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: zLM2G0FxepaXc065
+      type: ItemGrant
+      level: 10
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.fwl7av9Dx7NRIXZM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: RbCh4VNLuRrN87P4
+      type: ItemGrant
+      level: 14
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.Z8GXrdB15TEgTOGM
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: WSo7lOj5999AQ6QG
+      type: ItemGrant
+      level: 18
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.KHZv9LPKrqfdY2w6
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: biohacker
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!iuCm33gFllf78RNX'

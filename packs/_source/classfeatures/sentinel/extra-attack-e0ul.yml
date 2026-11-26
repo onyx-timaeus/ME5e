@@ -1,0 +1,50 @@
+_id: E0UlYUD1EaCyon6y
+name: Extra Attack
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: |-
+      <p>At 5th level, you’ve mastered harmonizing your weapon attacks and powers. You can attack twice,
+      instead of once, whenever you take the Attack action on your turn. Additionally, you can cast a biotic cantrip
+      in place of one of those attacks.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: extra-attack-sentinel
+  requirements: Sentinel 5
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 5
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: extra-attack-sentinel
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!E0UlYUD1EaCyon6y'

@@ -1,0 +1,164 @@
+_id: Y3IstMFeFl94T37X
+name: Beehive
+type: spell
+img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+system:
+  description:
+    value: >-
+      <p>Draw and fire your antipersonnel cannon, colloquially called &quot;the beehive&quot;. It ejects superheated
+      shrapnel in a 6-meter cone,
+
+      originating from you. Each creature caught in the blast must make Dexterity saving throw. The DC of this saving
+      throw is
+
+      8 + your proficiency bonus + your Dexterity modifier. On a failed save, a creature takes 3d6 piercing damage or
+      half as
+
+      much damage on a successful one.</p>
+
+      <p>You must spend a short or long rest reconfiguring the cannon to use it again.</p>
+
+      <p>This feature's damage increases by 2d6 when you reach 5th level (5d6), 11th level (7d6), 17th level
+      (9d6)</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Anti-flesh.</strong> Deals twice as much damage to organic creatures with no
+      shield points.</li><li><strong>Remote Deploy.</strong> As an action, you can set up your Beehive in a separate
+      location. Once it is deployed you can use an Attack action to fire it. You can also fire it as a reaction whenever
+      a creature enters this power's cone.</li></ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: beehive
+  activation:
+    type: action
+    value: 1
+    condition: Replaces one attack
+  duration:
+    value: ''
+    units: inst
+    concentration: false
+  range:
+    value: null
+    units: self
+    special: ''
+  target:
+    template:
+      type: cone
+      size: '6'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  level: 0
+  school: cbt
+  method: atwill
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    mtNwexAx0Xotn1BI:
+      _id: mtNwexAx0Xotn1BI
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: Replaces one attack
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 3
+            denomination: 6
+            bonus: ''
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: dex
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: beehive
+    classes:
+      - infiltrator
+      - soldier
+      - explorer
+    tags:
+      - damage
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Y3IstMFeFl94T37X'

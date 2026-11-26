@@ -1,0 +1,81 @@
+_id: iP3t2T1mBOnondMc
+name: Omni-Shield
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 14th level, you can transform your omni-shield into a fire shield or cryo shield.</p>
+
+      <p><strong>Fire Shield</strong>.</p>
+
+      <ul>
+
+      <li>+1 AC.</li>
+
+      <li>If a creature within 2 meters of you is attacked, you may use your reaction to impose disadvantage on that
+      attack.</li>
+
+      <li>You can make a melee weapon attack with your fire shield. You are proficient with this attack and add your
+      powercasting modifier to the attack and damage rolls.
+
+      On a hit, it deals 4d10 fire damage and detonates primed targets.</li>
+
+      </ul>
+
+      <p><strong>Cryo Shield</strong>.</p>
+
+      <ul>
+
+      <li>+1 AC.</li>
+
+      <li>If a creature within 2 meters of you is attacked, you may use your reaction to impose disadvantage on that
+      attack.</li>
+
+      <li>You can make a melee weapon attack with your cryo shield. You are proficient with this attack and add your
+      powercasting modifier to the attack and damage rolls.
+
+      On a hit, it deals 2d8 cold damage and detonates primed targets and the target must succeed on a Strength saving
+      throw against your powercasting DC or become <em>frozen</em> until the end its next turn.</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: omni-shield-2
+  requirements: Guardian 14
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 14
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: omni-shield-2
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!iP3t2T1mBOnondMc'

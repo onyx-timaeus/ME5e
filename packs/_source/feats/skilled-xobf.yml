@@ -1,0 +1,64 @@
+_id: XObFoVatd6FJ9DJZ
+name: Skilled
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: <p><em>Gain proficiency in 3 additional skills</em></p><p>Player's Handbook, p. 170</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: skilled
+  requirements: ''
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: 9FIt9WTzCfS9e0Ld
+      type: Trait
+      level: 0
+      title: ''
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 3
+            pool:
+              - skills:*
+          - count: 3
+            pool:
+              - tool:*
+      value:
+        chosen: []
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: skilled
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!XObFoVatd6FJ9DJZ'

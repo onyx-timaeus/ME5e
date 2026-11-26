@@ -1,0 +1,172 @@
+_id: 0Yxq0n99VHDbi0HU
+name: Fuel Spill
+type: spell
+img: icons/magic/lightning/bolt-strike-blue.webp
+system:
+  description:
+    value: >-
+      <p>You use your omni-tool to launch a canister that creates a pool of slick, slippery and flammable fuel within
+      range.
+
+      All creatures in the area must make a Dexterity saving throw. On a failed save, they become doused in the
+      fuel.</p>
+
+      <p>The fuel remains on the floor for 10 minutes, after which it has evaporated and is no longer flammable. While
+      it
+
+      remains on the ground, the area is considered difficult terrain.</p>
+
+      <p>If the fuel is hit with fire damage, it ignites, turning the pool of fuel into a large fire, dealing
+
+      2d6 fire damage when it ignites, and 2d6 fire damage again when a creature ends its turn in the fire or enters
+      into the area for the first time on its turn.
+
+      Creatures doused in fuel catch fire in the same manner, and continue burning for 1 minute or until the creature or
+
+      an ally uses an action to douse themselves.</p>
+
+      <p>When the power ends (which you can do at any time, regardless of whose turn it is) the canister returns to you.
+
+      You only have 1 canister, and can thus only have 1 active fuel spill at a time.</p>
+
+      <p>Higher Level Casting: When casting this power at a higher level, increase the area of the pool by 2m, and both
+      ticks of damage dealt by 2d6.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Corrosive Fuel.</strong> When casting the power, creatures that are
+      in the area take 3d6 acid damage on a fail, or half as much on a success.</li><li><strong>Dense Oil.</strong>
+      Creatures that fail the saving throw now become restrained by the fuel, as its density hinders movement. If a
+      creature moves into the area for the first time, they must make a Dexterity saving throw or become restrained. To
+      escape, a creature must now use its action to make a Strength check against your power saving DC.</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Helios
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fuel-spill
+  activation:
+    type: action
+    value: 1
+    condition: ''
+  duration:
+    value: '10'
+    units: minute
+    concentration: false
+  range:
+    value: '16'
+    units: m
+    special: ''
+  target:
+    template:
+      type: sphere
+      size: '6'
+      units: m
+      contiguous: false
+    affects:
+      type: creature
+      count: ''
+      choice: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  level: 1
+  school: tec
+  method: tech
+  prepared: 0
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties: []
+  activities:
+    TlQTDqd6oklcJ54c:
+      _id: TlQTDqd6oklcJ54c
+      type: save
+      name: Cast
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      damage:
+        onSave: half
+        parts:
+          - number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: whole
+              number: 2
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fuel-spill
+    classes:
+      - tracker
+      - sentinel
+      - engineer
+      - musician
+      - explorer
+    tags:
+      - debuff
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0Yxq0n99VHDbi0HU'

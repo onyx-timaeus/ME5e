@@ -1,0 +1,106 @@
+_id: qsuVR9p6nDWP6XY6
+name: Holo Bulwark
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>At 10th level, your hologram can take blows that were aimed at other people. Before an attack roll against a
+      creature
+
+      that is not you within 10 meters of your hologram is made, you can spend your reaction to have the
+
+      hologram teleport in front of that creature and take the blow. The hologram appears within 2 meters
+
+      of the creature you chose, and the attack roll is resolved against the hologram as normal.</p>
+
+      <p>You can use this feature once, and regain it's use when you finish a short or long rest.</p>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: holo-bulwark
+  requirements: Holo-Operative 10
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    Ni3o6y23T0I0Oo4n:
+      _id: Ni3o6y23T0I0Oo4n
+      type: utility
+      name: Holo Bulwark
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 10
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: holo-bulwark
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qsuVR9p6nDWP6XY6'

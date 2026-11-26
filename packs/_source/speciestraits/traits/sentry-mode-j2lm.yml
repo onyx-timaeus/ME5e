@@ -1,0 +1,50 @@
+_id: j2LMDXdalcE0kWBX
+name: Sentry Mode
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: >-
+      <p>When you take a long rest, you must spend at least six hours in an inactive, motionless state, rather than
+      sleeping.
+
+      In this state, you appear inert, but it doesn’t render you unconscious, and you can see and hear as normal.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: sentry-mode
+  requirements: Geth, Unshackled AI
+  type:
+    value: race
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement: []
+  properties: []
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: sentry-mode
+    species:
+      - geth
+      - unshackled-ai
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!j2LMDXdalcE0kWBX'

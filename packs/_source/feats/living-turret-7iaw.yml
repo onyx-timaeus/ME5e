@@ -1,0 +1,84 @@
+_id: 7IawSyg6tIEdYp4L
+name: Living Turret
+type: feat
+img: icons/sundries/books/book-red-exclamation.webp
+system:
+  description:
+    value: >-
+      <p>You can balance on your haunches and briefly dual-wield two weapons, becoming a living turret.</p>
+
+      <ul>
+
+      <li>Increase your Dexterity or Strength score by 1, to a maximum of 20.</li>
+
+      <li>At the beginning of your turn, you can reduce your movement speed to 0 to sit on your haunches.
+
+      Until the end of your turn, you may engage in two-weapon fighting even if the weapons you are wielding don’t have
+      the
+
+      light property.</li>
+
+      <li>Gain one of the following fighting styles: Ambidextrous, Assault, Carnage, Close-Quarters Shooter, or
+      Sniper</li>
+
+      </ul>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: living-turret
+  requirements: Elcor
+  type:
+    value: feat
+    subtype: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  advancement:
+    - _id: TtrUgnYKX1XNj3wE
+      type: AbilityScoreImprovement
+      level: 0
+      title: ''
+      configuration:
+        points: 1
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 1
+        locked:
+          - con
+          - int
+          - wis
+          - cha
+      value: {}
+  properties: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: living-turret
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!7IawSyg6tIEdYp4L'

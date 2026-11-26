@@ -1,0 +1,107 @@
+_id: VZqzGeVoXO6NQmIJ
+name: Terminus Assault Greaves
+type: equipment
+img: icons/equipment/feet/boots-armored-steel.webp
+system:
+  description:
+    value: >-
+      <p><em>The Terminus Armor is environmentally sealed with an independent air supply for use in space and extreme
+      planetary conditions. Its onboard microframe computer runs a suite of battle management software. To prevent
+      detection by passive thermal sensors, body heat is channeled to the base of the feet and dispersed into the
+      ground.</em></p><ul>
+
+      <li>Increase your walking speed by 4 meters.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong>
+      terminus-assault</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: terminus-assault-greaves
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 14325
+    denomination: cr
+  rarity: uncommon
+  type:
+    value: heavy
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: legs
+    shields:
+      capacity: 0
+      regen: 0
+    set: terminus-assault
+effects:
+  - _id: o5P8q19HP60JY0ho
+    name: Terminus Assault Greaves
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.movement.walk
+        mode: 2
+        value: '4'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!VZqzGeVoXO6NQmIJ.o5P8q19HP60JY0ho'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: terminus-assault-greaves
+    manufacturer: hahne-kedar
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!VZqzGeVoXO6NQmIJ'

@@ -1,0 +1,515 @@
+{
+  "TYPES.Item.raceLegacy": "Species",
+  "TYPES.Item.raceLegacyPl": "Species",
+  "TYPES.Item.spell": "Power",
+  "TYPES.Item.spellPl": "Powers",
+  "DND5E.AbilityUseCast": "Cast Power",
+  "DND5E.ActionMSAK": "Melee Power Attack",
+  "DND5E.ActionRSAK": "Ranged Power Attack",
+  "DND5E.ADVANCEMENT": {
+    "ItemChoice": {
+      "FIELDS": {
+        "restriction": {
+          "level": {
+            "hint": "Only allow choices from powers of this level.",
+            "label": "Power Level"
+          },
+          "list": {
+            "hint": "Only allow powers from these lists.",
+            "label": "Power Lists"
+          }
+        }
+      },
+      "Hint": "Present the player with a choice of items (such as equipment, features, or powers) that they can choose for their character at one or more levels.",
+      "Warning": {
+        "SpellLevelAvailable": "Only {level} or lower powers can be chosen for this advancement.",
+        "SpellLevelSpecific": "Only {level} powers can be chosen for this advancement.",
+        "SpellList": "Only powers available on the {lists} power list can be chosen for this advancement."
+      }
+    },
+    "ItemGrant": {
+      "Hint": "Grant the character items (such as equipment, features, or powers) when they reach a certain level."
+    },
+    "SPELLCONFIG": {
+      "FIELDS": {
+        "spell": {
+          "label": "Power Details",
+          "method": {
+            "label": "Powercasting Method"
+          },
+          "uses": {
+            "requireSlot": {
+              "hint": "Require a power slot to be spent when using the limited uses. If not checked then the uses will be additional free uses that don't consume a slot."
+            }
+          }
+        }
+      }
+    }
+  },
+  "DND5E.ATTACK": {
+    "Classification": {
+      "Spell": "Power"
+    },
+    "FIELDS": {
+      "attack": {
+        "type": {
+          "classification": {
+            "hint": "Is this an unarmed, weapon, or power attack?"
+          }
+        }
+      }
+    }
+  },
+  "DND5E.BONUSES": {
+    "FIELDS": {
+      "bonuses": {
+        "msak": {
+          "label": "Melee Power Bonuses",
+          "attack": {
+            "label": "Melee Power Attack Bonus"
+          },
+          "damage": {
+            "label": "Melee Power Damage Bonus"
+          }
+        },
+        "rsak": {
+          "label": "Ranged Power Bonuses",
+          "attack": {
+            "label": "Ranged Power Attack Bonus"
+          },
+          "damage": {
+            "label": "Ranged Power Damage Bonus"
+          }
+        },
+        "spell": {
+          "label": "Global Power Bonuses",
+          "dc": {
+            "label": "Global Power DC Bonus"
+          }
+        }
+      }
+    }
+  },
+  "DND5E.CAST": {
+    "Action": {
+      "RemoveSpell": "Remove Power"
+    },
+    "Enchantment": {
+      "Name": "Power Changes"
+    },
+    "FIELDS": {
+      "spell": {
+        "ability": {
+          "hint": "Ability to override the creature's normal powercasting ability."
+        },
+        "challenge": {
+          "attack": {
+            "hint": "Flat to hit bonus in place of the power's normal attack bonus."
+          },
+          "save": {
+            "hint": "Flat DC to use in place of the power's normal save DC."
+          },
+          "override": {
+            "hint": "Override the power's normal attack bonus & DC when casting."
+          }
+        },
+        "level": {
+          "hint": "Base level to cast the power, if different than the power's level."
+        },
+        "properties": {
+          "hint": "Power components & tags to ignore while casting."
+        },
+        "spellbook": {
+          "label": "Display in Powers",
+          "hint": "Display power in the Powers tab of the character sheet."
+        },
+        "uuid": {
+          "label": "Power to Cast"
+        }
+      }
+    },
+    "Hint": "Cast a power through an item.",
+    "SECTIONS": {
+      "Spell": "Power",
+      "Spellbook": "Additional Powers"
+    }
+  },
+  "DND5E.CompendiumBrowser": {
+    "Filters": {
+      "HasSpellcasting": "Has Powercasting"
+    }
+  },
+  "DND5E.ConsumeScalingTooltip": "If checked, consuming additional resources will increase the level the power is cast at.",
+  "DND5E.CONSUMPTION": {
+    "FIELDS": {
+      "consumption": {
+        "scaling": {
+          "allowed": {
+            "hint": "Can an activity not on a power be activated at higher levels?"
+          }
+        },
+        "spellSlot": {
+          "label": "Consume Power Slot",
+          "hint": "Should using this activity consume a slot for this power?"
+        }
+      }
+    },
+    "Type": {
+      "Attribute": {
+        "NonEmbeddedHint": "Path of the attribute to consume (e.g. attributes.exhaustion, powers.pact.value)."
+      },
+      "SpellSlots": {
+        "Label": "Power Slots",
+        "PromptDecrease": "Consume Power Slot?",
+        "PromptIncrease": "Restore Power Slot?"
+      }
+    }
+  },
+  "DND5E.Feature": {
+    "SpeciesLegacy": "Species Feature"
+  },
+  "DND5E.Focus": {
+    "Label": "Powercasting Focus"
+  },
+  "DND5E.FilterNoSpells": "No powers found for this set of filters.",
+  "DND5E.NoSpellLevels": "This character has no powercaster levels, but you may add powers manually.",
+  "DND5E.FlagsSpellCritThreshold": "Power Critical Hit Threshold",
+  "DND5E.FlagsSpellCritThresholdHint": "An expanded critical hit threshold for power attacks.",
+  "DND5E.ItemSpeciesDetailsLegacy": "Species Details",
+  "DND5E.RacialTraitsLegacy": "Species Traits",
+  "DND5E.REST": {
+    "Long": {
+      "Hint": {
+        "Group": "On a long rest group members will recover hit points, hit dice, class resources, limited use item charges, and power slots.",
+        "GroupLegacy": "On a long rest group members will recover hit points, half of their maximum hit dice, class resources, limited use item charges, and power slots.",
+        "Normal": "On a long rest you will recover hit points, hit dice, class resources, limited use item charges, and power slots.",
+        "NormalLegacy": "On a long rest you will recover hit points, half your maximum hit dice, class resources, limited use item charges, and power slots."
+      }
+    }
+  },
+  "DND5E.Scroll": {
+    "CreateFrom": "Create Scroll from {power}",
+    "Explanation": {
+      "Hint": "Amount of the rules on using power scrolls to include in the created scroll."
+    },
+    "Values": "Power Values"
+  },
+  "DND5E.SheetClass": {
+    "SpellList": "D&D 5e Power List Sheet"
+  },
+  "DND5E.Species": {
+    "AddLegacy": "Add Species",
+    "FeaturesLegacy": "Species Features"
+  },
+  "DND5E.SpellAbility": "Powercasting Ability",
+  "DND5E.SpellAbilitySet": "Set as Primary Powercasting Ability",
+  "DND5E.SpellAdd": "Add Power",
+  "DND5E.SpellAttackBonus": "Power Attack Bonus",
+  "DND5E.SpellCastConsume": "Consume Power Slot?",
+  "DND5E.SpellCastNoSlots": "You have no available {level} power slots with which to cast {name}",
+  "DND5E.SpellCastNoSlotsLeft": "You have no available power slots with which to cast {name}!",
+  "DND5E.SpellcasterLevel": "Powercaster Level",
+  "DND5E.SpellCastingHeader": "Power Casting",
+  "DND5E.Spellcasting": "Powercasting",
+  "DND5E.SPELLCASTING": {
+    "METHODS": {
+      "Innate": {
+        "label": "Innate Powercasting"
+      },
+      "Spell": {
+        "label": "Powercasting"
+      }
+    },
+    "Unlabeled": "Unlabeled Powercasting"
+  },
+  "DND5E.SpellcastingClass": "{class} Powercasting",
+  "DND5E.SpellComponent": "Power Component",
+  "DND5E.SpellComponents": "Power Components",
+  "DND5E.SpellCreate": "Create Power",
+  "DND5E.SpellDC": "Power DC",
+  "DND5E.SpellDetails": "Power Details",
+  "DND5E.SpellEffects": "Power Effects",
+  "DND5E.SpellLevel": "Power Level",
+  "DND5E.SpellLevels": "Power Levels",
+  "DND5E.SpellMaterials": "Powercasting Materials",
+  "DND5E.SpellName": "Power Name",
+  "DND5E.SpellPrepInnate": "Innate Powercasting",
+  "DND5E.SpellPreparation": {
+    "Label": "Power Preparation",
+    "Method": "Powercasting Method"
+  },
+  "DND5E.SpellProgression": "Power Progression",
+  "DND5E.SpellsSearch": "Search powers",
+  "DND5E.SpellSchool": "Power School",
+  "DND5E.SpellScroll": "Power Scroll",
+  "DND5E.SpellSlotExpended": "Expended Power Slot",
+  "DND5E.SpellSlotN.one": "{n}st power slot",
+  "DND5E.SpellSlotN.two": "{n}nd power slot",
+  "DND5E.SpellSlotN.few": "{n}rd power slot",
+  "DND5E.SpellSlotN.other": "{n}th power slot",
+  "DND5E.SpellSlotTemporary": "Temporary Power Slot",
+  "DND5E.SpellSlotsConfig": "Configure Power Slots",
+  "DND5E.SpellTag": "Power Tag",
+  "DND5E.SpellTarget": "Power Target",
+  "DND5E.SpellUsage": "Power Usage",
+  "DND5E.Spellbook": "Powers",
+  "DND5E.StartingEquipment": {
+    "Choice": {
+      "Focus": "Choose Powercasting Focus"
+    }
+  },
+  "DND5E.TRANSFORM": {
+    "Setting": {
+      "Effects": {
+        "Spell": {
+          "Label": "Power Effects"
+        }
+      },
+      "FIELDS": {
+        "spellLists": {
+          "hint": "The powers on these power lists will be kept if the actor has a matching item.",
+          "label": "Retained Power Lists"
+        }
+      },
+      "Keep": {
+        "Spells": {
+          "Label": "Powers"
+        }
+      }
+    }
+  },
+  "DND5E.spell": "power",
+  "TYPES.JournalEntryPage.spells": "Power List",
+  "JOURNALENTRYPAGE.DND5E": {
+    "Class": {
+      "SpellSlots": "Power Slots",
+      "SpellSlotsPerSpellLevel": "—Power Slots per Power Level—"
+    },
+    "SpellList": {
+      "DropHint": "Drop powers or folders of powers here to add to the list",
+      "Grouping": {
+        "Hint": "Controls how the powers will be grouped by default in the power list."
+      },
+      "IdentifierHint": "Identifier should match that defined on the associated document, if applicable. For example, when creating a power list for the Wizard class, the identifier should be 'wizard'.",
+      "Type": {
+        "Label": "Power List Type"
+      },
+      "UnlinkedSpells": {
+        "Label": "Unlinked Powers",
+        "Add": "Add Unlinked Power",
+        "Configuration": "Power Configuration",
+        "Edit": "Edit Unlinked Power"
+      }
+    }
+  },
+  "SETTINGS.5eAutoSpellTemplateL": "When a power is cast, defaults to begin the process to create the corresponding Measured Template if any (requires TRUSTED or higher player role)",
+  "SETTINGS.5eAutoSpellTemplateN": "Always place Power Template",
+  "SETTINGS.5eGridAlignedSquareTemplatesL": "When square templates are created as the result of casting a power or using an item, they will be locked to the grid alignment and unable to be rotated.",
+  "TYPES": {
+    "Item": {
+      "raceLegacy": "Species",
+      "raceLegacyPl": "Species",
+      "spell": "Power",
+      "spellPl": "Powers"
+    }
+  },
+  "DND5E": {
+    "SpellLevelTech": "{level} ({n} available)",
+    "SpellLevelPact": "Sentinel Slot [Level {level}] ({n} Slots)",
+    "SpellCastNoSlots": "You have no {level} available to cast {name}",
+    "CurrencyCR": "Credits",
+    "CurrencyAbbrCR": "cr"
+  },
+  "ME5E": {
+    "METRES": "m",
+    "Armor": {
+      "ACCalc": "ME5e Armor (10 + pieces + Dex)",
+      "Legend": "Mass Effect Armor",
+      "Placement": {
+        "Label": "Placement",
+        "Head": "Head",
+        "Chest": "Chest",
+        "Arms": "Arms",
+        "Legs": "Legs",
+        "Body": "Body Armor (chest, arms, legs)"
+      }
+    },
+    "Condition": {
+      "Frozen": "Frozen",
+      "Lifted": "Lifted",
+      "Targeting": "Targeting",
+      "Indoctrinated": "Indoctrinated"
+    },
+    "Creature": {
+      "Synthetic": "Synthetic",
+      "SyntheticPl": "Synthetics"
+    },
+    "Currency": {
+      "Credits": "Credits",
+      "Abbr": "cr"
+    },
+    "Damage": {
+      "Bleed": "Bleed"
+    },
+    "Healing": {
+      "Shields": "Shield Points"
+    },
+    "Defense": {
+      "Shields": "Shields",
+      "ShieldsHint": "Kinetic barriers absorb damage before hit points. Melee weapon attacks and some powers bypass them. Regenerate fully on a rest or after combat.",
+      "Regen": "Shield regen",
+      "Barrier": "Barrier",
+      "BarrierHint": "Barrier ticks. Each damage instance spends one tick and is reduced by the barrier die.",
+      "TechArmor": "Tech Armor",
+      "TechArmorHint": "Tech armor hit points are lost before shields and hit points.",
+      "Log": {
+        "barrier": "Barrier absorbed {amount} (rolled {roll}).",
+        "techArmor": "Tech armor absorbed {amount}.",
+        "shields": "Shields absorbed {amount}."
+      }
+    },
+    "Heat": {
+      "AlreadyCool": "{name} has no heat to vent.",
+      "NoClips": "{name} has no thermal clips.",
+      "Reloaded": "Reloads {name} with a fresh thermal clip.",
+      "Vented": "Vents {name}."
+    },
+    "Language": {
+      "GalacticCommon": "Galactic Common",
+      "Asari": "Asári",
+      "Batarian": "Batarian",
+      "Binary": "Binary (Synthetic)",
+      "Collector": "Tch'tk (Collector)",
+      "Drell": "Drell",
+      "Elcor": "Elcor",
+      "Hanar": "Hanar (Bioluminescent)",
+      "Kett": "Kett",
+      "Khelish": "Khelish (Quarian)",
+      "Krogan": "Krogan",
+      "Prothean": "Prothean",
+      "Salarian": "Salarian",
+      "Shelesh": "Shelesh (Angara)",
+      "Turian": "Turian",
+      "Volus": "Volus",
+      "Vorcha": "Vorcha",
+      "Yahg": "Yahg"
+    },
+    "Power": {
+      "Method": {
+        "AtWill": "Combat / At-Will",
+        "Innate": "Innate",
+        "Biotic": "Biotic Power Slots",
+        "Sentinel": "Sentinel Power Slots",
+        "Tech": "Tech Points"
+      },
+      "Progression": {
+        "Adept": "Adept",
+        "Vanguard": "Vanguard",
+        "Explorer": "Explorer",
+        "Sentinel": "Sentinel",
+        "Engineer": "Engineer",
+        "Musician": "Musician",
+        "Infiltrator": "Infiltrator",
+        "Tracker": "Tracker"
+      },
+      "Type": {
+        "Biotic": "Biotic",
+        "Tech": "Tech",
+        "Combat": "Combat"
+      }
+    },
+    "Primed": {
+      "Cold": "Primed (Cold)",
+      "Fire": "Primed (Fire)",
+      "Force": "Primed (Force)",
+      "Lightning": "Primed (Lightning)",
+      "Necrotic": "Primed (Necrotic)",
+      "Radiant": "Primed (Radiant)",
+      "Area": "Each creature within {radius} m, including the target:",
+      "Level": "primer level {level}",
+      "Detonation": "{name} detonates!",
+      "DetonatedBy": "Detonated by {name}.",
+      "OrderHint": "All explosions happen at once; the listed order is random — the GM may resolve them in any order.",
+      "Effect": {
+        "Cold": "On a failed save, frozen until the end of its next turn.",
+        "Fire": "Creatures catch fire: they take the fire damage again at the start of each of their turns for 1 minute (an action puts it out).",
+        "Force": "The primed creature is knocked back 6 m and falls prone.",
+        "Lightning": "Lightning damage to each creature in the area.",
+        "Necrotic": "On a failed save, the primed creature is stunned until the end of its next turn.",
+        "Radiant": "On a failed save, a creature is poisoned for 1 hour."
+      }
+    },
+    "Property": {
+      "Arc": "Arc",
+      "BurstFire": "Burst Fire",
+      "DoubleTap": "Double Tap",
+      "HipFire": "Hip Fire",
+      "Recoil": "Recoil",
+      "Silent": "Silent",
+      "Vented": "Vented",
+      "Unique": "Unique",
+      "BypassShields": "Bypasses Shields",
+      "BypassBarrier": "Bypasses Barrier",
+      "Detonates": "Detonates",
+      "Primes": "Primes"
+    },
+    "Settings": {
+      "Primers": {
+        "Name": "Primers & Detonators",
+        "Hint": "Automatically prime targets and detonate primed conditions when damage from a priming / detonating power or weapon is applied. Optional rule in the Player's Manual."
+      },
+      "DefenseSummary": {
+        "Name": "Defense summary in chat",
+        "Hint": "Whisper a short note to the owners when barrier, tech armor or shields absorb damage."
+      },
+      "CoolWeapons": {
+        "Name": "Reset weapon heat on long rest",
+        "Hint": "Table rule: weapons cool down fully on a long rest without spending thermal clips."
+      }
+    },
+    "Skill": {
+      "Electronics": "Electronics",
+      "Engineering": "Engineering",
+      "Science": "Science",
+      "VehicleHandling": "Vehicle Handling"
+    },
+    "Source": {
+      "PlayersManual": "ME5e Player's Manual",
+      "Homebrew": "ME5e Homebrew (n7.world)"
+    },
+    "Status": {
+      "Barrier": "Barrier Active",
+      "ShieldRegen": "Regenerating Shields (took cover / dodged / hid / disengaged)"
+    },
+    "Tech": {
+      "Points": "Tech Points",
+      "PointsHint": "Spend tech points equal to a power's level to cast it. Recovers on a long rest.",
+      "Limit": "Tech point limit (max points per power)",
+      "LevelLabel": "{level} Tech Points"
+    },
+    "Tool": {
+      "Kits": "Kits",
+      "Starship": "Starship Systems"
+    },
+    "Weapon": {
+      "Prof": {
+        "AssaultRifle": "Assault Rifles",
+        "HeavyPistol": "Heavy Pistols",
+        "Shotgun": "Shotguns",
+        "SMG": "SMGs",
+        "SniperRifle": "Sniper Rifles",
+        "Melee": "Melee Weapons",
+        "HeavyWeapon": "Heavy Weapons"
+      },
+      "Type": {
+        "AssaultRifle": "Assault Rifle",
+        "HeavyPistol": "Heavy Pistol",
+        "Shotgun": "Shotgun",
+        "SMG": "SMG",
+        "SniperRifle": "Sniper Rifle",
+        "Melee": "Melee Weapon",
+        "HeavyWeapon": "Heavy Weapon"
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+_id: Mht8mpcKjrG6bjQ7
+name: Operatic
+type: subclass
+img: icons/tools/instruments/harp-yellow-teal.webp
+system:
+  description:
+    value: >-
+      <p>Your voice carries years of pitch training and carefull study. Your haunting melodies touch deeply into the
+      emotions
+
+      of others, bringing in joy or sorrow in unimaginable scale.</p><h3>Features</h3><ul><li>3rd:
+      @UUID[Compendium.me5e.classfeatures.Item.CKFZ2X5QTmDF26zm]{Haunting Melody}</li><li>7th:
+      @UUID[Compendium.me5e.classfeatures.Item.E8vyb2OYLe5FnI2k]{Sharpen the Mind}</li><li>11th:
+      @UUID[Compendium.me5e.classfeatures.Item.gVYBLD14GkR1tQGr]{Voice of Royalty}</li><li>17th:
+      @UUID[Compendium.me5e.classfeatures.Item.C9wxmgbKpI8TXknl]{Sorrowful Song}</li><li>20th:
+      @UUID[Compendium.me5e.classfeatures.Item.gP32t7hQ7pity31Q]{Inspire the Soul}</li></ul>
+    chat: ''
+  source:
+    book: ME5e HB
+    page: ''
+    custom: Homebrew by Spagheddy
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: operatic
+  classIdentifier: musician
+  advancement:
+    - _id: sLtP8PVnmD3IaRuM
+      type: ItemGrant
+      level: 3
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.CKFZ2X5QTmDF26zm
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: f3gk7OBrnlrCNZvo
+      type: ItemGrant
+      level: 7
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.E8vyb2OYLe5FnI2k
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: tk9nOL12ZIy160rf
+      type: ItemGrant
+      level: 11
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.gVYBLD14GkR1tQGr
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: O8Ot0OAM62V9kdaS
+      type: ItemGrant
+      level: 17
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.C9wxmgbKpI8TXknl
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+    - _id: KIU4r6idOQeuhZoX
+      type: ItemGrant
+      level: 20
+      title: Features
+      configuration:
+        items:
+          - uuid: Compendium.me5e.classfeatures.Item.gP32t7hQ7pity31Q
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+      value: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: operatic
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Mht8mpcKjrG6bjQ7'

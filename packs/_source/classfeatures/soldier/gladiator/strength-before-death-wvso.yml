@@ -1,0 +1,107 @@
+_id: wVsO8MgEJR85R77I
+name: Strength before Death
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>Starting at 18th level, your fighting spirit can delay the grasp of death. If you take damage that reduces you
+
+      to 0 hit points and doesn't kill you outright, you can use your reaction to delay falling unconscious, and you can
+
+      immediately take an extra turn, interrupting the current turn. While you have 0 hit points during that extra turn,
+      taking
+
+      damage causes death saving throw failures as normal, and three death saving throw failures can still kill you.
+      When the
+
+      extra turn ends, you fall unconscious if you still have 0 hit points.</p>
+
+      <p>Once you use this feature, you can't use it again until you finish a long rest.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: strength-before-death
+  requirements: Gladiator 18
+  type:
+    value: class
+    subtype: ''
+  uses:
+    max: '1'
+    spent: 0
+    recovery: []
+  activities:
+    paarZQLQ4wz7ifBx:
+      _id: paarZQLQ4wz7ifBx
+      type: utility
+      name: Strength before Death
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: 18
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: strength-before-death
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!wVsO8MgEJR85R77I'

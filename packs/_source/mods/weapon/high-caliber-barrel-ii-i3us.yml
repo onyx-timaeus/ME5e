@@ -1,0 +1,57 @@
+_id: I3USLvb1SkLtfNz7
+name: High-Caliber Barrel II
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>Superior kinetic coils increase shot penetration and damage.</em></p><p>+2 on damage rolls made with this
+      weapon. Ignores half cover.</p><p><strong>Mod slot:</strong> Weapon (assault_rifle, heavy_pistol, smg, shotgun,
+      sniper_rifle)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: high-caliber-barrel-ii
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 19500
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: high-caliber-barrel-ii
+    mod:
+      type: weapon
+      placement: barrel
+      availability:
+        - assault_rifle
+        - heavy_pistol
+        - smg
+        - shotgun
+        - sniper_rifle
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!I3USLvb1SkLtfNz7'

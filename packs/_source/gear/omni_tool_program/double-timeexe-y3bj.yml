@@ -1,0 +1,71 @@
+_id: Y3Bj0sl5mwI3EWc0
+name: Double_Time.exe
+type: equipment
+img: icons/commodities/tech/cog-brass.webp
+system:
+  description:
+    value: >-
+      <p>While this program is Active, you can use a bonus action to re-route a third of your omni-tool's processing
+      power to
+
+      your armor's mobility servos, dramatically increasing your speed. Your walking speed increases by 12 meters,
+
+      and any attack of opportunity made against you is made at disadvantage. This effect lasts 10 minutes, and can only
+      be activated once per
+
+      long rest.</p>
+
+      <p>(this re-route wasn't intended by any armor manufacturer, the recovery time allows the omni-tool to scan and
+      repair
+
+      the abuse electronics within the armor.)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: double-time-exe
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 0
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: double-time-exe
+    type: omni_tool_program
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Y3Bj0sl5mwI3EWc0'

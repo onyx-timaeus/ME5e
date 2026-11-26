@@ -1,0 +1,57 @@
+_id: ZxwCRWBrGo2Sgf8c
+name: Jetpack
+type: loot
+img: icons/commodities/tech/circuit-board.webp
+system:
+  description:
+    value: >-
+      <p><em>This propulsion device generates mass effect fields for lift and gyroscopic attitude adjusters to maneuver
+      the wearer for a short duration.</em></p><p>As a bonus action, activate the jetpack to gain a flying speed of 6
+      meters for 1 minute. This device
+
+      cannot be used again until you finish a short rest.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: jetpack
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 60000
+    denomination: cr
+  rarity: rare
+  identified: true
+  properties: []
+  type:
+    value: gear
+    subtype: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: jetpack
+    mod:
+      type: armor
+      placement: chest
+      availability:
+        - light
+        - medium
+        - heavy
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!ZxwCRWBrGo2Sgf8c'
