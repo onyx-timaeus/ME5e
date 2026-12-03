@@ -1,7 +1,7 @@
 _id: hfA1xQa7IXX1WhZ3
 name: Trace_Signal_Jammer.exe
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/omni-program.svg
 system:
   description:
     value: >-
@@ -44,6 +44,13 @@ system:
     spent: 0
     recovery: []
   activities: {}
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
 effects: []
 folder: null
 sort: 0

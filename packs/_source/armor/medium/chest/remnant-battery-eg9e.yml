@@ -1,7 +1,7 @@
 _id: EG9eLov7VDI018nk
 name: Remnant Battery
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -57,6 +57,7 @@ system:
     shields:
       capacity: 30
       regen: 10
+      additive: true
     set: remnant
 effects:
   - _id: OG040uGOI3oU7YMP

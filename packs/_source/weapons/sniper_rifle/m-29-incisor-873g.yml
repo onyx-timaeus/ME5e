@@ -1,7 +1,7 @@
 _id: 873gfH5ic58yC7rw
 name: M-29 Incisor
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/sniper-rifle.svg
 system:
   description:
     value: ''
@@ -202,7 +202,7 @@ system:
       _id: w414FBIWdkItNh34
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

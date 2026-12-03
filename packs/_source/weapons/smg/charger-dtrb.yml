@@ -1,7 +1,7 @@
 _id: DtRbWaHFQAXJrJyN
 name: Charger
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/smg.svg
 system:
   description:
     value: ''
@@ -201,7 +201,7 @@ system:
       _id: SCSjvycqGRPFMdf4
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

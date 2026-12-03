@@ -1,7 +1,7 @@
 _id: ESnOqdvHRe36RtXk
 name: Batarian Talon Gauntlets
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -53,8 +53,50 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
-effects: []
+effects:
+  - _id: hSrd0jACFb7Hh53w
+    name: Batarian Talon Gauntlets
+    img: systems/me5e/icons/me5e/armor-arms.svg
+    changes:
+      - key: system.skills.itm.roll.mode
+        mode: 2
+        value: '1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>A set of spiked, clawed gauntlets that give the appearance of their wearer possessing demonic
+      hands.</em></p><ul>
+
+      <li>Add 1 point of Slashing damage to all melee damage rolls. Advantage on Intimidation skill
+
+      checks.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!ESnOqdvHRe36RtXk.hSrd0jACFb7Hh53w'
 folder: null
 sort: 0
 ownership:

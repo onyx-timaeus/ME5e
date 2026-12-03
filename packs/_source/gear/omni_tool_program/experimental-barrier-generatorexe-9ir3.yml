@@ -1,7 +1,7 @@
 _id: 9Ir3Y5m9J20FWrcf
 name: Experimental_Barrier_Generator.exe
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/omni-program.svg
 system:
   description:
     value: >-
@@ -66,10 +66,64 @@ system:
   equipped: false
   attunement: ''
   uses:
-    max: ''
+    max: '8'
     spent: 0
     recovery: []
-  activities: {}
+  activities:
+    3n6Sngj8SP4ZQyM8:
+      _id: 3n6Sngj8SP4ZQyM8
+      type: utility
+      name: Experimental Barrier Generator
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
 effects: []
 folder: null
 sort: 0

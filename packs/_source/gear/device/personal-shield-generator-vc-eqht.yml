@@ -1,7 +1,7 @@
 _id: EQhTd3GYXZIvJeZJ
 name: Personal Shield Generator V.c
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/shield-generator.svg
 system:
   description:
     value: Provides 30 shield capacity and 15 shield regen.
@@ -38,6 +38,13 @@ system:
     spent: 0
     recovery: []
   activities: {}
+  me5e:
+    placement: ''
+    shields:
+      capacity: 30
+      regen: 15
+      additive: false
+    set: ''
 effects: []
 folder: null
 sort: 0

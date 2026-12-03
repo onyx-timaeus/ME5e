@@ -1,7 +1,7 @@
 _id: 3m9L2nPBLufZ4of8
 name: M-920 Cain
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/heavy-weapon.svg
 system:
   description:
     value: >-

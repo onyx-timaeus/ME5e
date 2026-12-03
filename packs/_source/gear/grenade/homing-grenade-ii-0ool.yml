@@ -1,7 +1,7 @@
 _id: 0oOl7aVe4plH0jLu
 name: Homing Grenade II
 type: consumable
-img: icons/weapons/thrown/grenade-round.webp
+img: systems/me5e/icons/me5e/grenade.svg
 system:
   description:
     value: >-

@@ -1,7 +1,7 @@
 _id: jUGHwraNAU7nWQl2
 name: Arc Pistol
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/heavy-pistol.svg
 system:
   description:
     value: |-
@@ -136,7 +136,7 @@ system:
       _id: fVkQjqKfIX8bCCBD
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

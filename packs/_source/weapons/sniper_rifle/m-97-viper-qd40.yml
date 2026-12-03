@@ -1,7 +1,7 @@
 _id: qD408l64vELQjzBF
 name: M-97 Viper
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/sniper-rifle.svg
 system:
   description:
     value: <p>You can reload this weapon as a bonus action.</p>
@@ -133,7 +133,7 @@ system:
       _id: 3d4BowINjjlygXoK
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

@@ -1,7 +1,7 @@
 _id: YYxapu3ad9mC358B
 name: Maverick Visor
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -55,8 +55,52 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: maverick
 effects:
+  - _id: JdyPZjh0fVTiMmvt
+    name: Maverick Visor
+    img: systems/me5e/icons/me5e/armor-head.svg
+    changes:
+      - key: system.attributes.senses.ranges.darkvision
+        mode: 4
+        value: '48'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>There's nothing elegant about this patchwork hardsuit. It mixes various materials and technology from the
+      Heleus Cluster and its microframe computer runs a jumble of barely linked programs. Despite this, or because of
+      it, the armor is highly effective in combat, with targeting and thermal distribution systems second to
+      none.</em></p><ul>
+
+      <li>Darkvision 48 meters.</li>
+
+      </ul><p><strong>Armor set:</strong> Maverick</p><ul><li><strong>2 pieces:</strong> Roll one additional weapon
+      damage die when determining the extra damage for a critical hit with a weapon attack.</li><li><strong>4
+      pieces:</strong> Your weapon attacks score a critical hit on a roll of 18–20.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!YYxapu3ad9mC358B.JdyPZjh0fVTiMmvt'
   - _id: 03yOCZ5e4OP5nq9F
     name: Maverick Set (2/4)
     img: icons/svg/upgrade.svg

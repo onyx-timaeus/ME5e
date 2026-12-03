@@ -53,7 +53,9 @@ function equipmentSchema() {
     placement: new StringField({ required: true, blank: true, initial: "" }),
     shields: new SchemaField({
       capacity: new NumberField({ required: true, nullable: false, integer: true, min: 0, initial: 0 }),
-      regen: new NumberField({ required: true, nullable: false, integer: true, min: 0, initial: 0 })
+      regen: new NumberField({ required: true, nullable: false, integer: true, min: 0, initial: 0 }),
+      // Personal shield generators are not additive: they compete with worn armor shields (the higher applies).
+      additive: new BooleanField({ required: true, initial: true })
     }),
     set: new StringField({ required: true, blank: true, initial: "" })
   });
@@ -133,7 +135,7 @@ export function registerDataModels() {
 
   // ME5e carrying capacity (Player's Manual › Using Ability Scores › Lifting and Carrying):
   //   Strength × 5 kg, × 10 kg while wearing armor (servos); push / drag / lift twice that. Weapons in your
-  //   4 weapon slots (two-handed = 2 slots) and the armor you wear don't count. Credits weigh nothing.
+  //   4 weapon slots (+ holster mods / Scavenger armor; two-handed = 2 slots) and the armor you wear don't count. Credits weigh nothing.
   //   Variant encumbrance (dnd5e "variant" setting): only weapons & armor count, encumbered above Str × 2.5 kg,
   //   heavily encumbered above Str × 5 kg.
   const prepareEncumbrance = AttributesFields.prepareEncumbrance;
@@ -142,7 +144,7 @@ export function registerDataModels() {
     const variant = game.settings.get("me5e", "encumbrance") === "variant";
     const items = this.parent.items;
     const isArmor = i => (i.type === "equipment") && i.system.me5e?.placement;
-    let slots = 4;
+    let slots = 4 + (Number(this.parent.flags?.me5e?.weaponSlots) || 0);
     const slotted = new Set();
     for ( const w of items.filter(i => (i.type === "weapon") && i.system.equipped) ) {
       const need = w.system.properties?.has("two") ? 2 : 1;

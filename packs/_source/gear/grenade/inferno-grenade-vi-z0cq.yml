@@ -1,7 +1,7 @@
 _id: Z0CQkJ27MQKTKBGw
 name: Inferno Grenade VI
 type: consumable
-img: icons/weapons/thrown/grenade-round.webp
+img: systems/me5e/icons/me5e/grenade.svg
 system:
   description:
     value: >-

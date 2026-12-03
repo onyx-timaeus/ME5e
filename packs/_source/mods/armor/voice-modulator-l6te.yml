@@ -1,7 +1,7 @@
 _id: l6TeBj2He4PApDM4
 name: Voice Modulator
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -33,7 +33,7 @@ system:
 effects:
   - _id: NXafy4i3ryqYSWAk
     name: Voice Modulator
-    img: icons/commodities/tech/blueprint.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.skills.per.bonuses.check
         mode: 2

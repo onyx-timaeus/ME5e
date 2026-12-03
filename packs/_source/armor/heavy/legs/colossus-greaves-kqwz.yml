@@ -1,7 +1,7 @@
 _id: kqWz2u5ziHa78Ue8
 name: Colossus Greaves
 type: equipment
-img: icons/equipment/feet/boots-armored-steel.webp
+img: systems/me5e/icons/me5e/armor-legs.svg
 system:
   description:
     value: >-
@@ -56,11 +56,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: colossus
 effects:
   - _id: anmVphPDe4eOCbYT
     name: Colossus Greaves
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-legs.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

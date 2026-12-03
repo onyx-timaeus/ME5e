@@ -1,7 +1,7 @@
 _id: Ok75Ap8U8kEIc5JI
 name: Disciple
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/shotgun.svg
 system:
   description:
     value: <p>On a hit, the target must make a Constitution saving throw (DC 8) or becomes <em>stunned</em>.</p>
@@ -134,7 +134,7 @@ system:
       _id: C6k6oWpjYevGcz0p
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

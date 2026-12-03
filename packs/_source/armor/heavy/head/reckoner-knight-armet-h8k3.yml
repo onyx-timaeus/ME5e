@@ -1,7 +1,7 @@
 _id: H8k351OEz9uDy888
 name: Reckoner-Knight Armet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -54,12 +54,56 @@ system:
     max: ''
     spent: 0
     recovery: []
-  activities: {}
+  activities:
+    VhjstNLl4TdclbAS:
+      _id: VhjstNLl4TdclbAS
+      type: utility
+      name: Reckoner-Knight Armet
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
   me5e:
     placement: head
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: reckoner-knight
 effects:
   - _id: niSdCuTMwc6jyROD

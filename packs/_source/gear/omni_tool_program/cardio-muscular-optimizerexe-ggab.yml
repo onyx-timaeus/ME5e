@@ -1,7 +1,7 @@
 _id: ggAbUnahI8zxZWbE
 name: Cardio_Muscular_Optimizer.exe
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/omni-program.svg
 system:
   description:
     value: >-
@@ -42,7 +42,51 @@ system:
     spent: 0
     recovery: []
   activities: {}
-effects: []
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
+effects:
+  - _id: SVOgKjkU00FHv4uP
+    name: Cardio_Muscular_Optimizer.exe
+    img: systems/me5e/icons/me5e/omni-program.svg
+    changes:
+      - key: system.abilities.con.value
+        mode: 4
+        value: '19'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>A program that syncs up with the user's VI to run a full-body performance optimizer. Your Constitution score is
+      19 while
+
+      you are running this program. It has no effect if your Constitution score is already 19 or higher.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!ggAbUnahI8zxZWbE.SVOgKjkU00FHv4uP'
 folder: null
 sort: 0
 ownership:

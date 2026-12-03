@@ -1,7 +1,7 @@
 _id: 7g06sh3c3tiayFh7
 name: Skirmish Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -55,11 +55,12 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: ''
 effects:
   - _id: oIdmtenqCFVFwlOm
     name: Skirmish Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.attributes.movement.walk
         mode: 2

@@ -1,7 +1,7 @@
 _id: XPPWCwVxloBwKa3m
 name: Kett Chestplate
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -57,6 +57,7 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: kett
 effects:
   - _id: 3eznUxThk11HUr2h

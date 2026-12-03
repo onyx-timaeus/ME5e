@@ -1,7 +1,7 @@
 _id: isFzSJGY5BzGWkvV
 name: Stealth Greaves
 type: equipment
-img: icons/equipment/feet/boots-armored-steel.webp
+img: systems/me5e/icons/me5e/armor-legs.svg
 system:
   description:
     value: |-
@@ -49,6 +49,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
 effects: []
 folder: null

@@ -1,7 +1,7 @@
 _id: 7altzrUZAhuozZ0p
 name: Threat_Assessment.exe
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/omni-program.svg
 system:
   description:
     value: >-
@@ -43,7 +43,70 @@ system:
     spent: 0
     recovery: []
   activities: {}
-effects: []
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
+effects:
+  - _id: 3p7roVJf3fW7iFLG
+    name: Threat_Assessment.exe
+    img: systems/me5e/icons/me5e/omni-program.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+      - key: system.abilities.str.bonuses.save
+        mode: 2
+        value: '+1'
+      - key: system.abilities.dex.bonuses.save
+        mode: 2
+        value: '+1'
+      - key: system.abilities.con.bonuses.save
+        mode: 2
+        value: '+1'
+      - key: system.abilities.int.bonuses.save
+        mode: 2
+        value: '+1'
+      - key: system.abilities.wis.bonuses.save
+        mode: 2
+        value: '+1'
+      - key: system.abilities.cha.bonuses.save
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Your omni-tool powers a specialized VI whose purpose is to detect incoming threats and identify them for the
+      user. This
+
+      data appears as audio and visual warnings on the user's HUD and gives the user +1 to their AC and all Saving
+      Throws.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!7altzrUZAhuozZ0p.3p7roVJf3fW7iFLG'
 folder: null
 sort: 0
 ownership:

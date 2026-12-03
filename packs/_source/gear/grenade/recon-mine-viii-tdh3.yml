@@ -1,7 +1,7 @@
 _id: tDh3AZ2TUA4mp9kr
 name: Recon Mine VIII
 type: consumable
-img: icons/weapons/thrown/grenade-round.webp
+img: systems/me5e/icons/me5e/grenade.svg
 system:
   description:
     value: >-

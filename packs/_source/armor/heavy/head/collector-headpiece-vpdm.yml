@@ -1,7 +1,7 @@
 _id: VpdM3wBfyyJRncor
 name: Collector Headpiece
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -56,11 +56,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: collector
 effects:
   - _id: 9WGo5JAL55HGRWrp
     name: Collector Headpiece
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-head.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

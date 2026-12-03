@@ -1,7 +1,7 @@
 _id: uv7espj66JU1rKoX
 name: Cerberus Assault Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -59,11 +59,12 @@ system:
     shields:
       capacity: 30
       regen: 5
+      additive: true
     set: cerberus-assault
 effects:
   - _id: a662WNew0y3eVLOC
     name: Cerberus Assault Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

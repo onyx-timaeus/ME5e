@@ -1,7 +1,7 @@
 _id: mL9jpTFnSzNU8VEn
 name: HyperGuardian Chestplate
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -60,6 +60,7 @@ system:
     shields:
       capacity: 10
       regen: 5
+      additive: true
     set: hyper-guardian
 effects:
   - _id: Cf95zkd3WaNHIpro

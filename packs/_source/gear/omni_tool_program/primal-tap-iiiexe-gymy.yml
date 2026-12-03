@@ -1,7 +1,7 @@
 _id: gyMyaFrFDoIYG1Mp
 name: Primal_Tap_III.exe
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/omni-program.svg
 system:
   description:
     value: Your Strength score becomes 23. This has no effect if your Strength score is already equal to or higher than 23.
@@ -38,7 +38,47 @@ system:
     spent: 0
     recovery: []
   activities: {}
-effects: []
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
+effects:
+  - _id: R4K5DyUCMOSgEJfi
+    name: Primal_Tap_III.exe
+    img: systems/me5e/icons/me5e/omni-program.svg
+    changes:
+      - key: system.abilities.str.value
+        mode: 4
+        value: '23'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: Your Strength score becomes 23. This has no effect if your Strength score is already equal to or higher than 23.
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!gyMyaFrFDoIYG1Mp.R4K5DyUCMOSgEJfi'
 folder: null
 sort: 0
 ownership:

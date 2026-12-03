@@ -1,7 +1,7 @@
 _id: WIuCi12d3NGT4eA7
 name: Recon Mine V
 type: consumable
-img: icons/weapons/thrown/grenade-round.webp
+img: systems/me5e/icons/me5e/grenade.svg
 system:
   description:
     value: >-

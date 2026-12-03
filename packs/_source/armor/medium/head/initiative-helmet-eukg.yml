@@ -1,7 +1,7 @@
 _id: EUKgyPg2sbzhjVFT
 name: Initiative Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -59,6 +59,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: initiative
 effects:
   - _id: NZWOkjR5zPEJgQ2a

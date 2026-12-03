@@ -1,7 +1,7 @@
 _id: hiPZIUX1K9r4XyQz
 name: Toxic Resistance
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -33,7 +33,7 @@ system:
 effects:
   - _id: gc3kqHUmvi878nGM
     name: Toxic Resistance
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.traits.dr.value
         mode: 2

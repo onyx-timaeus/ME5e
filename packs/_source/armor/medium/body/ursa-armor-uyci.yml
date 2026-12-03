@@ -1,7 +1,7 @@
 _id: UYCiljougJtAK1Yo
 name: Ursa Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -53,11 +53,12 @@ system:
     shields:
       capacity: 20
       regen: 10
+      additive: true
     set: ''
 effects:
   - _id: 4x1uFEHDi8lLgeYV
     name: Ursa Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

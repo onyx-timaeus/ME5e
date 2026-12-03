@@ -1,7 +1,7 @@
 _id: nFgG7eoEmKVA5Kjt
 name: Cerberus Ajax Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -55,11 +55,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: cerberus-ajax
 effects:
   - _id: oe9WyEHd1T061dNQ
     name: Cerberus Ajax Helmet
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-head.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

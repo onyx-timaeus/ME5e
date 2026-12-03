@@ -1,7 +1,7 @@
 _id: 7UepwkKp9xNYrlbX
 name: Strider Legguards
 type: equipment
-img: icons/equipment/feet/boots-armored-steel.webp
+img: systems/me5e/icons/me5e/armor-legs.svg
 system:
   description:
     value: >-
@@ -53,15 +53,19 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
 effects:
   - _id: N5Pn16UIYntIUMYX
     name: Strider Legguards
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-legs.svg
     changes:
       - key: system.attributes.movement.walk
         mode: 2
         value: '6'
+      - key: system.skills.acr.roll.mode
+        mode: 2
+        value: '1'
     statuses: []
     transfer: true
     disabled: false

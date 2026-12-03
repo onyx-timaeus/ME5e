@@ -1,7 +1,7 @@
 _id: hfLL8AS8wzS2skf3
 name: Kett Greaves
 type: equipment
-img: icons/equipment/feet/boots-armored-steel.webp
+img: systems/me5e/icons/me5e/armor-legs.svg
 system:
   description:
     value: >-
@@ -57,11 +57,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: kett
 effects:
   - _id: MH3CGYqunu3p2FyZ
     name: Kett Greaves
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-legs.svg
     changes:
       - key: system.attributes.movement.walk
         mode: 2

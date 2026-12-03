@@ -1,7 +1,7 @@
 _id: acl4il8YnxlQuo9I
 name: Nightshade Blades
 type: spell
-img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+img: systems/me5e/icons/me5e/power-combat.svg
 system:
   description:
     value: >-

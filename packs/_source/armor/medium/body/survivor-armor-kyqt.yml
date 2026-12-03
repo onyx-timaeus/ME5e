@@ -1,7 +1,7 @@
 _id: KyQtxP49sOLhpHAG
 name: Survivor Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: |-
@@ -48,11 +48,12 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: ''
 effects:
   - _id: nvhbN1BcPk3K3r5v
     name: Survivor Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

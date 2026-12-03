@@ -1,7 +1,7 @@
 _id: 6WkQhjTk61DkMbfZ
 name: M-5 Phalanx
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/heavy-pistol.svg
 system:
   description:
     value: ''
@@ -134,7 +134,7 @@ system:
       _id: EFOOXKuc9qVW0HGp
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

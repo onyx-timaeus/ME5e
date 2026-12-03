@@ -1,7 +1,7 @@
 _id: VkkWN3OinORb7fYH
 name: Back Holster
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -29,7 +29,42 @@ system:
   type:
     value: gear
     subtype: ''
-effects: []
+effects:
+  - _id: iWMihPqYI15haQwT
+    name: Back Holster
+    img: systems/me5e/icons/me5e/mod-armor.svg
+    changes:
+      - key: flags.me5e.weaponSlots
+        mode: 2
+        value: '2'
+    statuses: []
+    transfer: true
+    disabled: true
+    description: >-
+      <p><em>A back holster designed to hold a larger weapon.</em></p><p>Gain 2 additional weapon slots. If using the
+      Variant: Encumbrance rule, increase your Carry Weight by 10.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!VkkWN3OinORb7fYH.iWMihPqYI15haQwT'
 folder: null
 sort: 0
 ownership:

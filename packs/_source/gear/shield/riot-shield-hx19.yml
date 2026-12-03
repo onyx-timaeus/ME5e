@@ -1,7 +1,7 @@
 _id: hx19bx6DrU3HSxBY
 name: Riot Shield
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/riot-shield.svg
 system:
   description:
     value: >-
@@ -42,7 +42,51 @@ system:
     spent: 0
     recovery: []
   activities: {}
-effects: []
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
+effects:
+  - _id: glYJDuyA7O6J6Sh9
+    name: Riot Shield
+    img: systems/me5e/icons/me5e/riot-shield.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>When you wield a shield in one hand, it increases your Armor Class by 2. You can benefit from only one shield
+      at a time. A wielded shield (singular)
+
+      is different from your kinetic barrier (shields, plural).</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!hx19bx6DrU3HSxBY.glYJDuyA7O6J6Sh9'
 folder: null
 sort: 0
 ownership:

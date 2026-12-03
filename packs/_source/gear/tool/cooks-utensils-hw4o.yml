@@ -1,7 +1,7 @@
 _id: Hw4o23FnFCqPi13j
 name: Cook's Utensils
 type: tool
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/tool.svg
 system:
   description:
     value: <p>A metal pot, knives, forks, a stirring spoon, and a ladle.</p>

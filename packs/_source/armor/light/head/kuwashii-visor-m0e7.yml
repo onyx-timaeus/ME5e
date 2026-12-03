@@ -1,7 +1,7 @@
 _id: m0E7HQZ6wy5g7wZQ
 name: Kuwashii Visor
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -48,15 +48,65 @@ system:
   properties: []
   strength: null
   uses:
-    max: ''
+    max: '3'
     spent: 0
-    recovery: []
-  activities: {}
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    SNxzHTedcbkoNl4Y:
+      _id: SNxzHTedcbkoNl4Y
+      type: utility
+      name: Kuwashii Visor
+      img: ''
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
   me5e:
     placement: head
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
 effects: []
 folder: null

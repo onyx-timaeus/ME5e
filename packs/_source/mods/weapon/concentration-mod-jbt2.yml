@@ -1,7 +1,7 @@
 _id: jBT2XHanSwxx2uXU
 name: Concentration Mod
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-weapon.svg
 system:
   description:
     value: >-

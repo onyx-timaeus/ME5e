@@ -1,7 +1,7 @@
 _id: XdOpDIe0uw8VjZA3
 name: Havoc Strike
 type: spell
-img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+img: systems/me5e/icons/me5e/power-combat.svg
 system:
   description:
     value: >-

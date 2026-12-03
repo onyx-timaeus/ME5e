@@ -1,7 +1,7 @@
 _id: 7e0FxhA9ye62NBGV
 name: Collector Carapace
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -57,11 +57,12 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: collector
 effects:
   - _id: PovBw7iidKjjxw9m
     name: Collector Carapace
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.attributes.movement.walk
         mode: 2

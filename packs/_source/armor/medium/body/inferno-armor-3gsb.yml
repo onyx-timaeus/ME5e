@@ -1,7 +1,7 @@
 _id: 3GSBUYRnO27YhLTa
 name: Inferno Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -55,8 +55,55 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: inferno
 effects:
+  - _id: K228N0G6UTL58bb7
+    name: Inferno Armor
+    img: systems/me5e/icons/me5e/armor-body.svg
+    changes:
+      - key: system.bonuses.spell.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.spell.dc
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Built specifically for Cerberus field officers, the Inferno armor has a VI dedicated to recognizing signs
+      of stress and medical trauma. This application helps assess soldiers but can be useful in any high-risk
+      situations. The Inferno's microframe computer also manages biotic amp and omni-tool power, and microservos help
+      the wearer's movements to counteract the armor's weight.</em></p><ul>
+
+      <li>+1 bonus to power attack rolls and power saving throw DCs.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      Inferno</p><ul><li><strong>2 pieces:</strong> When you lose hit points, as a reaction, you may expend a charge of
+      medi-gel.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!3GSBUYRnO27YhLTa.K228N0G6UTL58bb7'
   - _id: 1SsztcYsNf9zh7NS
     name: Inferno Set (2/2)
     img: icons/svg/upgrade.svg

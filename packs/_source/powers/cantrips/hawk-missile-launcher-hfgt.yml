@@ -1,7 +1,7 @@
 _id: hFgtqc1bEmDsBXq4
 name: Hawk Missile Launcher
 type: spell
-img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+img: systems/me5e/icons/me5e/power-combat.svg
 system:
   description:
     value: >-

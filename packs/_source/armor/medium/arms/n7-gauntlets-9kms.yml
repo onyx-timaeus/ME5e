@@ -1,7 +1,7 @@
 _id: 9KMSZ92TQtaU0rxT
 name: N7 Gauntlets
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -55,6 +55,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: n-7
 effects:
   - _id: v3jUx7iSvugNTdOp

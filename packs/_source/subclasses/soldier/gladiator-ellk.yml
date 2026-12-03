@@ -1,7 +1,7 @@
 _id: elLkjkIu8u33OWuB
 name: Gladiator
 type: subclass
-img: icons/weapons/guns/rifle-brown.webp
+img: systems/me5e/icons/me5e/class-soldier.svg
 system:
   description:
     value: >-

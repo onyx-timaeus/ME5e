@@ -1,7 +1,7 @@
 _id: fl4vLvgcL0YcOhlP
 name: Cerberus Nightmare Chestpiece
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -58,6 +58,7 @@ system:
     shields:
       capacity: 10
       regen: 10
+      additive: true
     set: cerberus-nightmare
 effects:
   - _id: NF4wTIx21c2Z3i0R

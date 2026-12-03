@@ -1,7 +1,7 @@
 _id: 5rd41HsGIdIxcEd0
 name: Colossus Gauntlets
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -56,11 +56,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: colossus
 effects:
   - _id: nR84jm0zQAh5Dwym
     name: Colossus Gauntlets
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-arms.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

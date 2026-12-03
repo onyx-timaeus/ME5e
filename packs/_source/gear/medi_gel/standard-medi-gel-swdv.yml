@@ -1,7 +1,7 @@
 _id: swDvUUPakYuX4PzD
 name: Standard Medi-gel
 type: consumable
-img: icons/consumables/potions/vial-cork-empty.webp
+img: systems/me5e/icons/me5e/medi-gel.svg
 system:
   description:
     value: >-

@@ -1,7 +1,7 @@
 _id: HakIm6oVUx3iLDdw
 name: 'Adas Anti-Synthetic Rifle '
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/assault-rifle.svg
 system:
   description:
     value: <p>Deals an additional 1d6 lightning damage to synthetic targets.</p>
@@ -134,7 +134,7 @@ system:
       _id: RXBXVCgYxISnveJ5
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

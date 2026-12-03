@@ -1,7 +1,7 @@
 _id: y3n1pMR8vfyU4I4Y
 name: Scavenger Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -61,8 +61,58 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: scavenger
 effects:
+  - _id: beS8q2ahxO3b6q9N
+    name: Scavenger Armor
+    img: systems/me5e/icons/me5e/armor-body.svg
+    changes:
+      - key: flags.me5e.weaponSlots
+        mode: 2
+        value: '2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>The Auto-Recycling Technical and Combat Interface Armor-a name only slightly less awkward in the original
+      turian-is better known as the Scavenger Hardsuit. Originally built by Armax Arsenal in the Milky Way, the
+      Scavenger incorporates quarian technology that allows the user to better analyze, interface, and integrate foreign
+      components.</em></p><ul>
+
+      <li>+6 grenade capacity.</li>
+
+      <li>+8 Thermal clip capacity.</li>
+
+      <li>+4 medi-gel capacity.</li>
+
+      <li>You have 2 additional weapon slots (or increase your carry capacity by 20kg).</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +18, medi gel +8, grenade +8</p><p><strong>Armor set:</strong>
+      Scavenger</p><ul><li><strong>2 pieces:</strong> You are immune to disease and the poisoned condition and you have
+      resistance to poison damage.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!y3n1pMR8vfyU4I4Y.beS8q2ahxO3b6q9N'
   - _id: AdwFhpv73unE3A44
     name: Scavenger Set (2/2)
     img: icons/svg/upgrade.svg

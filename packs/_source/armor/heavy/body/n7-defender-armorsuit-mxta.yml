@@ -1,7 +1,7 @@
 _id: mXtaS2wI4WCFPCA6
 name: N7 Defender Armorsuit
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -62,11 +62,12 @@ system:
     shields:
       capacity: 20
       regen: 10
+      additive: true
     set: n-7-defender
 effects:
   - _id: T8cdBAspbMD6LdxN
     name: N7 Defender Armorsuit
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

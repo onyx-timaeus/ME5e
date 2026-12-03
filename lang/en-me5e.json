@@ -354,7 +354,20 @@
     "Healing": {
       "Shields": "Shield Points"
     },
+    "Config": {
+      "ShieldsCurrent": "Current shields",
+      "ShieldsMax": "Shield capacity (override)",
+      "ShieldsMaxHint": "Leave empty to use your equipped armor, mods and shield generator.",
+      "ShieldsBonus": "Shield capacity bonus",
+      "Regen": "Shield regen (override)",
+      "RegenHint": "Leave empty to use your equipped gear.",
+      "RegenBonus": "Shield regen bonus",
+      "TechCurrent": "Current tech armor",
+      "TechMax": "Tech armor maximum",
+      "TechMaxHint": "Set automatically when you activate Tech Armor: (Sentinel level + powercasting modifier) × 2."
+    },
     "Defense": {
+      "Vitals": "Vitals",
       "Shields": "Shields",
       "ShieldsHint": "Kinetic barriers absorb damage before hit points. Melee weapon attacks and some powers bypass them. Regenerate fully on a rest or after combat.",
       "Regen": "Shield regen",
@@ -540,7 +553,8 @@
     },
     "Migration": {
       "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",
-      "Mods": "ME5e: {count} mod(s) converted to slot mods — install them via the item's Mods section."
+      "Mods": "ME5e: {count} mod(s) converted to slot mods — install them via the item's Mods section.",
+      "Mechanics": "ME5e: updated gear and armor effects on {count} owned item(s)."
     },
     "Mods": {
       "Legend": "Mod Slots",

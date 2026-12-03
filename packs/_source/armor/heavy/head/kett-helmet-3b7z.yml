@@ -1,7 +1,7 @@
 _id: 3b7zPKovui4PNjRQ
 name: Kett Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -56,8 +56,56 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: kett
 effects:
+  - _id: 7YgS85g6pTvsOPuR
+    name: Kett Helmet
+    img: systems/me5e/icons/me5e/armor-head.svg
+    changes:
+      - key: system.bonuses.mwak.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.mwak.damage
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Although this hardsuit's basic materials-ceramic armor plating and kinetic padding-are Initiative standard,
+      kett biotech permeates the overall design and feeds directly into the user's nervous system. Kett armor enhances
+      combat prowess through chemical regulation and stimulation.</em></p><ul>
+
+      <li>+1 bonus to melee weapon attack and damage rolls.</li>
+
+      </ul><p><strong>Armor set:</strong> Kett</p><ul><li><strong>2 pieces:</strong> Your Strength score is 19 while you
+      wear this armor. There is no effect on you if your Strength is 19 or higher without it.</li><li><strong>3
+      pieces:</strong> Your Strength score is 21 while you wear this armor. There is no effect on you if your Strength
+      is 21 or higher without it.</li><li><strong>4 pieces:</strong> Your Strength score is 23 while you wear this
+      armor. There is no effect on you if your Strength is 23 or higher without it.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!3b7zPKovui4PNjRQ.7YgS85g6pTvsOPuR'
   - _id: VuEYdpU17hAN1QKl
     name: Kett Set (2/4)
     img: icons/svg/upgrade.svg

@@ -1,7 +1,7 @@
 _id: H5qogI0pN8WhsuGq
 name: Partisan Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -53,6 +53,7 @@ system:
     shields:
       capacity: 15
       regen: 5
+      additive: true
     set: partisan
 effects:
   - _id: HIAQzguGf2qG4ttq

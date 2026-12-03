@@ -1,7 +1,7 @@
 _id: WgCtc8qR2igd8Rrx
 name: M-77 Paladin
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/heavy-pistol.svg
 system:
   description:
     value: ''
@@ -133,7 +133,7 @@ system:
       _id: WG8w7BD8xWpGpQIZ
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

@@ -1,7 +1,7 @@
 _id: 2udCBXPj57oGBWwX
 name: Pathfinder Chestpiece
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -55,11 +55,12 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: pathfinder
 effects:
   - _id: MYHcH3IhjihEMSJP
     name: Pathfinder Chestpiece
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-chest.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

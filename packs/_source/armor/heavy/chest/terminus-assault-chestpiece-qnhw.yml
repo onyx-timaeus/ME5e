@@ -1,7 +1,7 @@
 _id: QNHWE3PTWf87hFXL
 name: Terminus Assault Chestpiece
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -56,6 +56,7 @@ system:
     shields:
       capacity: 10
       regen: 5
+      additive: true
     set: terminus-assault
 effects:
   - _id: gOt8qGkQOvndjgsM

@@ -42,6 +42,12 @@ export function registerSettings() {
   game.settings.register("me5e", "setBonusMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });
+  game.settings.register("me5e", "itemMechanicsMigration", {
+    scope: "world", config: false, type: Boolean, default: false
+  });
+  game.settings.register("me5e", "iconMigration", {
+    scope: "world", config: false, type: Boolean, default: false
+  });
   game.settings.register("me5e", "effectDescriptionMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });

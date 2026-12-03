@@ -1,7 +1,7 @@
 _id: Hx35ej4itQJC2Gp2
 name: Multi-Frag Grenade I
 type: consumable
-img: icons/weapons/thrown/grenade-round.webp
+img: systems/me5e/icons/me5e/grenade.svg
 system:
   description:
     value: >-

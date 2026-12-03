@@ -1,7 +1,7 @@
 _id: h5I7Wr7neIhV7UNV
 name: Ushior
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/heavy-pistol.svg
 system:
   description:
     value: ''
@@ -131,7 +131,7 @@ system:
       _id: 0kP5kwpg1SjqC7yk
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

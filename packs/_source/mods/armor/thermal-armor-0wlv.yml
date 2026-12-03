@@ -1,7 +1,7 @@
 _id: 0WlV78j0htzLGurV
 name: Thermal Armor
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -32,7 +32,7 @@ system:
 effects:
   - _id: zBHTGTJ0Xm4hV9YE
     name: Thermal Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.traits.ci.value
         mode: 2

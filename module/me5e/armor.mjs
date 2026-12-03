@@ -12,12 +12,21 @@ import { modShields } from "./mods.mjs";
 export function computeArmor(actor) {
   const result = { ac: 0, dex: 0, pieces: 0, light: 0, medium: 0, heavy: 0, strength: 0, capacity: 0, regen: 0 };
   const filled = new Set();
+  let generator = null;
   for ( const item of actor.items ) {
     if ( (item.type !== "equipment") || !item.system.equipped ) continue;
     const me5e = item.system.me5e;
     const installed = modShields(item);
-    result.capacity += (me5e?.shields?.capacity ?? 0) + installed.capacity;
-    result.regen += (me5e?.shields?.regen ?? 0) + installed.regen;
+    const capacity = (me5e?.shields?.capacity ?? 0) + installed.capacity;
+    const regen = (me5e?.shields?.regen ?? 0) + installed.regen;
+    if ( me5e?.shields?.additive === false ) {
+      if ( !generator || (capacity > generator.capacity) || ((capacity === generator.capacity) && (regen > generator.regen)) ) {
+        generator = { capacity, regen, name: item.name };
+      }
+    } else {
+      result.capacity += capacity;
+      result.regen += regen;
+    }
     const placement = ME5E.armorPlacements[me5e?.placement];
     const type = item.system.type?.value;
     if ( !placement || !(type in ME5E.armorBonus) ) continue;
@@ -30,6 +39,13 @@ export function computeArmor(actor) {
         result[type]++;
       }
     }
+  }
+  // A personal shield generator replaces worn shields when it is better.
+  if ( generator && ((generator.capacity > result.capacity)
+    || ((generator.capacity === result.capacity) && (generator.regen > result.regen))) ) {
+    result.capacity = generator.capacity;
+    result.regen = generator.regen;
+    result.shieldSource = generator.name;
   }
   const dexMod = actor.system.abilities?.dex?.mod ?? 0;
   if ( result.heavy ) result.dex = 0;
@@ -62,6 +78,8 @@ export function bestArmorClass(actor, armor) {
   for ( const item of actor.items ) {
     const flags = item.flags?.me5e;
     if ( !flags ) continue;
+    // Gear and armor only count while equipped.
+    if ( ("equipped" in item.system) && !item.system.equipped ) continue;
     const natural = flags.naturalArmor;
     if ( natural && (!natural.unarmored || unarmored) ) {
       const value = Number(natural.base ?? 10) + (natural.mod ? mod(natural.mod) : 0);

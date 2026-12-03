@@ -1,7 +1,7 @@
 _id: pu8H5KOWl1a0hvit
 name: Mercenary Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: |-
@@ -48,6 +48,7 @@ system:
     shields:
       capacity: 10
       regen: 5
+      additive: true
     set: ''
 effects: []
 folder: null

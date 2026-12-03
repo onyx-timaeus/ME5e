@@ -1,7 +1,7 @@
 _id: Ie8SgHd1k3QK3Yqd
 name: Collector Assault Rifle
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/assault-rifle.svg
 system:
   description:
     value: |-

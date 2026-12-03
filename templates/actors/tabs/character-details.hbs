@@ -32,9 +32,9 @@
                 <span class="roboto-upper">{{ localize "TYPES.Item.toolPl" }}</span>
             </h3>
             <ul>
+                {{!-- ME5e: tools show proficiency only, no rolls --}}
                 {{#each tools}}
-                {{> ".skill-prof" path=(concat "system.tools." key) config="DND5E.ToolConfigure"
-                    type="tool" hasPassive=false roll="tool-name" }}
+                {{> ".tool-prof" path=(concat "system.tools." key) }}
                 {{/each}}
             </ul>
         </filigree-box>
@@ -208,6 +208,16 @@
     {{else if hasPassive}}
     <div class="passive">{{ passive }}</div>
     {{/if}}
+</li>
+{{/inline}}
+
+{{#*inline ".tool-prof"}}
+<li class="me5e-tool" data-key="{{ key }}" {{~#if reference}} data-reference-tooltip="{{ reference }}"{{/if}}>
+    <proficiency-cycle type="skill" name="{{ path }}.value" data-tooltip="{{ hover }}"
+                       value="{{#if @root.editable}}{{ source.value }}{{else}}{{ prof.multiplier }}{{/if}}"
+                       aria-label="{{ localize hover }}" {{disabled (not @root.editable)}}></proficiency-cycle>
+    <span class="name">{{ label }}</span>
+    <span class="prof-label">{{ localize hover }}</span>
 </li>
 {{/inline}}
 

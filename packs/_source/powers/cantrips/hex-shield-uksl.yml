@@ -1,7 +1,7 @@
 _id: ukSlA8VS7RpwrV30
 name: Hex Shield
 type: spell
-img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+img: systems/me5e/icons/me5e/power-combat.svg
 system:
   description:
     value: >-

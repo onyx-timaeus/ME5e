@@ -1,7 +1,7 @@
 _id: D9EXp8UULMVSiwmx
 name: Scattershot
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/shotgun.svg
 system:
   description:
     value: |-

@@ -10,7 +10,7 @@
 /** Keys that belong to the ME5e layer itself and stay under `flags.me5e`. */
 export const OWN_KEYS = new Set([
   "n7", "manufacturer", "primes", "primers", "classes", "tags", "reload", "heat", "slots", "mod", "species",
-  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus", "modSlots", "installedMods", "installedMod", "setBonus", "n7Import", "n7Brew", "modSlotTypes"
+  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus", "modSlots", "installedMods", "installedMod", "setBonus", "n7Import", "n7Brew", "modSlotTypes", "weaponSlots"
 ]);
 
 /** Allow `getFlag("dnd5e", …)` / `setFlag("dnd5e", …)` alongside the system scope. */
@@ -166,5 +166,110 @@ export async function migrateSetBonuses() {
     await game.settings.set("me5e", "setBonusMigration", true);
   } catch(err) {
     console.error("ME5e | set bonus migration failed", err);
+  }
+}
+
+/**
+ * Once (v0.8.0): bring owned gear and armor in line with the compendium mechanics — shield data (personal shield
+ * generators), passive effects (skill / save / attack / AC / ability bonuses), conditional AC flags and "Use"
+ * activities — and refresh the effects of armor mods already installed in armor.
+ */
+export async function migrateItemMechanics({ force=false }={}) {
+  if ( !game.user.isActiveGM ) return;
+  if ( !force && game.settings.get("me5e", "itemMechanicsMigration") ) return;
+  try {
+    const sources = new Map();
+    for ( const name of ["me5e.gear", "me5e.armor", "me5e.mods"] ) {
+      for ( const d of await game.packs.get(name)?.getDocuments() ?? [] ) {
+        if ( d.flags.me5e?.n7 ) sources.set(`${name}:${d.flags.me5e.n7}`, d);
+      }
+    }
+    let count = 0;
+    for ( const actor of game.actors ) {
+      for ( const item of actor.items ) {
+        const n7 = item.flags?.me5e?.n7;
+        if ( !n7 || (item.type !== "equipment") ) continue;
+        const source = sources.get(`me5e.gear:${n7}`) ?? sources.get(`me5e.armor:${n7}`);
+        if ( !source ) continue;
+        const update = {};
+        if ( source.system.me5e?.shields ) update["system.me5e.shields"] = { ...source.system.me5e.shields };
+        if ( source.flags.me5e.acBonus ) update["flags.me5e.acBonus"] = source.flags.me5e.acBonus;
+        if ( !item.system.activities?.size && source.system.activities?.size ) {
+          update["system.activities"] = source.toObject().system.activities;
+          if ( !item.system.uses?.max ) update["system.uses"] = source.toObject().system.uses;
+        }
+        if ( !foundry.utils.isEmpty(update) ) await item.update(update, { render: false });
+        // Passive effects (set bonuses and installed mods are handled separately).
+        for ( const e of source.effects.filter(x => !x.flags?.me5e?.setBonus) ) {
+          const existing = item.effects.get(e.id) ?? item.effects.find(x => (x.name === e.name) && !x.flags?.me5e?.installedMod && !x.flags?.me5e?.setBonus);
+          const data = e.toObject();
+          if ( existing ) await existing.update({ changes: data.changes, img: data.img }, { render: false });
+          else await item.createEmbeddedDocuments("ActiveEffect", [data], { keepId: !item.effects.has(e.id), render: false });
+        }
+        // Installed armor mods.
+        const installed = item.flags.me5e?.installedMods ?? [];
+        for ( const record of installed ) {
+          const mod = sources.get(`me5e.mods:${record.source?.flags?.me5e?.n7}`);
+          if ( !mod ) continue;
+          const old = item.effects.filter(x => x.flags?.me5e?.installedMod === record.id).map(x => x.id);
+          if ( old.length ) await item.deleteEmbeddedDocuments("ActiveEffect", old, { render: false });
+          const fresh = mod.effects.map(x => {
+            const d = x.toObject();
+            delete d._id;
+            return foundry.utils.mergeObject(d, { name: `${mod.name} (${game.i18n.localize("ME5E.Mods.Mod")})`,
+              type: "base", transfer: true, disabled: false, origin: item.uuid, "flags.me5e.installedMod": record.id });
+          });
+          if ( fresh.length ) await item.createEmbeddedDocuments("ActiveEffect", fresh, { render: false });
+        }
+        count++;
+      }
+    }
+    await game.settings.set("me5e", "itemMechanicsMigration", true);
+    if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.Mechanics", { count }));
+  } catch(err) {
+    console.error("ME5e | item mechanics migration failed", err);
+  }
+}
+
+/** Default icons of ME5e ≤ 0.7 that v0.8.0 replaces (icons a user picked are left alone). */
+const OLD_ICONS = new Set([
+  "icons/magic/control/silhouette-hold-change-blue.webp", "icons/tools/hand/wrench-steel-grey.webp",
+  "icons/tools/navigation/map-chart-tan.webp", "icons/magic/perception/silhouette-stealth-shadow.webp",
+  "icons/equipment/shield/heater-crystal-blue.webp", "icons/weapons/guns/rifle-brown.webp",
+  "icons/magic/movement/trail-streak-impact-blue.webp", "icons/magic/control/energy-stream-link-blue.webp",
+  "icons/magic/lightning/bolt-strike-blue.webp", "icons/skills/ranged/target-bullseye-arrow-blue.webp",
+  "icons/weapons/guns/gun-pistol-flintlock-metal.webp", "icons/weapons/swords/greatsword-crossguard-blue.webp",
+  "icons/equipment/head/helm-barbute-steel.webp", "icons/equipment/chest/breastplate-banded-steel.webp",
+  "icons/equipment/hand/gauntlet-armored-grey.webp", "icons/equipment/feet/boots-armored-steel.webp",
+  "icons/equipment/chest/breastplate-banded-blue.webp", "icons/commodities/tech/blueprint.webp",
+  "icons/commodities/tech/cog-brass.webp", "icons/commodities/tech/cylinder-blue.webp",
+  "icons/weapons/thrown/grenade-round.webp", "icons/consumables/potions/vial-cork-empty.webp"
+]);
+
+/** Once (v0.8.0): give owned ME5e items (and world items) the new ME5e icons. */
+export async function migrateIcons() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "iconMigration") ) return;
+  try {
+    const byKey = new Map();
+    for ( const pack of game.packs.filter(p => (p.metadata.packageName === "me5e") && (p.documentName === "Item")) ) {
+      for ( const entry of await pack.getIndex({ fields: ["flags.me5e.n7", "img", "type"] }) ) {
+        const n7 = entry.flags?.me5e?.n7;
+        if ( n7 && entry.img?.startsWith("systems/me5e/icons/me5e/") ) byKey.set(`${entry.type}:${n7}`, entry.img);
+      }
+    }
+    const fix = item => {
+      if ( !OLD_ICONS.has(item.img) ) return null;
+      const img = byKey.get(`${item.type}:${item.flags?.me5e?.n7}`);
+      return img ? { _id: item.id, img } : null;
+    };
+    for ( const actor of game.actors ) {
+      const updates = actor.items.map(fix).filter(Boolean);
+      if ( updates.length ) await actor.updateEmbeddedDocuments("Item", updates, { render: false });
+    }
+    const world = game.items.map(fix).filter(Boolean);
+    if ( world.length ) await Item.updateDocuments(world);
+    await game.settings.set("me5e", "iconMigration", true);
+  } catch(err) {
+    console.error("ME5e | icon migration failed", err);
   }
 }

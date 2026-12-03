@@ -1,7 +1,7 @@
 _id: 0ZCYni2xg1RAB6o9
 name: Pathfinder Gauntlets
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -57,6 +57,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: pathfinder
 effects:
   - _id: HhWu9PJ3LYvEW9Az

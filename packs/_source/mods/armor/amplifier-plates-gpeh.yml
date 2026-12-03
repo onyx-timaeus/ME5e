@@ -1,7 +1,7 @@
 _id: GpEHWvlGUBH0A3Qp
 name: Amplifier Plates
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -32,7 +32,7 @@ system:
 effects:
   - _id: l1909TNLyP6sHMpe
     name: Amplifier Plates
-    img: icons/commodities/tech/blueprint.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.bonuses.spell.damage
         mode: 2

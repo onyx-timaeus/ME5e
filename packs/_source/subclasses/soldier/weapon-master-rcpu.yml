@@ -1,7 +1,7 @@
 _id: RcpuyWs5RoHSp2mf
 name: Weapon Master
 type: subclass
-img: icons/weapons/guns/rifle-brown.webp
+img: systems/me5e/icons/me5e/class-soldier.svg
 system:
   description:
     value: >-

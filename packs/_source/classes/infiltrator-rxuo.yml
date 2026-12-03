@@ -1,7 +1,7 @@
 _id: rxUOp09NbqEUoZE6
 name: Infiltrator
 type: class
-img: icons/magic/perception/silhouette-stealth-shadow.webp
+img: systems/me5e/icons/me5e/class-infiltrator.svg
 system:
   description:
     value: >-

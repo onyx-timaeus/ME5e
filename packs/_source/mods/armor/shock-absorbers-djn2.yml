@@ -1,7 +1,7 @@
 _id: djn2agYiaMV2BMpN
 name: Shock absorbers
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -32,7 +32,7 @@ system:
 effects:
   - _id: pAdNUCc4n0m1DDIC
     name: Shock absorbers
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.traits.dr.value
         mode: 2

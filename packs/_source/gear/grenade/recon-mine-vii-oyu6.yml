@@ -1,7 +1,7 @@
 _id: oYU6aMGfUWO3H6H8
 name: Recon Mine VII
 type: consumable
-img: icons/weapons/thrown/grenade-round.webp
+img: systems/me5e/icons/me5e/grenade.svg
 system:
   description:
     value: >-

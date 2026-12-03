@@ -1,7 +1,7 @@
 _id: eNgicieHj8RhdjH4
 name: N7 Defender Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -56,11 +56,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: n-7-defender
 effects:
   - _id: 0Qem3JtrYZ4izbqn
     name: N7 Defender Helmet
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-head.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

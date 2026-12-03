@@ -1,7 +1,7 @@
 _id: cXA57AQ3rv8AEuUO
 name: Pathfinder Observer
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/sniper-rifle.svg
 system:
   description:
     value: |-
@@ -135,7 +135,7 @@ system:
       _id: Zb8jTN7q06dPh0v1
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

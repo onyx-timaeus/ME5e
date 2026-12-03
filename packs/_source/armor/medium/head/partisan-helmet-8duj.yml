@@ -1,7 +1,7 @@
 _id: 8DujhSwChBXdeqqb
 name: Partisan Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -52,8 +52,49 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: partisan
 effects:
+  - _id: vhzDd7mvUy2ULRvl
+    name: Partisan Helmet
+    img: systems/me5e/icons/me5e/armor-head.svg
+    changes:
+      - key: system.attributes.senses.ranges.darkvision
+        mode: 4
+        value: '24'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Batarian State Arms developed a line of armor meant to protect Batarian soldiers for alien diseases and
+      infections.</em></p><ul>
+
+      <li>Darkvision 24 meters.</li>
+
+      </ul><p><strong>Armor set:</strong> Partisan</p><ul><li><strong>2 pieces:</strong> You are immune to becoming
+      poisoned and have resistance to poison damage.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!8DujhSwChBXdeqqb.vhzDd7mvUy2ULRvl'
   - _id: 64l7iTfJFGKoR1qy
     name: Partisan Set (2/2)
     img: icons/svg/upgrade.svg

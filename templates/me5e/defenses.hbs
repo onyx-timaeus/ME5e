@@ -15,22 +15,19 @@
             </div>
         </div>
         <div class="row controls">
-            <button type="button" class="me5e-step" data-me5e-action="tickDown" aria-label="−1" data-tooltip="−1" {{#unless owner}}disabled{{/unless}}>&minus;</button>
-            <button type="button" class="me5e-step" data-me5e-action="tickUp" aria-label="+1" data-tooltip="+1" {{#unless owner}}disabled{{/unless}}>+</button>
-            <span class="spacer"></span>
             <button type="button" class="me5e-btn barrier" data-me5e-action="activateBarrier"
-                    {{#unless barrier.canActivate}}disabled{{/unless}} data-tooltip="ME5E.Barrier.ActivateHint">
+                    {{#unless barrier.canActivate}}disabled{{/unless}}
+                    data-tooltip="{{ localize 'ME5E.Barrier.ActivateHint' }} ({{ barrier.charges }}/{{ barrier.chargesMax }})">
                 {{ localize "ME5E.Defense.Activate" }}
             </button>
+            <span class="steps">
+                <button type="button" class="me5e-step" data-me5e-action="tickDown" aria-label="−1" data-tooltip="−1" {{#unless owner}}disabled{{/unless}}>&minus;</button>
+                <button type="button" class="me5e-step" data-me5e-action="tickUp" aria-label="+1" data-tooltip="+1" {{#unless owner}}disabled{{/unless}}>+</button>
+            </span>
             <button type="button" class="me5e-btn barrier roll" data-me5e-action="rollBarrier"
                     {{#unless barrier.canRoll}}disabled{{/unless}} data-tooltip="ME5E.Barrier.RollHint">
                 <i class="fas fa-dice-d20" inert></i> {{ barrier.formula }}
             </button>
-        </div>
-        <div class="row charges" data-tooltip="ME5E.Barrier.Charges">
-            <span class="label roboto-condensed-upper">{{ localize "ME5E.Barrier.ChargesLabel" }}</span>
-            <span class="pips">{{#each barrier.chargePips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}</span>
-            <span class="count">{{ barrier.charges }}/{{ barrier.chargesMax }}</span>
         </div>
     </div>
     {{/if}}

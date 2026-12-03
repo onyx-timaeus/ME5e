@@ -1,7 +1,7 @@
 _id: zMt2t44KHA6PGh2X
 name: Soned
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/assault-rifle.svg
 system:
   description:
     value: ''
@@ -133,7 +133,7 @@ system:
       _id: DF7esuykeMa4NuWg
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

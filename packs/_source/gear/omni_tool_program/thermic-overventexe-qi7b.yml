@@ -1,7 +1,7 @@
 _id: Qi7BhaZi1lbrlOeE
 name: Thermic_Overvent.exe
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/omni-program.svg
 system:
   description:
     value: >-
@@ -51,10 +51,66 @@ system:
   equipped: false
   attunement: ''
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
-  activities: {}
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    5AX3RdkGyDnba0ZG:
+      _id: 5AX3RdkGyDnba0ZG
+      type: utility
+      name: Thermic_Overvent.exe
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
 effects: []
 folder: null
 sort: 0

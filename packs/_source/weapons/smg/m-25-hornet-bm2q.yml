@@ -1,7 +1,7 @@
 _id: bm2QGy3fVAHBlv9y
 name: M-25 Hornet
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/smg.svg
 system:
   description:
     value: ''
@@ -204,7 +204,7 @@ system:
       _id: 0PaIL7g1dlT8fulY
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

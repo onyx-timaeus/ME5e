@@ -1,7 +1,7 @@
 _id: jbblH0zIq3wjZLm4
 name: Painter's Supplies
 type: tool
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/tool.svg
 system:
   description:
     value: |-

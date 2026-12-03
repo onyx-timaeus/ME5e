@@ -42,34 +42,39 @@ const ordinal = n => `${n}${["th", "st", "nd", "rd"][((n % 100) - 20) % 10] || [
 const capital = s => s ? s[0].toUpperCase() + s.slice(1) : s;
 
 const IMG = {
-  adept: "icons/magic/control/silhouette-hold-change-blue.webp",
-  engineer: "icons/tools/hand/wrench-steel-grey.webp",
+  adept: "systems/me5e/icons/me5e/class-adept.svg",
+  engineer: "systems/me5e/icons/me5e/class-engineer.svg",
   experiment: "icons/magic/life/heart-cross-strong-flame-purple-orange.webp",
-  explorer: "icons/tools/navigation/map-chart-tan.webp",
-  infiltrator: "icons/magic/perception/silhouette-stealth-shadow.webp",
+  explorer: "systems/me5e/icons/me5e/class-explorer.svg",
+  infiltrator: "systems/me5e/icons/me5e/class-infiltrator.svg",
   musician: "icons/tools/instruments/harp-yellow-teal.webp",
-  sentinel: "icons/equipment/shield/heater-crystal-blue.webp",
-  soldier: "icons/weapons/guns/rifle-brown.webp",
+  sentinel: "systems/me5e/icons/me5e/class-sentinel.svg",
+  soldier: "systems/me5e/icons/me5e/class-soldier.svg",
   tracker: "icons/creatures/mammals/wolf-howl-moon-black.webp",
-  vanguard: "icons/magic/movement/trail-streak-impact-blue.webp",
+  vanguard: "systems/me5e/icons/me5e/class-vanguard.svg",
   feature: "icons/sundries/documents/document-sealed-signatures-red.webp",
   species: "icons/environment/people/group.webp",
   trait: "icons/magic/symbols/runes-star-pentagon-blue.webp",
-  biotic: "icons/magic/control/energy-stream-link-blue.webp",
-  tech: "icons/magic/lightning/bolt-strike-blue.webp",
-  combat: "icons/skills/ranged/target-bullseye-arrow-blue.webp",
+  biotic: "systems/me5e/icons/me5e/power-biotic.svg",
+  tech: "systems/me5e/icons/me5e/power-tech.svg",
+  combat: "systems/me5e/icons/me5e/power-combat.svg",
   feat: "icons/sundries/books/book-red-exclamation.webp",
   background: "icons/environment/settlement/city-night.webp",
-  weapon: "icons/weapons/guns/gun-pistol-flintlock-metal.webp",
-  melee: "icons/weapons/swords/greatsword-crossguard-blue.webp",
-  armor: { head: "icons/equipment/head/helm-barbute-steel.webp", chest: "icons/equipment/chest/breastplate-banded-steel.webp",
-    arms: "icons/equipment/hand/gauntlet-armored-grey.webp", legs: "icons/equipment/feet/boots-armored-steel.webp",
-    body: "icons/equipment/chest/breastplate-banded-blue.webp" },
-  mod: "icons/commodities/tech/blueprint.webp",
-  gear: "icons/commodities/tech/cog-brass.webp",
-  clip: "icons/commodities/tech/cylinder-blue.webp",
-  grenade: "icons/weapons/thrown/grenade-round.webp",
-  medigel: "icons/consumables/potions/vial-cork-empty.webp",
+  weapon: "systems/me5e/icons/me5e/heavy-pistol.svg",
+  weaponType: { heavy_pistol: "systems/me5e/icons/me5e/heavy-pistol.svg", smg: "systems/me5e/icons/me5e/smg.svg", assault_rifle: "systems/me5e/icons/me5e/assault-rifle.svg",
+    sniper_rifle: "systems/me5e/icons/me5e/sniper-rifle.svg", shotgun: "systems/me5e/icons/me5e/shotgun.svg", melee: "systems/me5e/icons/me5e/melee.svg", heavy_weapon: "systems/me5e/icons/me5e/heavy-weapon.svg" },
+  melee: "systems/me5e/icons/me5e/melee.svg",
+  armor: { head: "systems/me5e/icons/me5e/armor-head.svg", chest: "systems/me5e/icons/me5e/armor-chest.svg", arms: "systems/me5e/icons/me5e/armor-arms.svg", legs: "systems/me5e/icons/me5e/armor-legs.svg",
+    body: "systems/me5e/icons/me5e/armor-body.svg" },
+  mod: "systems/me5e/icons/me5e/mod-armor.svg",
+  modWeapon: "systems/me5e/icons/me5e/mod-weapon.svg",
+  gear: "systems/me5e/icons/me5e/device.svg",
+  gearType: { omni_tool_program: "systems/me5e/icons/me5e/omni-program.svg", device: "systems/me5e/icons/me5e/shield-generator.svg", shield: "systems/me5e/icons/me5e/riot-shield.svg", tool: "systems/me5e/icons/me5e/tool.svg" },
+  clip: "systems/me5e/icons/me5e/thermal-clip.svg",
+  grenade: "systems/me5e/icons/me5e/grenade.svg",
+  medigel: "systems/me5e/icons/me5e/medi-gel.svg",
+  omnigel: "systems/me5e/icons/me5e/omni-gel.svg",
+  ammo: "systems/me5e/icons/me5e/ammo.svg",
   rules: "icons/sundries/books/book-embossed-blue.webp"
 };
 
@@ -268,8 +273,10 @@ function traitEffects(itemId, name, mechanics=[]) {
         if ( m.value && (m.value !== "disease") ) changes.push({ key: "system.traits.ci.value", mode: ADD, value: m.value });
         break;
       case "sense":
-        if ( m.distance && ["darkvision", "blindsight", "tremorsense", "truesight"].includes(m.sense) ) {
-          changes.push({ key: `system.attributes.senses.ranges.${m.sense}`, mode: UPGRADE, value: String(metres(m.distance)) });
+        for ( const sense of [].concat(m.sense ?? []) ) {
+          if ( m.distance && ["darkvision", "blindsight", "tremorsense", "truesight"].includes(sense) ) {
+            changes.push({ key: `system.attributes.senses.ranges.${sense}`, mode: UPGRADE, value: String(metres(m.distance)) });
+          }
         }
         break;
       case "ac":
@@ -584,7 +591,7 @@ function convertWeapon(w) {
   }
 
   const doc = item({
-    _id, name: w.name, type: "weapon", img: ranged ? IMG.weapon : IMG.melee,
+    _id, name: w.name, type: "weapon", img: IMG.weaponType[w.type] ?? (ranged ? IMG.weapon : IMG.melee),
     flags: { me5e: { n7: w.id, heat, slots: w.slots ?? null, modSlots: props.has("spc") ? 0 : Number(w.slots ?? 0), manufacturer: w.manufacturer ?? null } },
     system: {
       description: { value: html, chat: "" },
@@ -680,8 +687,8 @@ function convertArmor(a) {
   itemIds[a.id] = { _id, pack: "armor", name: a.name };
   const placement = PLACEMENT[a.placement] ?? "";
   const mech = a.mechanics ?? [];
-  const sh = mech.find(m => m.type === "shields");
-  const effects = traitEffects(_id, a.name, mech.filter(m => ["ac", "resistance", "speed-bonus", "sense", "initiative"].includes(m.type)));
+  const shields = { capacity: 0, regen: 0 };
+  const effects = wearerEffects(_id, a.name, mech, IMG.armor[placement] ?? IMG.armor.body, shields);
   const caps = mech.filter(m => /-capacity$/.test(m.type)).map(m => `${m.type.replace("-capacity", "").replace("-", " ")} +${m.value}`);
   let html = cleanHTML(a.html);
   if ( a.flavor ) html = `<p><em>${a.flavor}</em></p>${html}`;
@@ -696,7 +703,7 @@ function convertArmor(a) {
   }
   const doc = item({
     _id, name: a.name, type: "equipment", img: IMG.armor[placement] ?? IMG.armor.body, effects,
-    flags: { me5e: { n7: a.id, manufacturer: a.manufacturer ?? null, modSlots: a.custom ? (ARMOR_MOD_SLOTS[placement]?.base ?? 0) : 0 } },
+    flags: { me5e: { n7: a.id, manufacturer: a.manufacturer ?? null, modSlots: a.custom ? (ARMOR_MOD_SLOTS[placement]?.base ?? 0) : 0, ...acFlags(mech, a.html) } },
     system: {
       description: { value: html, chat: "" },
       source: source(), identifier: a.id, quantity: 1, weight: { value: 0, units: "kg" },
@@ -705,9 +712,10 @@ function convertArmor(a) {
       armor: { value: null, dex: null, magicalBonus: null },
       equipped: false, identified: true, attunement: "", proficient: null, properties: [],
       strength: null, uses: { max: "", spent: 0, recovery: [] }, activities: {},
-      me5e: { placement, shields: { capacity: sh?.capacity?.value ?? 0, regen: sh?.regen?.value ?? 0 }, set: a.set || "" }
+      me5e: { placement, shields: { capacity: shields.capacity, regen: shields.regen, additive: shields.additive !== false }, set: a.set || "" }
     }
   });
+  usableActivity(doc, mech);
   return emit("armor", doc, `${a.type}/${placement}`);
 }
 
@@ -761,13 +769,13 @@ function convertGearEntry(g, parent=null) {
     }
     doc = item({
       _id, name: g.name, type: "consumable",
-      img: type === "ammo" ? IMG.clip : type === "grenade" ? IMG.grenade : IMG.medigel,
+      img: type === "ammo" ? (/clip/i.test(g.name) ? IMG.clip : IMG.ammo) : type === "grenade" ? IMG.grenade : type === "omni_gel" ? IMG.omnigel : IMG.medigel,
       flags: { me5e: { n7: g.id } },
       system: { ...common, type: { value: type === "ammo" ? "ammo" : "trinket", subtype: "" },
         uses: { max: "1", spent: 0, recovery: [], autoDestroy: true }, activities }
     });
   } else if ( type === "tool" ) {
-    doc = item({ _id, name: g.name, type: "tool", img: IMG.gear, flags: { me5e: { n7: g.id } },
+    doc = item({ _id, name: g.name, type: "tool", img: IMG.gearType.tool, flags: { me5e: { n7: g.id } },
       system: { ...common, type: { value: "kit", baseItem: TOOL[g.id] ?? "" }, ability: "int", proficient: null, activities: {} } });
   } else if ( type === "heavy_weapon" ) {
     const dmg = (mech?.damage ?? [])[0];
@@ -776,9 +784,15 @@ function convertGearEntry(g, parent=null) {
       charges: Number(g.charges ?? mech?.resource?.max?.value ?? 0) || null, dc: mech?.dc ?? null };
     return convertWeapon(w);
   } else {
-    doc = item({ _id, name: g.name, type: "equipment", img: IMG.gear, flags: { me5e: { n7: g.id, type } },
+    const mechanics = g.mechanics ?? [];
+    const shields = { capacity: 0, regen: 0 };
+    const effects = wearerEffects(_id, g.name, mechanics, IMG.gearType[type] ?? IMG.gear, shields);
+    doc = item({ _id, name: g.name, type: "equipment", img: IMG.gearType[type] ?? IMG.gear, effects,
+      flags: { me5e: { n7: g.id, type, ...acFlags(mechanics, g.html) } },
       system: { ...common, type: { value: "trinket", baseItem: "" }, armor: { value: null, dex: null, magicalBonus: null },
-        equipped: false, attunement: "", uses: { max: "", spent: 0, recovery: [] }, activities: {} } });
+        equipped: false, attunement: "", uses: { max: "", spent: 0, recovery: [] }, activities: {},
+        me5e: { placement: "", shields: { capacity: shields.capacity, regen: shields.regen, additive: shields.additive !== false }, set: "" } } });
+    usableActivity(doc, mechanics);
   }
   return emit("gear", doc, type ?? "misc");
 }
@@ -799,11 +813,7 @@ function convertMod(m) {
   const shields = { capacity: 0, regen: 0 };
   if ( m.type === "armor" ) {
     // Applied to the wearer by the armor piece the mod is installed in (see module/me5e/mods.mjs).
-    const passive = traitEffects(_id, m.name, mechanics);
-    const extra = modActorChanges(mechanics, shields);
-    if ( passive.length ) passive[0].changes.push(...extra);
-    else if ( extra.length ) passive.push(effect(_id, "passive", { name: m.name, img: IMG.mod, changes: extra, transfer: true }));
-    effects.push(...passive);
+    effects.push(...wearerEffects(_id, m.name, mechanics, IMG.mod, shields));
   }
   // Template effects stay off while the mod sits in an inventory; installing copies them enabled.
   effects.forEach(e => e.disabled = true);
@@ -811,7 +821,7 @@ function convertMod(m) {
   const weapon = m.type === "weapon" ? weaponModMechanics(m) : { mechanics: undefined, toggle: undefined };
 
   const doc = item({
-    _id, name: m.name, type: "loot", img: IMG.mod, effects,
+    _id, name: m.name, type: "loot", img: m.type === "weapon" ? IMG.modWeapon : IMG.mod, effects,
     flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.type === "armor" ? [].concat(m.availability ?? []) : null, weaponTypes, shields, mechanics: weapon.mechanics, toggle: weapon.toggle } } },
     system: {
       description: { value: html, chat: "" }, source: source(), identifier: m.id, quantity: 1,
@@ -858,42 +868,107 @@ const foundry_clone = o => JSON.parse(JSON.stringify(o));
  */
 function modActorChanges(mechanics, shields) {
   const ADD = 2;
+  const UPGRADE = 4;
   const changes = [];
+  const skills = v => [].concat(v ?? []).map(k => SKILL[k]).filter(Boolean);
   for ( const m of mechanics ) {
     switch ( m.type ) {
       case "shields":
         if ( m.capacity?.type === "flat" ) shields.capacity += m.capacity.value;
         if ( m.regen?.type === "flat" ) shields.regen += m.regen.value;
+        if ( m.additive === false ) shields.additive = false;
         break;
-      case "skill-check": {
-        const skill = SKILL[m.value];
-        if ( !skill ) break;
-        if ( m.effect?.type === "bonus" && (m.effect.bonus?.type === "flat") ) {
-          changes.push({ key: `system.skills.${skill}.bonuses.check`, mode: ADD, value: `+${m.effect.bonus.value}` });
-        } else if ( (m.effect?.type === "advantage") && !m.effect.note ) {
-          changes.push({ key: `system.skills.${skill}.roll.mode`, mode: ADD, value: "1" });
+      case "skill-check":
+        // Situational advantage ("when …", `effect.note`) stays in the description.
+        for ( const skill of skills(m.value) ) {
+          if ( m.effect?.type === "bonus" && (m.effect.bonus?.type === "flat") ) {
+            changes.push({ key: `system.skills.${skill}.bonuses.check`, mode: ADD, value: `+${m.effect.bonus.value}` });
+          } else if ( (m.effect?.type === "advantage") && !m.effect.note ) {
+            changes.push({ key: `system.skills.${skill}.roll.mode`, mode: ADD, value: "1" });
+          }
         }
         break;
-      }
+      case "saving-throw":
+        // Saves against specific conditions (`against`) are situational.
+        if ( m.against ) break;
+        for ( const ab of [].concat(m.value ?? []).map(v => ABILITY[v] ?? v) ) {
+          if ( m.effect?.type === "bonus" && (m.effect.bonus?.type === "flat") ) {
+            changes.push({ key: `system.abilities.${ab}.bonuses.save`, mode: ADD, value: `+${m.effect.bonus.value}` });
+          } else if ( m.effect?.type === "advantage" ) {
+            changes.push({ key: `system.abilities.${ab}.save.roll.mode`, mode: ADD, value: "1" });
+          }
+        }
+        break;
+      case "asi-minimum":
+        changes.push({ key: `system.abilities.${ABILITY[m.ability] ?? m.ability}.value`, mode: UPGRADE, value: String(m.minimum) });
+        break;
       case "attack-augment": {
         if ( m.bonus?.type !== "flat" ) break;
-        const models = [].concat(m.attackLimit?.model ?? m.attackLimit?.models ?? []);
+        const lim = m.attackLimit ?? {};
+        // Limits to one weapon type (e.g. sniper rifles) can't be expressed as a global bonus.
+        const typed = [].concat(lim.modelTypes ?? lim.weaponTypes ?? []).filter(t => !["melee", "biotic", "tech"].includes(t));
+        if ( typed.length ) break;
+        const models = [].concat(lim.model ?? lim.models ?? []);
+        const melee = (lim.type === "melee") || [].concat(lim.modelTypes ?? lim.weaponTypes ?? []).includes("melee");
         const keys = models.includes("power") ? ["spell"]
-          : (m.attackLimit?.type === "melee") ? ["mwak"] : (m.attackLimit?.type === "ranged") ? ["rwak"] : ["mwak", "rwak"];
+          : melee ? ["mwak"] : (lim.type === "ranged") ? ["rwak"]
+          : models.includes("weapon") ? ["mwak", "rwak"] : ["mwak", "rwak", "spell"];
+        const v = `${m.bonus.value >= 0 ? "+" : ""}${m.bonus.value}`;
         for ( const k of keys ) {
-          if ( m.augmentTypes?.includes("hit") ) changes.push({ key: `system.bonuses.${k}.attack`, mode: ADD, value: `+${m.bonus.value}` });
-          if ( m.augmentTypes?.includes("damage") ) changes.push({ key: `system.bonuses.${k}.damage`, mode: ADD, value: `+${m.bonus.value}` });
+          if ( m.augmentTypes?.includes("hit") ) changes.push({ key: `system.bonuses.${k}.attack`, mode: ADD, value: v });
+          if ( m.augmentTypes?.includes("damage") ) changes.push({ key: `system.bonuses.${k}.damage`, mode: ADD, value: v });
         }
+        if ( m.augmentTypes?.includes("dc") && keys.includes("spell") ) changes.push({ key: "system.bonuses.spell.dc", mode: ADD, value: v });
         break;
       }
       case "initiative":
         if ( m.effect?.type === "advantage" ) changes.push({ key: "system.attributes.init.roll.mode", mode: ADD, value: "1" });
+        break;
+      case "weapon-slots":
+        changes.push({ key: "flags.me5e.weaponSlots", mode: ADD, value: String(m.value) });
         break;
       default:
         break;
     }
   }
   return changes;
+}
+
+/**
+ * Passive wearer effects of a gear, armor or armor-mod item (one effect, transferred to the actor).
+ * @param {string} itemId
+ * @param {string} name
+ * @param {object[]} mechanics
+ * @param {string} img
+ * @param {object} shields  Filled with shield capacity / regen (and `additive`).
+ * @returns {object[]}
+ */
+function wearerEffects(itemId, name, mechanics, img, shields) {
+  const passive = traitEffects(itemId, name, mechanics);
+  const extra = modActorChanges(mechanics, shields);
+  if ( passive.length ) {
+    passive[0].changes.push(...extra);
+    passive[0].img = img;
+  } else if ( extra.length ) passive.push(effect(itemId, "passive", { name, img, changes: extra, transfer: true }));
+  return passive;
+}
+
+/**
+ * A "Use" activity for an item mechanic that is an action, bonus action or reaction (with its own uses).
+ * @param {object} doc        Item data (system.activities / system.uses are filled).
+ * @param {object[]} mechanics
+ */
+function usableActivity(doc, mechanics) {
+  const usable = mechanics.find(m => ["action", "bonus-action", "reaction"].includes(m.type));
+  if ( !usable ) return;
+  const itemUses = uses(usable.resource);
+  const hasUses = !!usable.resource;
+  if ( hasUses ) doc.system.uses = itemUses;
+  const a = activity("utility", `${doc.system.identifier}-use`, {
+    name: usable.name?.replace(/\s*\(mod\)$/, "") ?? doc.name, activation: featureActivation(usable.type) || "action",
+    consume: hasUses ? [{ type: "itemUses", target: "", value: "1", scaling: {} }] : []
+  });
+  doc.system.activities = { ...(doc.system.activities ?? {}), [a._id]: a };
 }
 
 

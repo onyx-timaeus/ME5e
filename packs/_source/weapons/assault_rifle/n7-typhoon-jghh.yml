@@ -1,7 +1,7 @@
 _id: JGHH9LoF1ITcBdBR
 name: N7 Typhoon
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/assault-rifle.svg
 system:
   description:
     value: <p>AC +1 when holding this weapon.</p>
@@ -204,7 +204,7 @@ system:
       _id: 1RkLf85e7z67Gbhl
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

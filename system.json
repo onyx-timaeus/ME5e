@@ -2,14 +2,14 @@
   "id": "me5e",
   "title": "Mass Effect 5e",
   "description": "Mass Effect 5e (n7.world) for Foundry Virtual Tabletop: biotic, tech and combat powers, shields, barrier, tech armor, primers & detonators, weapon heat — built on the dnd5e engine. Unofficial fan project, not affiliated with EA or BioWare.",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "compatibility": {
     "minimum": "13.347",
     "verified": "14"
   },
   "url": "https://github.com/onyx-timaeus/me5e",
   "manifest": "https://github.com/onyx-timaeus/me5e/releases/latest/download/system.json",
-  "download": "https://github.com/onyx-timaeus/me5e/releases/download/v0.7.0/me5e.zip",
+  "download": "https://github.com/onyx-timaeus/me5e/releases/download/v0.8.0/me5e.zip",
   "authors": [
     {
       "name": "Onyx Timaeus",

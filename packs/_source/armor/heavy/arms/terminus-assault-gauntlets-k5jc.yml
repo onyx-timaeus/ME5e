@@ -1,7 +1,7 @@
 _id: K5JcIUOn6PLb3fMF
 name: Terminus Assault Gauntlets
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -56,8 +56,56 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: terminus-assault
 effects:
+  - _id: 4E8N8MWblqgJYIQD
+    name: Terminus Assault Gauntlets
+    img: systems/me5e/icons/me5e/armor-arms.svg
+    changes:
+      - key: system.bonuses.mwak.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.mwak.damage
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>The Terminus Armor is environmentally sealed with an independent air supply for use in space and extreme
+      planetary conditions. Its onboard microframe computer runs a suite of battle management software. To prevent
+      detection by passive thermal sensors, body heat is channeled to the base of the feet and dispersed into the
+      ground.</em></p><ul>
+
+      <li>+1 bonus to melee attack and damage rolls</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> Terminus
+      Assault</p><ul><li><strong>2 pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>4
+      pieces:</strong> You have resistance to cold and fire damage. You have advantage on stealth checks against thermal
+      sensors and creatures or devices using infrared vision.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!K5JcIUOn6PLb3fMF.4E8N8MWblqgJYIQD'
   - _id: oHZEm2xQtcbV4mdL
     name: Terminus Assault Set (2/4)
     img: icons/svg/upgrade.svg

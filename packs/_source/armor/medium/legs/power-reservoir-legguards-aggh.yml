@@ -1,7 +1,7 @@
 _id: aGgHPAYLZZabLy0J
 name: Power Reservoir Legguards
 type: equipment
-img: icons/equipment/feet/boots-armored-steel.webp
+img: systems/me5e/icons/me5e/armor-legs.svg
 system:
   description:
     value: |-
@@ -40,15 +40,65 @@ system:
   properties: []
   strength: null
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
-  activities: {}
+    recovery:
+      - period: lr
+        type: recoverAll
+  activities:
+    nfaTdGP8v2tsEtr7:
+      _id: nfaTdGP8v2tsEtr7
+      type: utility
+      name: Power Reservoir Legguards
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
   me5e:
     placement: legs
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
 effects: []
 folder: null

@@ -1,7 +1,7 @@
 _id: fRomlHSXC5zSfIua
 name: Pathfinder Greaves
 type: equipment
-img: icons/equipment/feet/boots-armored-steel.webp
+img: systems/me5e/icons/me5e/armor-legs.svg
 system:
   description:
     value: >-
@@ -59,6 +59,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: pathfinder
 effects:
   - _id: 1yygDt22aNAIPArw

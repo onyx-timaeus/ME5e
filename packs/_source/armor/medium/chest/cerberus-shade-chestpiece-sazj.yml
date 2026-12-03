@@ -1,7 +1,7 @@
 _id: SAzjtiEjor9qrygs
 name: Cerberus Shade Chestpiece
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -56,6 +56,7 @@ system:
     shields:
       capacity: 10
       regen: 10
+      additive: true
     set: cerberus-shade
 effects:
   - _id: BXQd8JVI14pMYe1z

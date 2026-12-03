@@ -1,7 +1,7 @@
 _id: Sq3S8M4z1cv0Fs5k
 name: Chemist's Supplies
 type: tool
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/tool.svg
 system:
   description:
     value: |-

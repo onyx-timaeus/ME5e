@@ -1,7 +1,7 @@
 _id: F5lhxYII5xR38A4t
 name: Shield Capacity
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-

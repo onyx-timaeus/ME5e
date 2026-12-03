@@ -1,7 +1,7 @@
 _id: 11s0Uj2d0zlDYYTK
 name: Onyx Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -53,11 +53,12 @@ system:
     shields:
       capacity: 10
       regen: 5
+      additive: true
     set: ''
 effects:
   - _id: q4LxhVxx4tpliQNK
     name: Onyx Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

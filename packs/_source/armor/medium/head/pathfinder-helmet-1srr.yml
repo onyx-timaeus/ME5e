@@ -1,7 +1,7 @@
 _id: 1sRrAmeX0BB4vbvN
 name: Pathfinder Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -54,8 +54,54 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: pathfinder
 effects:
+  - _id: og6CogZOdxLtiAVj
+    name: Pathfinder Helmet
+    img: systems/me5e/icons/me5e/armor-head.svg
+    changes:
+      - key: system.bonuses.mwak.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.rwak.attack
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Pathfinder hardsuits are heavily modified from the Initiative suit baseline, foregoing certain scientific
+      instruments in favor of added combat capability. The role of a Pathfinder includes threat neutralization, and
+      improved stabilizers and targeting controls help ensure they can protect his or her team.</em></p><ul>
+
+      <li>+1 bonus to weapon attack rolls</li>
+
+      </ul><p><strong>Armor set:</strong> Pathfinder</p><ul><li><strong>3 pieces:</strong> Any critical hit against you
+      becomes a normal hit.</li><li><strong>4 pieces:</strong> You gain a +5 bonus to initiative as long as you aren't
+      incapacitated.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!1sRrAmeX0BB4vbvN.og6CogZOdxLtiAVj'
   - _id: 4dFKtcmK4DYK24Re
     name: Pathfinder Set (3/4)
     img: icons/svg/upgrade.svg

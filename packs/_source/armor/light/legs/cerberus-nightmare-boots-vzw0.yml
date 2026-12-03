@@ -1,7 +1,7 @@
 _id: vZw0c0R0O4OP4TUd
 name: Cerberus Nightmare Boots
 type: equipment
-img: icons/equipment/feet/boots-armored-steel.webp
+img: systems/me5e/icons/me5e/armor-legs.svg
 system:
   description:
     value: >-
@@ -56,11 +56,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: cerberus-nightmare
 effects:
   - _id: O36j5sc2APKlrjuB
     name: Cerberus Nightmare Boots
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-legs.svg
     changes:
       - key: system.attributes.movement.walk
         mode: 2

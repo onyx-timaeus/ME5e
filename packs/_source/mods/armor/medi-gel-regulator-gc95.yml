@@ -1,7 +1,7 @@
 _id: gc95ctaAHkOwKqhl
 name: Medi-gel Regulator
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -32,7 +32,7 @@ system:
 effects:
   - _id: g5621D1KBB00213U
     name: Medi-gel Regulator
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.attributes.hp.bonuses.level
         mode: 2

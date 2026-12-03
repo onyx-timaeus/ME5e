@@ -64,6 +64,27 @@
         {{ formField fields.value value=source.value localize=true }}
         {{ formField fields.temp value=source.temp localize=true }}
     </fieldset>
+    {{!-- ME5e: shields & tech armor --}}
+    {{#with me5e}}
+    <fieldset class="card">
+        <legend>{{ localize "ME5E.Defense.Shields" }} ({{ data.shields.value }} / {{ data.shields.max }})</legend>
+        {{ formField shields.value value=src.shields.value label=(localize "ME5E.Config.ShieldsCurrent") }}
+        {{ formField shields.max value=src.shields.max label=(localize "ME5E.Config.ShieldsMax") placeholder=armorCapacity
+                     hint=(localize "ME5E.Config.ShieldsMaxHint") }}
+        {{ formField shields.bonus value=src.shields.bonus label=(localize "ME5E.Config.ShieldsBonus") }}
+        {{ formField shields.regen value=src.shields.regen label=(localize "ME5E.Config.Regen") placeholder=armorRegen
+                     hint=(localize "ME5E.Config.RegenHint") }}
+        {{ formField shields.regenBonus value=src.shields.regenBonus label=(localize "ME5E.Config.RegenBonus") }}
+    </fieldset>
+    {{#if showTech}}
+    <fieldset class="card">
+        <legend>{{ localize "ME5E.Defense.TechArmor" }}</legend>
+        {{ formField techArmor.value value=src.techArmor.value label=(localize "ME5E.Config.TechCurrent") }}
+        {{ formField techArmor.max value=src.techArmor.max label=(localize "ME5E.Config.TechMax")
+                     hint=(localize "ME5E.Config.TechMaxHint") }}
+    </fieldset>
+    {{/if}}
+    {{/with}}
     {{#if otherFields.length }}
     <fieldset class="card">
         <legend>{{ localize "DND5E.HITPOINTS.Other.label" }}</legend>

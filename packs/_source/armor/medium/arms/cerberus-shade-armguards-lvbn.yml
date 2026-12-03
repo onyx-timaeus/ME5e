@@ -1,7 +1,7 @@
 _id: lvBnXfxCy7TRb10R
 name: Cerberus Shade Armguards
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -56,8 +56,56 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: cerberus-shade
 effects:
+  - _id: 1Uk9XgcosU7aJ57S
+    name: Cerberus Shade Armguards
+    img: systems/me5e/icons/me5e/armor-arms.svg
+    changes:
+      - key: system.bonuses.mwak.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.mwak.damage
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Cerberus Shade armor is worn by Phantoms who need to be prepared for a wide variety of threats. Its
+      capacitors give modest boosts to shields and shield regeneration time. Many small improvements increase the
+      performance of biotic amps and omni-tools, heat management and kinetic coils for ranged weapons, and synthetic
+      muscle assistors for melee capability.</em></p><ul>
+
+      <li>+1 bonus to melee weapon attack and damage rolls</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> Cerberus
+      Shade</p><ul><li><strong>2 pieces:</strong> Once per short rest, as a reaction to taking damage, you may jumpstart
+      your shield regen and immediately gain shield points equal to your regen amount.</li><li><strong>4
+      pieces:</strong> +10 shields. +10 shield regen.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!lvBnXfxCy7TRb10R.1Uk9XgcosU7aJ57S'
   - _id: eH2x66beXJX1u60R
     name: Cerberus Shade Set (2/4)
     img: icons/svg/upgrade.svg

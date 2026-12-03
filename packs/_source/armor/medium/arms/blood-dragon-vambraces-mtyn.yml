@@ -1,7 +1,7 @@
 _id: MTYN43MMxlo5q9RG
 name: Blood Dragon Vambraces
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -57,8 +57,57 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: blood-dragon
 effects:
+  - _id: iIeVQ2qYcl8uXJek
+    name: Blood Dragon Vambraces
+    img: systems/me5e/icons/me5e/armor-arms.svg
+    changes:
+      - key: system.bonuses.spell.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.spell.dc
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Originally created for Earth's Urban Combat Championship league, this set of armor has undergone as much or
+      more field testing than those of modern militaries. It uses a unique, proprietary power cell that costs as much as
+      a EUCC rookie's contract. The armor's microframe computer adapts to any top-tier omni-tool, kinetic barrier, or
+      biotic amp, giving breathtaking and error-free performance.</em></p><ul>
+
+      <li>+1 bonus to power attack rolls and power saving throw DCs.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> Blood
+      Dragon</p><ul><li><strong>2 pieces:</strong> When you roll a 1 on a damage die for an attack you make with a
+      biotic or tech power, you can reroll the die and must use the new roll, even if the new roll is a
+      1.</li><li><strong>4 pieces:</strong> When you roll a 1 or 2 on a damage die for an attack you make with a biotic
+      or tech power, you can reroll the die and must use the new roll, even if the new roll is a 1 or 2.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!MTYN43MMxlo5q9RG.iIeVQ2qYcl8uXJek'
   - _id: S46zAekZ5u3gRtxq
     name: Blood Dragon Set (2/4)
     img: icons/svg/upgrade.svg

@@ -1,7 +1,7 @@
 _id: FX2AbZnFe9LPRrqb
 name: High-Velocity Barrel II
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-weapon.svg
 system:
   description:
     value: >-

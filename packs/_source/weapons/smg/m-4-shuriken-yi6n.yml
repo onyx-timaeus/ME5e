@@ -1,7 +1,7 @@
 _id: yI6N2CEBgavmlPre
 name: M-4 Shuriken
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/smg.svg
 system:
   description:
     value: ''
@@ -203,7 +203,7 @@ system:
       _id: Lz1MGt2IdnLQ8S5o
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

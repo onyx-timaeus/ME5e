@@ -1,7 +1,7 @@
 _id: nXW0F1TskMH7fOVH
 name: Venom Shotgun
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/shotgun.svg
 system:
   description:
     value: |-
@@ -138,7 +138,7 @@ system:
       _id: fWc7uixKw6TGvf2q
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

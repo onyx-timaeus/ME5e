@@ -1,7 +1,7 @@
 _id: Z16K5lVxthL8Pd88
 name: M-92 Mantis
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/sniper-rifle.svg
 system:
   description:
     value: ''
@@ -132,7 +132,7 @@ system:
       _id: 6go5nw96Dz8g3MAR
       type: utility
       name: Reload
-      img: icons/commodities/tech/cylinder-blue.webp
+      img: systems/me5e/icons/me5e/thermal-clip.svg
       sort: 2
       activation:
         type: action

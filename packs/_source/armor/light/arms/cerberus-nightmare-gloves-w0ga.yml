@@ -1,7 +1,7 @@
 _id: w0ga9gVicYC8jGAY
 name: Cerberus Nightmare Gloves
 type: equipment
-img: icons/equipment/hand/gauntlet-armored-grey.webp
+img: systems/me5e/icons/me5e/armor-arms.svg
 system:
   description:
     value: >-
@@ -56,6 +56,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: cerberus-nightmare
 effects:
   - _id: l9H0teC4J5Ll7nHF

@@ -1,7 +1,7 @@
 _id: QacnzRw4Gk3akDDT
 name: ML-77 Missile Launcher
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/heavy-weapon.svg
 system:
   description:
     value: |-

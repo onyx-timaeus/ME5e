@@ -1,7 +1,7 @@
 _id: Z05tZTcNnnd4HIwF
 name: Fly
 type: spell
-img: icons/magic/control/energy-stream-link-blue.webp
+img: systems/me5e/icons/me5e/power-biotic.svg
 system:
   description:
     value: >-

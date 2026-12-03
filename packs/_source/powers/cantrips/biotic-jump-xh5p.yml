@@ -1,7 +1,7 @@
 _id: xH5PbHw0ZsvfT6ua
 name: Biotic Jump
 type: spell
-img: icons/magic/control/energy-stream-link-blue.webp
+img: systems/me5e/icons/me5e/power-biotic.svg
 system:
   description:
     value: >-

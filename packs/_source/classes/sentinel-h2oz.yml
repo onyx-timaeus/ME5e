@@ -1,7 +1,7 @@
 _id: H2ozPGy8yxCErAHs
 name: Sentinel
 type: class
-img: icons/equipment/shield/heater-crystal-blue.webp
+img: systems/me5e/icons/me5e/class-sentinel.svg
 system:
   description:
     value: >-

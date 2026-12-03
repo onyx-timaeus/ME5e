@@ -1,7 +1,7 @@
 _id: 3CpdrR60b2DtO7yA
 name: Deep Space Explorer Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -57,6 +57,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: deep-space-explorer
 effects:
   - _id: dhpD77knMrFrQSSg

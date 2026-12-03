@@ -1,7 +1,7 @@
 _id: o2zqGa4ONu6Rob0J
 name: Securitel Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -54,11 +54,12 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
 effects:
   - _id: LEn7r0HbmrvmxTIZ
     name: Securitel Helmet
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-head.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

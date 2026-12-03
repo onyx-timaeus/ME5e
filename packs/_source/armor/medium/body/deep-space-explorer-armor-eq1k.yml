@@ -1,7 +1,7 @@
 _id: EQ1k2l4sbmxcl5fX
 name: Deep Space Explorer Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -56,11 +56,12 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: deep-space-explorer
 effects:
   - _id: DlGV5j21wWvgg1FK
     name: Deep Space Explorer Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-body.svg
     changes:
       - key: system.traits.dr.value
         mode: 2

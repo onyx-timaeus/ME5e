@@ -1,7 +1,7 @@
 _id: tnCjSjgJM1a3kN5Z
 name: Assassin Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -46,15 +46,65 @@ system:
   properties: []
   strength: null
   uses:
-    max: ''
+    max: '1'
     spent: 0
-    recovery: []
-  activities: {}
+    recovery:
+      - period: sr
+        type: recoverAll
+  activities:
+    fdwq354Nkuy5CwZk:
+      _id: fdwq354Nkuy5CwZk
+      type: utility
+      name: Assassin Armor
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
   me5e:
     placement: body
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: ''
 effects: []
 folder: null

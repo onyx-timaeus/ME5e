@@ -119,4 +119,4 @@ npm run build:all && npm run validate && npm test
 
 - Code: MIT (dnd5e engine © Atropos & contributors, ME5e layer © Onyx Timaeus) — `LICENSE.txt`
 - Rules content: Mass Effect 5e Open Game Content, OGL 1.0a — `OGL.md`; homebrew classes credit their authors
-- No WotC artwork or licensed token art is included; UI art and icons are original placeholders.
+- No WotC artwork or licensed token art is included. Item icons (`icons/me5e/`) use glyphs from [game-icons.net](https://game-icons.net) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); authors and sources are listed in `icons/me5e/CREDITS.md`. Other UI art and icons are original.

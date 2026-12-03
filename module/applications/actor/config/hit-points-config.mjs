@@ -31,7 +31,7 @@ export default class HitPointsConfig extends BaseConfigSheet {
 
   /** @override */
   get title() {
-    return game.i18n.localize("DND5E.HitPoints");
+    return game.i18n.localize("ME5E.Defense.Vitals");
   }
 
   /* -------------------------------------------- */
@@ -44,6 +44,17 @@ export default class HitPointsConfig extends BaseConfigSheet {
     context.data = this.document.system.attributes.hp;
     context.fields = this.document.system.schema.fields.attributes.fields.hp.fields;
     context.source = this.document.system._source.attributes.hp;
+    // ME5e: shields and tech armor are configured here too.
+    const me5eFields = this.document.system.schema.fields.me5e?.fields;
+    if ( me5eFields ) {
+      const src = this.document.system._source.me5e;
+      const data = this.document.system.me5e;
+      context.me5e = {
+        shields: me5eFields.shields.fields, techArmor: me5eFields.techArmor.fields, src, data,
+        armorCapacity: data.armor?.capacity ?? 0, armorRegen: data.armor?.regen ?? 0,
+        showTech: this.document.items.some(i => i.system.identifier === "tech-armor") || (src.techArmor.max > 0)
+      };
+    }
 
     // Display positive ability modifier as its own row, but if negative merge into classes totals
     const ability = CONFIG.DND5E.abilities[CONFIG.DND5E.defaultAbilities.hitPoints];

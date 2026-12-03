@@ -1,7 +1,7 @@
 _id: xOYkPvBC6LMXlKYT
 name: Heleus Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: >-
@@ -53,8 +53,56 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: heleus
 effects:
+  - _id: Z5t6j568gC7p7228
+    name: Heleus Armor
+    img: systems/me5e/icons/me5e/armor-body.svg
+    changes:
+      - key: system.bonuses.mwak.damage
+        mode: 2
+        value: '+2'
+      - key: system.bonuses.rwak.damage
+        mode: 2
+        value: '+2'
+      - key: system.bonuses.spell.damage
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>This hardsuit is the ultimate product of Initiative research into Heleus Cluster species. Remnant power
+      sources supply angaran hardware in a frame made possible by kett bio-enhancements and Pathfinder implants. This
+      armor is unequivocally a combat suit, intended for the defense of Initiative and angaran colonies</em></p><ul>
+
+      <li>+2 to all damage rolls</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      Heleus</p><ul><li><strong>2 pieces:</strong> +3 AC</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!xOYkPvBC6LMXlKYT.Z5t6j568gC7p7228'
   - _id: VJDVwrIgid7kCer2
     name: Heleus Set (2/2)
     img: icons/svg/upgrade.svg

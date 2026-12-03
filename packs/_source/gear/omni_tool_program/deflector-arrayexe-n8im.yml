@@ -1,7 +1,7 @@
 _id: n8IMQV7sQH6JP4dV
 name: Deflector_Array.exe
 type: equipment
-img: icons/commodities/tech/cog-brass.webp
+img: systems/me5e/icons/me5e/omni-program.svg
 system:
   description:
     value: >-
@@ -50,6 +50,13 @@ system:
     spent: 0
     recovery: []
   activities: {}
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+      additive: true
+    set: ''
 effects: []
 folder: null
 sort: 0
@@ -59,6 +66,11 @@ flags:
   me5e:
     n7: deflector-array-exe
     type: omni_tool_program
+    acBonus:
+      flat: 2
+      mod: null
+      armor: light
+      barrier: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

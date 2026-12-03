@@ -1,7 +1,7 @@
 _id: qEM60l3aD2Ywi4dg
 name: Justice
 type: spell
-img: icons/skills/ranged/target-bullseye-arrow-blue.webp
+img: systems/me5e/icons/me5e/power-combat.svg
 system:
   description:
     value: >-

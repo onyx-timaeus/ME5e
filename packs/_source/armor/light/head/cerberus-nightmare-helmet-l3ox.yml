@@ -1,7 +1,7 @@
 _id: L3OXRmJh922PzvKI
 name: Cerberus Nightmare Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -55,8 +55,55 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: cerberus-nightmare
 effects:
+  - _id: 6jpQfb94p6MKn4Hz
+    name: Cerberus Nightmare Helmet
+    img: systems/me5e/icons/me5e/armor-head.svg
+    changes:
+      - key: system.bonuses.mwak.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.mwak.damage
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Nightmare armor is worn by Cerberus Phantoms expecting long-range conflicts. Powerful capacitors deliver
+      punishing energy to the Phantom's weapons, and circulating coolant in its gloves allows for more shots before a
+      given thermal clip overheats. The remaining energy focuses on shield strength and regeneration time to help
+      survivability.</em></p><ul>
+
+      <li>+1 bonus to melee weapon attack and damage rolls.</li>
+
+      </ul><p><strong>Armor set:</strong> Cerberus Nightmare</p><ul><li><strong>2 pieces:</strong> +1 bonus to melee
+      attack and damage rolls.</li><li><strong>3 pieces:</strong> +1 bonus to melee attack and damage
+      rolls.</li><li><strong>4 pieces:</strong> +1 bonus to melee attack and damage rolls.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!L3OXRmJh922PzvKI.6jpQfb94p6MKn4Hz'
   - _id: ItMpfEJnadJyRr4H
     name: Cerberus Nightmare Set (2/4)
     img: icons/svg/upgrade.svg

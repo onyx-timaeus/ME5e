@@ -1,7 +1,7 @@
 _id: 3E1bkxM5oppONM64
 name: Death Mask
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -53,13 +53,20 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
 effects:
   - _id: 7tdVqd75GFzPpUF0
     name: Death Mask
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-head.svg
     changes:
       - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.mwak.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.mwak.damage
         mode: 2
         value: '+1'
     statuses: []

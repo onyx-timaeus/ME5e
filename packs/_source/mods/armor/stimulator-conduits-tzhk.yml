@@ -1,7 +1,7 @@
 _id: tzHk1SH9F2U1Rv3F
 name: Stimulator Conduits
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -33,7 +33,7 @@ system:
 effects:
   - _id: DZTsF7rrltVOvDWY
     name: Stimulator Conduits
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.attributes.movement.walk
         mode: 2

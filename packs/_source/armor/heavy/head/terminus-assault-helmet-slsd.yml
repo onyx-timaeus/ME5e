@@ -1,7 +1,7 @@
 _id: slSdOMciItStzNOj
 name: Terminus Assault Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -55,6 +55,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: terminus-assault
 effects:
   - _id: VjreuxKVTZiv6sh6

@@ -1,7 +1,7 @@
 _id: fxWJF0H85S2n1xdB
 name: Cerberus Shade Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -55,8 +55,55 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: cerberus-shade
 effects:
+  - _id: RGliHb5eLAZzabnW
+    name: Cerberus Shade Helmet
+    img: systems/me5e/icons/me5e/armor-head.svg
+    changes:
+      - key: system.bonuses.spell.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.spell.damage
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Cerberus Shade armor is worn by Phantoms who need to be prepared for a wide variety of threats. Its
+      capacitors give modest boosts to shields and shield regeneration time. Many small improvements increase the
+      performance of biotic amps and omni-tools, heat management and kinetic coils for ranged weapons, and synthetic
+      muscle assistors for melee capability.</em></p><ul>
+
+      <li>+1 bonus to power attack and damage rolls</li>
+
+      </ul><p><strong>Armor set:</strong> Cerberus Shade</p><ul><li><strong>2 pieces:</strong> Once per short rest, as a
+      reaction to taking damage, you may jumpstart your shield regen and immediately gain shield points equal to your
+      regen amount.</li><li><strong>4 pieces:</strong> +10 shields. +10 shield regen.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!fxWJF0H85S2n1xdB.RGliHb5eLAZzabnW'
   - _id: Wl4XZ3wgmpWQoM9B
     name: Cerberus Shade Set (2/4)
     img: icons/svg/upgrade.svg

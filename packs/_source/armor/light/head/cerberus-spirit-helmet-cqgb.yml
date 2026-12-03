@@ -1,7 +1,7 @@
 _id: CQgBL8Idy4xfZ11P
 name: Cerberus Spirit Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -56,6 +56,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: cerberus-spirit
 effects:
   - _id: P26F6NVHyMPcqLra

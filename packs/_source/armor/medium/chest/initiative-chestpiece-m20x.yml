@@ -1,7 +1,7 @@
 _id: M20XcFoMnJBUsiTD
 name: Initiative Chestpiece
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -56,11 +56,12 @@ system:
     shields:
       capacity: 10
       regen: 5
+      additive: true
     set: initiative
 effects:
   - _id: lZDWLEHRu6eOdwjh
     name: Initiative Chestpiece
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-chest.svg
     changes:
       - key: system.attributes.ac.bonus
         mode: 2

@@ -1,7 +1,7 @@
 _id: c4u4lA4JY42md46t
 name: Blood Dragon Armet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -57,6 +57,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: blood-dragon
 effects:
   - _id: 7dLP7pEdOuGM2oNV

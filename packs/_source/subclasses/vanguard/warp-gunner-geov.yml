@@ -1,7 +1,7 @@
 _id: geOVgxv9vD6DuT2z
 name: Warp Gunner
 type: subclass
-img: icons/magic/movement/trail-streak-impact-blue.webp
+img: systems/me5e/icons/me5e/class-vanguard.svg
 system:
   description:
     value: >-

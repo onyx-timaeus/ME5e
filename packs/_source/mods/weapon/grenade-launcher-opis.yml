@@ -1,7 +1,7 @@
 _id: OpIS3A5w4K1DJsAN
 name: Grenade Launcher
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-weapon.svg
 system:
   description:
     value: >-

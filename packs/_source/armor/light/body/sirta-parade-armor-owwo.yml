@@ -1,7 +1,7 @@
 _id: owWOZAAjx9URAXI0
 name: Sirta Parade Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-blue.webp
+img: systems/me5e/icons/me5e/armor-body.svg
 system:
   description:
     value: |-
@@ -48,8 +48,48 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: ''
-effects: []
+effects:
+  - _id: VgxheCU0cD96k1Gr
+    name: Sirta Parade Armor
+    img: systems/me5e/icons/me5e/armor-body.svg
+    changes:
+      - key: system.skills.per.roll.mode
+        mode: 2
+        value: '1'
+      - key: system.skills.prf.roll.mode
+        mode: 2
+        value: '1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: |-
+      <p><em>Glossy armor that shines in the light, designed to look good as its first function.</em></p><ul>
+      <li>Advantage on Persuasion and Performance checks.</li>
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!owWOZAAjx9URAXI0.VgxheCU0cD96k1Gr'
 folder: null
 sort: 0
 ownership:

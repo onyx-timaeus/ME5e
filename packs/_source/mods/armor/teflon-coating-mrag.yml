@@ -1,7 +1,7 @@
 _id: MrAgpDJdK2TU4XnZ
 name: Teflon Coating
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -32,7 +32,7 @@ system:
 effects:
   - _id: l3UlsWChVTeXcT3l
     name: Teflon Coating
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.traits.dr.value
         mode: 2

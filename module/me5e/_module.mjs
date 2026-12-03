@@ -16,7 +16,7 @@ import { importN7Character, onRenderActorDirectory } from "./n7-character.mjs";
 import { onDefenseAction, registerHelpers } from "./sheet.mjs";
 import { registerSetBonuses } from "./armor.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
-import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
+import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
 export { ME5E, defenses, heat, mods, primers };
 
@@ -178,7 +178,9 @@ Hooks.once("ready", async () => {
   await migrateModItems();
   await migrateEffectDescriptions();
   await migrateSetBonuses();
+  await migrateItemMechanics();
+  await migrateIcons();
   game.me5e = Object.assign(game.dnd5e, {
-    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, mods, importN7: importN7Character, ...primers.api }
+    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, migrateMechanics: migrateItemMechanics, migrateIcons, mods, importN7: importN7Character, ...primers.api }
   });
 });

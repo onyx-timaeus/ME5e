@@ -1,7 +1,7 @@
 _id: u1IYEhAZCoTcoOVO
 name: M-100 Grenade Launcher
 type: weapon
-img: icons/weapons/guns/gun-pistol-flintlock-metal.webp
+img: systems/me5e/icons/me5e/heavy-weapon.svg
 system:
   description:
     value: |-

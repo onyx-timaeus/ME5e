@@ -1,7 +1,7 @@
 _id: Etw3gmrk8mE05N41
 name: Customizable Light Chest
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -48,6 +48,7 @@ system:
     shields:
       capacity: 0
       regen: 0
+      additive: true
     set: ''
 effects: []
 folder: null

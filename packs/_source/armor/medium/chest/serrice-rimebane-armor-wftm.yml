@@ -1,7 +1,7 @@
 _id: wFtMgY16B9hvzpsn
 name: Serrice Rimebane Armor
 type: equipment
-img: icons/equipment/chest/breastplate-banded-steel.webp
+img: systems/me5e/icons/me5e/armor-chest.svg
 system:
   description:
     value: >-
@@ -53,15 +53,19 @@ system:
     shields:
       capacity: 5
       regen: 5
+      additive: true
     set: ''
 effects:
   - _id: ERU4LViYBLDtrKif
     name: Serrice Rimebane Armor
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/armor-chest.svg
     changes:
       - key: system.traits.dr.value
         mode: 2
         value: cold
+      - key: system.traits.ci.value
+        mode: 2
+        value: frozen
     statuses: []
     transfer: true
     disabled: false

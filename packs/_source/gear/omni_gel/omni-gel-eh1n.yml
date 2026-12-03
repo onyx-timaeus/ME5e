@@ -1,7 +1,7 @@
 _id: eH1NoRYdiRv7rjQG
 name: Omni-gel
 type: consumable
-img: icons/consumables/potions/vial-cork-empty.webp
+img: systems/me5e/icons/me5e/omni-gel.svg
 system:
   description:
     value: >-

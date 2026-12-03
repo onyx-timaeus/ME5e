@@ -1,7 +1,7 @@
 _id: 1y3JUuhWHldVJjPu
 name: Cerberus Assault Helmet
 type: equipment
-img: icons/equipment/head/helm-barbute-steel.webp
+img: systems/me5e/icons/me5e/armor-head.svg
 system:
   description:
     value: >-
@@ -56,6 +56,7 @@ system:
     shields:
       capacity: 0
       regen: 10
+      additive: true
     set: cerberus-assault
 effects:
   - _id: AKgGWXvKsZbqXsNA

@@ -1,7 +1,7 @@
 _id: Q1P3F33GSVIF5TRD
 name: Night Sight
 type: loot
-img: icons/commodities/tech/blueprint.webp
+img: systems/me5e/icons/me5e/mod-armor.svg
 system:
   description:
     value: >-
@@ -32,7 +32,7 @@ system:
 effects:
   - _id: i3zW1aDkTXCoU3wU
     name: Night Sight
-    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
       - key: system.attributes.senses.ranges.darkvision
         mode: 4

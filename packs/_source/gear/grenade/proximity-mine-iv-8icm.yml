@@ -1,7 +1,7 @@
 _id: 8IcMF6Pfy8i2tnr6
 name: Proximity Mine IV
 type: consumable
-img: icons/weapons/thrown/grenade-round.webp
+img: systems/me5e/icons/me5e/grenade.svg
 system:
   description:
     value: >-

@@ -1,7 +1,7 @@
 _id: bsrYWx8OMLgVHIC7
 name: Heavy Weapon Charge
 type: consumable
-img: icons/commodities/tech/cylinder-blue.webp
+img: systems/me5e/icons/me5e/ammo.svg
 system:
   description:
     value: >-
