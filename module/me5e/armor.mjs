@@ -117,6 +117,8 @@ export function setBonusSuppressed(effect) {
 /** Make dnd5e's effect suppression respect armor set bonuses. */
 export function registerSetBonuses() {
   const proto = CONFIG.ActiveEffect.documentClass.prototype;
+  if ( proto.__me5eSetBonus ) return;
+  proto.__me5eSetBonus = true;
   const descriptor = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(proto), "isSuppressed")
     ?? Object.getOwnPropertyDescriptor(proto, "isSuppressed");
   const own = Object.getOwnPropertyDescriptor(proto, "isSuppressed") ?? descriptor;
@@ -127,4 +129,56 @@ export function registerSetBonuses() {
       return setBonusSuppressed(this) === true;
     }
   });
+}
+
+/**
+ * The piece that carries a set's bonuses for an actor: the first equipped piece (by id) or, with none equipped,
+ * the first owned piece. Its set bonus effects are the ones shown and applied.
+ * @param {Actor5e} actor
+ * @param {string} set
+ * @returns {Item5e|null}
+ */
+export function setCarrier(actor, set) {
+  const owned = actor.items.filter(i => (i.type === "equipment") && (i.system.me5e?.set === set)).sort((a, b) => a.id.localeCompare(b.id));
+  return owned.find(i => i.system.equipped) ?? owned[0] ?? null;
+}
+
+/**
+ * Hide the duplicate copies of set bonus effects (every piece carries them) from an actor sheet's effects lists.
+ * @param {Actor5e} actor
+ * @param {HTMLElement} root
+ */
+export function hideDuplicateSetBonuses(actor, root) {
+  for ( const li of root.querySelectorAll("li[data-effect-id][data-parent-id]") ) {
+    const item = actor.items.get(li.dataset.parentId);
+    const effect = item?.effects.get(li.dataset.effectId);
+    const flag = effect?.flags?.me5e?.setBonus;
+    if ( !flag ) continue;
+    if ( setCarrier(actor, flag.set) !== item ) li.remove();
+  }
+}
+
+/**
+ * Set bonus section for an armor piece's tooltip: every threshold, the active ones highlighted.
+ * @param {Item5e} item
+ * @returns {string}  HTML, empty when the item is not part of a set.
+ */
+export function setBonusTooltip(item) {
+  const set = item.system.me5e?.set;
+  if ( !set ) return "";
+  const effects = item.effects.filter(e => e.flags?.me5e?.setBonus?.set === set)
+    .sort((a, b) => a.flags.me5e.setBonus.threshold - b.flags.me5e.setBonus.threshold);
+  if ( !effects.length ) return "";
+  const actor = item.actor;
+  const equipped = actor ? actor.items.filter(i => (i.type === "equipment") && i.system.equipped && (i.system.me5e?.set === set)).length : 0;
+  const name = effects[0].name.replace(/\s*\(\d+\/\d+\)$/, "");
+  const max = effects[0].name.match(/\/(\d+)\)$/)?.[1] ?? "";
+  const rows = effects.map(e => {
+    const t = e.flags.me5e.setBonus.threshold;
+    const active = !!actor && (equipped >= t);
+    const text = (e.description ?? "").replace(/<p><em>Applied as a reminder[\s\S]*?<\/p>/, "").replace(/<\/?p>/g, " ").trim();
+    return `<li class="${active ? "active" : "inactive"}"><span class="threshold">${t}</span> ${text}</li>`;
+  }).join("");
+  const count = actor ? `${equipped}/${max}` : `–/${max}`;
+  return `<section class="me5e-tooltip-set"><h4>${name} <span class="count">${count}</span></h4><ul class="unlist">${rows}</ul></section>`;
 }

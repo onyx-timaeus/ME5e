@@ -14,7 +14,7 @@ import * as primers from "./primers.mjs";
 import * as mods from "./mods.mjs";
 import { importN7Character, onRenderActorDirectory } from "./n7-character.mjs";
 import { onDefenseAction, registerHelpers } from "./sheet.mjs";
-import { registerSetBonuses } from "./armor.mjs";
+import { hideDuplicateSetBonuses, registerSetBonuses } from "./armor.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
 import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
@@ -81,12 +81,17 @@ Hooks.on("dnd5e.preRestCompleted", (actor, result, config) => {
   heat.onPreRestCompleted(actor, result, config);
 });
 Hooks.on("combatTurnChange", defenses.onCombatTurnChange);
+// Set bonus suppression must be in place before world documents are prepared (that happens before "setup").
+Hooks.once("i18nInit", () => registerSetBonuses());
 Hooks.once("setup", () => {
   defenses.wrapApplyDamage(CONFIG.Actor.documentClass);
-  registerSetBonuses();
   mods.registerTooltips();
 });
 Hooks.on("deleteCombat", defenses.onDeleteCombat);
+Hooks.on("updateActor", defenses.onUpdateActor);
+Hooks.on("preUpdateCombatant", defenses.onPreUpdateCombatant);
+Hooks.on("updateCombatant", defenses.onUpdateCombatant);
+Hooks.on("createCombatant", defenses.onCreateCombatant);
 
 /* -------------------------------------------- */
 /*  Normalize upstream defaults on new items     */
@@ -157,6 +162,7 @@ for ( const hook of ["renderActorSheetV2"] ) {
   Hooks.on(hook, (app, html) => {
     if ( !app.document?.system?.me5e ) return;
     const root = app.element ?? (html instanceof HTMLElement ? html : html[0]);
+    if ( root ) hideDuplicateSetBonuses(app.document, root);
     if ( !root || root.dataset.me5eDefenses ) return;
     root.dataset.me5eDefenses = "true";
     root.addEventListener("click", event => {
@@ -174,6 +180,10 @@ for ( const hook of ["renderActorSheetV2"] ) {
 /* -------------------------------------------- */
 
 Hooks.once("ready", async () => {
+  // Safety net: re-prepare actors that wear set pieces, so set bonuses are counted once per set.
+  for ( const actor of game.actors ) {
+    if ( actor.items.some(i => i.system.me5e?.set) ) actor.reset();
+  }
   await migrateWorldFlags();
   await migrateModItems();
   await migrateEffectDescriptions();

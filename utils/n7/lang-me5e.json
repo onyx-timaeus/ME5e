@@ -193,6 +193,10 @@
         "Name": "Primers & Detonators",
         "Hint": "Automatically prime targets and detonate primed conditions when damage from a priming / detonating power or weapon is applied. Optional rule in the Player's Manual."
       },
+      "BarrierOnInitiative": {
+        "Name": "Raise barrier on initiative",
+        "Hint": "When a creature with a barrier rolls initiative and its barrier is down, spend one barrier charge and fill its ticks automatically."
+      },
       "DefenseSummary": {
         "Name": "Defense summary in chat",
         "Hint": "Whisper a short note to the owners when barrier, tech armor or shields absorb damage."

@@ -12,6 +12,8 @@
  * `flags.me5e.installedMods` and removes the mod item from the inventory. Uninstalling reverses all of it.
  */
 
+import { setBonusTooltip } from "./armor.mjs";
+
 export const WEAPON_SLOTS = {
   ranged: ["magazine", "body", "ammo", "barrel"],
   melee: ["grip", "strike"]
@@ -611,6 +613,11 @@ export function registerTooltips() {
     cls.prototype.richTooltip = async function(...args) {
       const result = await original.apply(this, args);
       const item = this.parent;
+      const setHtml = setBonusTooltip(item);
+      if ( setHtml ) {
+        result.content = result.content.replace(/(<\/div>\s*)$/, `${setHtml}$1`);
+        if ( !result.content.includes("me5e-tooltip-set") ) result.content += setHtml;
+      }
       if ( !hostKind(item) ) return result;
       const { installed, total } = slots(item);
       if ( !installed.length && !total ) return result;

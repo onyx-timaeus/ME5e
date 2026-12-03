@@ -138,7 +138,6 @@ export async function onApplyDamage(actor, amount, options) {
   const state = options.me5e;
   if ( !state ) return;
   if ( state.endRegen ) await actor.toggleStatusEffect("shieldRegen", { active: false });
-  if ( state.endBarrier ) await actor.toggleStatusEffect("barrier", { active: false });
   if ( state.log?.length && game.settings.get("me5e", "defenseChatSummary") ) {
     const lines = state.log.map(l => game.i18n.format(`ME5E.Defense.Log.${l.layer}`, l));
     ChatMessage.create({
@@ -262,7 +261,6 @@ export async function activateBarrier(actor) {
     "system.me5e.barrier.charges.spent": Math.min(Number(actor.system.me5e.barrier.charges.spent) + 1, c.max),
     "system.me5e.barrier.value": ticks
   });
-  if ( ticks ) await actor.toggleStatusEffect("barrier", { active: true });
   await ChatMessage.create({
     speaker: ChatMessage.getSpeaker({ actor }),
     content: `<p>${game.i18n.format("ME5E.Barrier.Raised", { ticks, charges: c.value - 1, max: c.max })}</p>`
@@ -278,15 +276,11 @@ export async function onPostUseActivity(activity) {
   const actor = activity.actor;
   if ( !actor?.system.me5e ) return;
   const id = item.system.identifier;
-  // Spending the last tick (powers, Barrier Tick, manual) ends the barrier.
-  if ( (actor.system.me5e.barrier.value <= 0) && actor.statuses.has("barrier") && !((id === "barrier") && !activity.roll?.formula) ) {
-    await actor.toggleStatusEffect("barrier", { active: false });
-  }
   if ( (id === "barrier") && !activity.roll?.formula ) {
     const ticks = barrierTicks(actor);
     if ( !ticks ) return;
     await actor.update({ "system.me5e.barrier.value": ticks });
-    await actor.toggleStatusEffect("barrier", { active: true });
+    await syncBarrierStatus(actor);
   } else if ( id === "tech-armor" ) {
     const level = actor.classes?.sentinel?.system.levels ?? actor.system.details.level ?? 0;
     const mod = actor.system.attributes.spell?.mod ?? actor.system.abilities.wis.mod;
@@ -411,4 +405,62 @@ export function onBarrierConsumption(activity, usageConfig, messageConfig, updat
   if ( !actor?.system.me5e || !(key in (updates.actor ?? {})) ) return;
   const spent = Math.max(Number(actor.system.me5e.barrier.value) - Number(updates.actor[key]), 0);
   updates.actor["system.me5e.barrier.spent"] = spent;
+}
+
+/* -------------------------------------------- */
+/*  Barrier status & initiative                 */
+/* -------------------------------------------- */
+
+const syncing = new Set();
+
+/**
+ * Keep the Barrier status in line with the ticks: on while the actor has ticks, off at 0 (last tick spent by a
+ * roll, a power, damage, the sheet or the token bar).
+ * @param {Actor5e} actor
+ */
+export async function syncBarrierStatus(actor) {
+  if ( !actor?.system?.me5e || syncing.has(actor.uuid) ) return;
+  const want = actor.system.me5e.barrier.value > 0;
+  if ( want === actor.statuses.has("barrier") ) return;
+  syncing.add(actor.uuid);
+  try {
+    await actor.toggleStatusEffect("barrier", { active: want });
+  } finally {
+    syncing.delete(actor.uuid);
+  }
+}
+
+/** `updateActor`: sync the Barrier status when ticks change (on the client that made the change). */
+export function onUpdateActor(actor, change, options, userId) {
+  if ( userId !== game.user.id ) return;
+  if ( foundry.utils.getProperty(change, "system.me5e.barrier.value") === undefined ) return;
+  syncBarrierStatus(actor);
+}
+
+/**
+ * Raise the barrier automatically when a combatant's initiative is first rolled (setting "barrierOnInitiative"):
+ * spends a charge and fills the ticks, unless the barrier is already up or no charge is left.
+ * @param {Combatant} combatant
+ */
+export async function onInitiativeRolled(combatant) {
+  if ( !game.settings.get("me5e", "barrierOnInitiative") ) return;
+  const actor = combatant.actor;
+  const b = actor?.system?.me5e?.barrier;
+  if ( !b || (b.value > 0) || !actor.isOwner ) return;
+  const hasBarrier = actor.items.some(i => i.system.identifier === "barrier") || b.enabled;
+  if ( !hasBarrier || (barrierCharges(actor).value <= 0) || !barrierTicks(actor) ) return;
+  await activateBarrier(actor);
+}
+
+/** `preUpdateCombatant`: remember whether this update sets the first initiative. */
+export function onPreUpdateCombatant(combatant, change, options) {
+  if ( ("initiative" in change) && (change.initiative !== null) && (combatant.initiative === null) ) options.me5eFirstInitiative = true;
+}
+
+/** `updateCombatant` / `createCombatant` handlers (run on the client that rolled). */
+export function onUpdateCombatant(combatant, change, options, userId) {
+  if ( (userId === game.user.id) && options.me5eFirstInitiative ) onInitiativeRolled(combatant);
+}
+export function onCreateCombatant(combatant, options, userId) {
+  if ( (userId === game.user.id) && (combatant.initiative !== null) && (combatant.initiative !== undefined) ) onInitiativeRolled(combatant);
 }

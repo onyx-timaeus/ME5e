@@ -36,6 +36,11 @@ export function registerSettings() {
     hint: "ME5E.Settings.DefenseSummary.Hint",
     scope: "world", config: true, type: Boolean, default: true
   });
+  game.settings.register("me5e", "barrierOnInitiative", {
+    name: "ME5E.Settings.BarrierOnInitiative.Name",
+    hint: "ME5E.Settings.BarrierOnInitiative.Hint",
+    scope: "world", config: true, type: Boolean, default: true
+  });
   game.settings.register("me5e", "flagScopeMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });

@@ -134,7 +134,6 @@ export async function onDefenseAction(actor, action, data={}) {
     case "tickDown": {
       const value = Math.max(barrier.value - 1, 0);
       await actor.update({ "system.me5e.barrier.value": value });
-      if ( !value && actor.statuses.has("barrier") ) await actor.toggleStatusEffect("barrier", { active: false });
       break;
     }
     case "rollBarrier": {
@@ -146,7 +145,6 @@ export async function onDefenseAction(actor, action, data={}) {
       await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }), flavor: game.i18n.format("ME5E.Barrier.RollFlavor", { ticks: 1 }) });
       const value = barrier.value - 1;
       await actor.update({ "system.me5e.barrier.value": value, "system.me5e.barrier.spent": 1 });
-      if ( !value && actor.statuses.has("barrier") ) await actor.toggleStatusEffect("barrier", { active: false });
       break;
     }
     default: break;
