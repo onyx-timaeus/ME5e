@@ -17,7 +17,7 @@
         <div class="row controls">
             <button type="button" class="me5e-btn barrier" data-me5e-action="activateBarrier"
                     {{#unless barrier.canActivate}}disabled{{/unless}}
-                    data-tooltip="{{ localize 'ME5E.Barrier.ActivateHint' }} ({{ barrier.charges }}/{{ barrier.chargesMax }})">
+                    data-tooltip="ME5E.Barrier.ActivateHint">
                 {{ localize "ME5E.Defense.Activate" }}
             </button>
             <span class="steps">
@@ -28,6 +28,10 @@
                     {{#unless barrier.canRoll}}disabled{{/unless}} data-tooltip="ME5E.Barrier.RollHint">
                 <i class="fas fa-dice-d20" inert></i> {{ barrier.formula }}
             </button>
+        </div>
+        <div class="row charges" data-tooltip="ME5E.Barrier.Charges">
+            <span class="pips">{{#each barrier.chargePips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}</span>
+            <span class="count">{{ barrier.charges }}/{{ barrier.chargesMax }}</span>
         </div>
     </div>
     {{/if}}
