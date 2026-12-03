@@ -850,7 +850,7 @@ export default class CharacterActorSheet extends BaseActorSheet {
 
     await super._prepareItemFeature(item, ctx);
 
-    const [originId] = (item.getFlag("me5e", "advancementRoot") ?? item.getFlag("me5e", "advancementOrigin"))
+    const [originId] = (item.getFlag("dnd5e", "advancementRoot") ?? item.getFlag("dnd5e", "advancementOrigin"))
       ?.split(".") ?? [];
     const group = item.parent.items.get(originId);
     ctx.groups.origin = "other";

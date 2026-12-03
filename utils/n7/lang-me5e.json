@@ -1,6 +1,11 @@
 {
   "TYPES": {
-    "Item": { "raceLegacy": "Species", "raceLegacyPl": "Species", "spell": "Power", "spellPl": "Powers" }
+    "Item": {
+      "raceLegacy": "Species",
+      "raceLegacyPl": "Species",
+      "spell": "Power",
+      "spellPl": "Powers"
+    }
   },
   "DND5E": {
     "SpellLevelTech": "{level} ({n} available)",
@@ -14,26 +19,50 @@
     "Armor": {
       "ACCalc": "ME5e Armor (10 + pieces + Dex)",
       "Legend": "Mass Effect Armor",
-      "Placement": { "Label": "Placement", "Head": "Head", "Chest": "Chest", "Arms": "Arms", "Legs": "Legs", "Body": "Body Armor (chest, arms, legs)" }
+      "Placement": {
+        "Label": "Placement",
+        "Head": "Head",
+        "Chest": "Chest",
+        "Arms": "Arms",
+        "Legs": "Legs",
+        "Body": "Body Armor (chest, arms, legs)"
+      }
     },
-    "Condition": { "Frozen": "Frozen", "Lifted": "Lifted", "Targeting": "Targeting", "Indoctrinated": "Indoctrinated" },
-    "Creature": { "Synthetic": "Synthetic", "SyntheticPl": "Synthetics" },
-    "Currency": { "Credits": "Credits", "Abbr": "cr" },
-    "Damage": { "Bleed": "Bleed" },
-    "Healing": { "Shields": "Shield Points" },
+    "Condition": {
+      "Frozen": "Frozen",
+      "Lifted": "Lifted",
+      "Targeting": "Targeting",
+      "Indoctrinated": "Indoctrinated"
+    },
+    "Creature": {
+      "Synthetic": "Synthetic",
+      "SyntheticPl": "Synthetics"
+    },
+    "Currency": {
+      "Credits": "Credits",
+      "Abbr": "cr"
+    },
+    "Damage": {
+      "Bleed": "Bleed"
+    },
+    "Healing": {
+      "Shields": "Shield Points"
+    },
     "Defense": {
       "Shields": "Shields",
       "ShieldsHint": "Kinetic barriers absorb damage before hit points. Melee weapon attacks and some powers bypass them. Regenerate fully on a rest or after combat.",
       "Regen": "Shield regen",
       "Barrier": "Barrier",
-      "BarrierHint": "Barrier ticks. Each damage instance spends one tick and is reduced by the barrier die.",
+      "BarrierHint": "Barrier ticks. When you take damage you are asked whether to spend a tick; each tick reduces the damage by the barrier roll.",
       "TechArmor": "Tech Armor",
       "TechArmorHint": "Tech armor hit points are lost before shields and hit points.",
       "Log": {
-        "barrier": "Barrier absorbed {amount} (rolled {roll}).",
+        "barrier": "Barrier absorbed {amount} ({ticks} tick(s), rolled {roll}).",
         "techArmor": "Tech armor absorbed {amount}.",
         "shields": "Shields absorbed {amount}."
-      }
+      },
+      "RegenHint": "Regenerate shields by your regen value (in combat: when the Regenerating Shields condition applies).",
+      "RegenMessage": "Shields regenerate {amount} → {value}/{max}."
     },
     "Heat": {
       "AlreadyCool": "{name} has no heat to vent.",
@@ -42,22 +71,56 @@
       "Vented": "Vents {name}."
     },
     "Language": {
-      "GalacticCommon": "Galactic Common", "Asari": "Asári", "Batarian": "Batarian", "Binary": "Binary (Synthetic)",
-      "Collector": "Tch'tk (Collector)", "Drell": "Drell", "Elcor": "Elcor", "Hanar": "Hanar (Bioluminescent)",
-      "Kett": "Kett", "Khelish": "Khelish (Quarian)", "Krogan": "Krogan", "Prothean": "Prothean", "Salarian": "Salarian",
-      "Shelesh": "Shelesh (Angara)", "Turian": "Turian", "Volus": "Volus", "Vorcha": "Vorcha", "Yahg": "Yahg"
+      "GalacticCommon": "Galactic Common",
+      "Asari": "Asári",
+      "Batarian": "Batarian",
+      "Binary": "Binary (Synthetic)",
+      "Collector": "Tch'tk (Collector)",
+      "Drell": "Drell",
+      "Elcor": "Elcor",
+      "Hanar": "Hanar (Bioluminescent)",
+      "Kett": "Kett",
+      "Khelish": "Khelish (Quarian)",
+      "Krogan": "Krogan",
+      "Prothean": "Prothean",
+      "Salarian": "Salarian",
+      "Shelesh": "Shelesh (Angara)",
+      "Turian": "Turian",
+      "Volus": "Volus",
+      "Vorcha": "Vorcha",
+      "Yahg": "Yahg"
     },
     "Power": {
-      "Method": { "AtWill": "Combat / At-Will", "Innate": "Innate", "Biotic": "Biotic Power Slots", "Sentinel": "Sentinel Power Slots", "Tech": "Tech Points" },
-      "Progression": {
-        "Adept": "Adept", "Vanguard": "Vanguard", "Explorer": "Explorer", "Sentinel": "Sentinel",
-        "Engineer": "Engineer", "Musician": "Musician", "Infiltrator": "Infiltrator", "Tracker": "Tracker"
+      "Method": {
+        "AtWill": "Combat / At-Will",
+        "Innate": "Innate",
+        "Biotic": "Biotic Power Slots",
+        "Sentinel": "Sentinel Power Slots",
+        "Tech": "Tech Points"
       },
-      "Type": { "Biotic": "Biotic", "Tech": "Tech", "Combat": "Combat" }
+      "Progression": {
+        "Adept": "Adept",
+        "Vanguard": "Vanguard",
+        "Explorer": "Explorer",
+        "Sentinel": "Sentinel",
+        "Engineer": "Engineer",
+        "Musician": "Musician",
+        "Infiltrator": "Infiltrator",
+        "Tracker": "Tracker"
+      },
+      "Type": {
+        "Biotic": "Biotic",
+        "Tech": "Tech",
+        "Combat": "Combat"
+      }
     },
     "Primed": {
-      "Cold": "Primed (Cold)", "Fire": "Primed (Fire)", "Force": "Primed (Force)",
-      "Lightning": "Primed (Lightning)", "Necrotic": "Primed (Necrotic)", "Radiant": "Primed (Radiant)",
+      "Cold": "Primed (Cold)",
+      "Fire": "Primed (Fire)",
+      "Force": "Primed (Force)",
+      "Lightning": "Primed (Lightning)",
+      "Necrotic": "Primed (Necrotic)",
+      "Radiant": "Primed (Radiant)",
       "Area": "Each creature within {radius} m, including the target:",
       "Level": "primer level {level}",
       "Detonation": "{name} detonates!",
@@ -73,26 +136,89 @@
       }
     },
     "Property": {
-      "Arc": "Arc", "BurstFire": "Burst Fire", "DoubleTap": "Double Tap", "HipFire": "Hip Fire", "Recoil": "Recoil",
-      "Silent": "Silent", "Vented": "Vented", "Unique": "Unique", "BypassShields": "Bypasses Shields",
-      "BypassBarrier": "Bypasses Barrier", "Detonates": "Detonates", "Primes": "Primes"
+      "Arc": "Arc",
+      "BurstFire": "Burst Fire",
+      "DoubleTap": "Double Tap",
+      "HipFire": "Hip Fire",
+      "Recoil": "Recoil",
+      "Silent": "Silent",
+      "Vented": "Vented",
+      "Unique": "Unique",
+      "BypassShields": "Bypasses Shields",
+      "BypassBarrier": "Bypasses Barrier",
+      "Detonates": "Detonates",
+      "Primes": "Primes"
     },
     "Settings": {
-      "Primers": { "Name": "Primers & Detonators", "Hint": "Automatically prime targets and detonate primed conditions when damage from a priming / detonating power or weapon is applied. Optional rule in the Player's Manual." },
-      "DefenseSummary": { "Name": "Defense summary in chat", "Hint": "Whisper a short note to the owners when barrier, tech armor or shields absorb damage." },
-      "CoolWeapons": { "Name": "Reset weapon heat on long rest", "Hint": "Table rule: weapons cool down fully on a long rest without spending thermal clips." }
+      "Primers": {
+        "Name": "Primers & Detonators",
+        "Hint": "Automatically prime targets and detonate primed conditions when damage from a priming / detonating power or weapon is applied. Optional rule in the Player's Manual."
+      },
+      "DefenseSummary": {
+        "Name": "Defense summary in chat",
+        "Hint": "Whisper a short note to the owners when barrier, tech armor or shields absorb damage."
+      },
+      "CoolWeapons": {
+        "Name": "Reset weapon heat on long rest",
+        "Hint": "Table rule: weapons cool down fully on a long rest without spending thermal clips."
+      }
     },
-    "Skill": { "Electronics": "Electronics", "Engineering": "Engineering", "Science": "Science", "VehicleHandling": "Vehicle Handling" },
-    "Source": { "PlayersManual": "ME5e Player's Manual", "Homebrew": "ME5e Homebrew (n7.world)" },
-    "Status": { "Barrier": "Barrier Active", "ShieldRegen": "Regenerating Shields (took cover / dodged / hid / disengaged)" },
+    "Skill": {
+      "Electronics": "Electronics",
+      "Engineering": "Engineering",
+      "Science": "Science",
+      "VehicleHandling": "Vehicle Handling"
+    },
+    "Source": {
+      "PlayersManual": "ME5e Player's Manual",
+      "Homebrew": "ME5e Homebrew (n7.world)"
+    },
+    "Status": {
+      "Barrier": "Barrier Active",
+      "ShieldRegen": "Regenerating Shields (took cover / dodged / hid / disengaged)"
+    },
     "Tech": {
-      "Points": "Tech Points", "PointsHint": "Spend tech points equal to a power's level to cast it. Recovers on a long rest.",
-      "Limit": "Tech point limit (max points per power)", "LevelLabel": "{level} Tech Points"
+      "Points": "Tech Points",
+      "PointsHint": "Spend tech points equal to a power's level to cast it. Recovers on a long rest.",
+      "Limit": "Tech point limit (max points per power)",
+      "LevelLabel": "{level} Tech Points"
     },
-    "Tool": { "Kits": "Kits", "Starship": "Starship Systems" },
+    "Tool": {
+      "Kits": "Kits",
+      "Starship": "Starship Systems"
+    },
     "Weapon": {
-      "Prof": { "AssaultRifle": "Assault Rifles", "HeavyPistol": "Heavy Pistols", "Shotgun": "Shotguns", "SMG": "SMGs", "SniperRifle": "Sniper Rifles", "Melee": "Melee Weapons", "HeavyWeapon": "Heavy Weapons" },
-      "Type": { "AssaultRifle": "Assault Rifle", "HeavyPistol": "Heavy Pistol", "Shotgun": "Shotgun", "SMG": "SMG", "SniperRifle": "Sniper Rifle", "Melee": "Melee Weapon", "HeavyWeapon": "Heavy Weapon" }
+      "Prof": {
+        "AssaultRifle": "Assault Rifles",
+        "HeavyPistol": "Heavy Pistols",
+        "Shotgun": "Shotguns",
+        "SMG": "SMGs",
+        "SniperRifle": "Sniper Rifles",
+        "Melee": "Melee Weapons",
+        "HeavyWeapon": "Heavy Weapons"
+      },
+      "Type": {
+        "AssaultRifle": "Assault Rifle",
+        "HeavyPistol": "Heavy Pistol",
+        "Shotgun": "Shotgun",
+        "SMG": "SMG",
+        "SniperRifle": "Sniper Rifle",
+        "Melee": "Melee Weapon",
+        "HeavyWeapon": "Heavy Weapon"
+      }
+    },
+    "Barrier": {
+      "Title": "Barrier — {name}",
+      "Prompt": "<strong>{name}</strong> is about to take <strong>{damage}</strong> damage. Barrier has <strong>{ticks}</strong> tick(s); each tick reduces damage by <strong>{formula}</strong>.",
+      "Ticks": "Ticks to spend",
+      "OneTick": "Spend 1 barrier tick to reduce this damage?",
+      "Use": "Use Barrier",
+      "Skip": "Don't use",
+      "RollFlavor": "Barrier — {ticks} tick(s)",
+      "RollHint": "Roll the barrier reduction for one tick"
+    },
+    "Migration": {
+      "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x."
     }
   }
 }

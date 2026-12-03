@@ -116,7 +116,7 @@ export function applyConfig(DND5E) {
     ele: { label: "ME5E.Skill.Electronics", ability: "int", fullKey: "electronics", icon: "icons/tools/scribal/lens-blue.webp" },
     eng: { label: "ME5E.Skill.Engineering", ability: "int", fullKey: "engineering", icon: "icons/tools/smithing/hammer-sledge-steel-grey.webp" },
     sci: { label: "ME5E.Skill.Science", ability: "int", fullKey: "science", icon: "icons/tools/laboratory/vials-blue-pink.webp" },
-    veh: { label: "ME5E.Skill.VehicleHandling", ability: "dex", fullKey: "vehicleHandling", icon: "icons/tools/navigation/steering-wheel.webp" }
+    veh: { label: "ME5E.Skill.VehicleHandling", ability: "dex", fullKey: "vehicleHandling", icon: "icons/tools/navigation/compass-plain-blue.webp" }
   });
   for ( const skill of Object.values(DND5E.skills) ) delete skill.reference;
 

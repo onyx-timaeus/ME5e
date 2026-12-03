@@ -33,7 +33,40 @@ system:
     level: 7
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: BDSj45N8OV4eXtmY
+    name: Tactical Barrier
+    img: icons/sundries/documents/document-sealed-signatures-red.webp
+    changes:
+      - key: system.me5e.barrier.tactical
+        mode: 5
+        value: 'true'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!otwC6hvsPLjeKnUW.BDSj45N8OV4eXtmY'
 folder: null
 sort: 0
 ownership:

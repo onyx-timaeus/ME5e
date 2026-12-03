@@ -160,7 +160,7 @@ export default class ItemGrantAdvancement extends Advancement {
     const updates = {};
     for ( const item of data.items ?? [] ) {
       this.actor.updateSource({ items: [item] });
-      updates[item._id] = item.flags.me5e.sourceId;
+      updates[item._id] = item.flags.dnd5e.sourceId;
     }
     this.updateSource({
       "value.ability": data.ability,

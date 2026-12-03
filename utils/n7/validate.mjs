@@ -160,7 +160,7 @@ section("Player's Manual mechanics are implemented", () => {
     ["Powers that bypass shields", /bypassShields/],
     ["Shield regeneration in combat (Dodge/Hide/Disengage/full cover, no damage)", /onCombatTurnChange/],
     ["Shields regenerate after combat and on rests", /onDeleteCombat[\s\S]*onPreRestCompleted|onPreRestCompleted[\s\S]*onDeleteCombat/],
-    ["Barrier: 1 tick per damage instance, reduce by 1d8", /Barrier[\s\S]*evaluateSync/],
+    ["Barrier: prompt per damage instance, 1 tick (Tactical: 0–N), reduce by dice×die (1d8, Heavy 2d8, Ultimate 3d8, Improved d10/d12)", /promptBarrier[\s\S]*barrier\.tactical/],
     ["Barrier uses / ticks scale with class level", /barrier-ticks/],
     ["Tech Armor absorbs first, (level + mod) × 2, overload", /tech-armor/],
     ["Tech points: cost = power level, limit, long rest", /TechPointSpellcasting/],

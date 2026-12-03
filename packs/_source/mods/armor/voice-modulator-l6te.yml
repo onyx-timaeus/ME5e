@@ -1,7 +1,7 @@
 _id: l6TeBj2He4PApDM4
 name: Voice Modulator
-type: loot
-img: icons/commodities/tech/circuit-board.webp
+type: equipment
+img: icons/commodities/tech/blueprint.webp
 system:
   description:
     value: >-
@@ -28,9 +28,62 @@ system:
   identified: true
   properties: []
   type:
-    value: gear
-    subtype: ''
-effects: []
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects:
+  - _id: NXafy4i3ryqYSWAk
+    name: Voice Modulator
+    img: icons/commodities/tech/blueprint.webp
+    changes:
+      - key: system.skills.per.bonuses.check
+        mode: 2
+        value: '+2'
+      - key: system.skills.itm.bonuses.check
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!l6TeBj2He4PApDM4.NXafy4i3ryqYSWAk'
 folder: null
 sort: 0
 ownership:

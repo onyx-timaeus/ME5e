@@ -158,7 +158,7 @@ export default class ConsumableData extends ItemDataModel.mixin(
    * @returns {number}
    */
   get proficiencyMultiplier() {
-    const isProficient = this.parent?.actor?.getFlag("me5e", "tavernBrawlerFeat");
+    const isProficient = this.parent?.actor?.getFlag("dnd5e", "tavernBrawlerFeat");
     return isProficient ? 1 : 0;
   }
 
@@ -319,7 +319,7 @@ export default class ConsumableData extends ItemDataModel.mixin(
   /** @inheritDoc */
   getRollData(...options) {
     const data = super.getRollData(...options);
-    const spellLevel = this.parent.getFlag("me5e", "spellLevel");
+    const spellLevel = this.parent.getFlag("dnd5e", "spellLevel");
     if ( spellLevel ) data.item.level = spellLevel.value ?? spellLevel.base;
     return data;
   }

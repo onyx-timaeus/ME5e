@@ -97,7 +97,7 @@ export default class Item5e extends SystemDocumentMixin(Item) {
     // Migrate backpack -> container.
     if ( data.type === "backpack" ) {
       data.type = "container";
-      foundry.utils.setProperty(data, "flags.me5e.persistSourceMigration", true);
+      foundry.utils.setProperty(data, "flags.dnd5e.persistSourceMigration", true);
     }
 
     /**
@@ -403,7 +403,7 @@ export default class Item5e extends SystemDocumentMixin(Item) {
    * @type {number}
    */
   get scalingIncrease() {
-    return this.system?.scalingIncrease ?? this.getFlag("me5e", "scaling") ?? 0;
+    return this.system?.scalingIncrease ?? this.getFlag("dnd5e", "scaling") ?? 0;
   }
 
   /* -------------------------------------------- */
@@ -1334,7 +1334,7 @@ export default class Item5e extends SystemDocumentMixin(Item) {
     }
 
     config = foundry.utils.mergeObject({
-      explanation: game.user.getFlag("me5e", "creation.scrollExplanation") ?? "reference",
+      explanation: game.user.getFlag("dnd5e", "creation.scrollExplanation") ?? "reference",
       level: spell.system.level,
       values
     }, config);
@@ -1343,16 +1343,16 @@ export default class Item5e extends SystemDocumentMixin(Item) {
       const result = await CreateScrollDialog.create(spell, config);
       if ( !result ) return;
       foundry.utils.mergeObject(config, result);
-      await game.user.setFlag("me5e", "creation.scrollExplanation", config.explanation);
+      await game.user.setFlag("dnd5e", "creation.scrollExplanation", config.explanation);
     }
 
     // Get spell data
     const itemData = (spell instanceof Item5e) ? spell.toObject() : spell;
     const flags = itemData.flags ?? {};
     if ( Number.isNumeric(config.level) ) {
-      flags.me5e ??= {};
-      flags.me5e.scaling = Math.max(0, config.level - spell.system.level);
-      flags.me5e.spellLevel = {
+      flags.dnd5e ??= {};
+      flags.dnd5e.scaling = Math.max(0, config.level - spell.system.level);
+      flags.dnd5e.spellLevel = {
         value: config.level,
         base: spell.system.level
       };
@@ -1457,7 +1457,7 @@ export default class Item5e extends SystemDocumentMixin(Item) {
     const values = {};
 
     config = foundry.utils.mergeObject({
-      explanation: game.user.getFlag("me5e", "creation.scrollExplanation") ?? "reference",
+      explanation: game.user.getFlag("dnd5e", "creation.scrollExplanation") ?? "reference",
       level: spell.system.level,
       values
     }, config);
@@ -1466,7 +1466,7 @@ export default class Item5e extends SystemDocumentMixin(Item) {
       const result = await CreateScrollDialog.create(spell, config);
       if ( !result ) return;
       foundry.utils.mergeObject(config, result);
-      await game.user.setFlag("me5e", "creation.scrollExplanation", config.explanation);
+      await game.user.setFlag("dnd5e", "creation.scrollExplanation", config.explanation);
     }
 
     /**

@@ -35,7 +35,7 @@ export default class AdvancementConfig extends FormApplication {
   /** @inheritDoc */
   static get defaultOptions() {
     return foundry.utils.mergeObject(super.defaultOptions, {
-      classes: ["me5e", "advancement", "dialog"],
+      classes: ["dnd5e", "advancement", "dialog"],
       template: "systems/me5e/templates/advancement/advancement-config.hbs",
       width: 400,
       height: "auto",

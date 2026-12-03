@@ -35,6 +35,9 @@ export function registerSettings() {
     hint: "ME5E.Settings.DefenseSummary.Hint",
     scope: "world", config: true, type: Boolean, default: true
   });
+  game.settings.register("me5e", "flagScopeMigration", {
+    scope: "world", config: false, type: Boolean, default: false
+  });
   game.settings.register("me5e", "coolWeaponsOnRest", {
     name: "ME5E.Settings.CoolWeapons.Name",
     hint: "ME5E.Settings.CoolWeapons.Hint",

@@ -196,7 +196,7 @@ export default class Award extends Application5e {
    */
   _saveDestinations(destinations) {
     const target = this.isPartyAward ? this.origin : game.user;
-    target.setFlag("me5e", "awardDestinations", destinations);
+    target.setFlag("dnd5e", "awardDestinations", destinations);
   }
 
   /* -------------------------------------------- */
@@ -385,7 +385,7 @@ export default class Award extends Application5e {
 
       // Otherwise show the UI with defaults
       else {
-        const savedDestinations = game.user.getFlag("me5e", "awardDestinations");
+        const savedDestinations = game.user.getFlag("dnd5e", "awardDestinations");
         const app = new Award({ award: { currency, xp, each, savedDestinations } });
         app.render({ force: true });
       }

@@ -42,6 +42,10 @@ flags:
     n7: exoskeleton
     species:
       - kett
+    naturalArmor:
+      base: 12
+      mod: con
+      unarmored: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

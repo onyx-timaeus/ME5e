@@ -330,9 +330,9 @@ export default class Advancement extends PseudoDocumentMixin(BaseAdvancementData
     return source.clone({
       _stats,
       _id: id ?? foundry.utils.randomID(),
-      "flags.me5e.sourceId": uuid,
-      "flags.me5e.advancementOrigin": advancementOrigin,
-      "flags.me5e.advancementRoot": this.item.getFlag("me5e", "advancementRoot") ?? advancementOrigin
+      "flags.dnd5e.sourceId": uuid,
+      "flags.dnd5e.advancementOrigin": advancementOrigin,
+      "flags.dnd5e.advancementRoot": this.item.getFlag("dnd5e", "advancementRoot") ?? advancementOrigin
     }, { keepId: true }).toObject();
   }
 

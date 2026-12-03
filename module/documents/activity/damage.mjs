@@ -51,7 +51,7 @@ export default class DamageActivity extends ActivityMixin(BaseDamageActivityData
 
   /** @override */
   async _triggerSubsequentActions(config, results) {
-    this.rollDamage({ event: config.event }, {}, { data: { "flags.me5e.originatingMessage": results.message?.id } });
+    this.rollDamage({ event: config.event }, {}, { data: { "flags.dnd5e.originatingMessage": results.message?.id } });
   }
 
   /* -------------------------------------------- */

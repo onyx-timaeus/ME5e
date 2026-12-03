@@ -12,10 +12,10 @@
  *          system.me5e.shields     { capacity, regen }
  *          system.me5e.set         armor set identifier (set bonuses as Active Effects)
  */
-import { computeArmor } from "./armor.mjs";
+import { bestArmorClass, computeArmor } from "./armor.mjs";
 import AttributesFields from "../data/actor/templates/attributes.mjs";
 
-const { NumberField, SchemaField, StringField } = foundry.data.fields;
+const { BooleanField, NumberField, SchemaField, StringField } = foundry.data.fields;
 
 /** Schema for the actor-side ME5e defenses. */
 function actorSchema() {
@@ -30,7 +30,13 @@ function actorSchema() {
     }),
     barrier: new SchemaField({
       value: int(0),
-      die: new StringField({ required: true, initial: "d8" })
+      // Per tick: `dice` × `die` + `bonus`. Class features change these with Active Effects
+      // (Heavy Barrier dice = 2, Ultimate Barrier dice = 3, Improved Barrier die = d10 / d12).
+      die: new StringField({ required: true, initial: "d8" }),
+      dice: int(1, { min: 1 }),
+      bonus: new NumberField({ required: true, nullable: false, integer: true, initial: 0 }),
+      // Tactical Barrier: choose how many ticks to spend (0+) instead of exactly one.
+      tactical: new BooleanField({ required: true, initial: false })
     }),
     techArmor: new SchemaField({
       value: int(0),
@@ -65,6 +71,9 @@ function extendActor(Base) {
     static defineSchema() {
       const schema = super.defineSchema();
       schema.me5e = actorSchema();
+      // New actors use piece-based ME5e armor class.
+      const calc = schema.attributes?.fields?.ac?.fields?.calc;
+      if ( calc ) calc.initial = "me5e";
       return schema;
     }
 
@@ -82,6 +91,9 @@ function extendActor(Base) {
       shields.value = Math.clamp(shields.value, 0, shields.max);
       shields.pct = shields.max ? Math.round((shields.value / shields.max) * 100) : 0;
       me5e.techArmor.value = Math.min(me5e.techArmor.value, Math.max(me5e.techArmor.max, me5e.techArmor.value));
+      const b = me5e.barrier;
+      b.die = /^d\d+$/.test(b.die) ? b.die : "d8";
+      b.formula = `${b.dice}${b.die}${b.bonus ? ` + ${b.bonus}` : ""}`;
     }
   };
 }
@@ -121,13 +133,19 @@ export function registerDataModels() {
   const prepareArmorClass = AttributesFields.prepareArmorClass;
   AttributesFields.prepareArmorClass = function(rollData) {
     const ac = this.attributes.ac;
+    // dnd5e's "default" calc reads armor.value, which ME5e armor pieces don't use → treat it as ME5e armor.
+    if ( this.me5e && (ac.calc === "default") ) ac.calc = "me5e";
+    let best;
     if ( this.me5e ) {
       const armor = this.me5e.armor = computeArmor(this.parent);
-      ac.me5e = armor.ac + armor.dex;
+      best = bestArmorClass(this.parent, armor);
+      // Highest of worn armor and natural-armor alternatives, plus conditional bonuses (formula: 10 + @…me5e).
+      ac.me5e = best.value - 10 + best.bonus;
     }
     prepareArmorClass.call(this, rollData);
     if ( (ac.calc === "me5e") && this.me5e ) {
       ac.dex = this.me5e.armor.dex;
+      if ( best?.source ) ac.label = best.source;
       const warn = game.i18n.localize("DND5E.WarnMultipleArmor");
       this.parent._preparationWarnings = this.parent._preparationWarnings.filter(w => w.message !== warn);
     }

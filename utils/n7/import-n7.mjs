@@ -43,7 +43,7 @@ const IMG = {
   explorer: "icons/tools/navigation/map-chart-tan.webp",
   infiltrator: "icons/magic/perception/silhouette-stealth-shadow.webp",
   musician: "icons/tools/instruments/harp-yellow-teal.webp",
-  sentinel: "icons/equipment/shield/heater-steel-boss-blue.webp",
+  sentinel: "icons/equipment/shield/heater-crystal-blue.webp",
   soldier: "icons/weapons/guns/rifle-brown.webp",
   tracker: "icons/creatures/mammals/wolf-howl-moon-black.webp",
   vanguard: "icons/magic/movement/trail-streak-impact-blue.webp",
@@ -54,15 +54,15 @@ const IMG = {
   tech: "icons/magic/lightning/bolt-strike-blue.webp",
   combat: "icons/skills/ranged/target-bullseye-arrow-blue.webp",
   feat: "icons/sundries/books/book-red-exclamation.webp",
-  background: "icons/environment/settlement/city-street.webp",
+  background: "icons/environment/settlement/city-night.webp",
   weapon: "icons/weapons/guns/gun-pistol-flintlock-metal.webp",
-  melee: "icons/weapons/swords/sword-guard-steel-blue.webp",
+  melee: "icons/weapons/swords/greatsword-crossguard-blue.webp",
   armor: { head: "icons/equipment/head/helm-barbute-steel.webp", chest: "icons/equipment/chest/breastplate-banded-steel.webp",
-    arms: "icons/equipment/hand/gauntlet-armored-steel.webp", legs: "icons/equipment/feet/boots-armored-steel.webp",
-    body: "icons/equipment/chest/breastplate-layered-steel-blue.webp" },
-  mod: "icons/commodities/tech/circuit-board.webp",
+    arms: "icons/equipment/hand/gauntlet-armored-grey.webp", legs: "icons/equipment/feet/boots-armored-steel.webp",
+    body: "icons/equipment/chest/breastplate-banded-blue.webp" },
+  mod: "icons/commodities/tech/blueprint.webp",
   gear: "icons/commodities/tech/cog-brass.webp",
-  clip: "icons/commodities/tech/power-cell.webp",
+  clip: "icons/commodities/tech/cylinder-blue.webp",
   grenade: "icons/weapons/thrown/grenade-round.webp",
   medigel: "icons/consumables/potions/vial-cork-empty.webp",
   rules: "icons/sundries/books/book-embossed-blue.webp"
@@ -121,6 +121,39 @@ const featureActivation = type => ({ action: "action", "bonus-action": "bonus", 
 const featureIds = {};
 
 /**
+ * Natural-armor alternatives and conditional AC bonuses, read by the ME5e AC calc (module/me5e/armor.mjs).
+ * @param {object[]} mechanics
+ * @param {string} html  Feature text: species natural armor competes with worn armor, class versions need no armor.
+ * @returns {object}     Flags to merge into `flags.me5e`.
+ */
+function acFlags(mechanics=[], html="") {
+  const out = {};
+  for ( const m of mechanics ) {
+    if ( m.type === "natural-armor" ) {
+      const competes = /would leave you with a lower AC/i.test(text(html));
+      out.naturalArmor = { base: m.base ?? 10, mod: m.mod ?? null, unarmored: !competes };
+    } else if ( (m.type === "ac") && (m.condition || m.limit) ) {
+      out.acBonus = {
+        flat: m.bonus?.type === "flat" ? m.bonus.value : 0,
+        mod: m.bonus?.type === "mod" ? m.bonus.value : null,
+        armor: Array.isArray(m.limit) ? m.limit[0] : null,
+        barrier: m.condition === "barrier-active"
+      };
+    }
+  }
+  return out;
+}
+
+/** Class features that change how barrier ticks work (Active Effects on `system.me5e.barrier`). */
+const BARRIER_EFFECTS = {
+  "heavy-barrier": [{ key: "system.me5e.barrier.dice", mode: 4, value: "2" }],
+  "ultimate-barrier": [{ key: "system.me5e.barrier.dice", mode: 4, value: "3" }],
+  "improved-barrier-1": [{ key: "system.me5e.barrier.die", mode: 5, value: "d10", priority: 20 }],
+  "improved-barrier-2": [{ key: "system.me5e.barrier.die", mode: 5, value: "d12", priority: 30 }],
+  "tactical-barrier": [{ key: "system.me5e.barrier.tactical", mode: 5, value: "true" }]
+};
+
+/**
  * Convert a class or subclass feature.
  * @param {object} f
  * @returns {object}
@@ -145,7 +178,13 @@ function convertFeature(f) {
       name: "Raise Barrier", activation: "bonus", condition: "or action",
       consume: [{ type: "itemUses", target: "", value: "1", scaling: {} }]
     });
+    // Manual roll of one tick's damage reduction (incoming damage also prompts automatically).
+    const t = activity("utility", `${f.id}-tick`, {
+      name: "Barrier Tick", activation: "special", condition: "when you take damage", sort: 1, spellSlot: false,
+      extra: { roll: { formula: "@me5e.barrier.formula", name: "Barrier reduction", prompt: false, visible: true } }
+    });
     activities[a._id] = a;
+    activities[t._id] = t;
   } else if ( f.id === "tech-armor" ) {
     itemUses = { max: "2", spent: 0, recovery: [{ period: "lr", type: "recoverAll" }] };
     const a = activity("utility", f.id, {
@@ -173,11 +212,12 @@ function convertFeature(f) {
 
   // Simple passive mechanics as Active Effects.
   effects = traitEffects(_id, f.name, mechanics);
+  if ( BARRIER_EFFECTS[f.id] ) effects.push(effect(_id, "barrier", { name: f.name, img: IMG.feature, changes: BARRIER_EFFECTS[f.id], transfer: true }));
 
   const requirements = subclass ? `${subclass.name} ${f.level}` : `${klass?.name ?? capital(f.klass)} ${f.level}`;
   const doc = item({
     _id, name: f.name, type: "feat", img: IMG.feature, effects,
-    flags: { me5e: { n7: f.id } },
+    flags: { me5e: { n7: f.id, ...acFlags(mechanics, f.html) } },
     system: {
       description: { value: cleanHTML(f.html), chat: "" },
       source: source(!!(subclass?.author || klass?.homebrew), subclass?.author ?? klass?.author),
@@ -226,7 +266,8 @@ function traitEffects(itemId, name, mechanics=[]) {
         }
         break;
       case "ac":
-        if ( m.bonus?.type === "flat" ) changes.push({ key: "system.attributes.ac.bonus", mode: ADD, value: `+${m.bonus.value}` });
+        // Conditional bonuses (armor type, active barrier) are evaluated by the ME5e AC calc via `acFlags`.
+        if ( (m.bonus?.type === "flat") && !m.condition && !m.limit ) changes.push({ key: "system.attributes.ac.bonus", mode: ADD, value: `+${m.bonus.value}` });
         break;
       case "hp":
         if ( m.bonus?.type === "level" ) changes.push({ key: "system.attributes.hp.bonuses.level", mode: ADD, value: String(m.bonus.multiplier ?? 1) });
@@ -487,7 +528,7 @@ function convertWeapon(w) {
       description: { value: html, chat: "" },
       source: source(), identifier: w.id,
       quantity: 1, weight: { value: kilograms(w.weight ?? 0), units: "kg" },
-      price: { value: w.cost ?? 0, denomination: "cr" },
+      price: { value: Number.isFinite(Number(w.cost)) ? Number(w.cost) : 0, denomination: "cr" },
       rarity: RARITY[w.rarity] ?? "common",
       type: { value: type, baseItem: "" },
       damage: {
@@ -527,7 +568,7 @@ function convertArmor(a) {
     system: {
       description: { value: html, chat: "" },
       source: source(), identifier: a.id, quantity: 1, weight: { value: 0, units: "kg" },
-      price: { value: a.cost ?? 0, denomination: "cr" }, rarity: RARITY[a.rarity] ?? "common",
+      price: { value: Number.isFinite(Number(a.cost)) ? Number(a.cost) : 0, denomination: "cr" }, rarity: RARITY[a.rarity] ?? "common",
       type: { value: a.type, baseItem: "" },
       armor: { value: null, dex: null, magicalBonus: null },
       equipped: false, identified: true, attunement: "", proficient: null, properties: [],
@@ -550,7 +591,7 @@ function convertGearEntry(g, parent=null) {
   const mech = (g.mechanics ?? [])[0];
   const common = {
     description: { value: html, chat: "" }, source: source(), identifier: g.id, quantity: 1,
-    weight: { value: kilograms(g.weight ?? 0), units: "kg" }, price: { value: g.cost ?? 0, denomination: "cr" },
+    weight: { value: kilograms(g.weight ?? 0), units: "kg" }, price: { value: Number.isFinite(Number(g.cost)) ? Number(g.cost) : 0, denomination: "cr" },
     rarity: RARITY[g.rarity ?? parent?.rarity] ?? "common", identified: true, properties: []
   };
   let doc;
@@ -558,15 +599,23 @@ function convertGearEntry(g, parent=null) {
     const activities = {};
     if ( type === "grenade" && mech ) {
       const dmg = (mech.damage ?? []).map(d => damagePart(d));
-      const dc = Number(text(html).match(/DC (\d+)/)?.[1] ?? 12);
-      const save = text(html).match(/DC \d+ (\w+) saving/)?.[1]?.toLowerCase();
+      const dc = Number(mech.dc?.base ?? text(html).match(/DC (\d+)/)?.[1] ?? 12);
+      const save = mech.dc?.save ?? text(html).match(/DC \d+ (\w+) saving/)?.[1]?.toLowerCase();
+      const aoe = mech.range?.aoe;
       const a = activity("save", g.id, {
         name: "Throw", activation: "action", spellSlot: false,
         consume: [{ type: "itemUses", target: "", value: "1", scaling: {} }],
         extra: {
           damage: { onSave: "half", parts: dmg },
-          save: { ability: [ABILITY[save] ?? "dex"], dc: { calculation: "", formula: String(dc) } },
-          target: { prompt: true, override: false, template: { contiguous: false, units: "m" }, affects: { choice: false } }
+          save: { ability: [ABILITY[save] ?? save ?? "dex"], dc: { calculation: "", formula: String(dc) } },
+          range: mech.range?.short ? { value: String(metres(mech.range.short)), units: "m", special: "", override: true } : { override: false },
+          target: {
+            prompt: true, override: true,
+            template: aoe?.type
+              ? { type: TEMPLATE[aoe.type] ?? "sphere", size: String(metres(aoe.size)), count: "", units: "m", contiguous: false, stationary: false, width: "", height: "" }
+              : { contiguous: false, units: "m" },
+            affects: { type: "creature", count: "", choice: false, special: "" }
+          }
         }
       });
       activities[a._id] = a;
@@ -612,15 +661,120 @@ function convertMod(m) {
   if ( m.flavor ) html = `<p><em>${m.flavor}</em></p>${html}`;
   const where = [m.type === "armor" ? `Armor (${m.placement ?? "any"})` : `Weapon${m.availability ? ` (${[].concat(m.availability).join(", ")})` : ""}`];
   html += `<p><strong>Mod slot:</strong> ${where.join(", ")}</p>`;
+  const mechanics = m.mechanics ?? [];
+  const effects = [];
+  const activities = {};
+  const shields = { capacity: 0, regen: 0 };
+
+  if ( m.type === "armor" ) {
+    // Armor mods act on the wearer while the mod is equipped (installed).
+    const passive = traitEffects(_id, m.name, mechanics);
+    const extra = modActorChanges(mechanics, shields);
+    if ( passive.length ) passive[0].changes.push(...extra);
+    else if ( extra.length ) passive.push(effect(_id, "passive", { name: m.name, img: IMG.mod, changes: extra, transfer: true }));
+    effects.push(...passive);
+  } else {
+    // Weapon mods are installed onto one weapon through an enchantment.
+    const changes = modWeaponChanges(mechanics);
+    if ( changes.length ) {
+      const ench = effect(_id, "install", { name: `${m.name} (mod)`, img: IMG.mod, changes, transfer: true });
+      ench.type = "enchantment";
+      ench.disabled = true;
+      effects.push(ench);
+      const a = activity("enchant", `${m.id}-install`, {
+        name: "Install on Weapon", activation: "minute", activationValue: 10, spellSlot: false,
+        effects: [{ _id: ench._id, level: { min: null, max: null }, riders: { activity: [], effect: [], item: [] } }],
+        extra: {
+          enchant: { identifier: m.id },
+          restrictions: { allowMagical: true, categories: [], properties: [], type: "weapon" }
+        }
+      });
+      activities[a._id] = a;
+    }
+  }
+
   const doc = item({
-    _id, name: m.name, type: "loot", img: IMG.mod, flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.availability ?? null } } },
+    _id, name: m.name, type: "equipment", img: IMG.mod, effects,
+    flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.availability ?? null } } },
     system: {
       description: { value: html, chat: "" }, source: source(), identifier: m.id, quantity: 1,
-      weight: { value: 0, units: "kg" }, price: { value: m.cost ?? 0, denomination: "cr" },
-      rarity: RARITY[m.rarity] ?? "common", identified: true, properties: [], type: { value: "gear", subtype: "" }
+      weight: { value: 0, units: "kg" }, price: { value: Number.isFinite(Number(m.cost)) ? Number(m.cost) : 0, denomination: "cr" },
+      rarity: RARITY[m.rarity] ?? "common", identified: true, properties: [],
+      type: { value: "trinket", baseItem: "" }, armor: { value: null, dex: null, magicalBonus: null },
+      equipped: false, attunement: "", uses: { max: "", spent: 0, recovery: [] }, activities,
+      me5e: { placement: "", shields, set: "" }
     }
   });
   emit("mods", doc, m.type);
+}
+
+/**
+ * Wearer-level changes of armor mods beyond the shared trait mechanics.
+ * @param {object[]} mechanics
+ * @param {{capacity: number, regen: number}} shields  Filled with shield capacity / regen bonuses.
+ * @returns {object[]}
+ */
+function modActorChanges(mechanics, shields) {
+  const ADD = 2;
+  const changes = [];
+  for ( const m of mechanics ) {
+    switch ( m.type ) {
+      case "shields":
+        if ( m.capacity?.type === "flat" ) shields.capacity += m.capacity.value;
+        if ( m.regen?.type === "flat" ) shields.regen += m.regen.value;
+        break;
+      case "skill-check": {
+        const skill = SKILL[m.value];
+        if ( !skill ) break;
+        if ( m.effect?.type === "bonus" && (m.effect.bonus?.type === "flat") ) {
+          changes.push({ key: `system.skills.${skill}.bonuses.check`, mode: ADD, value: `+${m.effect.bonus.value}` });
+        } else if ( (m.effect?.type === "advantage") && !m.effect.note ) {
+          changes.push({ key: `system.skills.${skill}.roll.mode`, mode: ADD, value: "1" });
+        }
+        break;
+      }
+      case "attack-augment": {
+        if ( m.bonus?.type !== "flat" ) break;
+        const models = [].concat(m.attackLimit?.model ?? m.attackLimit?.models ?? []);
+        const keys = models.includes("power") ? ["spell"]
+          : (m.attackLimit?.type === "melee") ? ["mwak"] : (m.attackLimit?.type === "ranged") ? ["rwak"] : ["mwak", "rwak"];
+        for ( const k of keys ) {
+          if ( m.augmentTypes?.includes("hit") ) changes.push({ key: `system.bonuses.${k}.attack`, mode: ADD, value: `+${m.bonus.value}` });
+          if ( m.augmentTypes?.includes("damage") ) changes.push({ key: `system.bonuses.${k}.damage`, mode: ADD, value: `+${m.bonus.value}` });
+        }
+        break;
+      }
+      case "initiative":
+        if ( m.effect?.type === "advantage" ) changes.push({ key: "system.attributes.init.roll.mode", mode: ADD, value: "1" });
+        break;
+      default:
+        break;
+    }
+  }
+  return changes;
+}
+
+/**
+ * Enchantment changes a weapon mod applies to the weapon it is installed on.
+ * @param {object[]} mechanics
+ * @returns {object[]}
+ */
+function modWeaponChanges(mechanics) {
+  const ADD = 2;
+  const OVERRIDE = 5;
+  const changes = [];
+  for ( const m of mechanics ) {
+    if ( (m.type === "attack-augment") && (m.bonus?.type === "flat") ) {
+      if ( m.augmentTypes?.includes("hit") ) changes.push({ key: "activities[attack].attack.bonus", mode: ADD, value: `+ ${m.bonus.value}` });
+      if ( m.augmentTypes?.includes("damage") ) changes.push({ key: "system.damage.base.bonus", mode: ADD, value: `+ ${m.bonus.value}` });
+    } else if ( m.type === "adjust-weapon-props" ) {
+      for ( const p of m.add ?? [] ) if ( WEAPON_PROPERTY[p] ) changes.push({ key: "system.properties", mode: ADD, value: WEAPON_PROPERTY[p] });
+    } else if ( (m.type === "weapon-augment") && m.primes && !m.toggle ) {
+      changes.push({ key: "flags.me5e.primes", mode: OVERRIDE, value: m.primes });
+    }
+  }
+  if ( changes.length ) changes.push({ key: "name", mode: OVERRIDE, value: "{} (modded)" });
+  return changes;
 }
 
 /* -------------------------------------------- */
@@ -689,7 +843,7 @@ function convertTrait(t) {
   const advancement = [...proficiencyAdvancements(t.id, t.mechanics), ...asiAdvancement(t.id, t.mechanics)];
   const doc = item({
     _id, name: t.name, type: "feat", img: IMG.trait, effects: traitEffects(_id, t.name, t.mechanics),
-    flags: { me5e: { n7: t.id, species: t.species ?? [] } },
+    flags: { me5e: { n7: t.id, species: t.species ?? [], ...acFlags(t.mechanics, t.html) } },
     system: {
       description: { value: cleanHTML(t.html), chat: "" }, source: source(), identifier: t.id,
       requirements: (t.species ?? []).map(s => DATA.species.find(x => x.id === s)?.name ?? s).join(", "),

@@ -37,9 +37,16 @@ level, subclass level, ASIs and scale values (barrier uses & ticks, sneak attack
 - **Shields** absorb damage before hit points; melee weapon attacks, psychic/poison/bleed and powers marked
   *bypasses shields* skip them. In-combat regeneration via the *Regenerating Shields* status (Dodge / Hide /
   Disengage / full cover) if no damage is taken until your next turn; full regeneration after combat and on rests.
-- **Barrier**: using the Barrier feature grants your class's barrier ticks; each damage instance spends one tick
-  and is reduced by 1d8. **Tech Armor** absorbs first, (Sentinel level + mod) × 2, with an Overload activity.
-  Order: barrier → tech armor → shields → temp HP → HP. Resistances apply to what reaches hit points.
+- **Barrier**: using the Barrier feature grants your class's barrier ticks. When damage comes in you are asked
+  whether to spend a tick (Tactical Barrier: choose 0–N); each tick reduces the damage by `dice × die + bonus`
+  (1d8; Heavy Barrier 2d8, Ultimate Barrier 3d8, Improved Barrier d10/d12 — set by the class features' effects,
+  editable on `system.me5e.barrier`). **Tech Armor** absorbs next, (Sentinel level + mod) × 2, with an Overload
+  activity. Order: barrier → tech armor → shields → temp HP → HP. Resistances apply to what reaches hit points.
+- **Armor class**: piece-based ME5e armor (default for every actor), and the highest of worn armor and
+  natural-armor alternatives counts (Natural Armor, Thick Hide, Chitinous Exoskeleton …; Nanite Armor only
+  without armor or shield). Conditional bonuses: Void Body (+Wis in light armor), Improved Barrier (+2 while up).
+- **Mods** are equippable: armor mods apply their effects (resistances, AC, shields, skills, senses …) while
+  equipped; weapon mods have an *Install on Weapon* enchantment (attack / damage bonus, properties, priming).
 - **Powercasting**: biotic power slots (Adept / Vanguard / Explorer tables, multiclass Adept table), Sentinel slots
   (single level, short rest), **tech points** (cost = power level, tech point limit, Engineer multiclass table).
 - **Primers & Detonators**: six primed types with level-scaled detonation cards; Lifted = primed (force),
@@ -50,7 +57,7 @@ level, subclass level, ASIs and scale values (barrier uses & ticks, sneak attack
 - ME5e skills, tools, weapon types & properties, conditions (Frozen, Lifted, Primed, Targeting, Indoctrinated),
   credits, metres (5 ft = 2 m), 2014 rules baseline.
 
-Rules that stay as text (no automation): starship combat, vehicles, mod slotting, armor set bonuses, consumable
+Rules that stay as text (no automation): starship combat, vehicles, mod slot limits, conditional mod riders, armor set bonuses, consumable
 capacities, power advanced options (listed on each power) and feature riders described only in prose.
 
 ## Develop

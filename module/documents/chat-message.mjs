@@ -82,16 +82,16 @@ export default class ChatMessage5e extends ChatMessage {
   /** @inheritDoc */
   static migrateData(source) {
     source = super.migrateData(source);
-    if ( foundry.utils.hasProperty(source, "flags.me5e.itemData") ) {
-      foundry.utils.setProperty(source, "flags.me5e.item.data", source.flags.me5e.itemData);
-      delete source.flags.me5e.itemData;
+    if ( foundry.utils.hasProperty(source, "flags.dnd5e.itemData") ) {
+      foundry.utils.setProperty(source, "flags.dnd5e.item.data", source.flags.dnd5e.itemData);
+      delete source.flags.dnd5e.itemData;
     }
-    if ( foundry.utils.hasProperty(source, "flags.me5e.use") ) {
-      const use = source.flags.me5e.use;
-      if ( source.type !== "usage" ) foundry.utils.setProperty(source, "flags.me5e.messageType", "usage");
-      if ( use.type ) foundry.utils.setProperty(source, "flags.me5e.item.type", use.type);
-      if ( use.itemId ) foundry.utils.setProperty(source, "flags.me5e.item.id", use.itemId);
-      if ( use.itemUuid ) foundry.utils.setProperty(source, "flags.me5e.item.uuid", use.itemUuid);
+    if ( foundry.utils.hasProperty(source, "flags.dnd5e.use") ) {
+      const use = source.flags.dnd5e.use;
+      if ( source.type !== "usage" ) foundry.utils.setProperty(source, "flags.dnd5e.messageType", "usage");
+      if ( use.type ) foundry.utils.setProperty(source, "flags.dnd5e.item.type", use.type);
+      if ( use.itemId ) foundry.utils.setProperty(source, "flags.dnd5e.item.id", use.itemId);
+      if ( use.itemUuid ) foundry.utils.setProperty(source, "flags.dnd5e.item.uuid", use.itemUuid);
     }
     return source;
   }
@@ -104,8 +104,8 @@ export default class ChatMessage5e extends ChatMessage {
   prepareData() {
     super.prepareData();
     if ( !this.flags.dnd5e?.item?.data && this.flags.dnd5e?.item?.id ) {
-      const itemData = this.system.deltas?.deleted?.find(i => i._id === this.flags.me5e.item.id);
-      if ( itemData ) Object.defineProperty(this.flags.me5e.item, "data", { value: itemData });
+      const itemData = this.system.deltas?.deleted?.find(i => i._id === this.flags.dnd5e.item.id);
+      if ( itemData ) Object.defineProperty(this.flags.dnd5e.item, "data", { value: itemData });
     }
     dnd5e.registry.messages.track(this);
   }
@@ -237,8 +237,8 @@ export default class ChatMessage5e extends ChatMessage {
       const total = totals[index];
       if ( !total ) continue;
       // Only attack rolls and death saves can crit or fumble.
-      const canCrit = ["attack", "death"].includes(this.getFlag("me5e", "roll.type"));
-      const isAttack = this.getFlag("me5e", "roll.type") === "attack";
+      const canCrit = ["attack", "death"].includes(this.getFlag("dnd5e", "roll.type"));
+      const isAttack = this.getFlag("dnd5e", "roll.type") === "attack";
       const showResult = isAttack ? displayAttackResult : displayChallenge;
       if ( d.options.target && showResult ) {
         if ( d20Roll.isSuccess || forceSuccess ) total.classList.add("success");
@@ -337,7 +337,7 @@ export default class ChatMessage5e extends ChatMessage {
     });
 
     // Enriched roll flavor
-    const roll = this.getFlag("me5e", "roll");
+    const roll = this.getFlag("dnd5e", "roll");
     const item = this.getAssociatedItem();
     const activity = this.getAssociatedActivity();
     if ( this.isContentVisible && item && roll ) {
@@ -443,7 +443,7 @@ export default class ChatMessage5e extends ChatMessage {
     const isVisible = game.user.isGM || (visibility !== "none");
     if ( !isVisible ) return;
 
-    const targets = this.getFlag("me5e", "targets");
+    const targets = this.getFlag("dnd5e", "targets");
     if ( !targets?.length ) return;
     const tray = document.createElement("div");
     tray.innerHTML = `
@@ -551,7 +551,7 @@ export default class ChatMessage5e extends ChatMessage {
     `;
     html.querySelector(".message-content").appendChild(roll);
 
-    const damageOnSave = this.getFlag("me5e", "roll.damageOnSave");
+    const damageOnSave = this.getFlag("dnd5e", "roll.damageOnSave");
     if ( damageOnSave ) {
       const p = document.createElement("p");
       p.classList.add("supplement");
@@ -636,7 +636,7 @@ export default class ChatMessage5e extends ChatMessage {
    */
   _enrichSaveTooltip(html) {
     const actor = this.getAssociatedActor();
-    const roll = this.getFlag("me5e", "roll");
+    const roll = this.getFlag("dnd5e", "roll");
     if ( !actor?.system.isNPC || (roll?.type !== "save") || this.rolls.some(r => r.isSuccess) ) return;
 
     const content = document.createElement("div");
@@ -958,9 +958,9 @@ export default class ChatMessage5e extends ChatMessage {
    * @returns {Activity|void}
    */
   getAssociatedActivity() {
-    const activity = fromUuidSync(this.getFlag("me5e", "activity.uuid"), { strict: false });
+    const activity = fromUuidSync(this.getFlag("dnd5e", "activity.uuid"), { strict: false });
     if ( activity ) return activity;
-    return this.getAssociatedItem()?.system.activities?.get(this.getFlag("me5e", "activity.id"));
+    return this.getAssociatedItem()?.system.activities?.get(this.getFlag("dnd5e", "activity.id"));
   }
 
   /* -------------------------------------------- */
@@ -985,11 +985,11 @@ export default class ChatMessage5e extends ChatMessage {
    * @returns {Item5e|void}
    */
   getAssociatedItem() {
-    const item = fromUuidSync(this.getFlag("me5e", "item.uuid"), { strict: false });
+    const item = fromUuidSync(this.getFlag("dnd5e", "item.uuid"), { strict: false });
     if ( item ) return item;
     const actor = this.getAssociatedActor();
     if ( !actor ) return;
-    const storedData = this.getFlag("me5e", "item.data") ?? this.getOriginatingMessage().getFlag("me5e", "item.data");
+    const storedData = this.getFlag("dnd5e", "item.data") ?? this.getOriginatingMessage().getFlag("dnd5e", "item.data");
     if ( storedData ) return new Item.implementation(storedData, { parent: actor });
   }
 
@@ -1012,6 +1012,6 @@ export default class ChatMessage5e extends ChatMessage {
    * @type {ChatMessage5e}
    */
   getOriginatingMessage() {
-    return game.messages.get(this.getFlag("me5e", "originatingMessage")) ?? this;
+    return game.messages.get(this.getFlag("dnd5e", "originatingMessage")) ?? this;
   }
 }

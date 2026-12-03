@@ -134,7 +134,7 @@ system:
       _id: C6k6oWpjYevGcz0p
       type: utility
       name: Reload
-      img: icons/commodities/tech/power-cell.webp
+      img: icons/commodities/tech/cylinder-blue.webp
       sort: 2
       activation:
         type: action

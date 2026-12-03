@@ -70,12 +70,15 @@ system:
         override: false
       target:
         prompt: true
-        override: false
+        override: true
         template:
           contiguous: false
           units: m
         affects:
+          type: creature
+          count: ''
           choice: false
+          special: ''
       uses:
         spent: 0
         recovery: []

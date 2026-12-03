@@ -191,7 +191,7 @@ export async function migrateWorld({ bypassVersionCheck=false }={}) {
   if ( legacyFolder ) legacyFolder.update({ name: "D&D Legacy Content" });
 
   // Set the migration as complete
-  game.settings.set("me5e", "systemMigrationVersion", game.system.version);
+  game.settings.set("me5e", "systemMigrationVersion", game.system.flags.engineVersion ?? game.system.version); // ME5e: engine version
   progress.element?.classList.add(hasErrors ? "warning" : "success");
   progress.update({ message: "MIGRATION.5eComplete", format: { version }, pct: 1 });
 }
@@ -566,11 +566,11 @@ export function migrateItemData(item, itemData, migrationData, flags={}) {
 
   // Migrate embedded effects
   if ( itemData.effects ) {
-    const riders = foundry.utils.getProperty(itemData, "flags.me5e.riders.effect");
-    if ( riders?.length ) updateData["flags.me5e.riders.effect"] = riders;
+    const riders = foundry.utils.getProperty(itemData, "flags.dnd5e.riders.effect");
+    if ( riders?.length ) updateData["flags.dnd5e.riders.effect"] = riders;
     const effects = migrateEffects(itemData, migrationData, updateData, flags);
-    if ( riders?.length === updateData["flags.me5e.riders.effect"]?.length ) {
-      delete updateData["flags.me5e.riders.effect"];
+    if ( riders?.length === updateData["flags.dnd5e.riders.effect"]?.length ) {
+      delete updateData["flags.dnd5e.riders.effect"];
     }
     if ( effects.length > 0 ) updateData.effects = effects;
   }
@@ -590,13 +590,13 @@ export function migrateItemData(item, itemData, migrationData, flags={}) {
   }
 
   // Migrate properties
-  const migratedProperties = foundry.utils.getProperty(itemData, "flags.me5e.migratedProperties");
+  const migratedProperties = foundry.utils.getProperty(itemData, "flags.dnd5e.migratedProperties");
   if ( migratedProperties?.length ) {
     flags.persistSourceMigration = true;
     const properties = new Set(foundry.utils.getProperty(itemData, "system.properties") ?? [])
       .union(new Set(migratedProperties));
     updateData["system.properties"] = Array.from(properties);
-    updateData["flags.me5e.-=migratedProperties"] = null;
+    updateData["flags.dnd5e.-=migratedProperties"] = null;
   }
 
   // Migrate gear property
@@ -615,13 +615,13 @@ export function migrateItemData(item, itemData, migrationData, flags={}) {
   if ( (itemData.type === "spell") && !itemData.system?.sourceItem && flags.actorData?.items ) {
     // Try to identify the granting item from advancement or cast-activity flags.
     let grantingItemData;
-    const advancementOrigin = item.getFlag("me5e", "advancementOrigin");
+    const advancementOrigin = item.getFlag("dnd5e", "advancementOrigin");
     if ( advancementOrigin ) {
       const [itemId] = advancementOrigin.split(".");
       grantingItemData = flags.actorData.items.find(i => i._id === itemId);
     }
     if ( !grantingItemData ) {
-      const cachedFor = item.getFlag("me5e", "cachedFor");
+      const cachedFor = item.getFlag("dnd5e", "cachedFor");
       if ( cachedFor ) {
         const { embedded } = foundry.utils.parseUuid(cachedFor, { relative: item.parent }) ?? {};
         const [, itemId] = embedded ?? [];
@@ -634,9 +634,9 @@ export function migrateItemData(item, itemData, migrationData, flags={}) {
     }
   }
 
-  if ( foundry.utils.getProperty(itemData, "flags.me5e.persistSourceMigration") ) {
+  if ( foundry.utils.getProperty(itemData, "flags.dnd5e.persistSourceMigration") ) {
     flags.persistSourceMigration = true;
-    updateData["flags.me5e.-=persistSourceMigration"] = null;
+    updateData["flags.dnd5e.-=persistSourceMigration"] = null;
   }
 
   return updateData;
@@ -658,13 +658,13 @@ export function migrateEffects(parent, migrationData, itemUpdateData, flags={}) 
     const effectData = e instanceof CONFIG.ActiveEffect.documentClass ? e.toObject() : e;
     let effectUpdate = migrateEffectData(effectData, migrationData, { parent });
     if ( effectData.flags?.dnd5e?.rider ) {
-      itemUpdateData["flags.me5e.riders.effect"] ??= [];
-      itemUpdateData["flags.me5e.riders.effect"].push(effectData._id);
-      effectUpdate["flags.me5e.-=rider"] = null;
+      itemUpdateData["flags.dnd5e.riders.effect"] ??= [];
+      itemUpdateData["flags.dnd5e.riders.effect"].push(effectData._id);
+      effectUpdate["flags.dnd5e.-=rider"] = null;
     }
     if ( effectData.flags?.dnd5e?.persistSourceMigration ) {
       flags.persistSourceMigration = true;
-      effectUpdate["flags.me5e.-=persistSourceMigration"] = null;
+      effectUpdate["flags.dnd5e.-=persistSourceMigration"] = null;
     }
     if ( !foundry.utils.isEmpty(effectUpdate) ) {
       effectUpdate._id = effectData._id;
@@ -748,7 +748,7 @@ export function migrateMessageData(messageData) {
   const { flags } = messageData;
 
   if ( (flags?.dnd5e?.messageType === "usage") && (messageData.type !== "usage") ) {
-    const use = flags.me5e.use;
+    const use = flags.dnd5e.use;
     updateData.type = "usage";
     updateData["==system"] = {
       cause: use?.cause,
@@ -758,20 +758,20 @@ export function migrateMessageData(messageData) {
       scaling: use?.scaling,
       spellLevel: use?.spellLevel
     };
-    updateData["flags.me5e.-=messageType"] = null;
-    updateData["flags.me5e.-=scaling"] = null;
-    updateData["flags.me5e.use.-=cause"] = null;
-    updateData["flags.me5e.use.-=concentrationId"] = null;
-    updateData["flags.me5e.use.-=consumed"] = null;
-    updateData["flags.me5e.use.-=effects"] = null;
-    updateData["flags.me5e.use.-=spellLevel"] = null;
+    updateData["flags.dnd5e.-=messageType"] = null;
+    updateData["flags.dnd5e.-=scaling"] = null;
+    updateData["flags.dnd5e.use.-=cause"] = null;
+    updateData["flags.dnd5e.use.-=concentrationId"] = null;
+    updateData["flags.dnd5e.use.-=consumed"] = null;
+    updateData["flags.dnd5e.use.-=effects"] = null;
+    updateData["flags.dnd5e.use.-=spellLevel"] = null;
   }
 
   else if ( flags?.dnd5e?.bastion && (messageData.type === "base") ) {
-    const bastion = flags.me5e.bastion;
+    const bastion = flags.dnd5e.bastion;
     updateData.type = "orders" in bastion ? "bastionTurn" : "bastionAttack";
     updateData["==system"] = bastion;
-    updateData["flags.me5e.-=bastion"] = null;
+    updateData["flags.dnd5e.-=bastion"] = null;
   }
 
   return updateData;
@@ -919,11 +919,11 @@ function _migrateActorAC(actorData, updateData) {
  * @private
  */
 function _migrateActorFlags(actorData, updateData) {
-  const initiativeAdv = foundry.utils.getProperty(actorData, "flags.me5e.initiativeAdv");
+  const initiativeAdv = foundry.utils.getProperty(actorData, "flags.dnd5e.initiativeAdv");
   if ( initiativeAdv ) {
     const key = "system.attributes.init.roll.mode";
     updateData[key] = Math.min(1, (foundry.utils.getProperty(actorData, key) ?? 0) + 1);
-    updateData["flags.me5e.-=initiativeAdv"] = null;
+    updateData["flags.dnd5e.-=initiativeAdv"] = null;
   }
   return updateData;
 }
@@ -1024,13 +1024,13 @@ function _migrateEffectArmorClass(effect, updateData) {
  * @param {object} flags       Track the needs migration flag.
  */
 function _migrateItemUses(item, itemData, updateData, flags) {
-  const value = foundry.utils.getProperty(itemData, "flags.me5e.migratedUses");
+  const value = foundry.utils.getProperty(itemData, "flags.dnd5e.migratedUses");
   const max = foundry.utils.getProperty(item, "system.uses.max");
   if ( (value !== undefined) && (max !== undefined) && Number.isNumeric(value) && Number.isNumeric(max) ) {
     foundry.utils.setProperty(updateData, "system.uses.spent", parseInt(max) - parseInt(value));
     flags.persistSourceMigration = true;
   }
-  if ( value !== undefined ) updateData["flags.me5e.-=migratedUses"] = null;
+  if ( value !== undefined ) updateData["flags.dnd5e.-=migratedUses"] = null;
 }
 
 /* -------------------------------------------- */
@@ -1081,7 +1081,7 @@ function _migrateMacroCommands(macro, updateData) {
  */
 export async function purgeFlags(pack) {
   const cleanFlags = flags => {
-    const flags5e = flags.me5e || null;
+    const flags5e = flags.dnd5e || null;
     return flags5e ? {dnd5e: flags5e} : {};
   };
   await pack.configure({locked: false});

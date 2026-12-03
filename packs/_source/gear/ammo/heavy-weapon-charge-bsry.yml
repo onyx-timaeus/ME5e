@@ -1,7 +1,7 @@
 _id: bsrYWx8OMLgVHIC7
 name: Heavy Weapon Charge
 type: consumable
-img: icons/commodities/tech/power-cell.webp
+img: icons/commodities/tech/cylinder-blue.webp
 system:
   description:
     value: >-
@@ -31,7 +31,7 @@ system:
     value: 0.5
     units: kg
   price:
-    value: Military
+    value: 0
     denomination: cr
   rarity: uncommon
   identified: true

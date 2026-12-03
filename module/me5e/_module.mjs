@@ -12,6 +12,7 @@ import * as defenses from "./defenses.mjs";
 import * as heat from "./heat.mjs";
 import * as primers from "./primers.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
+import { migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
 export { ME5E, defenses, heat, primers };
 
@@ -20,6 +21,7 @@ export { ME5E, defenses, heat, primers };
  */
 export function preInit() {
   overrideSettingDefaults();
+  registerFlagScope();
 }
 
 /**
@@ -66,6 +68,7 @@ Hooks.on("dnd5e.preRestCompleted", (actor, result, config) => {
   heat.onPreRestCompleted(actor, result, config);
 });
 Hooks.on("combatTurnChange", defenses.onCombatTurnChange);
+Hooks.once("setup", () => defenses.wrapApplyDamage(CONFIG.Actor.documentClass));
 Hooks.on("deleteCombat", defenses.onDeleteCombat);
 
 /* -------------------------------------------- */
@@ -112,11 +115,55 @@ Hooks.on("renderItemSheet5e", (app, html) => {
 });
 
 /* -------------------------------------------- */
+/*  Actor sheets: defenses panel buttons         */
+/* -------------------------------------------- */
+
+/**
+ * Handle clicks on the ME5e defenses panel (shield regeneration, barrier tick roll).
+ * @param {Actor5e} actor
+ * @param {string} action
+ */
+async function onDefenseAction(actor, action) {
+  const me5e = actor.system.me5e;
+  if ( !me5e ) return;
+  if ( action === "regenShields" ) {
+    const { value, max, regen } = me5e.shields;
+    const next = Math.min(max, value + regen);
+    if ( next !== value ) await actor.update({ "system.me5e.shields.value": next });
+    ChatMessage.create({
+      speaker: ChatMessage.getSpeaker({ actor }),
+      content: `<p>${game.i18n.format("ME5E.Defense.RegenMessage", { amount: next - value, value: next, max })}</p>`
+    });
+  } else if ( action === "rollBarrier" ) {
+    const roll = await new Roll(me5e.barrier.formula).evaluate();
+    await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }), flavor: game.i18n.format("ME5E.Barrier.RollFlavor", { ticks: 1 }) });
+  }
+}
+
+// Core's ActorSheetV2 hook name is stable; bundled dnd5e class names (and their hooks) may be mangled.
+for ( const hook of ["renderActorSheetV2"] ) {
+  Hooks.on(hook, (app, html) => {
+    if ( !app.document?.system?.me5e ) return;
+    const root = app.element ?? (html instanceof HTMLElement ? html : html[0]);
+    if ( !root || root.dataset.me5eDefenses ) return;
+    root.dataset.me5eDefenses = "true";
+    root.addEventListener("click", event => {
+      const button = event.target.closest("[data-me5e-action]");
+      if ( !button || button.disabled ) return;
+      event.preventDefault();
+      event.stopPropagation();
+      onDefenseAction(app.document, button.dataset.me5eAction);
+    });
+  });
+}
+
+/* -------------------------------------------- */
 /*  Public API                                  */
 /* -------------------------------------------- */
 
 Hooks.once("ready", () => {
+  migrateWorldFlags();
   game.me5e = Object.assign(game.dnd5e, {
-    me5e: { config: ME5E, reload: heat.reload, ...primers.api }
+    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, ...primers.api }
   });
 });

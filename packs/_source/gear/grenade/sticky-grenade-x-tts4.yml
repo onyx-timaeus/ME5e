@@ -68,15 +68,27 @@ system:
         override: false
       effects: []
       range:
-        override: false
+        value: '12'
+        units: m
+        special: ''
+        override: true
       target:
         prompt: true
-        override: false
+        override: true
         template:
-          contiguous: false
+          type: sphere
+          size: '4'
+          count: ''
           units: m
+          contiguous: false
+          stationary: false
+          width: ''
+          height: ''
         affects:
+          type: creature
+          count: ''
           choice: false
+          special: ''
       uses:
         spent: 0
         recovery: []

@@ -31,7 +31,40 @@ system:
     level: 11
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: z2o11HDfMhSINLn7
+    name: Heavy Barrier
+    img: icons/sundries/documents/document-sealed-signatures-red.webp
+    changes:
+      - key: system.me5e.barrier.dice
+        mode: 4
+        value: '2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!Bc0La34LXDZA7VR7.z2o11HDfMhSINLn7'
 folder: null
 sort: 0
 ownership:

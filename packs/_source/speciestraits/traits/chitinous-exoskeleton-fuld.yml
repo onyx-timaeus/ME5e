@@ -38,6 +38,10 @@ flags:
     n7: chitinous-exoskeleton
     species:
       - awakened-collector
+    naturalArmor:
+      base: 13
+      mod: dex
+      unarmored: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

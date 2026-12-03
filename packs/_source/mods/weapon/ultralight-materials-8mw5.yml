@@ -1,7 +1,7 @@
 _id: 8Mw5NsKbn5Oc7TSY
 name: Ultralight Materials
-type: loot
-img: icons/commodities/tech/circuit-board.webp
+type: equipment
+img: icons/commodities/tech/blueprint.webp
 system:
   description:
     value: >-
@@ -29,9 +29,120 @@ system:
   identified: true
   properties: []
   type:
-    value: gear
-    subtype: ''
-effects: []
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    Frl3vnqbn7ngvIIW:
+      _id: Frl3vnqbn7ngvIIW
+      type: enchant
+      name: Install on Weapon
+      img: ''
+      sort: 0
+      activation:
+        type: minute
+        value: 10
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: pJPARmcATVsB8LN1
+          level:
+            min: null
+            max: null
+          riders:
+            activity: []
+            effect: []
+            item: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      enchant:
+        identifier: ultralight-materials
+      restrictions:
+        allowMagical: true
+        categories: []
+        properties: []
+        type: weapon
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects:
+  - _id: pJPARmcATVsB8LN1
+    name: Ultralight Materials (mod)
+    img: icons/commodities/tech/blueprint.webp
+    changes:
+      - key: system.properties
+        mode: 2
+        value: lgt
+      - key: name
+        mode: 5
+        value: '{} (modded)'
+    statuses: []
+    transfer: true
+    disabled: true
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: enchantment
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!8Mw5NsKbn5Oc7TSY.pJPARmcATVsB8LN1'
 folder: null
 sort: 0
 ownership:

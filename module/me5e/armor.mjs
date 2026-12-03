@@ -38,3 +38,39 @@ export function computeArmor(actor) {
   result.strength = Math.max(heavyReq, mediumReq);
   return result;
 }
+
+/**
+ * Pick the best armor class among ME5e armor and natural-armor alternatives, plus conditional bonuses.
+ *
+ * Items carry `flags.me5e.naturalArmor = { base, mod, unarmored }` (species traits compete with worn
+ * armor — "if the armor you wear would leave you with a lower AC"; `unarmored` ones such as Nanite
+ * Armor only work without armor pieces or a shield) and `flags.me5e.acBonus = { flat, mod, armor, barrier }`
+ * (Void Body: + Wis in light armor; Improved Barrier: +2 while barrier is active).
+ * @param {Actor5e} actor
+ * @param {object} armor  Result of `computeArmor`.
+ * @returns {{ value: number, source: string|null, bonus: number }}  `value` is the full base AC (10 + …).
+ */
+export function bestArmorClass(actor, armor) {
+  const abilities = actor.system.abilities ?? {};
+  const mod = key => abilities[key]?.mod ?? 0;
+  const shieldEquipped = actor.items.some(i => (i.type === "equipment") && i.system.equipped && (i.system.type?.value === "shield"));
+  const unarmored = (armor.pieces === 0) && !shieldEquipped;
+  let best = { value: 10 + armor.ac + armor.dex, source: null };
+  let bonus = 0;
+  for ( const item of actor.items ) {
+    const flags = item.flags?.me5e;
+    if ( !flags ) continue;
+    const natural = flags.naturalArmor;
+    if ( natural && (!natural.unarmored || unarmored) ) {
+      const value = Number(natural.base ?? 10) + (natural.mod ? mod(natural.mod) : 0);
+      if ( value > best.value ) best = { value, source: item.name };
+    }
+    const b = flags.acBonus;
+    if ( b ) {
+      if ( b.armor && !((armor.pieces > 0) && (armor[b.armor] === armor.pieces)) ) continue;
+      if ( b.barrier && !(actor.system.me5e?.barrier?.value > 0) ) continue;
+      bonus += Number(b.flat ?? 0) + (b.mod ? mod(b.mod) : 0);
+    }
+  }
+  return { ...best, bonus };
+}

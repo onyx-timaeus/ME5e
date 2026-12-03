@@ -2,7 +2,8 @@
  * ME5e layered defenses.
  *
  * Incoming damage is absorbed in this order before dnd5e applies resistance, temp HP and HP:
- *   1. Barrier     — spend 1 tick, reduce the damage instance by the barrier die (default 1d8).
+ *   1. Barrier     — prompted before damage is applied: spend ticks (1, or 0–N with Tactical Barrier),
+ *                    each reduces the damage by `dice`×`die` + `bonus` (default 1d8). See `promptBarrier`.
  *   2. Tech Armor  — absorbs all remaining damage first.
  *   3. Shields     — absorb the rest, except damage that bypasses shields
  *                    (melee weapon attacks, `bypassShields` property, bleed / psychic / poison by default).
@@ -27,8 +28,22 @@ function isMeleeWeaponAttack(options) {
   return (value === "melee") && isWeapon;
 }
 
+/** Damage types that never touch defensive layers. */
+const NON_DAMAGE = new Set(["healing", "temphp", "shields"]);
+
 /**
- * Absorb damage with barrier, tech armor and shields.
+ * Damage parts that defensive layers can absorb. Untyped damage (token HP bar, plain numbers) counts.
+ * @param {DamageDescription[]} damages
+ * @returns {DamageDescription[]}
+ */
+function absorbable(damages) {
+  return damages.filter(d => (d.value > 0) && !NON_DAMAGE.has(d.type)
+    && (!d.type || (d.type in CONFIG.DND5E.damageTypes)));
+}
+
+/**
+ * Absorb damage with tech armor and shields (barrier is resolved earlier, see `promptBarrier`).
+ * Runs inside the synchronous `dnd5e.preCalculateDamage` hook, also for the damage preview.
  * @param {Actor5e} actor
  * @param {DamageDescription[]} damages
  * @param {object} options
@@ -36,30 +51,16 @@ function isMeleeWeaponAttack(options) {
 export function onPreCalculateDamage(actor, damages, options) {
   const me5e = actor.system.me5e;
   if ( !me5e || (options.me5e?.skip === true) ) return;
-  const parts = damages.filter(d => (d.value > 0) && (d.type in CONFIG.DND5E.damageTypes));
-  if ( !parts.length ) return;
-
-  const melee = isMeleeWeaponAttack(options);
   const state = options.me5e ??= {};
   state.updates ??= {};
-  state.log = [];
-
-  // 1. Barrier
-  let ticks = me5e.barrier.value;
-  const barrierable = parts.filter(d => !d.properties?.has?.("bypassBarrier"));
-  if ( ticks > 0 && barrierable.length ) {
-    const roll = new Roll(`1${me5e.barrier.die || "d8"}`).evaluateSync({ strict: false });
-    let soak = roll.total;
-    for ( const d of barrierable ) {
-      const used = Math.min(d.value, soak);
-      d.value -= used;
-      soak -= used;
-      if ( soak <= 0 ) break;
-    }
-    ticks -= 1;
-    state.updates["system.me5e.barrier.value"] = ticks;
-    state.log.push({ layer: "barrier", amount: roll.total - soak, roll: roll.total });
+  state.log = state.barrier ? [{ layer: "barrier", amount: state.barrier.absorbed, roll: state.barrier.total, ticks: state.barrier.ticks }] : [];
+  if ( state.barrier ) {
+    state.updates["system.me5e.barrier.value"] = state.barrier.remaining;
+    state.damaged = true;
   }
+  const parts = absorbable(damages);
+  if ( !parts.length ) return;
+  const melee = isMeleeWeaponAttack(options);
 
   // 2. Tech Armor
   let techArmor = me5e.techArmor.value;
@@ -245,4 +246,84 @@ export function onPreCalculateHealing(actor, damages, options) {
   const state = options.me5e ??= {};
   state.updates ??= {};
   state.updates["system.me5e.shields.value"] = Math.min(shields.max, shields.value + total);
+}
+
+/* -------------------------------------------- */
+/*  Barrier prompt                              */
+/* -------------------------------------------- */
+
+/**
+ * Ask whether (and how many) barrier ticks to spend against incoming damage, roll the reduction and
+ * subtract it from the damage before dnd5e calculates the rest. Called from the `applyDamage` wrapper.
+ * @param {Actor5e} actor
+ * @param {DamageDescription[]} damages  Mutated in place.
+ * @param {object} options               Damage application options.
+ */
+export async function promptBarrier(actor, damages, options) {
+  const barrier = actor.system.me5e?.barrier;
+  if ( !barrier || (barrier.value <= 0) || options.me5e?.barrier || (options.me5e?.skip === true) ) return;
+  const parts = absorbable(damages).filter(d => !d.properties?.has?.("bypassBarrier"));
+  if ( !parts.length ) return;
+  const incoming = parts.reduce((t, d) => t + d.value, 0);
+  const max = barrier.tactical ? barrier.value : 1;
+  const perTick = barrier.formula;
+
+  let ticks = 1;
+  if ( options.me5e?.barrierTicks !== undefined ) ticks = Math.clamp(Number(options.me5e.barrierTicks), 0, max);
+  else if ( options.prompt !== false ) {
+    const content = `
+      <p>${game.i18n.format("ME5E.Barrier.Prompt", { name: actor.name, damage: incoming, ticks: barrier.value, formula: perTick })}</p>
+      ${barrier.tactical ? `<div class="form-group"><label>${game.i18n.localize("ME5E.Barrier.Ticks")}</label>
+        <div class="form-fields"><input type="number" name="ticks" value="1" min="0" max="${max}" step="1" autofocus></div></div>`
+        : `<p class="hint">${game.i18n.localize("ME5E.Barrier.OneTick")}</p>`}`;
+    const result = await foundry.applications.api.DialogV2.wait({
+      window: { title: game.i18n.format("ME5E.Barrier.Title", { name: actor.name }), icon: "fa-solid fa-shield-halved" },
+      content,
+      buttons: [
+        { action: "use", label: game.i18n.localize("ME5E.Barrier.Use"), icon: "fa-solid fa-shield-halved", default: true,
+          callback: (event, button) => Number(button.form.elements.ticks?.value ?? 1) },
+        { action: "skip", label: game.i18n.localize("ME5E.Barrier.Skip"), icon: "fa-solid fa-xmark", callback: () => 0 }
+      ],
+      rejectClose: false
+    });
+    ticks = Math.clamp(Number(result ?? 0) || 0, 0, max);
+  }
+  if ( !ticks ) return;
+
+  const formula = `${ticks * barrier.dice}${barrier.die}${barrier.bonus ? ` + ${ticks * barrier.bonus}` : ""}`;
+  const roll = await new Roll(formula).evaluate();
+  await roll.toMessage({
+    speaker: ChatMessage.getSpeaker({ actor }),
+    flavor: game.i18n.format("ME5E.Barrier.RollFlavor", { ticks })
+  });
+  let soak = roll.total;
+  for ( const d of parts ) {
+    const used = Math.min(d.value, soak);
+    d.value -= used;
+    soak -= used;
+    if ( soak <= 0 ) break;
+  }
+  options.me5e ??= {};
+  options.me5e.barrier = { ticks, total: roll.total, absorbed: roll.total - Math.max(soak, 0), remaining: barrier.value - ticks };
+}
+
+/**
+ * Wrap `Actor5e#applyDamage` so the barrier prompt can run (asynchronously) before dnd5e's
+ * synchronous damage calculation.
+ * @param {typeof Actor} cls
+ */
+export function wrapApplyDamage(cls) {
+  const original = cls.prototype.applyDamage;
+  cls.prototype.applyDamage = async function(damages, options={}) {
+    if ( this.system.me5e?.barrier?.value > 0 ) {
+      if ( Number.isNumeric(damages) ) {
+        if ( Number(damages) > 0 ) { damages = [{ value: Number(damages) }]; options.ignore ??= true; }
+      }
+      if ( Array.isArray(damages) ) {
+        damages = foundry.utils.deepClone(damages);
+        await promptBarrier(this, damages, options);
+      }
+    }
+    return original.call(this, damages, options);
+  };
 }

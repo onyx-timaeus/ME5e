@@ -29,7 +29,41 @@ system:
     level: 18
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: bb7H4xH7WiSJOpDn
+    name: Improved Barrier
+    img: icons/sundries/documents/document-sealed-signatures-red.webp
+    changes:
+      - key: system.me5e.barrier.die
+        mode: 5
+        value: d12
+        priority: 30
+    statuses: []
+    transfer: true
+    disabled: false
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!kcJq5puy2qZH48da.bb7H4xH7WiSJOpDn'
 folder: null
 sort: 0
 ownership:

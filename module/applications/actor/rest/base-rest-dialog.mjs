@@ -163,7 +163,7 @@ export default class BaseRestDialog extends Dialog5e {
     }
 
     if ( this.isPartyGroup ) {
-      const restSettings = this.actor.getFlag("me5e", "restSettings") ?? {};
+      const restSettings = this.actor.getFlag("dnd5e", "restSettings") ?? {};
       context.request = [
         {
           field: new BooleanField({
@@ -205,7 +205,7 @@ export default class BaseRestDialog extends Dialog5e {
     const data = foundry.utils.expandObject(formData.object);
     if ( this.isPartyGroup ) {
       data.targets = filteredKeys(data.targets ?? {});
-      this.actor.setFlag("me5e", "restSettings", data);
+      this.actor.setFlag("dnd5e", "restSettings", data);
     }
     foundry.utils.mergeObject(this.config, data);
     this.#rested = true;

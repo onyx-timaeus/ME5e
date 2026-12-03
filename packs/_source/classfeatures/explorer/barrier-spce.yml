@@ -100,6 +100,54 @@ system:
           min: null
           max: null
       flags: {}
+    1aU1XsnHH8Dctmi0:
+      _id: 1aU1XsnHH8Dctmi0
+      type: utility
+      name: Barrier Tick
+      img: ''
+      sort: 1
+      activation:
+        type: special
+        value: null
+        condition: when you take damage
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      roll:
+        formula: '@me5e.barrier.formula'
+        name: Barrier reduction
+        prompt: false
+        visible: true
   properties: []
   advancement: []
   prerequisites:

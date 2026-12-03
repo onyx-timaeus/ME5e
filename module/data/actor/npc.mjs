@@ -559,7 +559,7 @@ export default class NPCData extends CreatureTemplate {
     if ( message.flags.dnd5e?.roll?.type !== "save" ) throw new Error("Chat message must contain a save roll.");
     if ( message.flags.dnd5e?.roll?.forceSuccess ) throw new Error("Save has already been resisted.");
     await this.parent.update({ "system.resources.legres.spent": this.resources.legres.spent + 1 });
-    await message.setFlag("me5e", "roll.forceSuccess", true);
+    await message.setFlag("dnd5e", "roll.forceSuccess", true);
   }
 
   /* -------------------------------------------- */

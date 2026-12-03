@@ -150,7 +150,7 @@ export default class SummonActivity extends ActivityMixin(BaseSummonActivityData
     const summonUuid = this.summon.mode === "cr" ? await this.queryActor(profile) : profile.uuid;
     if ( !summonUuid ) return;
     const actor = await dnd5e.documents.Actor5e.fetchExisting(summonUuid, {
-      origin: { key: "flags.me5e.summon.origin", value: this.item?.uuid }
+      origin: { key: "flags.dnd5e.summon.origin", value: this.item?.uuid }
     });
 
     // Verify ownership of actor
@@ -265,7 +265,7 @@ export default class SummonActivity extends ActivityMixin(BaseSummonActivityData
     const prof = rollData.attributes?.prof ?? 0;
 
     // Add flags
-    actorUpdates["flags.me5e.summon"] = {
+    actorUpdates["flags.dnd5e.summon"] = {
       level: this.relevantLevel,
       mod: rollData.mod,
       origin: this.item.uuid,

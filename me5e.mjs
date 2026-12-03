@@ -563,7 +563,7 @@ Hooks.once("i18nInit", () => {
 /**
  * Once the entire VTT framework is initialized, check to see if we should perform a data migration
  */
-Hooks.once("ready", function() {
+Hooks.once("ready", async function() { // ME5e: async for the migration-version fix
   // Wait to register hotbar drop hook on ready so that modules could register earlier if they want to
   Hooks.on("hotbarDrop", (bar, data, slot) => {
     if ( ["ActiveEffect", "Activity", "Item"].includes(data.type) ) {
@@ -593,9 +593,14 @@ Hooks.once("ready", function() {
 
   // Determine whether a system migration is required and feasible
   if ( !game.user.isGM ) return;
-  const cv = game.settings.get("me5e", "systemMigrationVersion") || game.world.flags.dnd5e?.version;
+  const engineVersion = game.system.flags.engineVersion ?? game.system.version; // ME5e: migrations track the dnd5e engine
+  let cv = game.settings.get("me5e", "systemMigrationVersion") || game.world.flags.dnd5e?.version;
+  if ( cv && foundry.utils.isNewerVersion("1.0.0", cv) ) { // ME5e: v0.1.x stored the ME5e version → engine version
+    cv = engineVersion;
+    await game.settings.set("me5e", "systemMigrationVersion", cv);
+  }
   const totalDocuments = game.actors.size + game.scenes.size + game.items.size;
-  if ( !cv && totalDocuments === 0 ) return game.settings.set("me5e", "systemMigrationVersion", game.system.version);
+  if ( !cv && totalDocuments === 0 ) return game.settings.set("me5e", "systemMigrationVersion", engineVersion); // ME5e
   if ( cv && !foundry.utils.isNewerVersion(game.system.flags.needsMigrationVersion, cv) ) return;
 
   // Compendium pack folder migration.

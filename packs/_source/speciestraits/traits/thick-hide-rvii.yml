@@ -38,6 +38,10 @@ flags:
     n7: thick-hide
     species:
       - elcor
+    naturalArmor:
+      base: 13
+      mod: con
+      unarmored: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -70,7 +70,7 @@ export default class GroupActorSheet extends MultiActorSheet {
 
   /** @inheritDoc */
   get inventorySource() {
-    const inventorySource = this.actor.getFlag("me5e", "inventorySource") ?? "group";
+    const inventorySource = this.actor.getFlag("dnd5e", "inventorySource") ?? "group";
     const { primaryVehicle } = this.actor.system;
     if ( (inventorySource === "vehicle") && primaryVehicle?.isOwner ) return primaryVehicle;
     return super.inventorySource;
@@ -365,7 +365,7 @@ export default class GroupActorSheet extends MultiActorSheet {
    */
   static #onAward() {
     new Award({
-      award: { savedDestinations: this.actor.getFlag("me5e", "awardDestinations") },
+      award: { savedDestinations: this.actor.getFlag("dnd5e", "awardDestinations") },
       origin: this.actor
     }).render({ force: true });
   }
@@ -443,7 +443,7 @@ export default class GroupActorSheet extends MultiActorSheet {
    */
   static #onToggleInventory(event, target) {
     const { inventory } = target.dataset;
-    this.actor.setFlag("me5e", "inventorySource", inventory);
+    this.actor.setFlag("dnd5e", "inventorySource", inventory);
   }
 
   /* -------------------------------------------- */

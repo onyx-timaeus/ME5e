@@ -133,7 +133,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
 
   /** @inheritDoc */
   get isTemporary() {
-    return !this.isConcealed && (super.isTemporary || this.getFlag("me5e", "isTemporary"));
+    return !this.isConcealed && (super.isTemporary || this.getFlag("dnd5e", "isTemporary"));
   }
 
   /* -------------------------------------------- */
@@ -167,8 +167,8 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
 
     if ( data.flags?.dnd5e?.type === "enchantment" ) {
       data.type = "enchantment";
-      delete data.flags.me5e.type;
-      foundry.utils.setProperty(data, "flags.me5e.persistSourceMigration", true);
+      delete data.flags.dnd5e.type;
+      foundry.utils.setProperty(data, "flags.dnd5e.persistSourceMigration", true);
     }
 
     return super._initializeSource(data, options);
@@ -180,7 +180,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
   static migrateData(data) {
     data = super.migrateData(data);
     for ( const change of data.changes ?? [] ) {
-      if ( change.key === "flags.me5e.initiativeAdv" ) {
+      if ( change.key === "flags.dnd5e.initiativeAdv" ) {
         change.key = "system.attributes.init.roll.mode";
         change.mode = CONST.ACTIVE_EFFECT_MODES.ADD;
         change.value = 1;
@@ -199,7 +199,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
     change = this._applyChangeShim(change);
 
     // Ensure changes targeting flags use the proper types
-    if ( change.key.startsWith("flags.me5e.") ) change = this._prepareFlagChange(doc, change);
+    if ( change.key.startsWith("flags.dnd5e.") ) change = this._prepareFlagChange(doc, change);
 
     // Properly handle formulas that don't exist as part of the data model
     if ( ActiveEffect5e.FORMULA_FIELDS.has(change.key) ) {
@@ -221,7 +221,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
   /** @inheritDoc */
   static applyChange(model, change, options={}) {
     change = change.effect._applyChangeShim(change);
-    if ( change.key.startsWith("flags.me5e.") ) change = change.effect._prepareFlagChange(model, change);
+    if ( change.key.startsWith("flags.dnd5e.") ) change = change.effect._prepareFlagChange(model, change);
     if ( ActiveEffect5e.FORMULA_FIELDS.has(change.key) ) {
       const field = new FormulaField({ deterministic: change.key !== "system.damageBonus" });
       return { [change.key]: this.applyChangeField(model, change, { field }) };
@@ -378,7 +378,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
    */
   _prepareFlagChange(actor, change) {
     const { key, value } = change;
-    const data = CONFIG.DND5E.characterFlags[key.replace("flags.me5e.", "")];
+    const data = CONFIG.DND5E.characterFlags[key.replace("flags.dnd5e.", "")];
     if ( !data ) return change;
 
     // Set flag to initial value if it isn't present
@@ -426,7 +426,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
    */
   _prepareExhaustionLevel() {
     const config = CONFIG.DND5E.conditionTypes.exhaustion;
-    let level = this.getFlag("me5e", "exhaustionLevel");
+    let level = this.getFlag("dnd5e", "exhaustionLevel");
     if ( !Number.isFinite(level) ) level = 1;
     this.img = this.constructor._getExhaustionImage(level);
     this.name = `${game.i18n.localize("DND5E.Exhaustion")} ${level}`;
@@ -461,7 +461,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
   async createRiderConditions() {
     const riders = new Set();
 
-    for ( const status of this.getFlag("me5e", "riders.statuses") ?? [] ) {
+    for ( const status of this.getFlag("dnd5e", "riders.statuses") ?? [] ) {
       riders.add(status);
     }
 
@@ -499,7 +499,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
       const message = game.messages.get(options?.chatMessageOrigin);
       item = message?.getAssociatedItem();
       const activity = message?.getAssociatedActivity();
-      profile = activity?.effects.find(e => e._id === message?.getFlag("me5e", "use.enchantmentProfile"));
+      profile = activity?.effects.find(e => e._id === message?.getFlag("dnd5e", "use.enchantmentProfile"));
     } else if ( enchantmentProfile && activityId ) {
       let activity;
       const origin = await fromUuid(this.origin);
@@ -522,7 +522,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
       const activityData = item.system.activities.get(id)?.toObject();
       if ( !activityData ) continue;
       activityData._id = foundry.utils.randomID();
-      foundry.utils.setProperty(activityData, "flags.me5e.dependentOn", this.id);
+      foundry.utils.setProperty(activityData, "flags.dnd5e.dependentOn", this.id);
       riderActivities[activityData._id] = activityData;
     }
     let createdActivities = [];
@@ -545,7 +545,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
       return effectData;
     }));
     riderEffects = riderEffects.filter(_ => _);
-    riderEffects.forEach(e => foundry.utils.setProperty(e, "flags.me5e.dependentOn", this.id));
+    riderEffects.forEach(e => foundry.utils.setProperty(e, "flags.dnd5e.dependentOn", this.id));
     await this.parent.createEmbeddedDocuments("ActiveEffect", riderEffects, { keepId: true });
 
     // Create Items
@@ -554,8 +554,8 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
         (await Promise.all(profile.riders.item.map(uuid => fromUuid(uuid)))).filter(_ => _), {
           transformAll: item => {
             const itemData = item.clone({}, { keepId: true }).toObject();
-            foundry.utils.setProperty(itemData, "flags.me5e.dependentOn", this.uuid);
-            foundry.utils.setProperty(itemData, "flags.me5e.enchantment.origin", this.uuid);
+            foundry.utils.setProperty(itemData, "flags.dnd5e.dependentOn", this.uuid);
+            foundry.utils.setProperty(itemData, "flags.dnd5e.enchantment.origin", this.uuid);
             return itemData;
           }
         }
@@ -623,7 +623,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
   _onUpdate(data, options, userId) {
     super._onUpdate(data, options, userId);
     const originalLevel = foundry.utils.getProperty(options, "dnd5e.originalExhaustion");
-    const newLevel = foundry.utils.getProperty(data, "flags.me5e.exhaustionLevel");
+    const newLevel = foundry.utils.getProperty(data, "flags.dnd5e.exhaustionLevel");
     const originalEncumbrance = foundry.utils.getProperty(options, "dnd5e.originalEncumbrance");
     const newEncumbrance = data.statuses?.[0];
     const name = this.name;
@@ -705,7 +705,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
         type: game.i18n.localize(`TYPES.Item.${item.type}`)
       })}</p><hr><p>@Embed[${item.uuid} inline]</p>`,
       duration: activity.duration.getEffectData(),
-      "flags.me5e": {
+      "flags.dnd5e": {
         activity: {
           type: activity.type, id: activity.id, uuid: activity.uuid
         },
@@ -718,7 +718,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
       statuses: [statusEffect.id].concat(statusEffect.statuses ?? [])
     }, data, {inplace: false});
     delete effectData.id;
-    if ( item.type === "spell" ) effectData["flags.me5e.spellLevel"] = item.system.level;
+    if ( item.type === "spell" ) effectData["flags.dnd5e.spellLevel"] = item.system.level;
 
     return effectData;
   }
@@ -747,8 +747,8 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
       label: game.i18n.localize("DND5E.CONDITIONS.RiderConditions.label"),
       hint: game.i18n.localize("DND5E.CONDITIONS.RiderConditions.hint")
     }, {
-      name: "flags.me5e.riders.statuses",
-      value: app.document.getFlag("me5e", "riders.statuses") ?? [],
+      name: "flags.dnd5e.riders.statuses",
+      value: app.document.getFlag("dnd5e", "riders.statuses") ?? [],
       options: CONFIG.statusEffects.map(se => ({ value: se.id, label: se.name })),
       disabled: !context.editable
     });
@@ -855,7 +855,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
       return;
     }
     const choices = effects.reduce((acc, effect) => {
-      const data = effect.getFlag("me5e", "item");
+      const data = effect.getFlag("dnd5e", "item");
       acc[effect.id] = data?.name ?? actor.items.get(data?.id)?.name ?? game.i18n.localize("DND5E.ConcentratingItemless");
       return acc;
     }, {});
@@ -893,7 +893,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
       "Dependent documents are now tracked using the `dependentOn` flag on the document itself.",
       { since: "DnD5e 5.2", until: "DnD5e 6.0", once: true }
     );
-    return Promise.all(dependent.map(d => d.setFlag("me5e", "dependentOn", this.uuid))).then(() => this);
+    return Promise.all(dependent.map(d => d.setFlag("dnd5e", "dependentOn", this.uuid))).then(() => this);
   }
 
   /* -------------------------------------------- */
@@ -905,7 +905,7 @@ export default class ActiveEffect5e extends DependentDocumentMixin(ActiveEffect)
   getDependents() {
     const actor = this.parent instanceof Actor ? this.parent : this.parent?.parent;
     const item = this.parent instanceof Item ? this.parent : null;
-    return (this.getFlag("me5e", "dependents") || []).reduce((arr, { uuid }) => {
+    return (this.getFlag("dnd5e", "dependents") || []).reduce((arr, { uuid }) => {
       let doc;
       // TODO: Remove this special casing once https://github.com/foundryvtt/foundryvtt/issues/11214 is resolved
       if ( this.parent.pack && uuid.includes(this.parent.uuid) ) {

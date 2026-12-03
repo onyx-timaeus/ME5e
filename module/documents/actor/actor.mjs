@@ -151,7 +151,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
    * @type {boolean}
    */
   get isPolymorphed() {
-    return this.getFlag("me5e", "isPolymorphed") || false;
+    return this.getFlag("dnd5e", "isPolymorphed") || false;
   }
 
   /* -------------------------------------------- */
@@ -191,7 +191,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
 
     for ( const effect of this.effects ) {
       if ( !effect.statuses.has(CONFIG.specialStatusEffects.CONCENTRATING) ) continue;
-      const data = effect.getFlag("me5e", "item");
+      const data = effect.getFlag("dnd5e", "item");
       concentration.effects.add(effect);
       if ( data ) {
         let item = this.items.get(data.id);
@@ -235,7 +235,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     // Migrate encounter groups to their own Actor type.
     if ( (source.type === "group") && (source.system?.type?.value === "encounter") ) {
       source.type = "encounter";
-      foundry.utils.setProperty(source, "flags.me5e.persistSourceMigration", true);
+      foundry.utils.setProperty(source, "flags.dnd5e.persistSourceMigration", true);
     }
 
     source = super._initializeSource(source, options);
@@ -361,7 +361,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
   *allApplicableEffects() {
     for ( const effect of super.allApplicableEffects() ) {
       if ( effect.type === "enchantment" ) continue;
-      if ( effect.parent?.getFlag("me5e", "riders.effect")?.includes(effect.id) ) continue;
+      if ( effect.parent?.getFlag("dnd5e", "riders.effect")?.includes(effect.id) ) continue;
       yield effect;
     }
   }
@@ -394,7 +394,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     const localActor = game.actors.find(a => {
       const matchesOrigin = !origin || (foundry.utils.getProperty(a, origin.key) === origin.value);
       // Has been auto-imported by this process.
-      return (a.getFlag("me5e", "isAutoImported") || a.getFlag("me5e", "summonedCopy")) // Back-compat
+      return (a.getFlag("dnd5e", "isAutoImported") || a.getFlag("dnd5e", "summonedCopy")) // Back-compat
       // User has ownership of existing actor
       && a.isOwner
       // Sourced from the desired actor UUID.
@@ -411,12 +411,12 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     if ( actor.pack ) {
       // Template actor resides only in a compendium, import the actor into the world.
       return game.actors.importFromCompendium(game.packs.get(actor.pack), actor.id, {
-        "flags.me5e.isAutoImported": true
+        "flags.dnd5e.isAutoImported": true
       });
     } else {
       // A linked world actor was found. Create a copy to avoid affecting the original.
       return actor.clone({
-        "flags.me5e.isAutoImported": true,
+        "flags.dnd5e.isAutoImported": true,
         "_stats.compendiumSource": actor._stats.compendiumSource,
         "_stats.duplicateSource": actor.uuid
       }, { save: true });
@@ -431,7 +431,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
    */
   async getPreferredArtwork() {
     if ( !this._preferredArtwork ) {
-      const showTokenPortrait = this.getFlag("me5e", "showTokenPortrait") === true;
+      const showTokenPortrait = this.getFlag("dnd5e", "showTokenPortrait") === true;
       const token = this.isToken ? this.token : this.prototypeToken;
       const defaultArtwork = Actor.implementation.getDefaultArtwork(this._source)?.img;
       let texture = token?.texture.src;
@@ -454,7 +454,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
 
   /** @inheritDoc */
   prepareDerivedData() {
-    const origin = this.getFlag("me5e", "summon.origin");
+    const origin = this.getFlag("dnd5e", "summon.origin");
     if ( origin && this.token?.id ) {
       const { collection, primaryId } = foundry.utils.parseUuid(origin);
       dnd5e.registry.summons.track(collection?.get?.(primaryId)?.uuid, this.uuid);
@@ -805,7 +805,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
 
     const multiplier = options.multiplier ?? 1;
     const treatAs = options.originatingMessage?.flags?.dnd5e?.roll?.type
-      ? options.originatingMessage.flags.me5e.roll.type === "healing" ? "healing" : "damage"
+      ? options.originatingMessage.flags.dnd5e.roll.type === "healing" ? "healing" : "damage"
       : options.only ?? "damage";
 
     const skipped = type => {
@@ -1077,7 +1077,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     else if ( target instanceof ActiveEffect5e ) effect = effects.has(target) ? target : null;
     else if ( target instanceof Item5e ) {
       effect = effects.find(e => {
-        const data = e.getFlag("me5e", "item") ?? {};
+        const data = e.getFlag("dnd5e", "item") ?? {};
         return (data.id === target._id) || (data.data?._id === target._id);
       });
     }
@@ -1157,7 +1157,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
    * @private
    */
   _isRemarkableAthlete(ability) {
-    return (dnd5e.settings.rulesVersion === "legacy") && this.getFlag("me5e", "remarkableAthlete")
+    return (dnd5e.settings.rulesVersion === "legacy") && this.getFlag("dnd5e", "remarkableAthlete")
       && CONFIG.DND5E.characterFlags.remarkableAthlete.abilities.includes(ability);
   }
 
@@ -1192,7 +1192,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
    */
   static async handleSkillCheckRequest(actor, request, config, { event }={}) {
     const data = {};
-    foundry.utils.setProperty(data, "flags.me5e.requestResult", { actorUuid: actor.uuid, requestId: request.id });
+    foundry.utils.setProperty(data, "flags.dnd5e.requestResult", { actorUuid: actor.uuid, requestId: request.id });
     const [roll] = (await actor.rollSkill({ ...config, event }, {}, { data })) ?? [];
     return roll?.parent ?? null;
   }
@@ -1287,8 +1287,8 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     const rollConfig = foundry.utils.mergeObject({
       advantage, disadvantage,
       ability: relevant?.ability ?? (type === "skill" ? skillConfig.ability : toolConfig?.ability),
-      halflingLucky: this.getFlag("me5e", "halflingLucky"),
-      reliableTalent: (relevant?.value >= 1) && this.getFlag("me5e", "reliableTalent")
+      halflingLucky: this.getFlag("dnd5e", "halflingLucky"),
+      reliableTalent: (relevant?.value >= 1) && this.getFlag("dnd5e", "reliableTalent")
     }, config);
     rollConfig.hookNames = [...(config.hookNames ?? []), type, "abilityCheck", "d20Test"];
     rollConfig.rolls = [CONFIG.Dice.D20Roll.mergeConfigs({
@@ -1498,7 +1498,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     };
 
     const rollConfig = foundry.utils.mergeObject({
-      halflingLucky: this.getFlag("me5e", "halflingLucky")
+      halflingLucky: this.getFlag("dnd5e", "halflingLucky")
     }, config);
     rollConfig.hookNames = [...(config.hookNames ?? []), name, "d20Test"];
     rollConfig.rolls = [
@@ -1581,7 +1581,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     };
 
     // Diamond Soul adds proficiency
-    if ( this.getFlag("me5e", "diamondSoul") ) {
+    if ( this.getFlag("dnd5e", "diamondSoul") ) {
       parts.push("@prof");
       data.prof = new Proficiency(this.system.attributes.prof, 1).term;
     }
@@ -1793,7 +1793,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
    */
   getInitiativeRollConfig(options={}) {
     const init = this.system.attributes?.init;
-    const flags = this.flags.me5e ?? {};
+    const flags = this.flags.dnd5e ?? {};
     const abilityId = init?.ability || CONFIG.DND5E.defaultAbilities.initiative;
     const ability = this.system.abilities?.[abilityId];
 
@@ -1984,7 +1984,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
         speaker: ChatMessage.implementation.getSpeaker({actor: this}),
         flavor,
         title: `${flavor}: ${this.name}`,
-        "flags.me5e.roll": {type: "hitDie"}
+        "flags.dnd5e.roll": {type: "hitDie"}
       }
     }, message);
 
@@ -2059,7 +2059,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
       title: `${flavor}: ${this.name}`,
       flavor,
       speaker: ChatMessage.implementation.getSpeaker({ actor: this }),
-      "flags.me5e.roll": { type: "hitPoints" }
+      "flags.dnd5e.roll": { type: "hitPoints" }
     };
 
     /**
@@ -2112,7 +2112,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
       title: `${flavor}: ${this.name}`,
       flavor,
       speaker: ChatMessage.getSpeaker({ actor: this }),
-      "flags.me5e.roll": { type: "hitPoints" }
+      "flags.dnd5e.roll": { type: "hitPoints" }
     };
 
     /**
@@ -2388,7 +2388,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
         type: result.type
       }
     };
-    if ( config.request ) foundry.utils.setProperty(chatData, "flags.me5e.requestResult", {
+    if ( config.request ) foundry.utils.setProperty(chatData, "flags.dnd5e.requestResult", {
       actorUuid: this.uuid, requestId: config.request.id
     });
     ChatMessage.applyRollMode(chatData, CONFIG.Dice.BasicRoll.getMessageMode());
@@ -2777,8 +2777,8 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
 
     // Get the original Actor data and the new source data
     const o = this.toObject();
-    o.flags.me5e = o.flags.me5e || {};
-    o.flags.me5e.transformOptions = {
+    o.flags.dnd5e = o.flags.dnd5e || {};
+    o.flags.dnd5e.transformOptions = {
       ...settings.toObject(),
       mergeSaves: settings.merge.has("saves"),
       mergeSkills: settings.merge.has("skills")
@@ -3016,11 +3016,11 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     }
 
     // Set new data flags
-    if ( !this.isPolymorphed || !d.flags.me5e.originalActor ) d.flags.me5e.originalActor = this.id;
-    d.flags.me5e.isPolymorphed = true;
+    if ( !this.isPolymorphed || !d.flags.dnd5e.originalActor ) d.flags.dnd5e.originalActor = this.id;
+    d.flags.dnd5e.isPolymorphed = true;
 
     // Gather previous actor data
-    const previousActorIds = this.getFlag("me5e", "previousActorIds") || [];
+    const previousActorIds = this.getFlag("dnd5e", "previousActorIds") || [];
     previousActorIds.push(this._id);
     foundry.utils.setProperty(d.flags, "dnd5e.previousActorIds", previousActorIds);
 
@@ -3049,8 +3049,8 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
         for ( const k of tokenTexturePropsFromSource ) {
           previousTokenData.texture[k] = this.token.texture[k];
         }
-        foundry.utils.setProperty(tokenData, "flags.me5e.previousActorData", previousActorData);
-        foundry.utils.setProperty(tokenData, "flags.me5e.previousTokenData", previousTokenData);
+        foundry.utils.setProperty(tokenData, "flags.dnd5e.previousActorData", previousActorData);
+        foundry.utils.setProperty(tokenData, "flags.dnd5e.previousTokenData", previousTokenData);
       }
       await this.sheet?.close();
       const update = await this.token.update(tokenData);
@@ -3107,9 +3107,9 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
         newTokenData.name = `${t.document.name} (${sourceData.name})`;
       }
 
-      const dOriginalActor = foundry.utils.getProperty(d, "flags.me5e.originalActor");
-      foundry.utils.setProperty(newTokenData, "flags.me5e.originalActor", dOriginalActor);
-      foundry.utils.setProperty(newTokenData, "flags.me5e.isPolymorphed", true);
+      const dOriginalActor = foundry.utils.getProperty(d, "flags.dnd5e.originalActor");
+      foundry.utils.setProperty(newTokenData, "flags.dnd5e.originalActor", dOriginalActor);
+      foundry.utils.setProperty(newTokenData, "flags.dnd5e.isPolymorphed", true);
       if ( !t.document.flags.dnd5e?.previousTokenData ) {
         const previousTokenData = { texture: {} };
         for ( const k of [...tokenPropsFromSource, ...tokenPropsFromSelf, "name"] ) {
@@ -3118,7 +3118,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
         for ( const k of tokenTexturePropsFromSource ) {
           previousTokenData.texture[k] = t.document.texture[k];
         }
-        foundry.utils.setProperty(newTokenData, "flags.me5e.previousTokenData", previousTokenData);
+        foundry.utils.setProperty(newTokenData, "flags.dnd5e.previousTokenData", previousTokenData);
       }
       return newTokenData;
     });
@@ -3154,12 +3154,12 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
      */
     Hooks.callAll("dnd5e.revertOriginalForm", this, options);
 
-    const transformOptions = this.getFlag("me5e", "transformOptions");
-    const previousActorIds = this.getFlag("me5e", "previousActorIds") ?? [];
+    const transformOptions = this.getFlag("dnd5e", "transformOptions");
+    const previousActorIds = this.getFlag("dnd5e", "previousActorIds") ?? [];
     const isRendered = this.sheet.rendered;
 
     // Obtain a reference to the original actor
-    const original = game.actors.get(this.getFlag("me5e", "originalActor"));
+    const original = game.actors.get(this.getFlag("dnd5e", "originalActor"));
 
     const update = {};
     if ( transformOptions?.keep?.includes("hp") ) {
@@ -3179,22 +3179,22 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
       const baseActor = original ? original : game.actors.get(this.token.actorId);
       if ( !baseActor ) {
         ui.notifications.warn(game.i18n.format("DND5E.TRANSFORM.Warning.OriginalActor", {
-          reference: this.getFlag("me5e", "originalActor")
+          reference: this.getFlag("dnd5e", "originalActor")
         }));
         return;
       }
       const prototypeTokenData = (await baseActor.getTokenDocument()).toObject();
-      const actorData = this.token.getFlag("me5e", "previousActorData");
+      const actorData = this.token.getFlag("dnd5e", "previousActorData");
       foundry.utils.mergeObject(actorData, update);
       const tokenUpdate = this.token.toObject();
       actorData._id = tokenUpdate.delta._id;
       tokenUpdate.delta = actorData;
 
-      foundry.utils.mergeObject(tokenUpdate, this.token.getFlag("me5e", "previousTokenData"));
+      foundry.utils.mergeObject(tokenUpdate, this.token.getFlag("dnd5e", "previousTokenData"));
       tokenUpdate.sight = prototypeTokenData.sight;
       tokenUpdate.detectionModes = prototypeTokenData.detectionModes;
-      delete tokenUpdate.flags.me5e.previousActorData;
-      delete tokenUpdate.flags.me5e.previousTokenData;
+      delete tokenUpdate.flags.dnd5e.previousActorData;
+      delete tokenUpdate.flags.dnd5e.previousTokenData;
 
       await this.sheet.close();
       const token = await TokenDocument.implementation.create(tokenUpdate, { parent: this.token.parent, render: true });
@@ -3205,7 +3205,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
 
     if ( !original ) {
       ui.notifications.warn(game.i18n.format("DND5E.TRANSFORM.Warning.OriginalActor", {
-        reference: this.getFlag("me5e", "originalActor")
+        reference: this.getFlag("dnd5e", "originalActor")
       }));
       return;
     }
@@ -3220,7 +3220,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
         update.elevation = t.document.elevation;
         update.hidden = t.document.hidden;
         update.rotation = t.document.rotation;
-        foundry.utils.mergeObject(update, t.document.getFlag("me5e", "previousTokenData"));
+        foundry.utils.mergeObject(update, t.document.getFlag("dnd5e", "previousTokenData"));
         delete update.x;
         delete update.y;
         return update;
@@ -3238,7 +3238,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     } else {
       // Remove the flags
       const actorUpdates = polymorphedActorIds.filter(id => game.actors.get(id).isOwner).map(p => {
-        return { _id: p, "flags.me5e": { "-=isPolymorphed": null, "-=previousActorIds": null } };
+        return { _id: p, "flags.dnd5e": { "-=isPolymorphed": null, "-=previousActorIds": null } };
       });
       await Actor.implementation.updateDocuments(actorUpdates);
 
@@ -3359,7 +3359,7 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
 
     super._onDelete(options, userId);
 
-    const origin = this.getFlag("me5e", "summon.origin");
+    const origin = this.getFlag("dnd5e", "summon.origin");
     if ( origin ) {
       const { collection, primaryId } = foundry.utils.parseUuid(origin);
       dnd5e.registry.summons.untrack(collection?.get?.(primaryId)?.uuid, this.uuid);
@@ -3517,10 +3517,10 @@ export default class Actor5e extends SystemDocumentMixin(Actor) {
     if ( level < 1 ) return effect?.delete();
     else if ( effect ) {
       const originalExhaustion = foundry.utils.getProperty(options, "dnd5e.originalExhaustion");
-      return effect.update({ "flags.me5e.exhaustionLevel": level }, { dnd5e: { originalExhaustion } });
+      return effect.update({ "flags.dnd5e.exhaustionLevel": level }, { dnd5e: { originalExhaustion } });
     } else {
       effect = await ActiveEffect.implementation.fromStatusEffect("exhaustion", { parent: this });
-      effect.updateSource({ "flags.me5e.exhaustionLevel": level });
+      effect.updateSource({ "flags.dnd5e.exhaustionLevel": level });
       return ActiveEffect.implementation.create(effect, { parent: this, keepId: true });
     }
   }

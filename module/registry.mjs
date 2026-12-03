@@ -300,8 +300,8 @@ class MessageRegistry {
    * @param {ChatMessage5e} message  Message to add to the registry.
    */
   static track(message) {
-    const origin = message.getFlag("me5e", "originatingMessage");
-    const type = message.getFlag("me5e", "roll.type");
+    const origin = message.getFlag("dnd5e", "originatingMessage");
+    const type = message.getFlag("dnd5e", "roll.type");
     if ( !origin || !type ) return;
     if ( !MessageRegistry.#messages.has(origin) ) MessageRegistry.#messages.set(origin, new Map());
     const originMap = MessageRegistry.#messages.get(origin);
@@ -316,8 +316,8 @@ class MessageRegistry {
    * @param {ChatMessage5e} message  Message to remove from the registry.
    */
   static untrack(message) {
-    const origin = message.getFlag("me5e", "originatingMessage");
-    const type = message.getFlag("me5e", "roll.type");
+    const origin = message.getFlag("dnd5e", "originatingMessage");
+    const type = message.getFlag("dnd5e", "roll.type");
     MessageRegistry.#messages.get(origin)?.get(type)?.delete(message.id);
   }
 }

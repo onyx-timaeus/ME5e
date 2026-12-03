@@ -1,7 +1,7 @@
 _id: 4TjgtBIWxZU3ZgwJ
 name: Burst Fire System
-type: loot
-img: icons/commodities/tech/circuit-board.webp
+type: equipment
+img: icons/commodities/tech/blueprint.webp
 system:
   description:
     value: >-
@@ -28,9 +28,123 @@ system:
   identified: true
   properties: []
   type:
-    value: gear
-    subtype: ''
-effects: []
+    value: trinket
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  attunement: ''
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities:
+    PNUFKz1UCuVEOk6Q:
+      _id: PNUFKz1UCuVEOk6Q
+      type: enchant
+      name: Install on Weapon
+      img: ''
+      sort: 0
+      activation:
+        type: minute
+        value: 10
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: uaZdBzEOjstmGlke
+          level:
+            min: null
+            max: null
+          riders:
+            activity: []
+            effect: []
+            item: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      flags: {}
+      enchant:
+        identifier: burst-fire-system
+      restrictions:
+        allowMagical: true
+        categories: []
+        properties: []
+        type: weapon
+  me5e:
+    placement: ''
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects:
+  - _id: uaZdBzEOjstmGlke
+    name: Burst Fire System (mod)
+    img: icons/commodities/tech/blueprint.webp
+    changes:
+      - key: activities[attack].attack.bonus
+        mode: 2
+        value: + -2
+      - key: system.properties
+        mode: 2
+        value: burstFire
+      - key: name
+        mode: 5
+        value: '{} (modded)'
+    statuses: []
+    transfer: true
+    disabled: true
+    description: ''
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: enchantment
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!4TjgtBIWxZU3ZgwJ.uaZdBzEOjstmGlke'
 folder: null
 sort: 0
 ownership:

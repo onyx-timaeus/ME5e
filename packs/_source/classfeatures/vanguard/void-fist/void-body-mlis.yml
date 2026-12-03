@@ -41,6 +41,11 @@ ownership:
 flags:
   me5e:
     n7: void-body
+    acBonus:
+      flat: 0
+      mod: wis
+      armor: light
+      barrier: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

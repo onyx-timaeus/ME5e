@@ -48,7 +48,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
   constructor(options={}) {
     // Set initial size based on saved size
     const key = `${options.document?.type}${options.document?.limited ? ":limited" : ""}`;
-    const { width, height } = game.user.getFlag("me5e", `sheetPrefs.${key}`) ?? {};
+    const { width, height } = game.user.getFlag("dnd5e", `sheetPrefs.${key}`) ?? {};
     options.position ??= {};
     if ( width && !("width" in options.position) ) options.position.width = width;
     if ( height && !("height" in options.position) ) options.position.height = height;
@@ -205,7 +205,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
         ? this.actor.system.source.rules === "2024"
         : dnd5e.settings.rulesVersion === "modern",
       rollableClass: this.isEditable ? "rollable" : "",
-      sidebarCollapsed: !!game.user.getFlag("me5e", this._sidebarCollapsedKeyPath),
+      sidebarCollapsed: !!game.user.getFlag("dnd5e", this._sidebarCollapsedKeyPath),
       system: this.actor.system,
       user: game.user,
       warnings: foundry.utils.deepClone(this.actor._preparationWarnings)
@@ -345,7 +345,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
 
     // Character Flags
     for ( const [key, config] of Object.entries(CONFIG.DND5E.characterFlags) ) {
-      const flag = { ...config, name: `flags.me5e.${key}`, value: foundry.utils.getProperty(flags.data, key) };
+      const flag = { ...config, name: `flags.dnd5e.${key}`, value: foundry.utils.getProperty(flags.data, key) };
       const fieldOptions = { label: config.name, hint: config.hint };
       if ( config.type === Boolean ) {
         flag.field = new BooleanField(fieldOptions);
@@ -607,7 +607,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
       method = spellcasting?.getSpellSlotKey?.(level) ?? method;
 
       // Spells from items
-      if ( spell.getFlag("me5e", "cachedFor") ) {
+      if ( spell.getFlag("dnd5e", "cachedFor") ) {
         method = "item";
         if ( !spell.system.linkedActivity?.displayInSpellbook ) return;
         registerSection(method);
@@ -961,7 +961,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
       sourceLabel = grantingItem?.name;
     } else {
       // Check spells added from advancements
-      const advancementOrigin = item.getFlag("me5e", "advancementOrigin");
+      const advancementOrigin = item.getFlag("dnd5e", "advancementOrigin");
       if ( advancementOrigin ) {
         const [itemId] = advancementOrigin.split(".");
         const grantingItem = item.parent.items.get(itemId);
@@ -1129,7 +1129,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
 
     // Collapse sidebar
     if ( this.tabGroups.primary ) {
-      const sidebarCollapsed = !!game.user.getFlag("me5e", this._sidebarCollapsedKeyPath);
+      const sidebarCollapsed = !!game.user.getFlag("dnd5e", this._sidebarCollapsedKeyPath);
       this.element.classList.toggle("sidebar-collapsed", sidebarCollapsed);
     }
 
@@ -1252,7 +1252,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
     }));
 
     // Toggle sidebar
-    const sidebarCollapsed = game.user.getFlag("me5e", this._sidebarCollapsedKeyPath);
+    const sidebarCollapsed = game.user.getFlag("dnd5e", this._sidebarCollapsedKeyPath);
     if ( sidebarCollapsed !== undefined ) this._toggleSidebar(sidebarCollapsed);
   }
 
@@ -1428,7 +1428,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
     if ( height !== "auto" ) prefs.height = height;
     if ( foundry.utils.isEmpty(prefs) ) return;
     const key = `${this.actor.type}${this.actor.limited ? ":limited": ""}`;
-    game.user.setFlag("me5e", `sheetPrefs.${key}`, prefs);
+    game.user.setFlag("dnd5e", `sheetPrefs.${key}`, prefs);
   }
 
   /* -------------------------------------------- */
@@ -1568,7 +1568,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
    */
   static #toggleSidebar(event, target) {
     const collapsed = this._toggleSidebar();
-    game.user.setFlag("me5e", this._sidebarCollapsedKeyPath, collapsed);
+    game.user.setFlag("dnd5e", this._sidebarCollapsedKeyPath, collapsed);
   }
 
   /* -------------------------------------------- */
@@ -1605,11 +1605,11 @@ export default class BaseActorSheet extends PrimarySheetMixin(
       if ( value ) continue;
 
       // Keep the flag for synthetic actor overrides
-      if ( this.actor.isToken && this.actor.parent.baseActor.getFlag("me5e", key) ) continue;
+      if ( this.actor.isToken && this.actor.parent.baseActor.getFlag("dnd5e", key) ) continue;
 
-      delete submitData.flags.me5e[key];
-      if ( foundry.utils.hasProperty(this.document._source, `flags.me5e.${key}`) ) {
-        submitData.flags.me5e[`-=${key}`] = null;
+      delete submitData.flags.dnd5e[key];
+      if ( foundry.utils.hasProperty(this.document._source, `flags.dnd5e.${key}`) ) {
+        submitData.flags.dnd5e[`-=${key}`] = null;
       }
     }
 

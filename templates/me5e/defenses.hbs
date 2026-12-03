@@ -4,15 +4,16 @@
     <div class="me5e-defense shields" data-tooltip="ME5E.Defense.ShieldsHint">
         <div class="label roboto-condensed-upper">
             <span>{{ localize "ME5E.Defense.Shields" }}</span>
-            <span class="regen" data-tooltip="ME5E.Defense.Regen">
+            <button type="button" class="unbutton regen" data-me5e-action="regenShields" data-tooltip="ME5E.Defense.RegenHint"
+                    aria-label="{{ localize 'ME5E.Defense.RegenHint' }}" {{#unless @root.owner}}disabled{{/unless}}>
                 <i class="fas fa-rotate" inert></i> {{ shields.regen }}
-            </span>
+            </button>
         </div>
         <div class="meter progress" role="meter" aria-valuemin="0" aria-valuenow="{{ shields.value }}"
              aria-valuemax="{{ shields.max }}" style="--bar-percentage: {{ shields.pct }}%">
             <div class="label">
                 <input type="number" name="system.me5e.shields.value" value="{{ shields.value }}" min="0"
-                       max="{{ shields.max }}" step="1" {{#unless @root.editable}}disabled{{/unless}}>
+                       max="{{ shields.max }}" step="1" {{#unless @root.owner}}disabled{{/unless}}>
                 <span class="separator">&sol;</span>
                 <span class="max">{{ shields.max }}</span>
             </div>
@@ -22,15 +23,18 @@
         <div class="label roboto-condensed-upper"><span>{{ localize "ME5E.Defense.Barrier" }}</span></div>
         <div class="value">
             <input type="number" name="system.me5e.barrier.value" value="{{ barrier.value }}" min="0" step="1"
-                   {{#unless @root.editable}}disabled{{/unless}}>
-            <span class="die">{{ barrier.die }}</span>
+                   {{#unless @root.owner}}disabled{{/unless}}>
+            <button type="button" class="unbutton die" data-me5e-action="rollBarrier" data-tooltip="ME5E.Barrier.RollHint"
+                    aria-label="{{ localize 'ME5E.Barrier.RollHint' }}">
+                <i class="fas fa-dice-d20" inert></i> {{ barrier.formula }}
+            </button>
         </div>
     </div>
     <div class="me5e-defense tech-armor" data-tooltip="ME5E.Defense.TechArmorHint">
         <div class="label roboto-condensed-upper"><span>{{ localize "ME5E.Defense.TechArmor" }}</span></div>
         <div class="value">
             <input type="number" name="system.me5e.techArmor.value" value="{{ techArmor.value }}" min="0" step="1"
-                   {{#unless @root.editable}}disabled{{/unless}}>
+                   {{#unless @root.owner}}disabled{{/unless}}>
         </div>
     </div>
     {{#with @root.system.spells.tech}}
@@ -42,7 +46,7 @@
         </div>
         <div class="value">
             <input type="number" name="system.spells.tech.value" value="{{ value }}" min="0" max="{{ max }}" step="1"
-                   {{#unless @root.editable}}disabled{{/unless}}>
+                   {{#unless @root.owner}}disabled{{/unless}}>
             <span class="separator">&sol;</span><span class="max">{{ max }}</span>
         </div>
     </div>

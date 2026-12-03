@@ -21,7 +21,7 @@ system:
     value: 0
     units: kg
   price:
-    value: military
+    value: 0
     denomination: cr
   rarity: veryRare
   identified: true
