@@ -194,6 +194,29 @@
   .shields .me5e-meter { height: 16px; .fill { background: linear-gradient(90deg, #2f63c7, var(--me5e-shield)); } }
 }
 
+/* Tech armor / shield buttons under temp HP */
+.dnd5e2 .me5e-defense-buttons {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+  .me5e-btn { flex: 1; height: 22px; i { margin-right: 2px; } }
+}
+
+/* Short rest: one checkbox per hit die */
+.dnd5e2.short-rest .me5e-hd {
+  display: flex; flex-direction: column; gap: 6px;
+  .me5e-hd-class { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .me5e-hd-label { min-width: 7em; font-weight: bold; }
+  .me5e-hd-dice { display: flex; flex-wrap: wrap; gap: 4px; }
+  label.die {
+    display: inline-flex; align-items: center; gap: 2px; padding: 1px 5px; border-radius: 4px;
+    border: 1px solid var(--dnd5e-color-gold, #9f9275); font-size: var(--font-size-12); cursor: pointer;
+    input { margin: 0; }
+    &.spent { opacity: 0.35; cursor: not-allowed; text-decoration: line-through; }
+  }
+  .me5e-hd-actions { display: flex; align-items: center; gap: 8px; }
+}
+
 /* Buttons shared by bars and barrier panel */
 .dnd5e2 .me5e-btn {
   flex: none;

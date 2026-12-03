@@ -846,6 +846,7 @@ export async function preloadHandlebarsTemplates() {
     // ME5e Partials
     "systems/me5e/templates/me5e/defenses.hbs",
     "systems/me5e/templates/me5e/defenses-bars.hbs", // ME5e
+    "systems/me5e/templates/me5e/defenses-buttons.hbs", // ME5e
 
     // Actor Sheet Partials
     "systems/me5e/templates/actors/parts/actor-classes.hbs",

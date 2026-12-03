@@ -1,4 +1,4 @@
-{{!-- ME5e: tech armor & shield bars, shown above hit points (n7.world style). --}}
+{{!-- ME5e: tech armor & shield bars, shown above hit points (n7.world style). Buttons: defenses-buttons.hbs, under temp HP. --}}
 {{#with (me5e-defenses @root.actor)}}
 <div class="me5e-bars {{#if ../isNPC}}npc{{/if}}">
     {{#if tech.show}}
@@ -12,10 +12,6 @@
                 <span class="sep">/</span><span class="max">{{ tech.max }}</span>
             </div>
         </div>
-        <button type="button" class="me5e-btn tech" data-me5e-action="activateTech" {{#unless tech.canActivate}}disabled{{/unless}}
-                data-tooltip="ME5E.Defense.TechArmorActivate">
-            {{ localize "ME5E.Defense.Activate" }} <span class="count">{{ tech.charges }}/{{ tech.chargesMax }}</span>
-        </button>
     </div>
     {{/if}}
     <div class="me5e-bar shields" data-tooltip="ME5E.Defense.ShieldsHint">
@@ -28,10 +24,6 @@
                 <span class="sep">/</span><span class="max">{{ shields.max }}</span>
             </div>
         </div>
-        <button type="button" class="me5e-btn shields" data-me5e-action="regenShields" {{#unless owner}}disabled{{/unless}}
-                data-tooltip="ME5E.Defense.RegenHint">
-            {{ localize "ME5E.Defense.RegenButton" }} <span class="count">{{ shields.regen }}</span>
-        </button>
     </div>
 </div>
 {{/with}}

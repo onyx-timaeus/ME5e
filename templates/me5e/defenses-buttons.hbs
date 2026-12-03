@@ -1,0 +1,17 @@
+{{!-- ME5e: Activate Tech Armor & Regen Shields, under temp HP. --}}
+{{#with (me5e-defenses @root.actor)}}
+<div class="me5e-defense-buttons {{#if ../isNPC}}npc{{/if}}">
+    {{#if tech.show}}
+    <button type="button" class="me5e-btn tech" data-me5e-action="activateTech" {{#unless tech.canActivate}}disabled{{/unless}}
+            data-tooltip="ME5E.Defense.TechArmorActivate">
+        <i class="fa-solid fa-shield-virus" inert></i> {{ localize "ME5E.Defense.Activate" }}
+        <span class="count">{{ tech.charges }}/{{ tech.chargesMax }}</span>
+    </button>
+    {{/if}}
+    <button type="button" class="me5e-btn shields" data-me5e-action="regenShields" {{#unless owner}}disabled{{/unless}}
+            data-tooltip="ME5E.Defense.RegenHint">
+        <i class="fa-solid fa-shield" inert></i> {{ localize "ME5E.Defense.RegenButton" }}
+        <span class="count">{{ shields.regen }}</span>
+    </button>
+</div>
+{{/with}}

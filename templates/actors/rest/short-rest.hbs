@@ -6,7 +6,32 @@
     {{> "dnd5e.formlist" formSections }}
 
     {{#if hitDice}}
-    {{#if hitDice.canRoll}}
+    {{#if hitDice.classes}}
+    {{!-- ME5e: one checkbox per hit die; spent dice are greyed out --}}
+    <fieldset class="me5e-hd">
+        <legend>{{ localize "DND5E.HitDice" }}</legend>
+        <p class="hint">{{ localize "ME5E.HitDice.Hint" }}</p>
+        {{#each hitDice.classes}}
+        <div class="me5e-hd-class">
+            <span class="me5e-hd-label">{{ name }} ({{ denomination }})</span>
+            <div class="me5e-hd-dice">
+                {{#each dice}}
+                <label class="die {{#if spent}}spent{{/if}}">
+                    <input type="checkbox" data-me5e-hd="{{ ../id }}" {{#if spent}}checked disabled{{/if}}>
+                    {{ ../denomination }}
+                </label>
+                {{/each}}
+            </div>
+        </div>
+        {{/each}}
+        <div class="me5e-hd-actions">
+            <button type="button" class="dice-button" data-action="rollSelectedHitDice" {{#unless hitDice.canRoll}}disabled{{/unless}}>
+                <i class="fa-solid fa-dice-d20" inert></i> {{ localize "ME5E.HitDice.Roll" }}
+            </button>
+        </div>
+        {{ formField autoRoll name="autoHD" value=config.autoHD input=inputs.createCheckboxInput rootId=partId }}
+    </fieldset>
+    {{else if hitDice.canRoll}}
     <fieldset>
         <legend>{{ localize "DND5E.HitDice" }}</legend>
         <div class="form-fields">

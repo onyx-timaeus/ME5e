@@ -68,6 +68,12 @@
       "RegenButton": "Regen",
       "TechArmorActivate": "Activate Tech Armor: (Sentinel level + powercasting modifier) × 2 points, absorbed before shields. Uses between long rests."
     },
+    "HitDice": {
+      "Hint": "Tick the hit dice to spend, then roll. Greyed dice are already spent.",
+      "Roll": "Roll selected",
+      "None": "Select at least one hit die.",
+      "Flavor": "Hit Dice ({count}): +{total} HP"
+    },
     "Heat": {
       "AlreadyCool": "{name} has no heat to vent.",
       "NoClips": "{name} has no thermal clips.",
