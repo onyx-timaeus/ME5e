@@ -11,7 +11,7 @@ system:
 
       <li>+1 to all damage rolls</li>
 
-      </ul><p><strong>Armor set:</strong> heleus</p>
+      </ul><p><strong>Armor set:</strong> Heleus</p><ul><li><strong>2 pieces:</strong> +3 AC</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -53,7 +53,44 @@ system:
       capacity: 0
       regen: 0
     set: heleus
-effects: []
+effects:
+  - _id: cuvRCBzLTbs3FvF6
+    name: Heleus Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+3'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+3 AC</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: heleus
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!g6jt6V3VJv3reQS0.cuvRCBzLTbs3FvF6'
 folder: null
 sort: 0
 ownership:

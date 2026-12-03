@@ -42,7 +42,9 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p>At 2nd level, your body has been implanted with machines that help your survival. You gain 2 extra hit points,
+      and every time you gain an engineer level, you receive 1 extra hit point.</p>
     duration:
       startTime: null
       seconds: null

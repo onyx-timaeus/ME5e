@@ -136,6 +136,8 @@
                     </button>
                     {{/if}}
                 </div>
+                {{!-- ME5e: tech armor & shield bars above hit points --}}
+                {{> "dnd5e.defenses-bars" }}
                 {{#with system.attributes.hp}}
                 <div class="meter sectioned hit-points">
                     <div class="progress hit-points
@@ -164,7 +166,7 @@
                 {{/with}}
             </div>
 
-            {{!-- ME5e: shields, barrier, tech armor, tech points --}}
+            {{!-- ME5e: barrier, tech points --}}
             {{> "dnd5e.defenses" }}
 
             {{!-- Hit Dice --}}

@@ -143,7 +143,36 @@ effects:
       - charmed
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Target an organic creature within 36 meters. It must succeed on a Wisdom saving throw or it becomes Dominated
+      (it is considered
+
+      <em>charmed</em> and can't use powers or abilities). If you or creatures that are friendly to you are fighting it,
+      it has advantage
+
+      on the saving throw.</p>
+
+      <p>On its turn, the dominated creature attacks the closest creature hostile to the power caster, making a ranged
+      weapon
+
+      attack or melee attack if it does not have a weapon. If there are no hostile creatures within range, the dominated
+
+      creature uses its turn to dash towards the closest hostile creature.</p>
+
+      <p>Each time the dominated creature takes damage, it makes a new Wisdom saving throw against the power. If the
+      saving throw
+
+      succeeds, the power ends.</p>
+
+      <p><strong>At Higher Levels</strong>. When you cast this power using a 4th-level power slot, the duration is
+      concentration, up to 10
+
+      minutes. When you use a 5th-level power slot, the duration is concentration, up to 1 hour.</p><h3>Advanced
+      Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Total Control.</strong> You take the dominated creature's action. You may use its
+      powers and abilities.</li><li><strong>Damage.</strong> While the creature is dominated, it takes 4d6 psychic
+      damage at the end of its turn. This damage bypasses shields and does not trigger an opportunity to end
+      Dominate.</li></ul>
     duration:
       startTime: null
       seconds: null

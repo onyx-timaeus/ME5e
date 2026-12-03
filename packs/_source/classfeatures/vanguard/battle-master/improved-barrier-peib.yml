@@ -41,7 +41,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p>At the 10th level, increase the die type of your barrier ticks to d10.</p>
     duration:
       startTime: null
       seconds: null

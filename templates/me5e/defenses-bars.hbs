@@ -1,0 +1,37 @@
+{{!-- ME5e: tech armor & shield bars, shown above hit points (n7.world style). --}}
+{{#with (me5e-defenses @root.actor)}}
+<div class="me5e-bars {{#if ../isNPC}}npc{{/if}}">
+    {{#if tech.show}}
+    <div class="me5e-bar tech {{#unless tech.value}}inactive{{/unless}}" data-tooltip="ME5E.Defense.TechArmorHint">
+        <div class="me5e-meter" style="--pct: {{ tech.pct }}%">
+            <div class="fill"></div>
+            <div class="text">
+                <i class="fa-solid fa-shield-virus" inert></i>
+                <input type="number" name="system.me5e.techArmor.value" value="{{ tech.value }}" min="0" step="1"
+                       aria-label="{{ localize 'ME5E.Defense.TechArmor' }}" {{#unless owner}}disabled{{/unless}}>
+                <span class="sep">/</span><span class="max">{{ tech.max }}</span>
+            </div>
+        </div>
+        <button type="button" class="me5e-btn tech" data-me5e-action="activateTech" {{#unless tech.canActivate}}disabled{{/unless}}
+                data-tooltip="ME5E.Defense.TechArmorActivate">
+            {{ localize "ME5E.Defense.Activate" }} <span class="count">{{ tech.charges }}/{{ tech.chargesMax }}</span>
+        </button>
+    </div>
+    {{/if}}
+    <div class="me5e-bar shields" data-tooltip="ME5E.Defense.ShieldsHint">
+        <div class="me5e-meter" style="--pct: {{ shields.pct }}%">
+            <div class="fill"></div>
+            <div class="text">
+                <i class="fa-solid fa-shield" inert></i>
+                <input type="number" name="system.me5e.shields.value" value="{{ shields.value }}" min="0" max="{{ shields.max }}" step="1"
+                       aria-label="{{ localize 'ME5E.Defense.Shields' }}" {{#unless owner}}disabled{{/unless}}>
+                <span class="sep">/</span><span class="max">{{ shields.max }}</span>
+            </div>
+        </div>
+        <button type="button" class="me5e-btn shields" data-me5e-action="regenShields" {{#unless owner}}disabled{{/unless}}
+                data-tooltip="ME5E.Defense.RegenHint">
+            {{ localize "ME5E.Defense.RegenButton" }} <span class="count">{{ shields.regen }}</span>
+        </button>
+    </div>
+</div>
+{{/with}}

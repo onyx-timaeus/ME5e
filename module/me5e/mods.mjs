@@ -583,3 +583,35 @@ export function onRenderChatMessage(message, html) {
     setActive(item, event.currentTarget.dataset.me5eModToggle, event.currentTarget.checked);
   }));
 }
+
+/* -------------------------------------------- */
+/*  Tooltips                                    */
+/* -------------------------------------------- */
+
+/**
+ * List installed mods in the item hover tooltip of weapons and armor.
+ * Wraps `richTooltip` of the weapon / equipment data models.
+ */
+export function registerTooltips() {
+  for ( const type of ["weapon", "equipment"] ) {
+    const cls = CONFIG.Item.dataModels[type];
+    if ( !cls || cls.prototype.__me5eTooltip ) continue;
+    const original = cls.prototype.richTooltip;
+    cls.prototype.richTooltip = async function(...args) {
+      const result = await original.apply(this, args);
+      const item = this.parent;
+      if ( !hostKind(item) ) return result;
+      const { installed, total } = slots(item);
+      if ( !installed.length && !total ) return result;
+      const rows = installed.map(m => `<li><img src="${m.img}" alt="" width="16" height="16"> <strong>${m.name}</strong>
+        <span class="slot">${game.i18n.localize(`ME5E.Mods.Slot.${m.slot}`)}</span>${m.toggle
+          ? ` <span class="state ${m.active ? "on" : "off"}">${game.i18n.localize(m.active ? "ME5E.Mods.On" : "ME5E.Mods.Off")}</span>` : ""}</li>`).join("");
+      const html = `<section class="me5e-tooltip-mods"><h4>${game.i18n.localize("ME5E.Mods.Legend")} ${installed.length}/${total}</h4>
+        ${rows ? `<ul class="unlist">${rows}</ul>` : `<p class="empty">${game.i18n.localize("ME5E.Mods.None")}</p>`}</section>`;
+      result.content = result.content.replace(/(<\/div>\s*)$/, `${html}$1`);
+      if ( !result.content.includes("me5e-tooltip-mods") ) result.content += html;
+      return result;
+    };
+    cls.prototype.__me5eTooltip = true;
+  }
+}

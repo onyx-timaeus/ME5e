@@ -12,8 +12,10 @@ system:
 
       <li>Equipped weapons have increased heat equal to twice the weapon's base heat.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
-      cerberus-nightmare</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> Cerberus
+      Nightmare</p><ul><li><strong>2 pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>3
+      pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>4 pieces:</strong> +1 bonus to melee
+      attack and damage rolls.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -55,7 +57,109 @@ system:
       capacity: 0
       regen: 0
     set: cerberus-nightmare
-effects: []
+effects:
+  - _id: l9H0teC4J5Ll7nHF
+    name: Cerberus Nightmare Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to melee attack and damage rolls.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-nightmare
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!w0ga9gVicYC8jGAY.l9H0teC4J5Ll7nHF'
+  - _id: H6dKT0wg1jhDecti
+    name: Cerberus Nightmare Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to melee attack and damage rolls.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-nightmare
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!w0ga9gVicYC8jGAY.H6dKT0wg1jhDecti'
+  - _id: ENrOMYS7dZFUvq8f
+    name: Cerberus Nightmare Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to melee attack and damage rolls.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-nightmare
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!w0ga9gVicYC8jGAY.ENrOMYS7dZFUvq8f'
 folder: null
 sort: 0
 ownership:

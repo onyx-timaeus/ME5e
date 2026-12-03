@@ -14,8 +14,10 @@ system:
 
       <li>+2 grenade capacity.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +6, grenade +4</p><p><strong>Armor set:</strong>
-      cerberus-shade</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +6, grenade +4</p><p><strong>Armor set:</strong> Cerberus
+      Shade</p><ul><li><strong>2 pieces:</strong> Once per short rest, as a reaction to taking damage, you may jumpstart
+      your shield regen and immediately gain shield points equal to your regen amount.</li><li><strong>4
+      pieces:</strong> +10 shields. +10 shield regen.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -57,7 +59,83 @@ system:
       capacity: 0
       regen: 0
     set: cerberus-shade
-effects: []
+effects:
+  - _id: LszO9hCj3EvsDHL4
+    name: Cerberus Shade Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Once per short rest, as a reaction to taking damage, you may jumpstart your shield regen and immediately gain
+      shield points equal to your regen amount.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-shade
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!BQoSPRcOsF8iAcFR.LszO9hCj3EvsDHL4'
+  - _id: z4MgzMf7mpEJBb1i
+    name: Cerberus Shade Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.me5e.shields.regenBonus
+        mode: 2
+        value: '10'
+      - key: system.me5e.shields.bonus
+        mode: 2
+        value: '10'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+10 shields. +10 shield regen.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-shade
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!BQoSPRcOsF8iAcFR.z4MgzMf7mpEJBb1i'
 folder: null
 sort: 0
 ownership:

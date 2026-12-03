@@ -41,7 +41,10 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Offering increased protection where it's needed most, Rosenkov Materials' proprietary coating process
+      increases stopping power of standard ceramic armor.</em></p><p>+2 AC</p><p><strong>Mod slot:</strong> Armor
+      (chest)</p>
     duration:
       startTime: null
       seconds: null

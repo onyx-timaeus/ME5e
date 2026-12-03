@@ -1,0 +1,127 @@
+/**
+ * ME5e actor sheet additions: the defenses view model (`me5e-defenses` Handlebars helper) and the actions of
+ * the tech armor / shield bars and the barrier panel.
+ *
+ * Barrier: the Barrier feature's uses are its *charges*. Activating spends a charge and sets the ticks to the
+ * class's `barrier-ticks` scale value. Each tick can be rolled (and is spent) to reduce damage, or is spent by
+ * powers and features that cost ticks. Tech Armor: Sentinel feature, (Sentinel level + powercasting mod) × 2
+ * points, absorbed before shields; its bar only shows for actors that have the feature.
+ */
+import { barrierTicks } from "./defenses.mjs";
+
+const pct = (value, max) => max > 0 ? Math.clamp(Math.round((value / max) * 100), 0, 100) : 0;
+const pips = (filled, total) => Array.fromRange(Math.max(total, filled, 0)).map(i => i < filled);
+const byIdentifier = (actor, id) => actor.items.find(i => i.system.identifier === id);
+
+/**
+ * Defenses view model for an actor.
+ * @param {Actor5e} actor
+ * @returns {object|null}
+ */
+export function defenseView(actor) {
+  const me5e = actor?.system?.me5e;
+  if ( !me5e ) return null;
+  const owner = actor.isOwner;
+  const barrierItem = byIdentifier(actor, "barrier");
+  const techItem = byIdentifier(actor, "tech-armor");
+  const ticksMax = barrierTicks(actor);
+  const bUses = barrierItem?.system.uses ?? {};
+  const tUses = techItem?.system.uses ?? {};
+  const barrier = me5e.barrier;
+  const tech = me5e.techArmor;
+  return {
+    owner,
+    shields: { ...me5e.shields, pct: pct(me5e.shields.value, me5e.shields.max) },
+    barrier: {
+      show: !!barrierItem || (barrier.value > 0),
+      value: barrier.value, ticksMax, formula: barrier.formula,
+      charges: Number(bUses.value ?? 0), chargesMax: Number(bUses.max ?? 0),
+      chargePips: pips(Number(bUses.value ?? 0), Number(bUses.max ?? 0)),
+      tickPips: pips(barrier.value, ticksMax),
+      canActivate: owner && !!barrierItem && (Number(bUses.value ?? 0) > 0),
+      canRoll: owner && (barrier.value > 0)
+    },
+    tech: {
+      show: !!techItem || (tech.value > 0),
+      value: tech.value, max: Math.max(tech.max, tech.value), pct: pct(tech.value, Math.max(tech.max, tech.value)),
+      charges: Number(tUses.value ?? 0), chargesMax: Number(tUses.max ?? 0),
+      canActivate: owner && !!techItem && (Number(tUses.value ?? 0) > 0)
+    }
+  };
+}
+
+/** Register the `me5e-defenses` Handlebars helper. */
+export function registerHelpers() {
+  Handlebars.registerHelper("me5e-defenses", actor => defenseView(actor));
+  Handlebars.registerHelper("me5e-tool-pills", actor => toolPills(actor));
+}
+
+/**
+ * Tool proficiencies as trait pills (Details tab, under Weapons).
+ * @param {Actor5e} actor
+ * @returns {object[]}
+ */
+export function toolPills(actor) {
+  const Trait = dnd5e.documents.Trait;
+  return Object.entries(actor?.system?.tools ?? {})
+    .filter(([, t]) => t.value > 0)
+    .map(([key, t]) => {
+      const label = Trait.keyLabel(key, { trait: "tool" }) ?? CONFIG.DND5E.tools[key]?.label ?? key;
+      return { key, label: t.value > 1 ? `${label} (${game.i18n.localize("DND5E.Expertise")})` : label, icons: [] };
+    })
+    .sort((a, b) => a.label.localeCompare(b.label, game.i18n.lang));
+}
+
+/**
+ * Use the first non-roll activity of a feature (Raise Barrier / Activate Tech Armor).
+ * @param {Item5e} item
+ */
+async function useFeature(item) {
+  const activity = item?.system.activities?.find(a => !a.roll?.formula && (a.type === "utility"));
+  if ( activity ) await activity.use({}, { configure: false }, {});
+}
+
+/**
+ * Handle a click on a defenses control.
+ * @param {Actor5e} actor
+ * @param {string} action
+ */
+export async function onDefenseAction(actor, action) {
+  const me5e = actor.system.me5e;
+  if ( !me5e ) return;
+  const barrier = me5e.barrier;
+  switch ( action ) {
+    case "regenShields": {
+      const { value, max, regen } = me5e.shields;
+      const next = Math.min(max, value + regen);
+      if ( next !== value ) await actor.update({ "system.me5e.shields.value": next });
+      await ChatMessage.create({
+        speaker: ChatMessage.getSpeaker({ actor }),
+        content: `<p>${game.i18n.format("ME5E.Defense.RegenMessage", { amount: next - value, value: next, max })}</p>`
+      });
+      break;
+    }
+    case "activateBarrier": return useFeature(byIdentifier(actor, "barrier"));
+    case "activateTech": return useFeature(byIdentifier(actor, "tech-armor"));
+    case "tickUp": return actor.update({ "system.me5e.barrier.value": barrier.value + 1 });
+    case "tickDown": {
+      const value = Math.max(barrier.value - 1, 0);
+      await actor.update({ "system.me5e.barrier.value": value });
+      if ( !value && actor.statuses.has("barrier") ) await actor.toggleStatusEffect("barrier", { active: false });
+      break;
+    }
+    case "rollBarrier": {
+      if ( barrier.value <= 0 ) {
+        ui.notifications.warn(game.i18n.localize("ME5E.Barrier.NoTicks"));
+        return;
+      }
+      const roll = await new Roll(barrier.formula).evaluate();
+      await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }), flavor: game.i18n.format("ME5E.Barrier.RollFlavor", { ticks: 1 }) });
+      const value = barrier.value - 1;
+      await actor.update({ "system.me5e.barrier.value": value, "system.me5e.barrier.spent": 1 });
+      if ( !value && actor.statuses.has("barrier") ) await actor.toggleStatusEffect("barrier", { active: false });
+      break;
+    }
+    default: break;
+  }
+}

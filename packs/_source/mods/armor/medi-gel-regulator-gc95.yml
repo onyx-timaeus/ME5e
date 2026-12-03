@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Circulates medi-gel through your body, increasing vitality.</em></p><p>Gain 1 additional hit point for each
+      level you have gained.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
     duration:
       startTime: null
       seconds: null

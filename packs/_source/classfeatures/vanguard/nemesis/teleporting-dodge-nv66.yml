@@ -44,6 +44,10 @@ system:
             target: ''
             value: '1'
             scaling: {}
+          - type: attribute
+            target: me5e.barrier.value
+            value: '2'
+            scaling: {}
         scaling:
           allowed: false
           max: ''

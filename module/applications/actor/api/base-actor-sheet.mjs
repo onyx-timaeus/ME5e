@@ -544,7 +544,7 @@ export default class BaseActorSheet extends PrimarySheetMixin(
     const { SingleLevelSpellcasting } = dnd5e.dataModels.spellcasting;
     const spellbook = {};
     const columns = customElements.get(this.options.elements.inventory).mapColumns([
-      "school", "time", "range", "target", "roll", { id: "uses", order: 650, priority: 300 },
+      "school", "time", "range", "target", "roll", { id: "uses", order: 650, priority: 900 }, // ME5e: charges always shown
       { id: "formula", priority: 200 }, "controls"
     ]);
 

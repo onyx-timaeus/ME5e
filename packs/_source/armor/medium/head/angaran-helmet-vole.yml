@@ -11,7 +11,10 @@ system:
 
       <li>+5 shields</li>
 
-      </ul><p><strong>Armor set:</strong> angaran</p>
+      </ul><p><strong>Armor set:</strong> Angaran</p><ul><li><strong>2 pieces:</strong> If a target is primed fire, cold
+      or lightning by one of your powers and the condition ends "at the start of your next turn", instead the condition
+      ends at the end of your next turn.</li><li><strong>4 pieces:</strong> When one of your drones hits with a weapon
+      attack, add twice your proficiency bonus to the damage roll.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -53,7 +56,80 @@ system:
       capacity: 5
       regen: 0
     set: angaran
-effects: []
+effects:
+  - _id: q1hqRNA6EQxcMt0M
+    name: Angaran Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>If a target is primed fire, cold or lightning by one of your powers and the condition ends "at the start of
+      your next turn", instead the condition ends at the end of your next turn.</p><p><em>Applied as a reminder (no
+      automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: angaran
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!VOlesBuG9Ek9Bte6.q1hqRNA6EQxcMt0M'
+  - _id: LwC7xYn6CWIq44Y2
+    name: Angaran Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>When one of your drones hits with a weapon attack, add twice your proficiency bonus to the damage
+      roll.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: angaran
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!VOlesBuG9Ek9Bte6.LwC7xYn6CWIq44Y2'
 folder: null
 sort: 0
 ownership:

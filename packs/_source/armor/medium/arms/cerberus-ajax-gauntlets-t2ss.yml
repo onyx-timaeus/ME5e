@@ -12,8 +12,9 @@ system:
 
       <li>+8 thermal clip capacity.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +2</p><p><strong>Armor set:</strong>
-      cerberus-ajax</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +2</p><p><strong>Armor set:</strong> Cerberus
+      Ajax</p><ul><li><strong>2 pieces:</strong> Equipped weapons have increased heat equal to half its base heat
+      (rounded down).</li><li><strong>4 pieces:</strong> Shield Regen 20</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -55,7 +56,80 @@ system:
       capacity: 0
       regen: 0
     set: cerberus-ajax
-effects: []
+effects:
+  - _id: kKqxI826QBDms3sr
+    name: Cerberus Ajax Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Equipped weapons have increased heat equal to half its base heat (rounded down).</p><p><em>Applied as a
+      reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-ajax
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!T2ssmKiAwJKqLJEM.kKqxI826QBDms3sr'
+  - _id: 5q0ybvekqVikS2CI
+    name: Cerberus Ajax Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.me5e.shields.regenBonus
+        mode: 2
+        value: '15'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>Shield Regen 20</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-ajax
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!T2ssmKiAwJKqLJEM.5q0ybvekqVikS2CI'
 folder: null
 sort: 0
 ownership:

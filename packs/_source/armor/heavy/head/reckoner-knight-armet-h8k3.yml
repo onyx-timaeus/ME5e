@@ -18,7 +18,8 @@ system:
 
       any medi-gel remaining).</li>
 
-      </ul><p><strong>Armor set:</strong> reckoner-knight</p>
+      </ul><p><strong>Armor set:</strong> Reckoner Knight</p><ul><li><strong>2 pieces:</strong> Your Charisma is
+      considered to be a 19. This has no effect if your Charisma is higher than 19.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -60,7 +61,44 @@ system:
       capacity: 0
       regen: 0
     set: reckoner-knight
-effects: []
+effects:
+  - _id: niSdCuTMwc6jyROD
+    name: Reckoner Knight Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.abilities.cha.value
+        mode: 4
+        value: '19'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>Your Charisma is considered to be a 19. This has no effect if your Charisma is higher than 19.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: reckoner-knight
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!H8k351OEz9uDy888.niSdCuTMwc6jyROD'
 folder: null
 sort: 0
 ownership:

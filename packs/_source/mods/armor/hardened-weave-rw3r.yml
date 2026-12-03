@@ -53,7 +53,10 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>A complex filament network of element zero microcores combined with advanced firewall technology provides
+      protection against both biotic and tech attacks.</em></p><p>Resistance to cold, fire, force, lightning, and
+      necrotic damage types.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
     duration:
       startTime: null
       seconds: null

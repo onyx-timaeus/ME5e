@@ -36,7 +36,9 @@ function actorSchema() {
       dice: int(1, { min: 1 }),
       bonus: new NumberField({ required: true, nullable: false, integer: true, initial: 0 }),
       // Tactical Barrier: choose how many ticks to spend (0+) instead of exactly one.
-      tactical: new BooleanField({ required: true, initial: false })
+      tactical: new BooleanField({ required: true, initial: false }),
+      // Ticks spent by the last power / feature use (Nova: X d8 where X = ticks spent).
+      spent: int(0)
     }),
     techArmor: new SchemaField({
       value: int(0),
@@ -128,6 +130,55 @@ export function registerDataModels() {
   const Equipment = extendEquipment(CONFIG.Item.dataModels.equipment);
   Object.defineProperty(Equipment, "name", { value: "ME5eEquipmentData" });
   CONFIG.Item.dataModels.equipment = Equipment;
+
+  // ME5e carrying capacity (Player's Manual › Using Ability Scores › Lifting and Carrying):
+  //   Strength × 5 kg, × 10 kg while wearing armor (servos); push / drag / lift twice that. Weapons in your
+  //   4 weapon slots (two-handed = 2 slots) and the armor you wear don't count. Credits weigh nothing.
+  //   Variant encumbrance (dnd5e "variant" setting): only weapons & armor count, encumbered above Str × 2.5 kg,
+  //   heavily encumbered above Str × 5 kg.
+  const prepareEncumbrance = AttributesFields.prepareEncumbrance;
+  AttributesFields.prepareEncumbrance = function(rollData, options={}) {
+    if ( !this.me5e || this.isVehicle ) return prepareEncumbrance.call(this, rollData, options);
+    const variant = game.settings.get("me5e", "encumbrance") === "variant";
+    const items = this.parent.items;
+    const isArmor = i => (i.type === "equipment") && i.system.me5e?.placement;
+    let slots = 4;
+    const slotted = new Set();
+    for ( const w of items.filter(i => (i.type === "weapon") && i.system.equipped) ) {
+      const need = w.system.properties?.has("two") ? 2 : 1;
+      if ( need <= slots ) { slotted.add(w.id); slots -= need; }
+    }
+    const validate = variant
+      ? (i => (i.type === "weapon") || isArmor(i))
+      : (i => !(isArmor(i) && i.system.equipped) && !slotted.has(i.id));
+    prepareEncumbrance.call(this, rollData, { ...options, validateItem: i => validate(i) && (options.validateItem?.(i) ?? true) });
+    const enc = this.attributes.encumbrance;
+    const metric = game.settings.get("me5e", "metricWeightUnits");
+    const str = this.abilities.str?.value ?? 10;
+    const keys = Object.keys(CONFIG.DND5E.actorSizes);
+    const sizeConfig = CONFIG.DND5E.actorSizes[keys[keys.indexOf(this.traits.size)]];
+    const sizeMod = sizeConfig?.capacityMultiplier ?? 1;
+    const unit = metric ? 1 : 3; // ME5e gives kg; imperial values are 3× (5 → 15, 10 → 30)
+    const wearing = items.some(i => isArmor(i) && i.system.equipped);
+    const t = enc.thresholds;
+    if ( variant ) {
+      t.encumbered = (str * 2.5 * unit * sizeMod).toNearest(0.1);
+      t.heavilyEncumbered = (str * 5 * unit * sizeMod).toNearest(0.1);
+      t.maximum = (str * (wearing ? 10 : 5) * unit * sizeMod * 2).toNearest(0.1);
+    } else {
+      t.maximum = (str * (wearing ? 10 : 5) * unit * sizeMod).toNearest(0.1);
+      t.encumbered = t.maximum;
+      t.heavilyEncumbered = t.maximum;
+    }
+    enc.max = t.maximum;
+    enc.mod = sizeMod;
+    enc.stops = {
+      encumbered: Math.clamp((t.encumbered * 100) / enc.max, 0, 100),
+      heavilyEncumbered: Math.clamp((t.heavilyEncumbered * 100) / enc.max, 0, 100)
+    };
+    enc.pct = Math.clamp((enc.value * 100) / enc.max, 0, 100);
+    enc.encumbered = enc.value > t.heavilyEncumbered;
+  };
 
   // Piece-based ME5e armor class.
   const prepareArmorClass = AttributesFields.prepareArmorClass;

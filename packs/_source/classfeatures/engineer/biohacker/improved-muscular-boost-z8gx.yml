@@ -44,7 +44,11 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>At 14th level, when you use your Intelligence modifier on a melee attack roll, you now add your full
+      proficiency
+
+      modifier and your full Intelligence modifier to the roll. Your speed also increases by 4 meters.</p>
     duration:
       startTime: null
       seconds: null

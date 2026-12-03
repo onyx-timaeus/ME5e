@@ -82,7 +82,8 @@ async function advance(actor, data, choose, report) {
     await wait(150);
     if ( !manager.rendered ) break;
     const step = manager.step;
-    const flow = step?.flow;
+    if ( !step ) break;
+    const flow = step.flow;
     if ( flow?.advancement && !flow.__me5e ) {
       flow.__me5e = true;
       const answer = choose(flow.advancement, flow.level);
@@ -210,6 +211,21 @@ function chooser(json, ctx) {
   };
 }
 
+
+/**
+ * Spellcasting method key used by a class on an actor (`spell`, `pact` or `tech`).
+ * @param {Actor5e} actor
+ * @param {string} classId
+ * @returns {string|null}
+ */
+function classMethod(actor, classId) {
+  const cls = actor.items.find(i => (i.type === "class") && (i.system.identifier === classId));
+  const progression = cls?.system.spellcasting?.progression;
+  if ( !progression || (progression === "none") ) return null;
+  const entry = Object.values(CONFIG.DND5E.spellcasting).find(s => progression in (s.progression ?? {}));
+  return entry?.key ?? null;
+}
+
 /* -------------------------------------------- */
 /*  Import                                      */
 /* -------------------------------------------- */
@@ -284,7 +300,11 @@ export async function importN7Character(json, { name }={}) {
     const d = await itemData(uuid);
     if ( p.advancement ) d.name = `${d.name} (${p.advancement.split("-").map(s => s.capitalize()).join(" ")})`;
     d.system.sourceClass = p.klass ?? "";
-    if ( d.system.method === "spell" ) d.system.prepared = 1;
+    // Slot powers use the casting method of the class that knows them (Sentinel: single-level slots for biotic
+    // and tech powers, Engineer: tech points, Adept / Vanguard: biotic slots). Cantrips & combat powers keep theirs.
+    const method = classMethod(actor, p.klass);
+    if ( method && (d.system.level > 0) && ["spell", "tech", "pact"].includes(d.system.method) ) d.system.method = method;
+    if ( ["spell", "pact", "tech"].includes(d.system.method) ) d.system.prepared = 1;
     powers.push(d);
     known.add(p.id);
   }

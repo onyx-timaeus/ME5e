@@ -46,7 +46,13 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>At 2nd level, you receive training in Assault Rifles and Medium Armor. You can use your Powercasting Modifier
+      instead
+
+      of your standard modifer for attack and damage with weapons. You also gain 2 hit points, and an additional 1
+
+      hit point per level up.</p>
     duration:
       startTime: null
       seconds: null

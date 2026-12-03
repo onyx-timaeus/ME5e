@@ -13,7 +13,9 @@ system:
       <li>+2 grenade capacity.</li>
 
       </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2, grenade +2</p><p><strong>Armor set:</strong>
-      maverick</p>
+      Maverick</p><ul><li><strong>2 pieces:</strong> Roll one additional weapon damage die when determining the extra
+      damage for a critical hit with a weapon attack.</li><li><strong>4 pieces:</strong> Your weapon attacks score a
+      critical hit on a roll of 18–20.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -55,7 +57,79 @@ system:
       capacity: 5
       regen: 5
     set: maverick
-effects: []
+effects:
+  - _id: kC20G2127Qu4FrEY
+    name: Maverick Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Roll one additional weapon damage die when determining the extra damage for a critical hit with a weapon
+      attack.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: maverick
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!1lFH1jtkn8F7lbN4.kC20G2127Qu4FrEY'
+  - _id: Lhi0k9yKw2txTtDv
+    name: Maverick Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Your weapon attacks score a critical hit on a roll of 18–20.</p><p><em>Applied as a reminder (no automatic
+      effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: maverick
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!1lFH1jtkn8F7lbN4.Lhi0k9yKw2txTtDv'
 folder: null
 sort: 0
 ownership:

@@ -12,7 +12,10 @@ system:
 
       <li>+4 thermal clip capacity.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> maverick</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong>
+      Maverick</p><ul><li><strong>2 pieces:</strong> Roll one additional weapon damage die when determining the extra
+      damage for a critical hit with a weapon attack.</li><li><strong>4 pieces:</strong> Your weapon attacks score a
+      critical hit on a roll of 18–20.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -54,7 +57,79 @@ system:
       capacity: 0
       regen: 0
     set: maverick
-effects: []
+effects:
+  - _id: onKNg5f7IadLI48p
+    name: Maverick Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Roll one additional weapon damage die when determining the extra damage for a critical hit with a weapon
+      attack.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: maverick
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!e2ph71W4129Uco6d.onKNg5f7IadLI48p'
+  - _id: c05d8GQGezQJrr0N
+    name: Maverick Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Your weapon attacks score a critical hit on a roll of 18–20.</p><p><em>Applied as a reminder (no automatic
+      effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: maverick
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!e2ph71W4129Uco6d.c05d8GQGezQJrr0N'
 folder: null
 sort: 0
 ownership:

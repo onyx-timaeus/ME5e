@@ -12,8 +12,10 @@ system:
 
       <li>Walking speed increased by 6 meters.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong>
-      cerberus-nightmare</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong> Cerberus
+      Nightmare</p><ul><li><strong>2 pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>3
+      pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>4 pieces:</strong> +1 bonus to melee
+      attack and damage rolls.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -66,7 +68,18 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Nightmare armor is worn by Cerberus Phantoms expecting long-range conflicts. Powerful capacitors deliver
+      punishing energy to the Phantom's weapons, and circulating coolant in its gloves allows for more shots before a
+      given thermal clip overheats. The remaining energy focuses on shield strength and regeneration time to help
+      survivability.</em></p><ul>
+
+      <li>Walking speed increased by 6 meters.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong> Cerberus
+      Nightmare</p><ul><li><strong>2 pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>3
+      pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>4 pieces:</strong> +1 bonus to melee
+      attack and damage rolls.</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -89,6 +102,108 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!vZw0c0R0O4OP4TUd.O36j5sc2APKlrjuB'
+  - _id: 20M3YfyeXu3tnK0p
+    name: Cerberus Nightmare Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to melee attack and damage rolls.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-nightmare
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!vZw0c0R0O4OP4TUd.20M3YfyeXu3tnK0p'
+  - _id: fLcdJlalvo2K7Amq
+    name: Cerberus Nightmare Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to melee attack and damage rolls.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-nightmare
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!vZw0c0R0O4OP4TUd.fLcdJlalvo2K7Amq'
+  - _id: tM18j8bLXX5kDovZ
+    name: Cerberus Nightmare Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to melee attack and damage rolls.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-nightmare
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!vZw0c0R0O4OP4TUd.tM18j8bLXX5kDovZ'
 folder: null
 sort: 0
 ownership:

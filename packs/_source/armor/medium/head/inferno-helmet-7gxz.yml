@@ -12,7 +12,8 @@ system:
 
       <li>+1 bonus to power attack rolls and power saving throw DCs.</li>
 
-      </ul><p><strong>Armor set:</strong> inferno</p>
+      </ul><p><strong>Armor set:</strong> Inferno</p><ul><li><strong>2 pieces:</strong> When you lose hit points, as a
+      reaction, you may expend a charge of medi-gel.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -54,7 +55,43 @@ system:
       capacity: 0
       regen: 0
     set: inferno
-effects: []
+effects:
+  - _id: 4ZiJiF3q0Fm88VxX
+    name: Inferno Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>When you lose hit points, as a reaction, you may expend a charge of medi-gel.</p><p><em>Applied as a reminder
+      (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: inferno
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!7gXZuwfK2aCFtzl2.4ZiJiF3q0Fm88VxX'
 folder: null
 sort: 0
 ownership:

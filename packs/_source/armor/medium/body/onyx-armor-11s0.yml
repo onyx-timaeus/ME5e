@@ -65,7 +65,15 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Onyx Armor is one of Aldrin Labs' armor lines and used by Alliance special forces personnel. A minor
+      upgrade to stock medium armor.</em></p><ul>
+
+      <li>10 shields (regen 5).</li>
+
+      <li>+1 AC</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
     duration:
       startTime: null
       seconds: null

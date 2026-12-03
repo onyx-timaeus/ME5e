@@ -19,7 +19,8 @@ system:
       <li>You have 2 additional weapon slots (or increase your carry capacity by 20kg).</li>
 
       </ul><p><strong>Capacity:</strong> thermal clip +18, medi gel +8, grenade +8</p><p><strong>Armor set:</strong>
-      scavenger</p>
+      Scavenger</p><ul><li><strong>2 pieces:</strong> You are immune to disease and the poisoned condition and you have
+      resistance to poison damage.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -61,7 +62,47 @@ system:
       capacity: 5
       regen: 5
     set: scavenger
-effects: []
+effects:
+  - _id: AdwFhpv73unE3A44
+    name: Scavenger Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.traits.ci.value
+        mode: 2
+        value: poisoned
+      - key: system.traits.dr.value
+        mode: 2
+        value: poison
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>You are immune to disease and the poisoned condition and you have resistance to poison damage.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: scavenger
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!y3n1pMR8vfyU4I4Y.AdwFhpv73unE3A44'
 folder: null
 sort: 0
 ownership:

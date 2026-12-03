@@ -42,7 +42,9 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p>Starting at 14th level, if you are able to hear, you are aware of the location of any hidden or invisible
+      creature within 4 meters of you.</p>
     duration:
       startTime: null
       seconds: null

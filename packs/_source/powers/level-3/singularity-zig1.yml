@@ -136,7 +136,29 @@ effects:
       - lifted
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Create a negative mass effect field in a 4-meter sphere at a target location within range. Each creature or
+      object within the
+
+      sphere's radius must succeed on a Strength saving throw or becomes lifted. Only Medium or smaller creature and
+      objects
+
+      are affected. Any creature or object that enters the sphere for the first time or ends its turn there must succeed
+      on a
+
+      Strength (Athletics) check or they are drawn into the sphere and become lifted. Creatures with at least 1 shield
+      point
+
+      have advantage on the Strength saving throw or Strength (Athletics) check.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, increase
+      the size of the sphere
+
+      by 4 meters per power slot above the 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Heavy Singularity.</strong> Creatures have
+      disadvantage when making the Strength saving throw or Strength (Athletics) check.</li><li><strong>Damage.</strong>
+      Any creature within singularity's radius is primed (necrotic) and takes 1d8 necrotic damage at the end of each of
+      your turns.</li></ul>
     duration:
       startTime: null
       seconds: null

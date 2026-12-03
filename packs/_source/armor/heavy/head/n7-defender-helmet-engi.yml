@@ -14,7 +14,8 @@ system:
 
       <li>+1 AC.</li>
 
-      </ul><p><strong>Armor set:</strong> n-7-defender</p>
+      </ul><p><strong>Armor set:</strong> N7 Defender</p><ul><li><strong>2 pieces:</strong> +1 bonus to weapon attack
+      and damage rolls</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -67,7 +68,18 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>The Defender Armor is a variation on the N7 Special Forces’ combat gear, built to protect soldiers in
+      long-running engagements where reinforcements may be sparse. When the wearer fires a weapon, the suit's computers
+      divert energy from the main power cell to the gun's kinetic coils, offering an extra punch. The Defender's storage
+      compartments are designed to hold spare thermal clips, while capacitors throughout the armor provide extra power
+      to shields during critical moments in battle. The armor also comes with an injection system built into the suit
+      and neural-linked bio-monitors that help adjust the wearer's breathing rate and adrenaline levels.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      </ul><p><strong>Armor set:</strong> N7 Defender</p><ul><li><strong>2 pieces:</strong> +1 bonus to weapon attack
+      and damage rolls</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -90,6 +102,40 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!eNgicieHj8RhdjH4.0Qem3JtrYZ4izbqn'
+  - _id: qRl87VsvdneFrrWI
+    name: N7 Defender Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to weapon attack and damage rolls</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: n-7-defender
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!eNgicieHj8RhdjH4.qRl87VsvdneFrrWI'
 folder: null
 sort: 0
 ownership:

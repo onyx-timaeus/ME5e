@@ -140,7 +140,22 @@ effects:
       - poisoned
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Shoot an aerosol spray of noxious chemicals from your omni-tool at a creature within melee range. The creature
+      must
+
+      succeed on a Constitution saving throw or take 2d12 poison damage and becomes <em>poisoned</em> until the end
+
+      of your next turn.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      damage increases
+
+      by 2d12 for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Pepper spray.</strong> Creatures that fail the
+      Constitution saving throw are also blinded for 1 minute.</li><li><strong>Poison Cloud.</strong> Create a 2-meter
+      radius cloud of poison that persists for 1 minute. Each creature that enters the sphere for the first time on a
+      turn or ends its turn there must make the Constitution saving throw.</li></ul>
     duration:
       startTime: null
       seconds: null

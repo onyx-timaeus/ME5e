@@ -15,7 +15,7 @@ system:
 
       <li>+1 AC.</li>
 
-      </ul><p><strong>Armor set:</strong> cerberus-assault</p>
+      </ul><p><strong>Armor set:</strong> Cerberus Assault</p><ul><li><strong>2 pieces:</strong> +2 AC</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -57,7 +57,44 @@ system:
       capacity: 0
       regen: 10
     set: cerberus-assault
-effects: []
+effects:
+  - _id: AKgGWXvKsZbqXsNA
+    name: Cerberus Assault Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+2 AC</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-assault
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!1y3JUuhWHldVJjPu.AKgGWXvKsZbqXsNA'
 folder: null
 sort: 0
 ownership:

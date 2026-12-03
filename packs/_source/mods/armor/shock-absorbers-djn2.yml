@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Made for explosive mining on asteroids, these shock absorbers distribute energy from powerful blasts,
+      reducing damage to the wearer.</em></p><p>Resistance to thunder.</p><p><strong>Mod slot:</strong> Armor (legs)</p>
     duration:
       startTime: null
       seconds: null

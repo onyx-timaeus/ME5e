@@ -15,7 +15,8 @@ system:
       <li>Increase walking speed by 4 meters.</li>
 
       </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
-      collector</p>
+      Collector</p><ul><li><strong>2 pieces:</strong> Once per long rest, when you fall below 0 hit points, you
+      immediately become stabilized.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -71,7 +72,19 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>The Collectors' chitinous armor is flexible and even tougher than ballistic fibers. Its organic
+      construction allows it to be self-healing, and the muscle-like tissue that assists movement ensures it is
+      comfortable to wear despite its weight. This suit was originally adapted out of salvaged Collector technology by
+      Cerberus and is incredibly difficult to find on the galactic market.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      <li>Increase walking speed by 4 meters.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      Collector</p><ul><li><strong>2 pieces:</strong> Once per long rest, when you fall below 0 hit points, you
+      immediately become stabilized.</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -94,6 +107,42 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!7e0FxhA9ye62NBGV.PovBw7iidKjjxw9m'
+  - _id: 7R0RSAhXHB44mxCW
+    name: Collector Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Once per long rest, when you fall below 0 hit points, you immediately become stabilized.</p><p><em>Applied as a
+      reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: collector
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!7e0FxhA9ye62NBGV.7R0RSAhXHB44mxCW'
 folder: null
 sort: 0
 ownership:

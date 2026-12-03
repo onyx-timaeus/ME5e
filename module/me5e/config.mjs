@@ -183,6 +183,9 @@ export function applyConfig(DND5E) {
   /* ---- Tools (ME5e tool & kit list) ---- */
   DND5E.toolTypes = { art: "DND5E.ToolArtisans", kit: "ME5E.Tool.Kits", starship: "ME5E.Tool.Starship" };
   DND5E.toolProficiencies = { ...DND5E.toolTypes };
+  // Tool names (dnd5e resolves tool labels through trait "children" maps when no base item exists).
+  DND5E.me5eToolLabels = {"armorsmith": "Armorsmith's Workbench", "brewer": "Brewer's Supplies", "chemist": "Chemist's Supplies", "cook": "Cook's Utensils", "disguise": "Disguise Kit", "gaming": "Gaming Set", "hacking": "Hacking Tools", "medical": "Medical Kit", "music": "Musical Instrument", "painter": "Painter's Supplies", "shipDrive": "Starship System (Drive)", "shipEws": "Starship System (EWS)", "shipHelm": "Starship System (Helm)", "shipNav": "Starship System (Navigation)", "shipSsc": "Starship System (SSC)", "shipWeapons": "Starship System (Weapons)", "tailor": "Tailor's Tools", "thief": "Thieves' tools", "tinker": "Tinker's Tools", "vehicle": "Vehicles", "weaponsmith": "Weaponsmith's Workbench"};
+  DND5E.traits.tool.children = { ...(DND5E.traits.tool.children ?? {}), me5e: "me5eToolLabels" };
   DND5E.tools = {
     armorsmith: { ability: "int", id: "" }, brewer: { ability: "int", id: "" }, chemist: { ability: "int", id: "" },
     cook: { ability: "wis", id: "" }, disguise: { ability: "cha", id: "" }, gaming: { ability: "wis", id: "" },

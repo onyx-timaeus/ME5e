@@ -47,7 +47,11 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>Constant exercise has made your body much more resilient. At 2nd level, your hit point maximum increases by 2,
+
+      and it increases by 1 again whenever you gain a level in this class. In addition, your walking speed increases by
+      2 meters.</p>
     duration:
       startTime: null
       seconds: null

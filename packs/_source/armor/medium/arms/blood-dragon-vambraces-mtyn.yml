@@ -12,7 +12,11 @@ system:
 
       <li>+1 bonus to power attack rolls and power saving throw DCs.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> blood-dragon</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> Blood
+      Dragon</p><ul><li><strong>2 pieces:</strong> When you roll a 1 on a damage die for an attack you make with a
+      biotic or tech power, you can reroll the die and must use the new roll, even if the new roll is a
+      1.</li><li><strong>4 pieces:</strong> When you roll a 1 or 2 on a damage die for an attack you make with a biotic
+      or tech power, you can reroll the die and must use the new roll, even if the new roll is a 1 or 2.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -54,7 +58,81 @@ system:
       capacity: 0
       regen: 0
     set: blood-dragon
-effects: []
+effects:
+  - _id: S46zAekZ5u3gRtxq
+    name: Blood Dragon Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>When you roll a 1 on a damage die for an attack you make with a biotic or tech power, you can reroll the die
+      and must use the new roll, even if the new roll is a 1.</p><p><em>Applied as a reminder (no automatic
+      effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: blood-dragon
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!MTYN43MMxlo5q9RG.S46zAekZ5u3gRtxq'
+  - _id: CjViqJqTZkqyjznC
+    name: Blood Dragon Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>When you roll a 1 or 2 on a damage die for an attack you make with a biotic or tech power, you can reroll the
+      die and must use the new roll, even if the new roll is a 1 or 2.</p><p><em>Applied as a reminder (no automatic
+      effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: blood-dragon
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!MTYN43MMxlo5q9RG.CjViqJqTZkqyjznC'
 folder: null
 sort: 0
 ownership:

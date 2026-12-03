@@ -13,8 +13,10 @@ import * as heat from "./heat.mjs";
 import * as primers from "./primers.mjs";
 import * as mods from "./mods.mjs";
 import { importN7Character, onRenderActorDirectory } from "./n7-character.mjs";
+import { onDefenseAction, registerHelpers } from "./sheet.mjs";
+import { registerSetBonuses } from "./armor.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
-import { migrateModItems, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
+import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
 export { ME5E, defenses, heat, mods, primers };
 
@@ -24,6 +26,7 @@ export { ME5E, defenses, heat, mods, primers };
 export function preInit() {
   overrideSettingDefaults();
   registerFlagScope();
+  registerHelpers();
 }
 
 /**
@@ -62,6 +65,7 @@ Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
 Hooks.on("dnd5e.activityConsumption", (...args) => {
   onActivityConsumption(...args);
   mods.onActivityConsumption(...args);
+  defenses.onBarrierConsumption(...args);
 });
 Hooks.on("dnd5e.preRollAttackV2", config => mods.onPreRollAttack(config));
 Hooks.on("dnd5e.preRollDamageV2", (config, dialog, message) => mods.onPreRollDamage(config, dialog, message));
@@ -77,12 +81,23 @@ Hooks.on("dnd5e.preRestCompleted", (actor, result, config) => {
   heat.onPreRestCompleted(actor, result, config);
 });
 Hooks.on("combatTurnChange", defenses.onCombatTurnChange);
-Hooks.once("setup", () => defenses.wrapApplyDamage(CONFIG.Actor.documentClass));
+Hooks.once("setup", () => {
+  defenses.wrapApplyDamage(CONFIG.Actor.documentClass);
+  registerSetBonuses();
+  mods.registerTooltips();
+});
 Hooks.on("deleteCombat", defenses.onDeleteCombat);
 
 /* -------------------------------------------- */
 /*  Normalize upstream defaults on new items     */
 /* -------------------------------------------- */
+
+// Effects without their own text show their item's description on hover.
+Hooks.on("preCreateActiveEffect", (effect, data) => {
+  if ( !effect.description && (effect.parent?.documentName === "Item") && effect.parent.system?.description?.value ) {
+    effect.updateSource({ description: effect.parent.system.description.value });
+  }
+});
 
 Hooks.on("preCreateItem", (item, data) => {
   const updates = {};
@@ -137,28 +152,6 @@ Hooks.on("renderItemSheet5e", (app, html) => {
 /*  Actor sheets: defenses panel buttons         */
 /* -------------------------------------------- */
 
-/**
- * Handle clicks on the ME5e defenses panel (shield regeneration, barrier tick roll).
- * @param {Actor5e} actor
- * @param {string} action
- */
-async function onDefenseAction(actor, action) {
-  const me5e = actor.system.me5e;
-  if ( !me5e ) return;
-  if ( action === "regenShields" ) {
-    const { value, max, regen } = me5e.shields;
-    const next = Math.min(max, value + regen);
-    if ( next !== value ) await actor.update({ "system.me5e.shields.value": next });
-    ChatMessage.create({
-      speaker: ChatMessage.getSpeaker({ actor }),
-      content: `<p>${game.i18n.format("ME5E.Defense.RegenMessage", { amount: next - value, value: next, max })}</p>`
-    });
-  } else if ( action === "rollBarrier" ) {
-    const roll = await new Roll(me5e.barrier.formula).evaluate();
-    await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }), flavor: game.i18n.format("ME5E.Barrier.RollFlavor", { ticks: 1 }) });
-  }
-}
-
 // Core's ActorSheetV2 hook name is stable; bundled dnd5e class names (and their hooks) may be mangled.
 for ( const hook of ["renderActorSheetV2"] ) {
   Hooks.on(hook, (app, html) => {
@@ -183,6 +176,8 @@ for ( const hook of ["renderActorSheetV2"] ) {
 Hooks.once("ready", async () => {
   await migrateWorldFlags();
   await migrateModItems();
+  await migrateEffectDescriptions();
+  await migrateSetBonuses();
   game.me5e = Object.assign(game.dnd5e, {
     me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, mods, importN7: importN7Character, ...primers.api }
   });

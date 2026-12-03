@@ -53,7 +53,11 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>You have proficiency in Insight and Perception. But your careful nature makes you slow to act, giving you
+      disadvantage on
+
+      Initiative rolls.</p>
     duration:
       startTime: null
       seconds: null

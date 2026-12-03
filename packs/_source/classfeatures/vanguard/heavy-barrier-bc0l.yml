@@ -42,7 +42,9 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>At 11th level, when you expend a barrier tick to reduce damage, each barrier tick reduces the damage by
+      2d8.</p>
     duration:
       startTime: null
       seconds: null

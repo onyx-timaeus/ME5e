@@ -66,7 +66,16 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>With additional research into kinetic barrier devices, Cerberus Skunkworks created the Hoplite Armor. As
+      light and simple as their popular Freedom Armor with a shield generator around the waist, giving it an appearance
+      of ancient Greek hoplites.</em></p><ul>
+
+      <li>20 shields (regen 10).</li>
+
+      <li>+2 AC.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
     duration:
       startTime: null
       seconds: null

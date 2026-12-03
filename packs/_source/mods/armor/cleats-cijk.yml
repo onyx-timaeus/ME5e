@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Copper microfilaments in your boots ground you and abate electrical shock.</em></p><p>Resistance to
+      lightning.</p><p><strong>Mod slot:</strong> Armor (legs)</p>
     duration:
       startTime: null
       seconds: null

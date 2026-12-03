@@ -69,7 +69,19 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>A hood issued to covert action teams, this model's optic display interfaces with most small arm's
+      auto-targeting software, linking hand and eye for improved accuracy and increased weapon damage. Ballistic-mesh
+      fabric and composite ceramic plating provide necessary armor, and the integral air filter helps in hostile
+      environments.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      <li>Infrared Vision 60 meters. Darkvision 60 meters. You can
+
+      toggle between vision types as a free action.</li>
+
+      </ul>
     duration:
       startTime: null
       seconds: null

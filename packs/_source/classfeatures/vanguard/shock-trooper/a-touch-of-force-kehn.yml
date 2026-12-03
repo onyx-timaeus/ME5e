@@ -52,9 +52,15 @@ system:
             target: ''
             value: '1'
             scaling: {}
+          - type: attribute
+            target: me5e.barrier.value
+            value: '1'
+            scaling:
+              mode: amount
+              formula: '1'
         scaling:
-          allowed: false
-          max: ''
+          allowed: true
+          max: '3'
         spellSlot: true
       description:
         chatFlavor: ''

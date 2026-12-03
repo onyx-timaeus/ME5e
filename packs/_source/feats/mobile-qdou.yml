@@ -40,7 +40,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p><em>You are exceptionally speedy and agile</em></p><p>Player's Handbook, p. 168</p>
     duration:
       startTime: null
       seconds: null

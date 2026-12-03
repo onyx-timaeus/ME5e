@@ -43,7 +43,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Microservos coordinate your melee strikes.</em></p><p>+2 bonus to melee attack and damage
+      rolls</p><p><strong>Mod slot:</strong> Armor (arms)</p>
     duration:
       startTime: null
       seconds: null

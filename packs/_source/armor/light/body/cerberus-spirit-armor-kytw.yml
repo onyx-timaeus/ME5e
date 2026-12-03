@@ -13,7 +13,8 @@ system:
       <li>15 shields (regen 5).</li>
 
       </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
-      cerberus-spirit</p>
+      Cerberus Spirit</p><ul><li><strong>2 pieces:</strong> You gain a +2 bonus to power attack rolls and to the saving
+      throw DCs of your powers.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -55,7 +56,43 @@ system:
       capacity: 15
       regen: 5
     set: cerberus-spirit
-effects: []
+effects:
+  - _id: 1WkyWbQbK2roM0Dc
+    name: Cerberus Spirit Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>You gain a +2 bonus to power attack rolls and to the saving throw DCs of your powers.</p><p><em>Applied as a
+      reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-spirit
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!kYTWZoRlK1Gl5TY7.1WkyWbQbK2roM0Dc'
 folder: null
 sort: 0
 ownership:

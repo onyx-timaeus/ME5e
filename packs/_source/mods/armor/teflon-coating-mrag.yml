@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>A spray of Teflon that reflects multiple types of radiation.</em></p><p>Resistance to radiant
+      damage.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
     duration:
       startTime: null
       seconds: null

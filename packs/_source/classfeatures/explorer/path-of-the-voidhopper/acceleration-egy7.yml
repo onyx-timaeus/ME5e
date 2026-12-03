@@ -46,7 +46,13 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>At 3rd level, your focus is on positioning and distraction rather than standing your ground. Your movement
+      speed
+
+      increases by half. If you move half or more of your movement in a turn, you gain a bonus +1 to AC, as your
+
+      quick feet make you unpredictable to your enemies.</p>
     duration:
       startTime: null
       seconds: null

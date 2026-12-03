@@ -40,7 +40,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p><em>Gain +2 hit points per character level</em></p><p>Player's Handbook, p. 170</p>
     duration:
       startTime: null
       seconds: null

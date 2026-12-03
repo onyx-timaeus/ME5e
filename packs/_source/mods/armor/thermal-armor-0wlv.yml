@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Heat regulators keep your armor warm in the coldest environments.</em></p><p>You are immune to being
+      frozen.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
     duration:
       startTime: null
       seconds: null

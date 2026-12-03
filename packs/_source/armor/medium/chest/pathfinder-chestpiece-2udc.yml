@@ -11,7 +11,10 @@ system:
 
       <li>+2 AC</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> pathfinder</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong>
+      Pathfinder</p><ul><li><strong>3 pieces:</strong> Any critical hit against you becomes a normal
+      hit.</li><li><strong>4 pieces:</strong> You gain a +5 bonus to initiative as long as you aren't
+      incapacitated.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -64,7 +67,17 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Pathfinder hardsuits are heavily modified from the Initiative suit baseline, foregoing certain scientific
+      instruments in favor of added combat capability. The role of a Pathfinder includes threat neutralization, and
+      improved stabilizers and targeting controls help ensure they can protect his or her team.</em></p><ul>
+
+      <li>+2 AC</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong>
+      Pathfinder</p><ul><li><strong>3 pieces:</strong> Any critical hit against you becomes a normal
+      hit.</li><li><strong>4 pieces:</strong> You gain a +5 bonus to initiative as long as you aren't
+      incapacitated.</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -87,6 +100,79 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!2udCBXPj57oGBWwX.MYHcH3IhjihEMSJP'
+  - _id: vRAlLR5Gfr0hjutb
+    name: Pathfinder Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Any critical hit against you becomes a normal hit.</p><p><em>Applied as a reminder (no automatic
+      effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: pathfinder
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!2udCBXPj57oGBWwX.vRAlLR5Gfr0hjutb'
+  - _id: MD55WAqoadN6k62F
+    name: Pathfinder Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.init.bonus
+        mode: 2
+        value: '+5'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>You gain a +5 bonus to initiative as long as you aren't incapacitated.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: pathfinder
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!2udCBXPj57oGBWwX.MD55WAqoadN6k62F'
 folder: null
 sort: 0
 ownership:

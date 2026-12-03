@@ -12,7 +12,7 @@ system:
       <li>+2 to all damage rolls</li>
 
       </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
-      heleus</p>
+      Heleus</p><ul><li><strong>2 pieces:</strong> +3 AC</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -54,7 +54,44 @@ system:
       capacity: 5
       regen: 5
     set: heleus
-effects: []
+effects:
+  - _id: VJDVwrIgid7kCer2
+    name: Heleus Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+3'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+3 AC</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: heleus
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!xOYkPvBC6LMXlKYT.VJDVwrIgid7kCer2'
 folder: null
 sort: 0
 ownership:

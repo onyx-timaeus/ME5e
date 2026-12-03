@@ -41,7 +41,10 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Elite personal protection equipment includes a series of interlocking ceramic plates covered in a
+      proprietary tungsten alloy weave for maximum stopping power.</em></p><p>+1 AC</p><p><strong>Mod slot:</strong>
+      Armor (chest)</p>
     duration:
       startTime: null
       seconds: null

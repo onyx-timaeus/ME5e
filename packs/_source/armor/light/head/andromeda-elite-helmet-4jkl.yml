@@ -67,7 +67,17 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>This special-issue Andromeda Initiative helmet is custom designed for explorers who excel in the Initiative
+      training programs taken on prior to departing for Andromeda. Its Pathfinder-grade construction is strong enough to
+      protect the wearer from the dangers of unexplored space while remaining light enough to allow full
+      mobility.</em></p><ul>
+
+      <li>+2 AC.</li>
+
+      <li>+5 Shields and +5 Shield Regen</li>
+
+      </ul>
     duration:
       startTime: null
       seconds: null

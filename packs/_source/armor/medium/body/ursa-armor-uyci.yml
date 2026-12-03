@@ -65,7 +65,15 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Hahne-Kedar's Urse armor is known for its "think hide", and is a moderate update over stock
+      armor.</em></p><ul>
+
+      <li>20 shields (regen 10).</li>
+
+      <li>+2 AC</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
     duration:
       startTime: null
       seconds: null

@@ -14,8 +14,10 @@ system:
 
       armor.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
-      hyper-guardian</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> Hyper
+      Guardian</p><ul><li><strong>2 pieces:</strong> +1 AC.</li><li><strong>3 pieces:</strong> +10 Shields, +5 Shield
+      Regen.</li><li><strong>4 pieces:</strong> Once per short rest, as a reaction to taking damage, you may jumpstart
+      your shield regen and immediately gain shield points equal to your regen amount.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -57,7 +59,120 @@ system:
       capacity: 0
       regen: 0
     set: hyper-guardian
-effects: []
+effects:
+  - _id: JHIKEPM2QCbmSOSM
+    name: Hyper Guardian Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 AC.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: hyper-guardian
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!bj1wMRAylwRMFB9i.JHIKEPM2QCbmSOSM'
+  - _id: WCXdmiVG1Riotas6
+    name: Hyper Guardian Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.me5e.shields.regenBonus
+        mode: 2
+        value: '5'
+      - key: system.me5e.shields.bonus
+        mode: 2
+        value: '10'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+10 Shields, +5 Shield Regen.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: hyper-guardian
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!bj1wMRAylwRMFB9i.WCXdmiVG1Riotas6'
+  - _id: V24I8RaJT9xFAp65
+    name: Hyper Guardian Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Once per short rest, as a reaction to taking damage, you may jumpstart your shield regen and immediately gain
+      shield points equal to your regen amount.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: hyper-guardian
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!bj1wMRAylwRMFB9i.V24I8RaJT9xFAp65'
 folder: null
 sort: 0
 ownership:

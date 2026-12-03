@@ -12,7 +12,9 @@ system:
 
       <li>You are considered proficient with this armor even if you lack proficiency with medium armor.</li>
 
-      </ul><p><strong>Armor set:</strong> n-7</p>
+      </ul><p><strong>Armor set:</strong> N7</p><ul><li><strong>3 pieces:</strong> Increase your hit points by 1 for
+      each level you have gained.</li><li><strong>4 pieces:</strong> Increase your hit points by 1 for each level you
+      have gained.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -54,7 +56,81 @@ system:
       capacity: 0
       regen: 0
     set: n-7
-effects: []
+effects:
+  - _id: AfRVjyAHI3pXA6dk
+    name: N7 Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.hp.bonuses.level
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>Increase your hit points by 1 for each level you have gained.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: n-7
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!MEnLXmV6WZS4Sr94.AfRVjyAHI3pXA6dk'
+  - _id: 23Rv4YE7SBDY00kb
+    name: N7 Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.hp.bonuses.level
+        mode: 2
+        value: '+1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>Increase your hit points by 1 for each level you have gained.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: n-7
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!MEnLXmV6WZS4Sr94.23Rv4YE7SBDY00kb'
 folder: null
 sort: 0
 ownership:

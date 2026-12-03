@@ -146,7 +146,27 @@ effects:
       - primedFire
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Overload your omni-tool's acetylene torch, spewing flames in front of you. Each creature within an 8-meter cone
+      is
+
+      <em>primed (fire)</em> until the start of your next turn and must make a Dexterity saving throw. A creature
+
+      takes 6d10 fire damage on a failed save or half as much damage on a successful one.</p>
+
+      <p>At the start of your turn, you may spend your action and 1 additional tech point to continue casting this
+      power. Your
+
+      movement speed is 2 meters while casting it in this manner. The power ends if you become incapacitated.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the
+      damage increases by 2d10
+
+      for each slot level above 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Concentrated Burn.</strong> Increase the damage to d12 and the
+      distance to 12 meters, but the area-of-effect is now a 2-meter wide line instead of a
+      cone.</li><li><strong>Exhaust.</strong> The flames create a thick smoke in an 8-meter cube that must encompass the
+      cone. The area is considered heavily obscured until the end of your next turn.</li></ul>
     duration:
       startTime: null
       seconds: null

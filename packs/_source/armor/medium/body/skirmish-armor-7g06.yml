@@ -70,7 +70,17 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Batarian State Arms' Skirmish armor provides enhanced speed to better escape the blast of the grenade you
+      just threw.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      <li>Increase your walking speed by 4 meters.</li>
+
+      <li>Increase your grenade capacity by 4.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +6</p>
     duration:
       startTime: null
       seconds: null

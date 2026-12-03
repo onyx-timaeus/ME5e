@@ -65,7 +65,15 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Developed by Tyriel Advanced Communications Corporation (TACC), the latest version of the Death Mask offers
+      exceptional protection and real-time data feedback that helps coordinate the wearer's melee attacks.</em></p><ul>
+
+      <li>+1 AC.</li>
+
+      <li>+1 bonus to melee attack and damage rolls</li>
+
+      </ul>
     duration:
       startTime: null
       seconds: null

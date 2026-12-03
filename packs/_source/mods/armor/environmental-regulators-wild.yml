@@ -43,7 +43,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Temperature controls use liquid nitrogen and plasma to keep your suit at a constant
+      temperature.</em></p><p>Resistance to fire and cold damage.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
     duration:
       startTime: null
       seconds: null

@@ -41,7 +41,10 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Incorporates a series of beryllium and tungsten braces and micro-servos to support and enhance the natural
+      movements of the wearer for short periods of time.</em></p><p>Increase your walking speed by 6
+      meters.</p><p><strong>Mod slot:</strong> Armor (legs)</p>
     duration:
       startTime: null
       seconds: null

@@ -155,7 +155,34 @@ effects:
       - primedNecrotic
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Launch a slow-moving, 4-meter wide sphere of dark energy in a straight line. It moves 4 meters at the end of
+      each of your turns.
+
+      A creature caught in the sphere's path becomes <em>primed (necrotic)</em> until the end of its next turn and
+
+      must make a Constitution saving throw. On a failed save, a creature takes necrotic damage equal to 6d8, or half as
+      much on a successful one.</p>
+
+      <p>At the start of your turn, if the sphere has traveled 24 meters, it detonates and the power ends. Each creature
+      within
+
+      a 6-meter radius must make a Constitution saving throw. On a failed save a creature takes necrotic damage equal to
+
+      6d8 or half as much damage on a successful one. This damage detonates any primed targets.</p>
+
+      <p>You can use an action to detonate the sphere before it travels 24 meters. If you lose concentration while
+      casting the power,
+
+      it does not detonate.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 4th level or higher, the
+      damage increases by 2d8
+
+      for each slot level above 3rd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Control.</strong> Before the sphere moves, you may change its
+      direction and speed. Its speed becomes 4 meters, 6 meters, or 8 meters.</li><li><strong>Amplify.</strong> Add 1d8
+      to the detonation damage for each 4 meters the sphere travels.</li></ul>
     duration:
       startTime: null
       seconds: null

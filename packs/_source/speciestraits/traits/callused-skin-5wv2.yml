@@ -36,7 +36,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p>After 1 year, you gain resistance to fire damage.</p>
     duration:
       startTime: null
       seconds: null

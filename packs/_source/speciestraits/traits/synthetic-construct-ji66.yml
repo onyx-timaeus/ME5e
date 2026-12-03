@@ -57,7 +57,19 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p>As a synthetic creature you gain the benefits and detriments of not being composed of biological material.
+      Your creature type is synthetic and you cannot be the target of any power, item, or feature that
+      indicates an organic target. You gain the following:</p>
+      <ul>
+      <li>You are immune to psychic and poison damage</li>
+      <li>You are immune to disease and the poisoned condition</li>
+      <li>You are vulnerable to lightning damage.</li>
+      <li>Being stabilized requires a successful DC 10 Intelligence (Engineering) or
+      Intelligence (Electronics) check instead of Wisdom (Medicine).</li>
+      <li>You do not need to eat, drink, or breathe.</li>
+      <li>You do not need to sleep.</li>
+      </ul>
     duration:
       startTime: null
       seconds: null

@@ -130,7 +130,14 @@ export class TechPointSpellcasting extends SlotSpellcasting {
     let { points, limit } = this.resolvePool(actor, progression);
     const pool = spells[this.poolKey] ??= { value: 0 };
     if ( Number.isNumeric(pool.override) ) points = Math.max(parseInt(pool.override), 0);
-    if ( !points && !pool.max ) return;
+    if ( !points && !pool.max ) {
+      // No tech points: still provide empty per-level entries, so a tech power on the sheet never breaks the
+      // spellbook (dnd5e looks the entry up for every power level it lists).
+      for ( let level = 1; level <= 9; level++ ) {
+        spells[this.getSpellSlotKey(level)] ??= { type: this.key, level, label: this.getLabel({ level }), max: 0, value: 0, derived: true };
+      }
+      return;
+    }
     pool.type = this.key;
     pool.label = this.getLabel();
     pool.max = points;
@@ -142,10 +149,10 @@ export class TechPointSpellcasting extends SlotSpellcasting {
     // Derived per-level "slots" so the usage dialog and spellbook can offer a level to spend.
     for ( let level = 1; level <= 9; level++ ) {
       const key = this.getSpellSlotKey(level);
-      if ( level > limit ) { delete spells[key]; continue; }
+      const usable = level <= limit;
       spells[key] = {
         type: this.key, level, label: this.getLabel({ level }),
-        max: Math.floor(pool.max / level), value: Math.floor(pool.value / level), derived: true
+        max: usable ? Math.floor(pool.max / level) : 0, value: usable ? Math.floor(pool.value / level) : 0, derived: true
       };
     }
   }

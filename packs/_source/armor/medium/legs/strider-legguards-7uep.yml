@@ -65,7 +65,15 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Greaves that use a set of mass effect field generators to alter the wearer's gravity, making certain
+      maneuvers much more manageable.</em></p><ul>
+
+      <li>Advantage on Acrobatics checks.</li>
+
+      <li>Increase your walking speed by 6 meters.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p>
     duration:
       startTime: null
       seconds: null

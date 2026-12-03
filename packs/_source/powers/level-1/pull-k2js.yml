@@ -135,7 +135,23 @@ effects:
       - lifted
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Make a ranged power attack on a Medium or smaller creature or object within range. On a hit, you create a mass
+
+      effect field around the target and it becomes <em>lifted</em> 2 meters in the air until the end of your next turn.
+
+      While you maintain this power, as a bonus action, you can move the target up to 4 meters in any direction. If you
+      move the
+
+      target further than 36 meters away from you, the power ends and the target falls to the ground.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, increase
+      the duration.
+
+      1 minute at 2nd level, 10 minutes at 3rd level, and 1 hour at 4th level.</p><h3>Advanced Options</h3><p><em>When
+      you learn this power you may instead learn one advanced version.</em></p><ul><li><strong>Heavy Pull.</strong> You
+      may target a Large or smaller creature or object.</li><li><strong>Grip.</strong> While maintaining this power, you
+      may use your bonus action to increase pressure around the target, dealing 2d6 bludgeoning damage.</li></ul>
     duration:
       startTime: null
       seconds: null

@@ -44,7 +44,10 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Includes an advanced audio processing package that allows unprecedented clarity and resonance for spoken
+      communication.</em></p><p>+2 to Persuasion and Intimidation checks</p><p><strong>Mod slot:</strong> Armor
+      (head)</p>
     duration:
       startTime: null
       seconds: null

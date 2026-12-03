@@ -12,7 +12,10 @@ system:
 
       <li>10 Shields (regen 5). +1 AC.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> initiative</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong>
+      Initiative</p><ul><li><strong>2 pieces:</strong> You have 7 levels of exhaustion, you suffer no negative effects
+      at the first level.</li><li><strong>4 pieces:</strong> You have 8 levels of exhaustion, you suffer no negative
+      effects at the first two levels.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -65,7 +68,18 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Standard-issue Andromeda Initiative hardsuits are designed for exploration as much as combat, combining
+      jump-jets, high-grade external and internal sensors, and a variety of atmospheric filters with the usual kinetic
+      barrier generators and ceramic armor plating. Personnel equipped in these suits can enter and leave alien biomes
+      without fear of contamination or hostile wildlife.</em></p><ul>
+
+      <li>10 Shields (regen 5). +1 AC.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong>
+      Initiative</p><ul><li><strong>2 pieces:</strong> You have 7 levels of exhaustion, you suffer no negative effects
+      at the first level.</li><li><strong>4 pieces:</strong> You have 8 levels of exhaustion, you suffer no negative
+      effects at the first two levels.</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -88,6 +102,78 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!M20XcFoMnJBUsiTD.lZDWLEHRu6eOdwjh'
+  - _id: KG7Xx25YCpecaHXD
+    name: Initiative Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>You have 7 levels of exhaustion, you suffer no negative effects at the first level.</p><p><em>Applied as a
+      reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: initiative
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!M20XcFoMnJBUsiTD.KG7Xx25YCpecaHXD'
+  - _id: UA6P65bKy6rfWhMK
+    name: Initiative Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>You have 8 levels of exhaustion, you suffer no negative effects at the first two levels.</p><p><em>Applied as a
+      reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: initiative
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!M20XcFoMnJBUsiTD.UA6P65bKy6rfWhMK'
 folder: null
 sort: 0
 ownership:

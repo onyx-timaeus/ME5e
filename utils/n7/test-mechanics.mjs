@@ -139,7 +139,7 @@ const tech = new S.TechPointSpellcasting({}, { key:"tech" });
 const eng={itemTypes:{class:[{spellcasting:{type:"tech"},identifier:"engineer",system:{levels:5}}]}};
 const spells={tech:{value:11}}; tech.prepareSlots(spells,eng,{tech:5});
 t("Engineer 5: 11 points, limit 2", spells.tech.max===11 && spells.tech.limit===2);
-t("Derived slots tech1/tech2 only", spells.tech1?.value===11 && spells.tech2?.value===5 && !spells.tech3);
+t("Derived slots: tech1/tech2 usable, higher levels empty", spells.tech1?.value===11 && spells.tech2?.value===5 && spells.tech3?.max===0 && spells.tech9?.max===0);
 const multi={itemTypes:{class:[{spellcasting:{type:"tech"},identifier:"engineer",system:{levels:4}},{spellcasting:{type:"tech"},identifier:"infiltrator",system:{levels:5}}]}};
 t("Multiclass Eng4/Inf5 → table level 6 → 13 pts, limit 2", JSON.stringify(tech.resolvePool(multi,{tech:4+2}))===JSON.stringify({points:13,limit:2}));
 // patch CONFIG for method lookup

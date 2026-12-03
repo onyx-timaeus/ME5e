@@ -140,7 +140,21 @@ effects:
       - prone
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Create a cascading shockwave in a 2-meter wide by 12-meter long line originating from you. Each creature caught
+      in the line must
+
+      make a Dexterity saving throw. On a failed save, a creature takes 3d6 force damage and is knocked <em>prone</em>.
+
+      On a successful save, a creature takes half as much damage.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      damage increases by 2d6 for
+
+      each slot level above the 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Controlled Shockwave.</strong> The shockwave travels 16 meters. You
+      may change the direction of the line every 4 meters.</li><li><strong>Improved Damage.</strong> Increase damage die
+      type to d10</li></ul>
     duration:
       startTime: null
       seconds: null

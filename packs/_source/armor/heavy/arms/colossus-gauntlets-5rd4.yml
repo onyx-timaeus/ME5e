@@ -12,7 +12,10 @@ system:
 
       <li>+1 AC.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> colossus</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
+      Colossus</p><ul><li><strong>2 pieces:</strong> Resistance to necrotic and cold damage.</li><li><strong>3
+      pieces:</strong> Resistance to fire and force damage.</li><li><strong>4 pieces:</strong> Resistance to lightning
+      damage.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -65,7 +68,18 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>A bulky, heavy armor set that is difficult to wear for those not in superior shape. But considered the
+      galaxy's best defensive suit.</em></p><ul>
+
+      <li>Requires STR 18.</li>
+
+      <li>+1 AC.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
+      Colossus</p><ul><li><strong>2 pieces:</strong> Resistance to necrotic and cold damage.</li><li><strong>3
+      pieces:</strong> Resistance to fire and force damage.</li><li><strong>4 pieces:</strong> Resistance to lightning
+      damage.</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -88,6 +102,123 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!5rd41HsGIdIxcEd0.nR84jm0zQAh5Dwym'
+  - _id: KxqdPEso8acEuEGL
+    name: Colossus Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: necrotic
+      - key: system.traits.dr.value
+        mode: 2
+        value: cold
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>Resistance to necrotic and cold damage.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: colossus
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!5rd41HsGIdIxcEd0.KxqdPEso8acEuEGL'
+  - _id: lOgGKC9O0YSQvSb7
+    name: Colossus Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: fire
+      - key: system.traits.dr.value
+        mode: 2
+        value: force
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>Resistance to fire and force damage.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: colossus
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!5rd41HsGIdIxcEd0.lOgGKC9O0YSQvSb7'
+  - _id: aI1LHamvHZQ4KUCR
+    name: Colossus Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: lightning
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>Resistance to lightning damage.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: colossus
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!5rd41HsGIdIxcEd0.aI1LHamvHZQ4KUCR'
 folder: null
 sort: 0
 ownership:

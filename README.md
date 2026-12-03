@@ -37,6 +37,14 @@ level, subclass level, ASIs and scale values (barrier uses & ticks, sneak attack
 - **Shields** absorb damage before hit points; melee weapon attacks, psychic/poison/bleed and powers marked
   *bypasses shields* skip them. In-combat regeneration via the *Regenerating Shields* status (Dodge / Hide /
   Disengage / full cover) if no damage is taken until your next turn; full regeneration after combat and on rests.
+- **Sheet**: Tech Armor (yellow, only with the Tech Armor feature) and Shield (blue) bars above hit points with
+  *Activate* / *Regen*; Barrier panel with charges (feature uses) & *Activate*, tick pips with − / +, and a
+  *Roll* button that spends one tick. Tool proficiencies on the Details tab; power charges in the Uses column;
+  installed mods in item tooltips.
+- **Armor set bonuses** (2 / 3 / 4 pieces) apply while enough pieces of a set are equipped; text-only bonuses
+  appear as reminder effects.
+- **Carrying**: Str × 5 kg, × 10 kg in armor; slotted weapons (4 slots) and worn armor don't count; credits
+  weigh nothing. Variant encumbrance follows the ME5e variant.
 - **Barrier**: using the Barrier feature grants your class's barrier ticks. When damage comes in you are asked
   whether to spend a tick (Tactical Barrier: choose 0–N); each tick reduces the damage by `dice × die + bonus`
   (1d8; Heavy Barrier 2d8, Ultimate Barrier 3d8, Improved Barrier d10/d12 — set by the class features' effects,

@@ -26,14 +26,18 @@ const DATA = {
   backgrounds: load("backgrounds"), weapons: load("weapons"), armor: load("armor"), mods: load("mods"),
   gear: load("gear"), conditions: load("conditions"), manual: load("manual"), manualIndex: load("manual-index"),
   weaponProperties: load("weapon-properties"), progression: load("character-progression"),
-  supplement: load("supplement")
+  supplement: load("supplement"), setBonuses: load("set-bonuses")
 };
 const TOOL_PROFS = load("tool-profs");
 
 const report = { counts: {}, warnings: [] };
 const warn = msg => report.warnings.push(msg);
 const count = pack => report.counts[pack] = (report.counts[pack] ?? 0) + 1;
-const emit = (pack, doc, subdir) => { write(pack, doc, subdir); count(pack); return doc; };
+const emit = (pack, doc, subdir) => {
+  // Effects show the feature's description on hover (Effects tab) unless they have their own.
+  for ( const e of doc.effects ?? [] ) if ( !e.description ) e.description = doc.system?.description?.value ?? "";
+  write(pack, doc, subdir); count(pack); return doc;
+};
 const ordinal = n => `${n}${["th", "st", "nd", "rd"][((n % 100) - 20) % 10] || ["th", "st", "nd", "rd"][n % 100] || "th"}`;
 const capital = s => s ? s[0].toUpperCase() + s.slice(1) : s;
 
@@ -182,6 +186,7 @@ function convertFeature(f) {
     // Manual roll of one tick's damage reduction (incoming damage also prompts automatically).
     const t = activity("utility", `${f.id}-tick`, {
       name: "Barrier Tick", activation: "special", condition: "when you take damage", sort: 1, spellSlot: false,
+      consume: [{ type: "attribute", target: "me5e.barrier.value", value: "1", scaling: {} }],
       extra: { roll: { formula: "@me5e.barrier.formula", name: "Barrier reduction", prompt: false, visible: true } }
     });
     activities[a._id] = a;
@@ -228,6 +233,7 @@ function convertFeature(f) {
       prerequisites: { level: f.level, items: [], repeatable: false }
     }
   });
+  if ( !isBarrier ) addBarrierCost(doc.system.activities, f.html);
   return emit("classfeatures", doc, subclass ? `${f.klass}/${f.subclass}` : f.klass);
 }
 
@@ -311,7 +317,9 @@ function damagePart(d, { scaleNumber=0, scaleMode="" }={}) {
   if ( d.bonus?.type === "flat" ) bonus.push(String(d.bonus.value));
   if ( typeof d.dieCount === "object" ) {
     // Barrier-tick based dice (Nova): formula driven.
-    return { custom: { enabled: true, formula: `@me5e.barrier.value${d.dieType ? `d${d.dieType}` : "d8"}` }, types: [type], number: null, denomination: null, bonus: "", scaling: { mode: "" } };
+    // X = barrier ticks spent by this use (recorded at consumption time, see module/me5e/defenses.mjs).
+    return { custom: { enabled: true, formula: `(@me5e.barrier.spent)${d.dieType ? `d${d.dieType}` : "d8"}` }, types: [type], number: null, denomination: null, bonus: "",
+      scaling: { mode: "whole", number: null, formula: `1d${d.dieType ?? 8}` } };
   }
   if ( !d.dieCount ) {
     return { custom: { enabled: true, formula: bonus.join(" + ") || "0" }, types: [type], number: null, denomination: null, bonus: "", scaling: { mode: "" } };
@@ -328,6 +336,41 @@ function damagePart(d, { scaleNumber=0, scaleMode="" }={}) {
  * @param {object} p
  * @returns {object}
  */
+const NUMBER_WORDS = { one: 1, two: 2, three: 3, four: 4, five: 5, a: 1, an: 1 };
+
+/**
+ * Barrier tick cost stated in a feature / power text, as a dnd5e consumption target on the actor attribute.
+ * "Expend all of your remaining barrier ticks" → all; "expend up to 3 barrier ticks" → 1, scalable to 3;
+ * "spend 2 barrier ticks" / "remove 1 barrier tick" → that many.
+ * @param {string} html
+ * @returns {{ target: object, scaling: object|null }|null}
+ */
+function barrierTickCost(html) {
+  const t = text(html).toLowerCase();
+  if ( /(expend|consum|spend|use)\w* (all of )?your remaining barrier ticks|spend all barrier ticks/.test(t) ) {
+    return { target: { type: "attribute", target: "me5e.barrier.value", value: "@me5e.barrier.value", scaling: {} }, scaling: null };
+  }
+  const upTo = t.match(/(?:expend|spend|use) up to (\d+|one|two|three|four|five) barrier ticks?/);
+  if ( upTo ) {
+    const n = Number(upTo[1]) || NUMBER_WORDS[upTo[1]] || 1;
+    return { target: { type: "attribute", target: "me5e.barrier.value", value: "1", scaling: { mode: "amount", formula: "1" } }, scaling: { allowed: true, max: String(n) } };
+  }
+  const m = t.match(/(?:expend|spend|use|remove) ([1-9]|one|two|three|four|five|a|an) barrier ticks?/);
+  if ( !m ) return null;
+  const n = Number(m[1]) || NUMBER_WORDS[m[1]] || 1;
+  return { target: { type: "attribute", target: "me5e.barrier.value", value: String(n), scaling: {} }, scaling: null };
+}
+
+/** Add the barrier tick cost to the first activity of an item (features & powers). */
+function addBarrierCost(activities, html) {
+  const cost = barrierTickCost(html);
+  const first = Object.values(activities)[0];
+  if ( !cost || !first ) return;
+  first.consumption ??= { targets: [], scaling: { allowed: false, max: "" }, spellSlot: true };
+  first.consumption.targets = [...(first.consumption.targets ?? []), cost.target];
+  if ( cost.scaling ) first.consumption.scaling = cost.scaling;
+}
+
 function convertPower(p) {
   const _id = id("power", p.id);
   powerIds[p.id] = { _id, name: p.name };
@@ -465,6 +508,7 @@ function convertPower(p) {
     }
   });
   if ( !doc.flags.me5e.primes ) delete doc.flags.me5e.primes;
+  addBarrierCost(doc.system.activities, p.html);
   return emit("powers", doc, p.level === 0 ? "cantrips" : `level-${p.level}`);
 }
 
@@ -594,6 +638,43 @@ function customArmor() {
   }
 }
 
+const setName = id => id.split("-").map(w => (w === "n" ? "N" : capital(w))).join(" ").replace("N 7", "N7");
+
+/**
+ * Armor set bonus effects, carried by every piece of the set. module/me5e/armor.mjs lets only the first equipped
+ * piece apply them, and only while enough pieces of the set are equipped (`flags.me5e.setBonus`).
+ * @param {string} itemId
+ * @param {object} set   n7 set-bonus entry.
+ * @returns {object[]}
+ */
+function setBonusEffects(itemId, set) {
+  const ADD = 2, UPGRADE = 4;
+  return set.bonuses.map(b => {
+    const changes = [];
+    for ( const m of b.mechanics ?? [] ) {
+      switch ( m.type ) {
+        case "ac": if ( m.bonus?.type === "flat" ) changes.push({ key: "system.attributes.ac.bonus", mode: ADD, value: `+${m.bonus.value}` }); break;
+        case "resistance": changes.push({ key: "system.traits.dr.value", mode: ADD, value: DAMAGE_TYPE(m.value) }); break;
+        case "condition-immunity": changes.push({ key: "system.traits.ci.value", mode: ADD, value: m.value }); break;
+        case "asi-minimum": changes.push({ key: `system.abilities.${ABILITY[m.ability] ?? m.ability}.value`, mode: UPGRADE, value: String(m.minimum) }); break;
+        case "hp": if ( m.bonus?.type === "level" ) changes.push({ key: "system.attributes.hp.bonuses.level", mode: ADD, value: "+1" }); break;
+        case "initiative": if ( m.bonus?.type === "flat" ) changes.push({ key: "system.attributes.init.bonus", mode: ADD, value: `+${m.bonus.value}` }); break;
+        case "shields":
+          if ( m.regen?.type === "flat" ) changes.push({ key: "system.me5e.shields.regenBonus", mode: ADD, value: String(m.regen.value) });
+          if ( m.capacity?.type === "flat" ) changes.push({ key: "system.me5e.shields.bonus", mode: ADD, value: String(m.capacity.value) });
+          break;
+        default: break;
+      }
+    }
+    const e = effect(itemId, `set-${set.id}-${b.threshold}`, {
+      name: `${setName(set.id)} Set (${b.threshold}/${set.max})`, img: "icons/svg/upgrade.svg", changes, transfer: true
+    });
+    e.description = `<p>${b.text}</p>${changes.length ? "" : "<p><em>Applied as a reminder (no automatic effect).</em></p>"}`;
+    e.flags = { ...(e.flags ?? {}), me5e: { setBonus: { set: set.id, threshold: b.threshold } } };
+    return e;
+  });
+}
+
 function convertArmor(a) {
   const _id = id("armor", a.id);
   itemIds[a.id] = { _id, pack: "armor", name: a.name };
@@ -605,7 +686,14 @@ function convertArmor(a) {
   let html = cleanHTML(a.html);
   if ( a.flavor ) html = `<p><em>${a.flavor}</em></p>${html}`;
   if ( caps.length ) html += `<p><strong>Capacity:</strong> ${caps.join(", ")}</p>`;
-  if ( a.set ) html += `<p><strong>Armor set:</strong> ${a.set}</p>`;
+  if ( a.set ) {
+    const set = DATA.setBonuses.find(b => b.id === a.set);
+    html += `<p><strong>Armor set:</strong> ${setName(a.set)}</p>`;
+    if ( set ) {
+      html += `<ul>${set.bonuses.map(b => `<li><strong>${b.threshold} pieces:</strong> ${b.text}</li>`).join("")}</ul>`;
+      effects.push(...setBonusEffects(_id, set));
+    }
+  }
   const doc = item({
     _id, name: a.name, type: "equipment", img: IMG.armor[placement] ?? IMG.armor.body, effects,
     flags: { me5e: { n7: a.id, manufacturer: a.manufacturer ?? null, modSlots: a.custom ? (ARMOR_MOD_SLOTS[placement]?.base ?? 0) : 0 } },

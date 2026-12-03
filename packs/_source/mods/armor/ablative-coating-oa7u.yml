@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Ablative coating is designed to chip away when impacted, redirecting the energy of incoming projectiles
+      away from the body.</em></p><p>Resistance to piercing damage.</p><p><strong>Mod slot:</strong> Armor (chest)</p>
     duration:
       startTime: null
       seconds: null

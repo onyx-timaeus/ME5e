@@ -1,42 +1,34 @@
-{{!-- ME5e defenses: shields, barrier, tech armor, tech points. Inserted after hit points. --}}
-{{#with system.me5e}}
+{{!-- ME5e: barrier (charges & ticks) and tech points, shown below hit points. --}}
+{{#with (me5e-defenses @root.actor)}}
 <div class="me5e-defenses {{#if ../isNPC}}npc{{/if}}">
-    <div class="me5e-defense shields" data-tooltip="ME5E.Defense.ShieldsHint">
-        <div class="label roboto-condensed-upper">
-            <span>{{ localize "ME5E.Defense.Shields" }}</span>
-            <button type="button" class="unbutton regen" data-me5e-action="regenShields" data-tooltip="ME5E.Defense.RegenHint"
-                    aria-label="{{ localize 'ME5E.Defense.RegenHint' }}" {{#unless @root.owner}}disabled{{/unless}}>
-                <i class="fas fa-rotate" inert></i> {{ shields.regen }}
+    {{#if barrier.show}}
+    <div class="me5e-barrier {{#if barrier.value}}active{{/if}}" data-tooltip="ME5E.Defense.BarrierHint">
+        <div class="row head">
+            <span class="title roboto-condensed-upper">{{ localize "ME5E.Defense.Barrier" }}</span>
+            <span class="charges" data-tooltip="ME5E.Barrier.Charges">
+                {{#each barrier.chargePips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}
+                <span class="count">{{ barrier.charges }}/{{ barrier.chargesMax }}</span>
+            </span>
+            <button type="button" class="me5e-btn barrier" data-me5e-action="activateBarrier"
+                    {{#unless barrier.canActivate}}disabled{{/unless}} data-tooltip="ME5E.Barrier.ActivateHint">
+                {{ localize "ME5E.Defense.Activate" }}
             </button>
         </div>
-        <div class="meter progress" role="meter" aria-valuemin="0" aria-valuenow="{{ shields.value }}"
-             aria-valuemax="{{ shields.max }}" style="--bar-percentage: {{ shields.pct }}%">
-            <div class="label">
-                <input type="number" name="system.me5e.shields.value" value="{{ shields.value }}" min="0"
-                       max="{{ shields.max }}" step="1" {{#unless @root.owner}}disabled{{/unless}}>
-                <span class="separator">&sol;</span>
-                <span class="max">{{ shields.max }}</span>
-            </div>
-        </div>
-    </div>
-    <div class="me5e-defense barrier" data-tooltip="ME5E.Defense.BarrierHint">
-        <div class="label roboto-condensed-upper"><span>{{ localize "ME5E.Defense.Barrier" }}</span></div>
-        <div class="value">
+        <div class="row ticks">
+            <button type="button" class="me5e-step" data-me5e-action="tickDown" aria-label="−1" {{#unless owner}}disabled{{/unless}}>&minus;</button>
+            <span class="tick-pips" data-tooltip="ME5E.Barrier.Ticks">
+                {{#each barrier.tickPips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}
+            </span>
             <input type="number" name="system.me5e.barrier.value" value="{{ barrier.value }}" min="0" step="1"
-                   {{#unless @root.owner}}disabled{{/unless}}>
-            <button type="button" class="unbutton die" data-me5e-action="rollBarrier" data-tooltip="ME5E.Barrier.RollHint"
-                    aria-label="{{ localize 'ME5E.Barrier.RollHint' }}">
+                   aria-label="{{ localize 'ME5E.Barrier.Ticks' }}" {{#unless owner}}disabled{{/unless}}>
+            <button type="button" class="me5e-step" data-me5e-action="tickUp" aria-label="+1" {{#unless owner}}disabled{{/unless}}>+</button>
+            <button type="button" class="me5e-btn barrier roll" data-me5e-action="rollBarrier"
+                    {{#unless barrier.canRoll}}disabled{{/unless}} data-tooltip="ME5E.Barrier.RollHint">
                 <i class="fas fa-dice-d20" inert></i> {{ barrier.formula }}
             </button>
         </div>
     </div>
-    <div class="me5e-defense tech-armor" data-tooltip="ME5E.Defense.TechArmorHint">
-        <div class="label roboto-condensed-upper"><span>{{ localize "ME5E.Defense.TechArmor" }}</span></div>
-        <div class="value">
-            <input type="number" name="system.me5e.techArmor.value" value="{{ techArmor.value }}" min="0" step="1"
-                   {{#unless @root.owner}}disabled{{/unless}}>
-        </div>
-    </div>
+    {{/if}}
     {{#with @root.system.spells.tech}}
     {{#if max}}
     <div class="me5e-defense tech-points" data-tooltip="ME5E.Tech.PointsHint">

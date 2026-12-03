@@ -11,7 +11,12 @@ system:
 
       <li>Increase walking speed by 4 meters.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong> kett</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong>
+      Kett</p><ul><li><strong>2 pieces:</strong> Your Strength score is 19 while you wear this armor. There is no effect
+      on you if your Strength is 19 or higher without it.</li><li><strong>3 pieces:</strong> Your Strength score is 21
+      while you wear this armor. There is no effect on you if your Strength is 21 or higher without
+      it.</li><li><strong>4 pieces:</strong> Your Strength score is 23 while you wear this armor. There is no effect on
+      you if your Strength is 23 or higher without it.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -64,7 +69,19 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Although this hardsuit's basic materials-ceramic armor plating and kinetic padding-are Initiative standard,
+      kett biotech permeates the overall design and feeds directly into the user's nervous system. Kett armor enhances
+      combat prowess through chemical regulation and stimulation.</em></p><ul>
+
+      <li>Increase walking speed by 4 meters.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong>
+      Kett</p><ul><li><strong>2 pieces:</strong> Your Strength score is 19 while you wear this armor. There is no effect
+      on you if your Strength is 19 or higher without it.</li><li><strong>3 pieces:</strong> Your Strength score is 21
+      while you wear this armor. There is no effect on you if your Strength is 21 or higher without
+      it.</li><li><strong>4 pieces:</strong> Your Strength score is 23 while you wear this armor. There is no effect on
+      you if your Strength is 23 or higher without it.</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -87,6 +104,123 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!hfLL8AS8wzS2skf3.MH3CGYqunu3p2FyZ'
+  - _id: xpiTLkGFsR05thVu
+    name: Kett Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.abilities.str.value
+        mode: 4
+        value: '19'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Your Strength score is 19 while you wear this armor. There is no effect on you if your Strength is 19 or higher
+      without it.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: kett
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!hfLL8AS8wzS2skf3.xpiTLkGFsR05thVu'
+  - _id: BfPHTtobe5vUecuc
+    name: Kett Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.abilities.str.value
+        mode: 4
+        value: '21'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Your Strength score is 21 while you wear this armor. There is no effect on you if your Strength is 21 or higher
+      without it.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: kett
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!hfLL8AS8wzS2skf3.BfPHTtobe5vUecuc'
+  - _id: 1Iv4634TdhAfm9V5
+    name: Kett Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.abilities.str.value
+        mode: 4
+        value: '23'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Your Strength score is 23 while you wear this armor. There is no effect on you if your Strength is 23 or higher
+      without it.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: kett
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!hfLL8AS8wzS2skf3.1Iv4634TdhAfm9V5'
 folder: null
 sort: 0
 ownership:

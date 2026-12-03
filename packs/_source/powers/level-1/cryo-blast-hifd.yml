@@ -143,7 +143,37 @@ effects:
       - frozen
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Fire a mass of supercooled, subatomic particles that explode in a 2-meter-radius sphere centered on a point
+      within
+
+      range. Each creature within the sphere has its movement reduced by 4 meters until the start of your next turn and
+      must make a
+
+      Strength saving throw. On a failed saved, a creature becomes <em>frozen</em> until the start of your next turn.
+
+      A target with shield points has advantage on this saving throw.</p>
+
+      <p>If the blast strikes a body of water or a liquid that is principally water (not including water-based
+      creatures), it
+
+      freezes the liquid to a depth of 2.4 meters over an area 12 meters. This ice lasts for 1 minute. Creatures that
+      were
+
+      swimming on the surface of frozen water are trapped in the ice. A trapped creature can use an action to make a
+      Strength
+
+      check against your power save DC to break free.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 2nd level or higher, the
+      radius of the blast increases
+
+      by 2 meters for each slot level above 1st.</p><h3>Advanced Options</h3><p><em>When you learn this power you may
+      instead learn one advanced version.</em></p><ul><li><strong>Ice Lance.</strong> Transform the blast into a deadly
+      lance. Make a ranged power attack dealing 1d8 cold and 2d4 piercing damage. It deals an additional 1d8 and 2d4 for
+      each slot level above the 1st.</li><li><strong>Frigid Air.</strong> The blast creates a pocket of frigid air that
+      lasts until the end of your next turn. Each creature that enters the frozen space for the first time on a turn or
+      ends its turn there becomes primed cold until the end of its next turn and takes 2d6 cold damage.</li></ul>
     duration:
       startTime: null
       seconds: null

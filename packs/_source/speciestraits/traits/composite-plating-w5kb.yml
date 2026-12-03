@@ -36,7 +36,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p>You gain a +1 bonus to Armor Class.</p>
     duration:
       startTime: null
       seconds: null

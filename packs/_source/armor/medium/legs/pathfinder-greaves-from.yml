@@ -15,7 +15,10 @@ system:
 
       of your movement speed for this turn.</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong> pathfinder</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, grenade +2</p><p><strong>Armor set:</strong>
+      Pathfinder</p><ul><li><strong>3 pieces:</strong> Any critical hit against you becomes a normal
+      hit.</li><li><strong>4 pieces:</strong> You gain a +5 bonus to initiative as long as you aren't
+      incapacitated.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -57,7 +60,80 @@ system:
       capacity: 0
       regen: 0
     set: pathfinder
-effects: []
+effects:
+  - _id: 1yygDt22aNAIPArw
+    name: Pathfinder Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Any critical hit against you becomes a normal hit.</p><p><em>Applied as a reminder (no automatic
+      effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: pathfinder
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!fRomlHSXC5zSfIua.1yygDt22aNAIPArw'
+  - _id: OM79fOE5o2u5j6BF
+    name: Pathfinder Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.init.bonus
+        mode: 2
+        value: '+5'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>You gain a +5 bonus to initiative as long as you aren't incapacitated.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: pathfinder
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!fRomlHSXC5zSfIua.OM79fOE5o2u5j6BF'
 folder: null
 sort: 0
 ownership:

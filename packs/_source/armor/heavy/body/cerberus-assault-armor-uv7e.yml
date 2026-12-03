@@ -18,7 +18,7 @@ system:
       <li>+8 thermal clip capacity.</li>
 
       </ul><p><strong>Capacity:</strong> thermal clip +18, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
-      cerberus-assault</p>
+      Cerberus Assault</p><ul><li><strong>2 pieces:</strong> +2 AC</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -71,7 +71,21 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Cerberus assault armor is designed for shock troops, who are expected to turn the tide of battle against
+      creatures or forces that would decimate normal soldiers. The troops demanded three things in its design: shields
+      and armor thick enough to last against a superior foe, and compartments for extra thermal clips. The only drawback
+      of the armor is its weight, which the troops carry as a point of pride. They have a saying: "Out of shape going
+      in, in shape coming out."</em></p><ul>
+
+      <li>30 Shields.</li>
+
+      <li>+1 AC.</li>
+
+      <li>+8 thermal clip capacity.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +18, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
+      Cerberus Assault</p><ul><li><strong>2 pieces:</strong> +2 AC</li></ul>
     duration:
       startTime: null
       seconds: null
@@ -94,6 +108,43 @@ effects:
       modifiedTime: 1795651200000
       lastModifiedBy: me5ebuilder00000
     _key: '!items.effects!uv7espj66JU1rKoX.a662WNew0y3eVLOC'
+  - _id: a7Eh4Ik73WvAi8s2
+    name: Cerberus Assault Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+2 AC</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: cerberus-assault
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!uv7espj66JU1rKoX.a7Eh4Ik73WvAi8s2'
 folder: null
 sort: 0
 ownership:

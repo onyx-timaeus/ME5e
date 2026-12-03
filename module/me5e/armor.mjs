@@ -76,3 +76,37 @@ export function bestArmorClass(actor, armor) {
   }
   return { ...best, bonus };
 }
+
+/**
+ * Whether an armor set bonus effect must be suppressed: it applies only from the first equipped piece of its
+ * set, and only while at least `threshold` pieces of the set are equipped.
+ * @param {ActiveEffect} effect
+ * @returns {boolean|null}  Null when the effect is not a set bonus.
+ */
+export function setBonusSuppressed(effect) {
+  const flag = effect.flags?.me5e?.setBonus;
+  if ( !flag ) return null;
+  const item = effect.parent;
+  const actor = item?.parent;
+  if ( !actor || (actor.documentName !== "Actor") ) return true;
+  const pieces = actor.items
+    .filter(i => (i.type === "equipment") && i.system.equipped && (i.system.me5e?.set === flag.set))
+    .sort((a, b) => a.id.localeCompare(b.id));
+  if ( pieces.length < flag.threshold ) return true;
+  return pieces[0] !== item;
+}
+
+/** Make dnd5e's effect suppression respect armor set bonuses. */
+export function registerSetBonuses() {
+  const proto = CONFIG.ActiveEffect.documentClass.prototype;
+  const descriptor = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(proto), "isSuppressed")
+    ?? Object.getOwnPropertyDescriptor(proto, "isSuppressed");
+  const own = Object.getOwnPropertyDescriptor(proto, "isSuppressed") ?? descriptor;
+  Object.defineProperty(proto, "isSuppressed", {
+    configurable: true,
+    get() {
+      if ( own.get.call(this) ) return true;
+      return setBonusSuppressed(this) === true;
+    }
+  });
+}

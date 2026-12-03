@@ -173,6 +173,10 @@
         {{> "dnd5e.actor-trait-pills" values=traits.weapon key="weapon" svg="trait-weapon-proficiencies"
             label="TYPES.Item.weaponPl" }}
 
+        {{!-- ME5e: tool proficiencies --}}
+        {{> "dnd5e.actor-trait-pills" values=(me5e-tool-pills @root.actor) key="tool" icon="fas fa-screwdriver-wrench"
+            label="TYPES.Item.toolPl" }}
+
         {{!-- Languages --}}
         {{> "dnd5e.actor-trait-pills" values=traits.languages key="languages" icon="fas fa-flag"
             label="DND5E.Languages" }}

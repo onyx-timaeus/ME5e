@@ -46,7 +46,13 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p>You have honed your bio-electric ward to new heights providing greater defense.</p>
+      <ul>
+      <li>Your AC increases by 1.</li>
+      <li>Once per long rest, if you suffer cold or lightning damage that would reduce you to 0
+      hit points but not kill you outright, you can drop to 1 hit point instead.</li>
+      </ul>
     duration:
       startTime: null
       seconds: null

@@ -221,7 +221,11 @@ export async function onPostUseActivity(activity) {
   const actor = activity.actor;
   if ( !actor?.system.me5e ) return;
   const id = item.system.identifier;
-  if ( id === "barrier" ) {
+  // Spending the last tick (powers, Barrier Tick, manual) ends the barrier.
+  if ( (actor.system.me5e.barrier.value <= 0) && actor.statuses.has("barrier") && !((id === "barrier") && !activity.roll?.formula) ) {
+    await actor.toggleStatusEffect("barrier", { active: false });
+  }
+  if ( (id === "barrier") && !activity.roll?.formula ) {
     const ticks = barrierTicks(actor);
     if ( !ticks ) return;
     await actor.update({ "system.me5e.barrier.value": ticks });
@@ -334,4 +338,20 @@ export function wrapApplyDamage(cls) {
     }
     return original.call(this, damages, options);
   };
+}
+
+/**
+ * Remember how many barrier ticks an activity spent (dnd5e consumes before damage is rolled; powers like Nova
+ * deal X d8 where X is the number of ticks spent → `@me5e.barrier.spent`).
+ * @param {Activity} activity
+ * @param {object} usageConfig
+ * @param {object} messageConfig
+ * @param {object} updates
+ */
+export function onBarrierConsumption(activity, usageConfig, messageConfig, updates) {
+  const actor = activity.actor;
+  const key = "system.me5e.barrier.value";
+  if ( !actor?.system.me5e || !(key in (updates.actor ?? {})) ) return;
+  const spent = Math.max(Number(actor.system.me5e.barrier.value) - Number(updates.actor[key]), 0);
+  updates.actor["system.me5e.barrier.spent"] = spent;
 }

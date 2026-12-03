@@ -60,7 +60,10 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p><em>A simple set of armor made by Devlon Industries providing moderate protection.</em></p><ul>
+      <li>+1 AC</li>
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
     duration:
       startTime: null
       seconds: null

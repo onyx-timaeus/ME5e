@@ -43,7 +43,11 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>You are immune to disease. In addition, you have advantage on saving throws against poison, and you have
+      resistance
+
+      against poison damage to your hit points.</p>
     duration:
       startTime: null
       seconds: null

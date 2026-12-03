@@ -10,7 +10,7 @@
 /** Keys that belong to the ME5e layer itself and stay under `flags.me5e`. */
 export const OWN_KEYS = new Set([
   "n7", "manufacturer", "primes", "primers", "classes", "tags", "reload", "heat", "slots", "mod", "species",
-  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus", "modSlots", "installedMods", "installedMod"
+  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus", "modSlots", "installedMods", "installedMod", "setBonus", "n7Import", "n7Brew", "modSlotTypes"
 ]);
 
 /** Allow `getFlag("dnd5e", …)` / `setFlag("dnd5e", …)` alongside the system scope. */
@@ -123,5 +123,48 @@ export async function migrateModItems() {
     if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.Mods", { count }));
   } catch(err) {
     console.error("ME5e | mod item migration failed", err);
+  }
+}
+
+/** Once: give effects on owned items their item's description (hover text in the Effects tab). */
+export async function migrateEffectDescriptions() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "effectDescriptionMigration") ) return;
+  try {
+    for ( const actor of game.actors ) {
+      for ( const item of actor.items ) {
+        const text = item.system?.description?.value;
+        if ( !text ) continue;
+        const updates = item.effects.filter(e => !e.description).map(e => ({ _id: e.id, description: text }));
+        if ( updates.length ) await item.updateEmbeddedDocuments("ActiveEffect", updates, { render: false });
+      }
+    }
+    await game.settings.set("me5e", "effectDescriptionMigration", true);
+  } catch(err) {
+    console.error("ME5e | effect description migration failed", err);
+  }
+}
+
+/** Once: add armor set bonus effects (v0.6.0) to owned armor pieces imported before they existed. */
+export async function migrateSetBonuses() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "setBonusMigration") ) return;
+  const pack = game.packs.get("me5e.armor");
+  if ( !pack ) return;
+  try {
+    const byN7 = new Map((await pack.getDocuments()).map(d => [d.flags.me5e?.n7, d]));
+    for ( const actor of game.actors ) {
+      for ( const item of actor.items.filter(i => i.system.me5e?.set) ) {
+        if ( item.effects.some(e => e.flags?.me5e?.setBonus) ) continue;
+        const source = byN7.get(item.flags.me5e?.n7);
+        const add = source?.effects.filter(e => e.flags?.me5e?.setBonus).map(e => {
+          const d = e.toObject();
+          delete d._id;
+          return d;
+        }) ?? [];
+        if ( add.length ) await item.createEmbeddedDocuments("ActiveEffect", add, { render: false });
+      }
+    }
+    await game.settings.set("me5e", "setBonusMigration", true);
+  } catch(err) {
+    console.error("ME5e | set bonus migration failed", err);
   }
 }

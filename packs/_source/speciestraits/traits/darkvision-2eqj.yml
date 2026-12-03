@@ -38,7 +38,9 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p>You can see in dim light within 24 meters of you as if it were bright light, and in
+      darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.</p>
     duration:
       startTime: null
       seconds: null

@@ -11,7 +11,8 @@ system:
       <li>15 shields (regen 5).</li>
 
       </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p><p><strong>Armor set:</strong>
-      partisan</p>
+      Partisan</p><ul><li><strong>2 pieces:</strong> You are immune to becoming poisoned and have resistance to poison
+      damage.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -53,7 +54,47 @@ system:
       capacity: 15
       regen: 5
     set: partisan
-effects: []
+effects:
+  - _id: HIAQzguGf2qG4ttq
+    name: Partisan Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.traits.ci.value
+        mode: 2
+        value: poisoned
+      - key: system.traits.dr.value
+        mode: 2
+        value: poison
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>You are immune to becoming poisoned and have resistance to poison damage.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: partisan
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!H5qogI0pN8WhsuGq.HIAQzguGf2qG4ttq'
 folder: null
 sort: 0
 ownership:

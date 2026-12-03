@@ -16,7 +16,9 @@ system:
 
       <li>Noxious air becomes breathable.</li>
 
-      </ul><p><strong>Armor set:</strong> initiative</p>
+      </ul><p><strong>Armor set:</strong> Initiative</p><ul><li><strong>2 pieces:</strong> You have 7 levels of
+      exhaustion, you suffer no negative effects at the first level.</li><li><strong>4 pieces:</strong> You have 8
+      levels of exhaustion, you suffer no negative effects at the first two levels.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -58,7 +60,79 @@ system:
       capacity: 0
       regen: 0
     set: initiative
-effects: []
+effects:
+  - _id: NZWOkjR5zPEJgQ2a
+    name: Initiative Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>You have 7 levels of exhaustion, you suffer no negative effects at the first level.</p><p><em>Applied as a
+      reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: initiative
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!EUKgyPg2sbzhjVFT.NZWOkjR5zPEJgQ2a'
+  - _id: l6xIUe3cEauIu2zL
+    name: Initiative Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>You have 8 levels of exhaustion, you suffer no negative effects at the first two levels.</p><p><em>Applied as a
+      reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: initiative
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!EUKgyPg2sbzhjVFT.l6xIUe3cEauIu2zL'
 folder: null
 sort: 0
 ownership:

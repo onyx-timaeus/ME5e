@@ -8,7 +8,8 @@ const DEFAULT_OVERRIDES = {
   metricLengthUnits: true,
   metricWeightUnits: true,
   honorScore: false,
-  sanityScore: false
+  sanityScore: false,
+  currencyWeight: false // credits are digital: no weight
 };
 
 /**
@@ -36,6 +37,12 @@ export function registerSettings() {
     scope: "world", config: true, type: Boolean, default: true
   });
   game.settings.register("me5e", "flagScopeMigration", {
+    scope: "world", config: false, type: Boolean, default: false
+  });
+  game.settings.register("me5e", "setBonusMigration", {
+    scope: "world", config: false, type: Boolean, default: false
+  });
+  game.settings.register("me5e", "effectDescriptionMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });
   game.settings.register("me5e", "modItemMigration", {

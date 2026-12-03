@@ -83,7 +83,15 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p>You are uncommonly nimble for your species. You gain the following benefits:</p>
+      <ul>
+      <li>Increase your Strength or Dexterity score by 1 to a maximum of 20.</li>
+      <li>Increase your walking speed by 5 feet.</li>
+      <li>You gain proficiency in the Acrobatics or Athletics skill (your choice).</li>
+      <li>You have advantage on any Strength (Athletics) or Dexterity (Acrobatics) check you make to
+      escape from being grappled.</li>
+      </ul>
     duration:
       startTime: null
       seconds: null

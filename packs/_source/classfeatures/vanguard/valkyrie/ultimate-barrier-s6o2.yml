@@ -40,7 +40,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p>At 18th level, each barrier tick you use to reduce damage now reduces 3d8 damage instead of 2d8.</p>
     duration:
       startTime: null
       seconds: null

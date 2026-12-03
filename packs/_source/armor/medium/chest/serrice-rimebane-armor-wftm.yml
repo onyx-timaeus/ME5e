@@ -65,7 +65,15 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>Chest plating with auxiliary power cells that defrost spots of crystalline ice caused by cryo rounds on
+      impact.</em></p><ul>
+
+      <li>Resistance to cold damage.</li>
+
+      <li>Immunity from the frozen condition.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p>
     duration:
       startTime: null
       seconds: null

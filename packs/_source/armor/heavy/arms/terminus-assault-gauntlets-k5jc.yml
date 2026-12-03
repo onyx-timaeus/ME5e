@@ -12,8 +12,10 @@ system:
 
       <li>+1 bonus to melee attack and damage rolls</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong>
-      terminus-assault</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +2, medi gel +2</p><p><strong>Armor set:</strong> Terminus
+      Assault</p><ul><li><strong>2 pieces:</strong> +1 bonus to melee attack and damage rolls.</li><li><strong>4
+      pieces:</strong> You have resistance to cold and fire damage. You have advantage on stealth checks against thermal
+      sensors and creatures or devices using infrared vision.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -55,7 +57,83 @@ system:
       capacity: 0
       regen: 0
     set: terminus-assault
-effects: []
+effects:
+  - _id: oHZEm2xQtcbV4mdL
+    name: Terminus Assault Set (2/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 bonus to melee attack and damage rolls.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: terminus-assault
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!K5JcIUOn6PLb3fMF.oHZEm2xQtcbV4mdL'
+  - _id: wqN7rZyA3NhkjGpt
+    name: Terminus Assault Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: cold
+      - key: system.traits.dr.value
+        mode: 2
+        value: fire
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>You have resistance to cold and fire damage. You have advantage on stealth checks against thermal sensors and
+      creatures or devices using infrared vision.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: terminus-assault
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!K5JcIUOn6PLb3fMF.wqN7rZyA3NhkjGpt'
 folder: null
 sort: 0
 ownership:

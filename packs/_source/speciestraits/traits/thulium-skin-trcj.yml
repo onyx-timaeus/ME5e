@@ -36,7 +36,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p>You have resistance to radiant damage and immunity to diseases caused by radiation.</p>
     duration:
       startTime: null
       seconds: null

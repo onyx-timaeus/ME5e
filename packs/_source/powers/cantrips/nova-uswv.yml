@@ -80,7 +80,11 @@ system:
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: attribute
+            target: me5e.barrier.value
+            value: '@me5e.barrier.value'
+            scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -116,14 +120,16 @@ system:
         parts:
           - custom:
               enabled: true
-              formula: '@me5e.barrier.valued8'
+              formula: (@me5e.barrier.spent)d8
             types:
               - force
             number: null
             denomination: null
             bonus: ''
             scaling:
-              mode: ''
+              mode: whole
+              number: null
+              formula: 1d8
       save:
         ability:
           - dex

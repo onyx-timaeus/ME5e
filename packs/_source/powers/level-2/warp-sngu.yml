@@ -149,7 +149,24 @@ effects:
       - primedNecrotic
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Make a ranged power attack on an organic creature you can see within range. On a hit, you generate a rapidly
+      shifting mass
+
+      effect field inside the target dealing 3d10 necrotic damage. In addition,
+
+      the target is <em>primed (necrotic)</em> until the end of your next turn. This damage bypasses shields.</p>
+
+      <p><strong>At Higher Levels</strong>: When you cast this power using a power slot of 3rd level or higher, the
+      damage increases by 2d10 for
+
+      each slot level above the 2nd.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn
+      one advanced version.</em></p><ul><li><strong>Internal Bleeding.</strong> The shifting causes internal bleeding.
+      At the start of each of your turns, the target suffers 1d6 damage from blood loss, bypassing its shields. This
+      effect ends if the creature uses medi-gel or if it or another creature passes a DC 10 Wisdom (Medicine) check to
+      stabilize the bleeding.</li><li><strong>Disorient.</strong> A target hit by warp must pass a Constitution saving
+      throw. On a failed save, the force of warp is so intense the target is stunned until the end of its next
+      turn.</li></ul>
     duration:
       startTime: null
       seconds: null

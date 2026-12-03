@@ -59,7 +59,20 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>At 10th level, your nanomachine advancements make you even more resilient to trauma, allowing you to hit harder
+      and last longer.</p>
+
+      <p>When not wearing armor or wielding a shield, you gain resistance to bludgeoning, slashing and piercing
+      damage.</p>
+
+      <ul>
+
+      <li>Your unarmed strikes now deal 2d8 bludgeoning damage instead of 1d8.</li>
+
+      <li>Your Nanite Armor's AC is now 14+Con Modifier</li>
+
+      </ul>
     duration:
       startTime: null
       seconds: null

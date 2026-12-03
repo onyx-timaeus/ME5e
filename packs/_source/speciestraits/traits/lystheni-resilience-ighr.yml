@@ -36,7 +36,7 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: <p>You have advantage on saving throws against poison, and you have resistance against poison damage.</p>
     duration:
       startTime: null
       seconds: null

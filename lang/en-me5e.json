@@ -359,9 +359,9 @@
       "ShieldsHint": "Kinetic barriers absorb damage before hit points. Melee weapon attacks and some powers bypass them. Regenerate fully on a rest or after combat.",
       "Regen": "Shield regen",
       "Barrier": "Barrier",
-      "BarrierHint": "Barrier ticks. When you take damage you are asked whether to spend a tick; each tick reduces the damage by the barrier roll.",
+      "BarrierHint": "Barrier: activating spends a charge and grants your class's barrier ticks. Each tick reduces one instance of damage by the barrier roll, or pays for powers and features that cost ticks.",
       "TechArmor": "Tech Armor",
-      "TechArmorHint": "Tech armor hit points are lost before shields and hit points.",
+      "TechArmorHint": "Tech Armor points are lost first when you take damage, then shields, then hit points.",
       "Log": {
         "barrier": "Barrier absorbed {amount} ({ticks} tick(s), rolled {roll}).",
         "techArmor": "Tech armor absorbed {amount}.",
@@ -369,7 +369,10 @@
         "barrierStrip": "Barrier lost {amount} tick(s) (warp)."
       },
       "RegenHint": "Regenerate shields by your regen value (in combat: when the Regenerating Shields condition applies).",
-      "RegenMessage": "Shields regenerate {amount} → {value}/{max}."
+      "RegenMessage": "Shields regenerate {amount} → {value}/{max}.",
+      "Activate": "Activate",
+      "RegenButton": "Regen",
+      "TechArmorActivate": "Activate Tech Armor: (Sentinel level + powercasting modifier) × 2 points, absorbed before shields. Uses between long rests."
     },
     "Heat": {
       "AlreadyCool": "{name} has no heat to vent.",
@@ -517,12 +520,15 @@
     "Barrier": {
       "Title": "Barrier — {name}",
       "Prompt": "<strong>{name}</strong> is about to take <strong>{damage}</strong> damage. Barrier has <strong>{ticks}</strong> tick(s); each tick reduces damage by <strong>{formula}</strong>.",
-      "Ticks": "Ticks to spend",
+      "Ticks": "Barrier ticks",
       "OneTick": "Spend 1 barrier tick to reduce this damage?",
       "Use": "Use Barrier",
       "Skip": "Don't use",
       "RollFlavor": "Barrier — {ticks} tick(s)",
-      "RollHint": "Roll the barrier reduction for one tick"
+      "RollHint": "Spend one tick and roll its damage reduction",
+      "Charges": "Barrier charges (uses between rests)",
+      "ActivateHint": "Activate Barrier: spend a charge, gain your barrier ticks",
+      "NoTicks": "No barrier ticks left."
     },
     "Migration": {
       "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",
@@ -574,7 +580,9 @@
       },
       "SlotTypes": "Slot types",
       "On": "On",
-      "ToggleHint": "Toggle (bonus action). While on, the mod applies to attack and damage rolls."
+      "ToggleHint": "Toggle (bonus action). While on, the mod applies to attack and damage rolls.",
+      "Off": "Off",
+      "None": "No mods installed."
     },
     "N7Import": {
       "Button": "Import n7",

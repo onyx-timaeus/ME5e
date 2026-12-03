@@ -41,7 +41,10 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Powerful magnets keep you grounded.</em></p><p>If you are standing on a metal surface, you are immune to
+      being lifted. Otherwise, if you would make a saving throw against being lifted, you have
+      advantage.</p><p><strong>Mod slot:</strong> Armor (legs)</p>
     duration:
       startTime: null
       seconds: null

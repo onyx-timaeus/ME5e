@@ -71,7 +71,15 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p><em>A favorite for Krogran gladiators. The armor is finished with a silver polish, which quickly becomes
+      dented, scuffed, and bloodied. These "battle scars" tell the tale of a Krogan's feats.</em></p><ul>
+
+      <li>Resistance to slashing and bludgeoning damage.</li>
+
+      <li>+2 AC.</li>
+
+      </ul><p><strong>Capacity:</strong> thermal clip +10, medi gel +4, grenade +2</p>
     duration:
       startTime: null
       seconds: null

@@ -12,7 +12,11 @@ system:
 
       <li>30 shields (regen 10)</li>
 
-      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong> remnant</p>
+      </ul><p><strong>Capacity:</strong> thermal clip +6, medi gel +2</p><p><strong>Armor set:</strong>
+      Remnant</p><ul><li><strong>3 pieces:</strong> When you roll a Hit Die to regain hit points, the minimum number of
+      hit points you regain from the roll equals twice your Constitution modifier (minimum of 2).</li><li><strong>4
+      pieces:</strong> You may jumpstart your shields any number of times. Each time you do, roll a d20. On a roll of 8
+      or less, your shields malfunction</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -54,7 +58,79 @@ system:
       capacity: 30
       regen: 10
     set: remnant
-effects: []
+effects:
+  - _id: OG040uGOI3oU7YMP
+    name: Remnant Set (3/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>When you roll a Hit Die to regain hit points, the minimum number of hit points you regain from the roll equals
+      twice your Constitution modifier (minimum of 2).</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: remnant
+          threshold: 3
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!EG9eLov7VDI018nk.OG040uGOI3oU7YMP'
+  - _id: cBCahXhdVLnpf76H
+    name: Remnant Set (4/4)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>You may jumpstart your shields any number of times. Each time you do, roll a d20. On a roll of 8 or less, your
+      shields malfunction</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: remnant
+          threshold: 4
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!EG9eLov7VDI018nk.cBCahXhdVLnpf76H'
 folder: null
 sort: 0
 ownership:

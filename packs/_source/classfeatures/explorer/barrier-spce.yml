@@ -112,7 +112,11 @@ system:
         condition: when you take damage
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: attribute
+            target: me5e.barrier.value
+            value: '1'
+            scaling: {}
         scaling:
           allowed: false
           max: ''

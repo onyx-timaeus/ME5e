@@ -38,7 +38,9 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: |-
+      <p>After 1 year, you gain blindsight 12 meters. Additionally, you have advantage on stealth checks while
+      in darkness.</p>
     duration:
       startTime: null
       seconds: null

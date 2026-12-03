@@ -78,7 +78,11 @@ system:
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: attribute
+            target: me5e.barrier.value
+            value: '@me5e.barrier.value'
+            scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -128,7 +132,22 @@ effects:
       - lifted
     transfer: false
     disabled: false
-    description: ''
+    description: >-
+      <p>Expend all of your remaining barrier ticks to create a negative mass effect field in a 2-meter-radius sphere
+      originating from you.
+
+      Each Medium or smaller creature or object within the sphere must succeed on Strength saving throw or becomes
+
+      <em>lifted</em> until the end of your next turn. If you expend at least 4 barrier ticks, Large targets must make
+
+      the saving throw. Creatures with at least 1 shield point have advantage on this saving throw.</p>
+
+      <p>Increase the radius of the sphere by 2 meters at 5th level (4m), 11th level (6m), and 17th level
+      (8m).</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Shaped Lift.</strong> You may change the shape of the detonation into a cone,
+      cube, or cylinder. You may also shape it into a line, if you do, the line is twice as long as the sphere's radius
+      and 2 meters wide.</li><li><strong>Heavy Lift.</strong> Large creatures are effected. If you spend at least 4
+      barrier ticks, Huge creatures must make the saving throw.</li></ul>
     duration:
       startTime: null
       seconds: null

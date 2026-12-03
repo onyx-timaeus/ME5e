@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>A standard night-vision mod issued to infantry across the galaxy.</em></p><p>You gain darkvision 36
+      meters.</p><p><strong>Mod slot:</strong> Armor (head)</p>
     duration:
       startTime: null
       seconds: null

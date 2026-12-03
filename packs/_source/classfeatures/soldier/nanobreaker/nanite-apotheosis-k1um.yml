@@ -60,7 +60,27 @@ effects:
     statuses: []
     transfer: true
     disabled: false
-    description: ''
+    description: >-
+      <p>At 18th level, your nanoamchines are so adapted to you you couldn't fathom living without them. In turn, they
+      make you
+
+      more than superhuman in combat.</p>
+
+      <ul>
+
+      <li>Whenever you're conscious and below half your hit point maximum, regain 5 + Con hit points per turn until you
+      are at or above half of your hit points.</li>
+
+      <li>Your speed increases by 6 meters</li>
+
+      <li>Your long jump and high jump distance triples</li>
+
+      <li>Your unarmed attacks deal 1d8 extra damage. This extra damage is either Fire, Lightning or Force damage, and
+      you can change it when you take a long rest.</li>
+
+      <li>Your Nanite Armor's AC is now 16+ Con modifier.</li>
+
+      </ul>
     duration:
       startTime: null
       seconds: null

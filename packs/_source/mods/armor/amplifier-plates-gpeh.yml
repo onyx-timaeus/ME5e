@@ -40,7 +40,9 @@ effects:
     statuses: []
     transfer: true
     disabled: true
-    description: ''
+    description: >-
+      <p><em>Includes an internal micro-control system to maximize resources.</em></p><p>+1 bonus to power damage
+      rolls</p><p><strong>Mod slot:</strong> Armor (arms)</p>
     duration:
       startTime: null
       seconds: null

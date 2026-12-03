@@ -15,7 +15,8 @@ system:
 
       toggle between the 2 vision types as a free action.</li>
 
-      </ul><p><strong>Armor set:</strong> deep-space-explorer</p>
+      </ul><p><strong>Armor set:</strong> Deep Space Explorer</p><ul><li><strong>2 pieces:</strong> Extended air supply
+      allows the wearer to breathe in unfriendly environments for up to 48 hours.</li></ul>
     chat: ''
   source:
     book: ME5e PM
@@ -57,7 +58,43 @@ system:
       capacity: 0
       regen: 0
     set: deep-space-explorer
-effects: []
+effects:
+  - _id: dhpD77knMrFrQSSg
+    name: Deep Space Explorer Set (2/2)
+    img: icons/svg/upgrade.svg
+    changes: []
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Extended air supply allows the wearer to breathe in unfriendly environments for up to 48
+      hours.</p><p><em>Applied as a reminder (no automatic effect).</em></p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        setBonus:
+          set: deep-space-explorer
+          threshold: 2
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!3CpdrR60b2DtO7yA.dhpD77knMrFrQSSg'
 folder: null
 sort: 0
 ownership:
