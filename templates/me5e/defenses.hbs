@@ -2,30 +2,35 @@
 {{#with (me5e-defenses @root.actor)}}
 <div class="me5e-defenses {{#if ../isNPC}}npc{{/if}}">
     {{#if barrier.show}}
-    <div class="me5e-barrier {{#if barrier.value}}active{{/if}}" data-tooltip="ME5E.Defense.BarrierHint">
-        <div class="row head">
-            <span class="title roboto-condensed-upper">{{ localize "ME5E.Defense.Barrier" }}</span>
-            <span class="charges" data-tooltip="ME5E.Barrier.Charges">
-                {{#each barrier.chargePips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}
-                <span class="count">{{ barrier.charges }}/{{ barrier.chargesMax }}</span>
-            </span>
+    {{!-- Dome gauge (style 6): one arc per tick, count in the middle --}}
+    <div class="me5e-barrier {{#if barrier.value}}active{{/if}}">
+        <div class="dome" data-tooltip="ME5E.Defense.BarrierHint">
+            <svg viewBox="0 0 200 104" aria-hidden="true">
+                {{#each barrier.dome}}<path class="seg {{#if on}}on{{/if}}" d="{{ d }}"/>{{/each}}
+            </svg>
+            <div class="center">
+                <input type="number" name="system.me5e.barrier.value" value="{{ barrier.value }}" min="0" step="1"
+                       aria-label="{{ localize 'ME5E.Barrier.Ticks' }}" {{#unless owner}}disabled{{/unless}}>
+                <span class="label roboto-condensed-upper">{{ localize "ME5E.Barrier.TicksLabel" }}{{#if barrier.ticksMax}} / {{ barrier.ticksMax }}{{/if}}</span>
+            </div>
+        </div>
+        <div class="row controls">
+            <button type="button" class="me5e-step" data-me5e-action="tickDown" aria-label="−1" data-tooltip="−1" {{#unless owner}}disabled{{/unless}}>&minus;</button>
+            <button type="button" class="me5e-step" data-me5e-action="tickUp" aria-label="+1" data-tooltip="+1" {{#unless owner}}disabled{{/unless}}>+</button>
+            <span class="spacer"></span>
             <button type="button" class="me5e-btn barrier" data-me5e-action="activateBarrier"
                     {{#unless barrier.canActivate}}disabled{{/unless}} data-tooltip="ME5E.Barrier.ActivateHint">
                 {{ localize "ME5E.Defense.Activate" }}
             </button>
-        </div>
-        <div class="row ticks">
-            <button type="button" class="me5e-step" data-me5e-action="tickDown" aria-label="−1" {{#unless owner}}disabled{{/unless}}>&minus;</button>
-            <span class="tick-pips" data-tooltip="ME5E.Barrier.Ticks">
-                {{#each barrier.tickPips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}
-            </span>
-            <input type="number" name="system.me5e.barrier.value" value="{{ barrier.value }}" min="0" step="1"
-                   aria-label="{{ localize 'ME5E.Barrier.Ticks' }}" {{#unless owner}}disabled{{/unless}}>
-            <button type="button" class="me5e-step" data-me5e-action="tickUp" aria-label="+1" {{#unless owner}}disabled{{/unless}}>+</button>
             <button type="button" class="me5e-btn barrier roll" data-me5e-action="rollBarrier"
                     {{#unless barrier.canRoll}}disabled{{/unless}} data-tooltip="ME5E.Barrier.RollHint">
                 <i class="fas fa-dice-d20" inert></i> {{ barrier.formula }}
             </button>
+        </div>
+        <div class="row charges" data-tooltip="ME5E.Barrier.Charges">
+            <span class="label roboto-condensed-upper">{{ localize "ME5E.Barrier.ChargesLabel" }}</span>
+            <span class="pips">{{#each barrier.chargePips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}</span>
+            <span class="count">{{ barrier.charges }}/{{ barrier.chargesMax }}</span>
         </div>
     </div>
     {{/if}}

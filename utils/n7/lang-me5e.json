@@ -227,6 +227,8 @@
       "RollFlavor": "Barrier — {ticks} tick(s)",
       "RollHint": "Spend one tick and roll its damage reduction",
       "Charges": "Barrier charges (uses between rests)",
+      "ChargesLabel": "Charges",
+      "TicksLabel": "Ticks",
       "ActivateHint": "Activate Barrier: spend a charge, gain your barrier ticks",
       "NoTicks": "No barrier ticks left."
     },

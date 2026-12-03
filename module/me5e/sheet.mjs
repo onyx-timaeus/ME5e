@@ -14,6 +14,23 @@ const pips = (filled, total) => Array.fromRange(Math.max(total, filled, 0)).map(
 const byIdentifier = (actor, id) => actor.items.find(i => i.system.identifier === id);
 
 /**
+ * Dome gauge segments for the barrier panel: one arc per tick on a half circle (SVG viewBox 0 0 200 104).
+ * @param {number} filled  Ticks left.
+ * @param {number} total   Segments to draw.
+ * @returns {{d: string, on: boolean}[]}
+ */
+export function domeSegments(filled, total) {
+  const n = Math.max(total, filled, 1);
+  const cx = 100, cy = 96, r = 80, gap = n > 1 ? 0.035 : 0;
+  const pt = a => `${(cx + (r * Math.cos(a))).toFixed(2)} ${(cy + (r * Math.sin(a))).toFixed(2)}`;
+  return Array.fromRange(n).map(i => {
+    const a0 = Math.PI + ((i / n) * Math.PI) + gap;
+    const a1 = Math.PI + (((i + 1) / n) * Math.PI) - gap;
+    return { d: `M${pt(a0)}A${r} ${r} 0 0 1 ${pt(a1)}`, on: i < filled };
+  });
+}
+
+/**
  * Defenses view model for an actor.
  * @param {Actor5e} actor
  * @returns {object|null}
@@ -38,6 +55,7 @@ export function defenseView(actor) {
       charges: Number(bUses.value ?? 0), chargesMax: Number(bUses.max ?? 0),
       chargePips: pips(Number(bUses.value ?? 0), Number(bUses.max ?? 0)),
       tickPips: pips(barrier.value, ticksMax),
+      dome: domeSegments(barrier.value, ticksMax),
       canActivate: owner && !!barrierItem && (Number(bUses.value ?? 0) > 0),
       canRoll: owner && (barrier.value > 0)
     },
