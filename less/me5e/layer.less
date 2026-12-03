@@ -297,7 +297,10 @@
   padding-top: 4px;
   border-top: 1px solid var(--dnd5e-color-gold, #9f9275);
   h4 { margin: 0 0 3px; font-size: var(--font-size-12); text-transform: uppercase; }
-  li { display: flex; align-items: center; gap: 4px; font-size: var(--font-size-12); img { border: none; } }
+  li { display: flex; flex-direction: column; gap: 1px; font-size: var(--font-size-12); margin-bottom: 4px; img { border: none; } }
+  li .head { display: flex; align-items: center; gap: 4px; }
+  li .effect { padding-left: 20px; font-size: var(--font-size-11); line-height: 1.3; opacity: 0.85;
+    p { margin: 0 0 2px; } ul { margin: 0; padding-left: 14px; } }
   .slot { opacity: 0.7; font-size: var(--font-size-10); text-transform: uppercase; }
   .state { font-size: var(--font-size-10); padding: 0 4px; border-radius: 3px; &.on { background: #6aa957; color: #fff; } &.off { opacity: 0.6; } }
   .empty { opacity: 0.7; margin: 0; }
