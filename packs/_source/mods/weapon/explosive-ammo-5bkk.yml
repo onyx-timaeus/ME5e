@@ -51,6 +51,17 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          addDamage:
+            - dieCount: 1
+              dieType: 8
+              type: thunder
+              addTo: all
+          heatConsumption: 2
+          toggle: true
+          name: Explosive Ammo
+      toggle: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

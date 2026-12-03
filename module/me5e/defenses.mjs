@@ -58,6 +58,14 @@ export function onPreCalculateDamage(actor, damages, options) {
     state.updates["system.me5e.barrier.value"] = state.barrier.remaining;
     state.damaged = true;
   }
+  // Remember source properties (primes:x, detonates, barrierStrip:n) for primers & barrier stripping.
+  state.props = new Set(damages.flatMap(d => [...(d.properties ?? [])]));
+  const strip = [...state.props].find(p => String(p).startsWith("barrierStrip:"));
+  if ( strip && (me5e.barrier.value > 0) ) {
+    const left = Math.max((state.barrier?.remaining ?? me5e.barrier.value) - Number(strip.split(":")[1]), 0);
+    state.updates["system.me5e.barrier.value"] = left;
+    state.log.push({ layer: "barrierStrip", amount: Number(strip.split(":")[1]) });
+  }
   const parts = absorbable(damages);
   if ( !parts.length ) return;
   const melee = isMeleeWeaponAttack(options);

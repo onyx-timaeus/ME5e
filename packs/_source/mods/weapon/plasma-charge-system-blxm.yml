@@ -58,6 +58,27 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          damageType: radiant
+          notes:
+            - type: tooltip
+              tooltipText: >-
+                Hit or miss, each creature within 2 meters of the target takes 2d10 radiant damage. Use a bonus action
+                to charge the weapon before firing, consuming 2 heat. If charged, increase the hit or miss radiant
+                damage to 4d10.
+              text: Plasma Charge
+              html: true
+          addDamage:
+            - dieCount: 2
+              dieType: 10
+              type: radiant
+              addTo: all
+        - type: adjust-weapon-props
+          remove:
+            - burst-fire
+            - double-tap
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

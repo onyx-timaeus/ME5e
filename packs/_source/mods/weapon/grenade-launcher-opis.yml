@@ -57,6 +57,25 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          heatConsumption: 2
+          damageType: thunder
+          damageMultiplier: 2
+          onlyShortRange: true
+          addAoe:
+            type: sphere
+            size: 10
+          dc:
+            base: 13
+            proficient: false
+            save: dex
+          toggle: false
+        - type: adjust-weapon-props
+          remove:
+            - burst-fire
+            - double-tap
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

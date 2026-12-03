@@ -52,6 +52,19 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          damageType: fire
+          primes: fire
+          primeLength: until the end of its next turn
+          addDamage:
+            - dieCount: 1
+              dieType: 4
+              type: fire
+              addTo: all
+          toggle: true
+          name: Incendiary Ammo
+      toggle: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

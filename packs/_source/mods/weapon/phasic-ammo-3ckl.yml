@@ -52,6 +52,16 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          hitBonus: -2
+          notes:
+            - type: text
+              text: bypasses shields
+          toggle: true
+          name: Phasic Ammo
+          bypassShields: true
+      toggle: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

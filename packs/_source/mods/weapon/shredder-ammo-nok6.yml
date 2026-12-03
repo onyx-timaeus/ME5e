@@ -47,6 +47,15 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          damageType: slashing
+          notes:
+            - type: text
+              text: Ignores slashing resistance
+          toggle: true
+          name: Shredder Ammo
+      toggle: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

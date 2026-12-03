@@ -29,40 +29,7 @@ system:
   type:
     value: gear
     subtype: ''
-effects:
-  - _id: PJykQUcjahi7TWuF
-    name: Counterweight
-    img: icons/commodities/tech/blueprint.webp
-    changes:
-      - key: activities[attack].attack.bonus
-        mode: 2
-        value: + 1
-    statuses: []
-    transfer: false
-    disabled: true
-    description: ''
-    duration:
-      startTime: null
-      seconds: null
-      combat: null
-      rounds: null
-      turns: null
-      startRound: null
-      startTurn: null
-    origin: null
-    tint: '#ffffff'
-    type: enchantment
-    system: {}
-    flags: {}
-    sort: 0
-    _stats:
-      coreVersion: '13.351'
-      systemId: me5e
-      systemVersion: 5.3.3
-      createdTime: 1795651200000
-      modifiedTime: 1795651200000
-      lastModifiedBy: me5ebuilder00000
-    _key: '!items.effects!lPMMxUbvAL4DJv6V.PJykQUcjahi7TWuF'
+effects: []
 folder: null
 sort: 0
 ownership:
@@ -79,6 +46,16 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: attack-augment
+          attackLimit:
+            model: weapon
+          augmentTypes:
+            - hit
+          bonus:
+            type: flat
+            value: 1
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

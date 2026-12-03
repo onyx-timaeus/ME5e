@@ -47,6 +47,15 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: attack-augment
+          attackLimit:
+            models:
+              - weapon
+          augmentTypes:
+            - hit
+          crit: 19
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

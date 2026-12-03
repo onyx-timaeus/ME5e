@@ -52,6 +52,17 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          primes: lightning
+          primesLength: until the end of its next turn
+          detonates: true
+          toggle: true
+          name: Disruptor Ammo
+          damageType: lightning
+        - type: weapon-augment
+          damageType: lightning
+      toggle: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

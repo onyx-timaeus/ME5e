@@ -47,6 +47,23 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: attack-augment
+          attackLimit:
+            model: weapon
+          augmentTypes:
+            - notes
+          notes:
+            - type: tooltip
+              text: +5 lightning, regen 5
+              tooltipText: 'Hit: deal 5 additional lightning damage and regain 5 shield points. Requires at least 1 shield point'
+        - type: weapon-augment
+          flatDamage:
+            value: 5
+            type: lightning
+          notes:
+            - text: regain 5 shield points (requires at least 1 shield point)
+      toggle: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

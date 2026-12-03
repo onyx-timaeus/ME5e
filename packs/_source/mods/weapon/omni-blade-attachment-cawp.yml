@@ -47,6 +47,25 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: natural-weapon
+          replacesUnarmedStrike: false
+          value:
+            name: Omni-blade Attachment
+            noMod: false
+            type: natural-melee
+            damage:
+              dieCount: 1
+              dieType: 8
+              type: piercing
+            range:
+              short: 5
+            properties:
+              - finesse
+            moreInfo:
+              model: mods
+              id: omni-blade-attachment
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

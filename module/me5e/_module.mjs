@@ -58,7 +58,14 @@ Hooks.on("dnd5e.applyDamage", (actor, amount, options) => {
   defenses.onApplyDamage(actor, amount, options);
   primers.onApplyDamage(actor, amount, options);
 });
-Hooks.on("dnd5e.activityConsumption", onActivityConsumption);
+Hooks.on("dnd5e.activityConsumption", (...args) => {
+  onActivityConsumption(...args);
+  mods.onActivityConsumption(...args);
+});
+Hooks.on("dnd5e.preRollAttackV2", config => mods.onPreRollAttack(config));
+Hooks.on("dnd5e.preRollDamageV2", (config, dialog, message) => mods.onPreRollDamage(config, dialog, message));
+Hooks.on("applyActiveEffect", (doc, change) => mods.onApplyActiveEffect(doc, change));
+Hooks.on("dnd5e.renderChatMessage", (message, html) => mods.onRenderChatMessage(message, html));
 Hooks.on("dnd5e.postUseActivity", activity => {
   defenses.onPostUseActivity(activity);
   heat.onPostUseActivity(activity);
@@ -83,6 +90,8 @@ Hooks.on("preCreateItem", (item, data) => {
   if ( item.type === "weapon" ) {
     const type = foundry.utils.getProperty(data, "system.type.value") ?? item.system.type?.value;
     if ( !(type in CONFIG.DND5E.weaponTypes) ) updates["system.type.value"] = "melee";
+    // Homebrew weapons: 2 mod slots (the most common n7 value), editable on the item sheet.
+    if ( foundry.utils.getProperty(data, "flags.me5e.modSlots") === undefined ) updates["flags.me5e.modSlots"] = 2;
   }
   if ( !foundry.utils.isEmpty(updates) ) item.updateSource(updates);
 });

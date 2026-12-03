@@ -7,7 +7,7 @@ String.prototype.capitalize = function(){ return this[0].toUpperCase()+this.slic
 class F { constructor(o={}){Object.assign(this,o);} }
 const fields = { NumberField:F, SchemaField:F, StringField:F, ArrayField:F, BooleanField:F, FilePathField:F, TypedObjectField:F, SetField:F };
 globalThis.foundry = { data:{ fields }, abstract:{ DataModel: class { constructor(d){ Object.assign(this,d); } } }, utils:{ getProperty:(o,p)=>p.split('.').reduce((a,k)=>a?.[k],o) } };
-globalThis.CONFIG = { DND5E: { damageTypes:{ piercing:{}, force:{}, psychic:{}, necrotic:{} }, spellLevels:{0:"",1:"",2:"",3:"",4:"",5:"",6:"",7:"",8:"",9:""}, maxLevel:20, restTypes:{} } };
+globalThis.CONFIG = { DND5E: { damageTypes:{ piercing:{}, force:{}, psychic:{}, necrotic:{}, cold:{}, thunder:{}, radiant:{}, lightning:{} }, spellLevels:{0:"",1:"",2:"",3:"",4:"",5:"",6:"",7:"",8:"",9:""}, maxLevel:20, restTypes:{} } };
 // Roll mock: every die shows 5 (so "2d10" = 10), flat bonuses are added.
 globalThis.Roll = class { constructor(f){this.f=f;} _t(){ const m=this.f.match(/^(\d+)d\d+(?: \+ (\d+))?$/); this.total=m?Number(m[1])*5+Number(m[2]??0):5; return this; }
   evaluateSync(){ return this._t(); } async evaluate(){ return this._t(); } async toMessage(){ globalThis.__rolls.push(this.f); } };
@@ -96,6 +96,42 @@ t("Body armor takes chest/arms/legs mods", Mods.canInstall(arm("body","heavy",2)
 t("Armor without mod slots refuses mods", !Mods.canInstall(arm("head","light",0),mod("armor","head")).ok);
 t("Weapon mods don't go into armor", !Mods.canInstall(arm("chest","light",2),mod("weapon","barrel")).ok);
 t("Installed mods add shield capacity", Mods.modShields({flags:{me5e:{installedMods:[{shields:{capacity:5,regen:0}},{shields:{capacity:0,regen:5}}]}}}).capacity===5);
+
+// Mod roll engine
+const rec=(name,mechanics,toggle=false,active=!toggle)=>({id:name,name,mechanics,toggle,active});
+const gun=(installed,props=[])=>({type:"weapon",system:{properties:new Set(props),uses:{max:10,value:10}},flags:{me5e:{installedMods:installed}},getFlag:()=>null});
+const dmg=(item)=>{ const config={subject:{type:"attack",item},rolls:[{parts:["1d8 + 3"],data:{},options:{type:"piercing",types:["piercing"],properties:[]}}]}; const message={data:{flavor:"Damage"}}; Mods.onPreRollDamage(config,{},message); return {config,message}; };
+const cryo=rec("Cryo Ammo",[{type:"weapon-augment",damageType:"cold",primes:"cold",notes:[{text:"Movement: 1/2"}],toggle:true}],true);
+let r=dmg(gun([cryo]));
+t("Toggle mod off: no change on damage", r.config.rolls[0].options.type==="piercing" && !r.config.rolls[0].options.properties.length);
+r=dmg(gun([{...cryo,active:true}]));
+t("Cryo Ammo on: damage becomes cold, primes cold, note added", r.config.rolls[0].options.type==="cold" && r.config.rolls[0].options.properties.includes("primes:cold") && /Movement/.test(r.message.data.flavor));
+r=dmg(gun([rec("Explosive",[{type:"weapon-augment",addDamage:[{dieCount:1,dieType:8,type:"thunder"}],heatConsumption:2}],true,true)]));
+t("Explosive Ammo on: extra 1d8 thunder roll", r.config.rolls.length===2 && r.config.rolls[1].parts[0]==="1d8" && r.config.rolls[1].options.type==="thunder");
+r=dmg(gun([rec("HVB II",[{type:"attack-augment",rerollIfLessThan:3}])]));
+t("High-Velocity Barrel II: reroll 1s and 2s", r.config.rolls[0].parts[0]==="1d8r<3 + 3");
+r=dmg(gun([rec("Single Fire",[{type:"attack-augment",dieIncrease:1}])]));
+t("Single Fire System: die steps up (d8 → d10)", r.config.rolls[0].parts[0]==="1d10 + 3");
+r=dmg(gun([rec("Seeking",[{type:"attack-augment",dieIncrease:-1},{type:"weapon-augment",damageType:"fire"}])]));
+t("Die step down (d8 → d6)", r.config.rolls[0].parts[0]==="1d6 + 3");
+r=dmg(gun([rec("Cranial",[{type:"attack-augment",addCritDie:1}])]));
+t("Cranial Trauma System: +1 crit die", r.config.rolls[0].options.critical?.bonusDice===1);
+r=dmg(gun([rec("Phasic",[{type:"weapon-augment",bypassShields:true,hitBonus:-2}],true,true)]));
+t("Phasic Ammo on: bypasses shields", r.config.rolls[0].options.properties.includes("bypassShields"));
+r=dmg(gun([rec("Warp",[{type:"weapon-augment",damageType:"necrotic",detonates:true,bypassBarrier:true,barrierStrip:2}],true,true)]));
+t("Warp Ammo on: necrotic, detonates, bypasses barrier, strips 2 ticks", r.config.rolls[0].options.type==="necrotic" && ["detonates","bypassBarrier","barrierStrip:2"].every(p=>r.config.rolls[0].options.properties.includes(p)));
+r=dmg(gun([],["bypassShields"]));
+t("Weapon's own Bypass Shields reaches the damage", r.config.rolls[0].options.properties.includes("bypassShields"));
+const atkCfg={subject:{item:gun([rec("Phasic",[{type:"weapon-augment",hitBonus:-2}],true,true),rec("Conc",[{type:"attack-augment",crit:19,conditional:true}],true,true)])},rolls:[{parts:["@mod"],options:{}}]};
+Mods.onPreRollAttack(atkCfg);
+t("Toggle attack mods: -2 to hit, crit on 19", atkCfg.rolls[0].parts.includes("-2") && atkCfg.rolls[0].options.criticalSuccess===19);
+const upd={item:[{_id:"w","system.uses.spent":1}]};
+Mods.onActivityConsumption({type:"attack",item:{id:"w",type:"weapon",system:{uses:{max:10}},flags:{me5e:{installedMods:[rec("Explosive",[{type:"weapon-augment",heatConsumption:2}],true,true)]}}}},{},{},upd);
+t("Explosive Ammo drains 2 heat per attack", upd.item[0]["system.uses.spent"]===2);
+// barrier strip in defenses
+damages=[{type:"necrotic",value:5,properties:new Set(["barrierStrip:2","bypassBarrier"])}]; opts={};
+D.onPreCalculateDamage(actor({barrier:bar({value:3}),techArmor:{value:0},shields:{value:0,max:0}}),damages,opts);
+t("Warp hit removes 2 barrier ticks", opts.me5e.updates["system.me5e.barrier.value"]===1);
 
 // Tech points
 const tech = new S.TechPointSpellcasting({}, { key:"tech" });

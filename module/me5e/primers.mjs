@@ -135,11 +135,15 @@ export async function onApplyDamage(actor, amount, options) {
   if ( !game.settings.get("me5e", "primersAndDetonators") ) return;
   if ( options.me5e?.fromDetonation ) return;
   const { item, source } = resolveSource(options);
-  if ( !item ) return;
-  const props = item.system.properties;
-  if ( props?.has("detonates") ) await detonate(actor, { item });
-  const primes = item.getFlag("me5e", "primes");
-  if ( primes && props?.has("primes") ) await prime(actor, primes, primerLevel(source));
+  // Damage carries `detonates` / `primes:<type>` (set when rolling, incl. toggled ammo mods); fall back to the item.
+  const damageProps = [...(options.me5e?.props ?? [])].map(String);
+  const props = item?.system.properties;
+  const detonates = damageProps.includes("detonates") || props?.has("detonates");
+  const primes = damageProps.find(p => p.startsWith("primes:"))?.split(":")[1]
+    ?? (props?.has("primes") ? item?.getFlag("me5e", "primes") : null);
+  if ( !item && !damageProps.length ) return;
+  if ( detonates ) await detonate(actor, { item });
+  if ( primes ) await prime(actor, primes, primerLevel(source));
 }
 
 /** Expose a token-HUD friendly API: `game.me5e.detonate(token.actor)`. */

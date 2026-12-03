@@ -49,6 +49,12 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          notes:
+            - type: text
+              text: DC 13 CON or poisoned
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

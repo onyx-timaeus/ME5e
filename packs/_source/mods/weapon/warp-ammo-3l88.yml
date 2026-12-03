@@ -52,6 +52,18 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          damageType: necrotic
+          detonates: true
+          notes:
+            - type: text
+              text: 'Hit: -2 barrier ticks, cannot be reduced by barrier'
+          toggle: true
+          name: Warp Ammo
+          bypassBarrier: true
+          barrierStrip: 2
+      toggle: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

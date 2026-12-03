@@ -57,6 +57,24 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          damageType: thunder
+          addDamage:
+            - dieCount: 3
+              dieType: 6
+              type: thunder
+              addTo: all
+          notes:
+            - type: tooltip
+              text: 'Miss: explosion'
+              tooltipText: >-
+                On a miss, the grenade lands 4 meters beyond the target. At the end of your turn, each creature within 2
+                meters of the grenade must succeed on a DC 10 Dexterity saving throw or take 3d6 thunder damage.
+        - type: adjust-weapon-props
+          remove:
+            - burst-fire
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

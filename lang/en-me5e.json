@@ -365,7 +365,8 @@
       "Log": {
         "barrier": "Barrier absorbed {amount} ({ticks} tick(s), rolled {roll}).",
         "techArmor": "Tech armor absorbed {amount}.",
-        "shields": "Shields absorbed {amount}."
+        "shields": "Shields absorbed {amount}.",
+        "barrierStrip": "Barrier lost {amount} tick(s) (warp)."
       },
       "RegenHint": "Regenerate shields by your regen value (in combat: when the Regenerating Shields condition applies).",
       "RegenMessage": "Shields regenerate {amount} → {value}/{max}."
@@ -570,7 +571,10 @@
         "WrongPiece": "{mod} is a {slot} mod and doesn't fit {host}.",
         "ArmorType": "{mod} doesn't fit this armor type.",
         "NoHost": "No item can take {mod} right now (free slot, matching piece / weapon type)."
-      }
+      },
+      "SlotTypes": "Slot types",
+      "On": "On",
+      "ToggleHint": "Toggle (bonus action). While on, the mod applies to attack and damage rolls."
     }
   }
 }

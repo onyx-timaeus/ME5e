@@ -49,6 +49,12 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-augment
+          hitBonus: 1
+          shortRangeMultiplier: 2
+          longRangeMultiplier: 2
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

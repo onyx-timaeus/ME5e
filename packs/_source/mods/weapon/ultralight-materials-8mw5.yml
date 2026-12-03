@@ -31,40 +31,7 @@ system:
   type:
     value: gear
     subtype: ''
-effects:
-  - _id: pJPARmcATVsB8LN1
-    name: Ultralight Materials
-    img: icons/commodities/tech/blueprint.webp
-    changes:
-      - key: system.properties
-        mode: 2
-        value: lgt
-    statuses: []
-    transfer: false
-    disabled: true
-    description: ''
-    duration:
-      startTime: null
-      seconds: null
-      combat: null
-      rounds: null
-      turns: null
-      startRound: null
-      startTurn: null
-    origin: null
-    tint: '#ffffff'
-    type: enchantment
-    system: {}
-    flags: {}
-    sort: 0
-    _stats:
-      coreVersion: '13.351'
-      systemId: me5e
-      systemVersion: 5.3.3
-      createdTime: 1795651200000
-      modifiedTime: 1795651200000
-      lastModifiedBy: me5ebuilder00000
-    _key: '!items.effects!8Mw5NsKbn5Oc7TSY.pJPARmcATVsB8LN1'
+effects: []
 folder: null
 sort: 0
 ownership:
@@ -85,6 +52,11 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: adjust-weapon-props
+          add:
+            - light
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

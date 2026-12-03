@@ -697,22 +697,15 @@ function convertMod(m) {
     if ( passive.length ) passive[0].changes.push(...extra);
     else if ( extra.length ) passive.push(effect(_id, "passive", { name: m.name, img: IMG.mod, changes: extra, transfer: true }));
     effects.push(...passive);
-  } else {
-    // Applied to the weapon the mod is installed in, as an enchantment.
-    const changes = modWeaponChanges(mechanics);
-    if ( changes.length ) {
-      const ench = effect(_id, "install", { name: m.name, img: IMG.mod, changes, transfer: false });
-      ench.type = "enchantment";
-      effects.push(ench);
-    }
   }
   // Template effects stay off while the mod sits in an inventory; installing copies them enabled.
   effects.forEach(e => e.disabled = true);
   const weaponTypes = m.type === "weapon" ? [].concat(m.availability ?? []).map(t => WEAPON_TYPE[t]).filter(Boolean) : [];
+  const weapon = m.type === "weapon" ? weaponModMechanics(m) : { mechanics: undefined, toggle: undefined };
 
   const doc = item({
     _id, name: m.name, type: "loot", img: IMG.mod, effects,
-    flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.type === "armor" ? [].concat(m.availability ?? []) : null, weaponTypes, shields } } },
+    flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.type === "armor" ? [].concat(m.availability ?? []) : null, weaponTypes, shields, mechanics: weapon.mechanics, toggle: weapon.toggle } } },
     system: {
       description: { value: html, chat: "" }, source: source(), identifier: m.id, quantity: 1,
       weight: { value: 0, units: "kg" }, price: { value: Number.isFinite(Number(m.cost)) ? Number(m.cost) : 0, denomination: "cr" },
@@ -721,6 +714,34 @@ function convertMod(m) {
   });
   emit("mods", doc, m.type);
 }
+
+/**
+ * Normalize a weapon mod's n7 mechanics for the roll-time engine (module/me5e/mods.mjs).
+ * Conditional mods ("if you reduce your speed to 0", "you may …") become toggles you switch on.
+ * @param {object} m  n7 mod.
+ * @returns {{ mechanics: object[], toggle: boolean }}
+ */
+function weaponModMechanics(m) {
+  const html = text(m.html);
+  const mechanics = foundry_clone(m.mechanics ?? []).filter(x => x.type !== "other").map(x => { delete x.moreInfo; return x; });
+  let toggle = mechanics.some(x => x.toggle);
+  const aug = mechanics.find(x => x.type === "weapon-augment");
+  const typeFromText = html.match(/damage type becomes (\w+)/i)?.[1]?.toLowerCase();
+  if ( typeFromText && !mechanics.some(x => x.damageType) ) mechanics.push({ type: "weapon-augment", damageType: typeFromText });
+  switch ( m.id ) {
+    case "concentration-mod": toggle = true; mechanics.forEach(x => { if ( x.crit ) x.conditional = true; }); break;
+    case "energy-channel": toggle = true; mechanics.push({ type: "weapon-augment", flatDamage: { value: 5, type: "lightning" },
+      notes: [{ text: "regain 5 shield points (requires at least 1 shield point)" }] }); break;
+    case "rebalanced-field-coils": mechanics.push({ type: "attack-augment", heatBelowHalf: 1 }); break;
+    case "power-magnifier": mechanics.push({ type: "power-damage", value: 1 }); break;
+    case "phasic-ammo": if ( aug ) aug.bypassShields = true; break;
+    case "warp-ammo": if ( aug ) { aug.bypassBarrier = true; aug.barrierStrip = 2; } break;
+    case "disruptor-ammo": if ( aug && !aug.damageType ) aug.damageType = "lightning"; break;
+    default: break;
+  }
+  return { mechanics, toggle };
+}
+const foundry_clone = o => JSON.parse(JSON.stringify(o));
 
 /**
  * Wearer-level changes of armor mods beyond the shared trait mechanics.
@@ -768,27 +789,6 @@ function modActorChanges(mechanics, shields) {
   return changes;
 }
 
-/**
- * Enchantment changes a weapon mod applies to the weapon it is installed on.
- * @param {object[]} mechanics
- * @returns {object[]}
- */
-function modWeaponChanges(mechanics) {
-  const ADD = 2;
-  const OVERRIDE = 5;
-  const changes = [];
-  for ( const m of mechanics ) {
-    if ( (m.type === "attack-augment") && (m.bonus?.type === "flat") ) {
-      if ( m.augmentTypes?.includes("hit") ) changes.push({ key: "activities[attack].attack.bonus", mode: ADD, value: `+ ${m.bonus.value}` });
-      if ( m.augmentTypes?.includes("damage") ) changes.push({ key: "system.damage.base.bonus", mode: ADD, value: `+ ${m.bonus.value}` });
-    } else if ( m.type === "adjust-weapon-props" ) {
-      for ( const p of m.add ?? [] ) if ( WEAPON_PROPERTY[p] ) changes.push({ key: "system.properties", mode: ADD, value: WEAPON_PROPERTY[p] });
-    } else if ( (m.type === "weapon-augment") && m.primes && !m.toggle ) {
-      changes.push({ key: "flags.me5e.primes", mode: OVERRIDE, value: m.primes });
-    }
-  }
-  return changes;
-}
 
 /* -------------------------------------------- */
 /*  Species                                     */

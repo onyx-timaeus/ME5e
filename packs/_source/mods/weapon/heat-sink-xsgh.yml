@@ -51,6 +51,10 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: weapon-heat-increase
+          multiplier: 2
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

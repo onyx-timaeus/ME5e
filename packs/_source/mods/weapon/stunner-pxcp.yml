@@ -49,6 +49,26 @@ flags:
       shields:
         capacity: 0
         regen: 0
+      mechanics:
+        - type: natural-weapon
+          replacesUnarmedStrike: false
+          value:
+            name: Stunner
+            noMod: false
+            type: natural-melee
+            damage:
+              dieCount: 1
+              dieType: 6
+              type: lightning
+            range:
+              short: 5
+            properties: []
+            notes:
+              - 'Hit: auto-fails CON save to maintain powers'
+            moreInfo:
+              model: mods
+              id: stunner
+      toggle: false
 _stats:
   coreVersion: '13.351'
   systemId: me5e

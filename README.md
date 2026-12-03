@@ -51,7 +51,14 @@ level, subclass level, ASIs and scale values (barrier uses & ticks, sneak attack
   n7, none on Special weapons, weapon-type limits. Armor: only *Customizable* armor pieces have slots
   (chest 2 / max 3, head 1 / 3, arms & legs 0 / 2), the mod must match the piece. Installed armor mods apply to
   the wearer while the armor is equipped; weapon mods enchant the weapon. Removing returns the mod to the
-  inventory. Omni-tool programs stay normal equipment.
+  inventory. Omni-tool programs stay normal equipment. Homebrew weapons start with 2 slots; slot count and
+  accepted slot types are editable on the weapon sheet.
+- **Weapon mod automation**: permanent mods change the weapon (to-hit, damage, properties, heat, range, crit
+  range). Toggle mods (Cryo / Incendiary / Disruptor / Explosive / Phasic / Shredder / Warp ammo, and
+  conditional mods such as Concentration Mod or Energy Channel) are switched on in the weapon sheet or directly
+  on the attack's chat card and then apply to attack and damage rolls: damage type, extra dice, rerolls, die
+  steps, crit dice, bypass shields / barrier, barrier stripping, priming / detonation, extra heat; their notes
+  appear on the damage card.
 - **Powercasting**: biotic power slots (Adept / Vanguard / Explorer tables, multiclass Adept table), Sentinel slots
   (single level, short rest), **tech points** (cost = power level, tech point limit, Engineer multiclass table).
 - **Primers & Detonators**: six primed types with level-scaled detonation cards; Lifted = primed (force),
