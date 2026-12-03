@@ -29,10 +29,13 @@
                 <i class="fas fa-dice-d20" inert></i> {{ barrier.formula }}
             </button>
         </div>
+        {{#if barrier.chargesMax}}
         <div class="row charges" data-tooltip="ME5E.Barrier.Charges">
-            <span class="pips">{{#each barrier.chargePips}}<i class="pip {{#if this}}on{{/if}}" inert></i>{{/each}}</span>
+            <span class="pips">{{#each barrier.chargePips}}<button type="button" class="pip unbutton {{#if this}}on{{/if}}"
+                data-me5e-action="setCharges" data-n="{{ @index }}" aria-label="{{ @index }}" {{#unless ../barrier.canEdit}}disabled{{/unless}}></button>{{/each}}</span>
             <span class="count">{{ barrier.charges }}/{{ barrier.chargesMax }}</span>
         </div>
+        {{/if}}
     </div>
     {{/if}}
     {{#with @root.system.spells.tech}}

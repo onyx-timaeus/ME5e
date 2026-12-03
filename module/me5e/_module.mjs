@@ -164,7 +164,7 @@ for ( const hook of ["renderActorSheetV2"] ) {
       if ( !button || button.disabled ) return;
       event.preventDefault();
       event.stopPropagation();
-      onDefenseAction(app.document, button.dataset.me5eAction);
+      onDefenseAction(app.document, button.dataset.me5eAction, { ...button.dataset });
     });
   });
 }

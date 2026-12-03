@@ -57,6 +57,7 @@ export function defenseView(actor) {
       tickPips: pips(barrier.value, ticksMax),
       dome: domeSegments(barrier.value, ticksMax),
       canActivate: owner && !!barrierItem && (Number(bUses.value ?? 0) > 0),
+      canEdit: owner && !!barrierItem,
       canRoll: owner && (barrier.value > 0)
     },
     tech: {
@@ -104,7 +105,7 @@ async function useFeature(item) {
  * @param {Actor5e} actor
  * @param {string} action
  */
-export async function onDefenseAction(actor, action) {
+export async function onDefenseAction(actor, action, data={}) {
   const me5e = actor.system.me5e;
   if ( !me5e ) return;
   const barrier = me5e.barrier;
@@ -120,6 +121,16 @@ export async function onDefenseAction(actor, action) {
       break;
     }
     case "activateBarrier": return useFeature(byIdentifier(actor, "barrier"));
+    case "setCharges": {
+      // Click a charge diamond: fill up to it, or empty it when it is the last filled one.
+      const item = byIdentifier(actor, "barrier");
+      const max = Number(item?.system.uses?.max ?? 0);
+      if ( !item || !max ) return;
+      const n = Number(data.n ?? 0);
+      const current = Number(item.system.uses.value ?? 0);
+      const value = (current === n + 1) ? n : n + 1;
+      return item.update({ "system.uses.spent": Math.clamp(max - value, 0, max) });
+    }
     case "activateTech": return useFeature(byIdentifier(actor, "tech-armor"));
     case "tickUp": return actor.update({ "system.me5e.barrier.value": barrier.value + 1 });
     case "tickDown": {

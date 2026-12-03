@@ -164,10 +164,6 @@
                 </div>
                 {{/with}}
 
-                {{!-- ME5e: shields, barrier, tech armor --}}
-                {{> "dnd5e.defenses-bars" isNPC=true }}
-                {{> "dnd5e.defenses" isNPC=true }}
-
                 {{!-- Temp & Tempmax --}}
                 {{#with system._source.attributes.hp}}
                 <div class="meter sectioned split">
@@ -183,7 +179,10 @@
                     </div>
                 </div>
                 {{/with}}
+                {{!-- ME5e: tech armor & shield bars, their buttons, then barrier (below the portrait) --}}
+                {{> "dnd5e.defenses-bars" isNPC=true }}
                 {{> "dnd5e.defenses-buttons" isNPC=true }}
+                {{> "dnd5e.defenses" isNPC=true }}
 
             </div>
 
