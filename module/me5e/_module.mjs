@@ -12,6 +12,7 @@ import * as defenses from "./defenses.mjs";
 import * as heat from "./heat.mjs";
 import * as primers from "./primers.mjs";
 import * as mods from "./mods.mjs";
+import { importN7Character, onRenderActorDirectory } from "./n7-character.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
 import { migrateModItems, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
@@ -100,6 +101,7 @@ Hooks.on("preCreateItem", (item, data) => {
 /*  Item sheet: ME5e armor fields                */
 /* -------------------------------------------- */
 
+Hooks.on("renderActorDirectory", onRenderActorDirectory);
 Hooks.on("dnd5e.dropItemSheetData", mods.onDropItemSheetData);
 Hooks.on("dnd5e.getItemContextOptions", mods.onGetItemContextOptions);
 Hooks.on("renderItemSheet5e", (app, html) => {
@@ -182,6 +184,6 @@ Hooks.once("ready", async () => {
   await migrateWorldFlags();
   await migrateModItems();
   game.me5e = Object.assign(game.dnd5e, {
-    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, mods, ...primers.api }
+    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, mods, importN7: importN7Character, ...primers.api }
   });
 });

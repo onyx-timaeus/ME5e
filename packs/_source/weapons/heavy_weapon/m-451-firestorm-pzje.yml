@@ -61,7 +61,7 @@ system:
     reach: null
     units: m
   uses:
-    max: ''
+    max: '10'
     spent: 0
     recovery: []
   properties:
@@ -71,10 +71,10 @@ system:
   identified: true
   attunement: ''
   activities:
-    yZCjnc4kjFyz2KXb:
-      _id: yZCjnc4kjFyz2KXb
-      type: attack
-      name: Attack
+    QupO7XxCRmo1BoS2:
+      _id: QupO7XxCRmo1BoS2
+      type: save
+      name: Fire
       img: ''
       sort: 0
       activation:
@@ -83,7 +83,11 @@ system:
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -96,15 +100,27 @@ system:
         override: false
       effects: []
       range:
-        override: false
+        value: null
+        units: self
+        special: ''
+        override: true
       target:
         prompt: true
-        override: false
+        override: true
         template:
-          contiguous: false
+          type: sphere
+          size: '6'
+          count: ''
           units: m
+          contiguous: false
+          stationary: false
+          width: ''
+          height: ''
         affects:
+          type: creature
+          count: ''
           choice: false
+          special: ''
       uses:
         spent: 0
         recovery: []
@@ -114,20 +130,25 @@ system:
           min: null
           max: null
       flags: {}
-      attack:
-        ability: ''
-        bonus: ''
-        critical:
-          threshold: null
-        flat: false
-        type:
-          value: ranged
-          classification: weapon
       damage:
-        critical:
-          bonus: ''
-        includeBase: true
-        parts: []
+        onSave: half
+        parts:
+          - number: 4
+            denomination: 6
+            bonus: ''
+            types:
+              - fire
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: '13'
 effects: []
 folder: null
 sort: 0

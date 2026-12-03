@@ -27,7 +27,35 @@ system:
     spent: 0
     recovery: []
   activities: {}
-  advancement: []
+  advancement:
+    - _id: V4M1eGbxm8aS2YS7
+      type: ItemChoice
+      level: 0
+      title: Choose an option
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.lAqndANc8NwVTk5z
+          - uuid: Compendium.me5e.speciestraits.Item.yLlGJ3FoOv2M71gq
+          - uuid: Compendium.me5e.speciestraits.Item.8GxG5EkobkqYQlOE
+          - uuid: Compendium.me5e.speciestraits.Item.IvpPNN04Xa83kofA
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
   properties: []
   prerequisites:
     level: null

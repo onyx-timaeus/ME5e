@@ -71,7 +71,7 @@ system:
     reach: null
     units: m
   uses:
-    max: ''
+    max: '1'
     spent: 0
     recovery: []
   properties:
@@ -81,10 +81,10 @@ system:
   identified: true
   attunement: ''
   activities:
-    wERJyd5vV68Yyh6Y:
-      _id: wERJyd5vV68Yyh6Y
-      type: attack
-      name: Attack
+    hNbzlFHrzonDXcVC:
+      _id: hNbzlFHrzonDXcVC
+      type: save
+      name: Fire
       img: ''
       sort: 0
       activation:
@@ -93,7 +93,11 @@ system:
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -106,15 +110,21 @@ system:
         override: false
       effects: []
       range:
-        override: false
+        value: '60'
+        units: m
+        special: ''
+        override: true
       target:
         prompt: true
-        override: false
+        override: true
         template:
           contiguous: false
           units: m
         affects:
+          type: creature
+          count: '1'
           choice: false
+          special: ''
       uses:
         spent: 0
         recovery: []
@@ -124,20 +134,25 @@ system:
           min: null
           max: null
       flags: {}
-      attack:
-        ability: ''
-        bonus: ''
-        critical:
-          threshold: null
-        flat: false
-        type:
-          value: ranged
-          classification: weapon
       damage:
-        critical:
-          bonus: ''
-        includeBase: true
-        parts: []
+        onSave: half
+        parts:
+          - number: 4
+            denomination: 12
+            bonus: ''
+            types:
+              - thunder
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+      save:
+        ability:
+          - con
+        dc:
+          calculation: ''
+          formula: '18'
 effects: []
 folder: null
 sort: 0

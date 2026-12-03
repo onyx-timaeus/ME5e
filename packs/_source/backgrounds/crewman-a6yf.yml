@@ -53,7 +53,13 @@ system:
           - skills:eng
         choices:
           - count: 2
-            pool: []
+            pool:
+              - tool:shipDrive
+              - tool:shipEws
+              - tool:shipHelm
+              - tool:shipNav
+              - tool:shipSsc
+              - tool:shipWeapons
       value:
         chosen: []
   startingEquipment: []

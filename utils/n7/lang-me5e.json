@@ -269,6 +269,11 @@
       "SlotTypes": "Slot types",
       "On": "On",
       "ToggleHint": "Toggle (bonus action). While on, the mod applies to attack and damage rolls."
+    },
+    "N7Import": {
+      "Button": "Import n7",
+      "Working": "Importing {name}…",
+      "Done": "Imported <strong>{name}</strong> from n7.world."
     }
   }
 }

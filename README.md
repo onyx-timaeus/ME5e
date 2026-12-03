@@ -69,6 +69,12 @@ level, subclass level, ASIs and scale values (barrier uses & ticks, sneak attack
 - ME5e skills, tools, weapon types & properties, conditions (Frozen, Lifted, Primed, Targeting, Indoctrinated),
   credits, metres (5 ft = 2 m), 2014 rules baseline.
 
+**n7.world character import**: *Import n7* button in the Actors tab (or `game.me5e.me5e.importN7(json)`) builds a
+player actor from an n7.world builder export through dnd5e's advancement system: species & augments, background,
+classes, subclass, ASIs / feats and their choices, hit points, powers (advanced option in the name), fighting style,
+equipment with installed mods, homebrew features, credits, spent hit dice / power slots and notes. Anything it can't
+map is listed in a whispered chat message.
+
 Rules that stay as text (no automation): starship combat, vehicles, mod slot limits, conditional mod riders, armor set bonuses, consumable
 capacities, power advanced options (listed on each power) and feature riders described only in prose.
 

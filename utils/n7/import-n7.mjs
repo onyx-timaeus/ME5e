@@ -28,6 +28,7 @@ const DATA = {
   weaponProperties: load("weapon-properties"), progression: load("character-progression"),
   supplement: load("supplement")
 };
+const TOOL_PROFS = load("tool-profs");
 
 const report = { counts: {}, warnings: [] };
 const warn = msg => report.warnings.push(msg);
@@ -490,17 +491,34 @@ function convertWeapon(w) {
   if ( /bypass(es)? shields/i.test(text(html)) ) props.add("bypassShields");
   if ( /cannot be reduced by using barrier ticks/i.test(text(html)) ) props.add("bypassBarrier");
   const heat = Number(w.heat) || 0;
-  const consume = heat ? [{ type: "itemUses", target: "", value: "1", scaling: {} }] : [];
+  const charges = Number(w.charges) || 0;
+  const consume = (heat || charges) ? [{ type: "itemUses", target: "", value: "1", scaling: {} }] : [];
 
   const activities = {};
-  const attack = activity("attack", w.id, {
+  // Heavy weapons: a save against an area (DC from n7) or an attack, each shot spends a charge.
+  if ( charges && w.dc ) {
+    const aoe = w.range?.aoe;
+    const shot = activity("save", w.id, {
+      name: "Fire", activation: "action", consume, spellSlot: false,
+      extra: {
+        damage: { onSave: "half", parts: [{ number: w.damage?.dieCount ?? 1, denomination: w.damage?.dieType ?? 6, bonus: "", types: [DAMAGE_TYPE(w.damage?.type ?? "thunder")], custom: { enabled: false, formula: "" }, scaling: { mode: "" } }] },
+        save: { ability: [w.dc.save ?? "dex"], dc: { calculation: "", formula: String(w.dc.base ?? 13) } },
+        range: (w.range?.short ? { value: String(metres(w.range.short)), units: "m", special: "", override: true } : { value: null, units: "self", special: "", override: true }),
+        target: { prompt: true, override: true,
+          template: aoe?.type ? { type: TEMPLATE[aoe.type] ?? "sphere", size: String(metres(aoe.size)), count: "", units: "m", contiguous: false, stationary: false, width: "", height: "" } : { contiguous: false, units: "m" },
+          affects: { type: "creature", count: aoe?.type ? "" : "1", choice: false, special: "" } }
+      }
+    });
+    activities[shot._id] = shot;
+  }
+  const attack = (charges && w.dc) ? null : activity("attack", w.id, {
     name: "Attack", activation: "action", consume, spellSlot: false,
     extra: {
       attack: { ability: "", bonus: "", critical: { threshold: null }, flat: false, type: { value: ranged ? "ranged" : "melee", classification: "weapon" } },
       damage: { critical: { bonus: "" }, includeBase: true, parts: [] }
     }
   });
-  activities[attack._id] = attack;
+  if ( attack ) activities[attack._id] = attack;
   if ( props.has("burstFire") && heat ) {
     const burst = activity("save", `${w.id}-burst`, {
       name: "Burst Fire", activation: "action", sort: 1, spellSlot: false,
@@ -536,7 +554,7 @@ function convertWeapon(w) {
         versatile: { number: null, denomination: null, bonus: "", types: [], custom: { enabled: false, formula: "" }, scaling: { mode: "", number: null, formula: "" } }
       },
       range: ranged ? { value: metres(w.range?.short), long: metres(w.range?.long), reach: null, units: "m" } : { value: null, long: null, reach: props.has("rch") ? 4 : null, units: "m" },
-      uses: heat ? { max: String(heat), spent: 0, recovery: [] } : { max: "", spent: 0, recovery: [] },
+      uses: heat ? { max: String(heat), spent: 0, recovery: [] } : charges ? { max: String(charges), spent: 0, recovery: [] } : { max: "", spent: 0, recovery: [] },
       properties: [...props], proficient: null, equipped: false, identified: true, attunement: "",
       activities
     }
@@ -666,7 +684,8 @@ function convertGearEntry(g, parent=null) {
   } else if ( type === "heavy_weapon" ) {
     const dmg = (mech?.damage ?? [])[0];
     const w = { id: g.id, name: g.name, type: "heavy_weapon", html: g.html, cost: g.cost, weight: g.weight, rarity: g.rarity,
-      damage: dmg ?? { dieCount: 1, dieType: 10, type: "fire" }, range: mech?.range ?? { short: 150, long: 0 }, heat: null, properties: ["two-handed"] };
+      damage: dmg ?? { dieCount: 1, dieType: 10, type: "fire" }, range: mech?.range ?? { short: 150, long: 0 }, heat: null, properties: ["two-handed"],
+      charges: Number(g.charges ?? mech?.resource?.max?.value ?? 0) || null, dc: mech?.dc ?? null };
     return convertWeapon(w);
   } else {
     doc = item({ _id, name: g.name, type: "equipment", img: IMG.gear, flags: { me5e: { n7: g.id, type } },
@@ -811,7 +830,9 @@ function proficiencyAdvancements(key, mechanics=[]) {
       const pool = m.limit ? m.limit.map(s => SKILL[s]).filter(Boolean).map(s => `skills:${s}`) : ["skills:*"];
       choices.push({ count: m.selections ?? 1, pool });
     } else if ( m.type === "tool-choice" ) {
-      const pool = m.limit ? m.limit.map(t => TOOL[t]).filter(Boolean).map(t => `tool:${t}`) : ["tool:*"];
+      // Limits are tool ids or tool categories ("starship", "artisan") → expand categories to their tools.
+      const expand = t => TOOL[t] ? [TOOL[t]] : TOOL_PROFS.filter(x => x.type === t).map(x => TOOL[x.id]).filter(Boolean);
+      const pool = m.limit ? [...new Set(m.limit.flatMap(expand))].map(t => `tool:${t}`) : ["tool:*"];
       choices.push({ count: m.selections ?? 1, pool });
     } else if ( m.type === "weapon-choice" ) {
       choices.push({ count: m.selections ?? 1, pool: ["weapon:*"] });
@@ -1150,6 +1171,18 @@ function convertClass(klass) {
 function convertFeat(f) {
   const _id = id("feat", f.id);
   const advancement = [...asiAdvancement(f.id, f.mechanics), ...proficiencyAdvancements(f.id, f.mechanics)];
+  for ( const m of f.mechanics ?? [] ) {
+    if ( (m.type !== "model-choice") || (m.model !== "species") ) continue;
+    const species = [].concat(m.limits?.find(l => l.attr === "species")?.value ?? []);
+    const options = DATA.species.filter(x => (x.type === "subspecies") && species.includes(x.species) && traitIds[x.id]);
+    if ( !options.length ) continue;
+    advancement.push({ _id: id("adv", f.id, "species-choice").slice(0, 16), type: "ItemChoice", level: 0,
+      title: m.label ?? "Choose an option",
+      configuration: { choices: { 0: { count: m.selections ?? 1, replacement: false } }, allowDrops: false, type: "feat",
+        pool: options.map(o => ({ uuid: uuid("speciestraits", traitIds[o.id]._id) })),
+        spell: { ability: [], preparation: "", uses: { max: "", per: "" } }, restriction: { type: "race", subtype: "" } },
+      value: { added: {}, replaced: {} } });
+  }
   const prereq = f.prerequisite ?? f.prereq;
   let html = cleanHTML(f.html);
   if ( f.note ) html = `<p><em>${f.note}</em></p>${html}`;

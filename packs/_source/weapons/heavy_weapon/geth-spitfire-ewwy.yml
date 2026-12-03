@@ -68,7 +68,7 @@ system:
     reach: null
     units: m
   uses:
-    max: ''
+    max: '3'
     spent: 0
     recovery: []
   properties:
@@ -78,10 +78,10 @@ system:
   identified: true
   attunement: ''
   activities:
-    IhYSvJjDpb8sc3hb:
-      _id: IhYSvJjDpb8sc3hb
-      type: attack
-      name: Attack
+    rptjtqnBnoI53s1m:
+      _id: rptjtqnBnoI53s1m
+      type: save
+      name: Fire
       img: ''
       sort: 0
       activation:
@@ -90,7 +90,11 @@ system:
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -103,15 +107,27 @@ system:
         override: false
       effects: []
       range:
-        override: false
+        value: null
+        units: self
+        special: ''
+        override: true
       target:
         prompt: true
-        override: false
+        override: true
         template:
-          contiguous: false
+          type: cone
+          size: '12'
+          count: ''
           units: m
+          contiguous: false
+          stationary: false
+          width: ''
+          height: ''
         affects:
+          type: creature
+          count: ''
           choice: false
+          special: ''
       uses:
         spent: 0
         recovery: []
@@ -121,20 +137,25 @@ system:
           min: null
           max: null
       flags: {}
-      attack:
-        ability: ''
-        bonus: ''
-        critical:
-          threshold: null
-        flat: false
-        type:
-          value: ranged
-          classification: weapon
       damage:
-        critical:
-          bonus: ''
-        includeBase: true
-        parts: []
+        onSave: half
+        parts:
+          - number: 12
+            denomination: 4
+            bonus: ''
+            types:
+              - radiant
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: '14'
 effects: []
 folder: null
 sort: 0

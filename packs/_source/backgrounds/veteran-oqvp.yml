@@ -423,7 +423,13 @@ system:
           - skills:prc
         choices:
           - count: 1
-            pool: []
+            pool:
+              - tool:shipDrive
+              - tool:shipEws
+              - tool:shipHelm
+              - tool:shipNav
+              - tool:shipSsc
+              - tool:shipWeapons
       value:
         chosen: []
   startingEquipment: []

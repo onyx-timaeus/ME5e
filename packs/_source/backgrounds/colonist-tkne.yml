@@ -334,8 +334,16 @@ system:
         choices:
           - count: 1
             pool:
-              - tool:medical
+              - tool:armorsmith
+              - tool:brewer
+              - tool:chemist
+              - tool:cook
+              - tool:music
+              - tool:painter
+              - tool:tailor
               - tool:tinker
+              - tool:weaponsmith
+              - tool:medical
           - count: 1
             pool:
               - skills:med

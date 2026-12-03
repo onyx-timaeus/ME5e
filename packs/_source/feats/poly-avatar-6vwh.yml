@@ -27,7 +27,38 @@ system:
     spent: 0
     recovery: []
   activities: {}
-  advancement: []
+  advancement:
+    - _id: aPcTuxfLIURdaYN3
+      type: ItemChoice
+      level: 0
+      title: Choose an avatar
+      configuration:
+        choices:
+          '0':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.me5e.speciestraits.Item.JYKx1XLVGHKmkJMz
+          - uuid: Compendium.me5e.speciestraits.Item.Cd7o2EzLW5xvMAU1
+          - uuid: Compendium.me5e.speciestraits.Item.jkp38ZM4zreUO6uy
+          - uuid: Compendium.me5e.speciestraits.Item.YCpc349ID3eE2mWq
+          - uuid: Compendium.me5e.speciestraits.Item.cpEx085BqB15fjDY
+          - uuid: Compendium.me5e.speciestraits.Item.f2VOF7DK1kMSOx2U
+          - uuid: Compendium.me5e.speciestraits.Item.7EQuDljDsPs4kueK
+        spell:
+          ability: []
+          preparation: ''
+          uses:
+            max: ''
+            per: ''
+        restriction:
+          type: race
+          subtype: ''
+      value:
+        added: {}
+        replaced: {}
   properties: []
   prerequisites:
     level: null

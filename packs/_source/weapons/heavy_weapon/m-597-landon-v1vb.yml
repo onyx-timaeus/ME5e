@@ -63,7 +63,7 @@ system:
     reach: null
     units: m
   uses:
-    max: ''
+    max: '10'
     spent: 0
     recovery: []
   properties:
@@ -85,7 +85,11 @@ system:
         condition: ''
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
         scaling:
           allowed: false
           max: ''

@@ -358,6 +358,12 @@ system:
             pool:
               - tool:thief
               - tool:hacking
+              - tool:shipDrive
+              - tool:shipEws
+              - tool:shipHelm
+              - tool:shipNav
+              - tool:shipSsc
+              - tool:shipWeapons
       value:
         chosen: []
   startingEquipment: []
