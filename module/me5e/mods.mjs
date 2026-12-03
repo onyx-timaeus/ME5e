@@ -464,6 +464,8 @@ export function onPreRollAttack(config) {
   if ( !roll ) return;
   for ( const { mechanic: m, toggle } of rollMechanics(item) ) {
     if ( toggle && (m.type === "weapon-augment") && m.hitBonus ) roll.parts.push(String(m.hitBonus));
+    // Toggle mods are not baked into the weapon: add their flat hit bonus at roll time.
+    if ( toggle && (m.type === "attack-augment") && (m.bonus?.type === "flat") && m.augmentTypes?.includes("hit") ) roll.parts.push(String(m.bonus.value));
     if ( (m.type === "attack-augment") && m.crit && (toggle || m.conditional) ) {
       roll.options ??= {};
       roll.options.criticalSuccess = Math.min(roll.options.criticalSuccess ?? 20, m.crit);
@@ -493,7 +495,10 @@ export function onPreRollDamage(config, dialog, message) {
   const extra = [];
   const isWeaponAttack = (item.type === "weapon") && (activity.type === "attack");
   if ( isWeaponAttack ) {
-    for ( const { record, mechanic: m } of rollMechanics(item) ) {
+    for ( const { record, mechanic: m, toggle } of rollMechanics(item) ) {
+      if ( toggle && (m.type === "attack-augment") && (m.bonus?.type === "flat") && m.augmentTypes?.includes("damage") ) {
+        base.parts.push(String(m.bonus.value));
+      }
       if ( m.type === "weapon-augment" ) {
         if ( m.damageType && (m.damageType in CONFIG.DND5E.damageTypes) ) {
           base.options.type = m.damageType;
@@ -524,7 +529,8 @@ export function onPreRollDamage(config, dialog, message) {
     }
   }
   for ( const e of extra ) {
-    rolls.push({ data: base.data, parts: [e.formula], options: { type: e.type, types: [e.type], properties: [...(base.options.properties ?? [])] } });
+    const type = e.type || base.options.type;
+    rolls.push({ data: base.data, parts: [e.formula], options: { type, types: [type], properties: [...(base.options.properties ?? [])] } });
   }
   if ( addProps.size ) for ( const r of rolls ) {
     r.options ??= {};

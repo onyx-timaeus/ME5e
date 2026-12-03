@@ -339,3 +339,22 @@
   li.inactive { opacity: 0.55; }
   li.inactive .threshold { background: rgba(127, 127, 127, 0.35); }
 }
+
+/* Mod tab (item sheet) */
+.dnd5e2 .me5e-mod-tab {
+  fieldset { margin-bottom: 8px; }
+  .me5e-mod-checks { flex-wrap: wrap; gap: 4px 12px; justify-content: flex-start; label.checkbox { flex: none; } }
+  .me5e-mod-rows { display: flex; flex-direction: column; gap: 4px; margin: 0 0 6px; }
+  .me5e-mod-row {
+    display: grid; grid-template-columns: 9em 1fr auto; align-items: center; gap: 6px;
+    padding: 3px 6px; border-radius: 4px; background: rgba(0, 0, 0, 0.06);
+    .kind { font-weight: bold; }
+    .fields { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+    input[type="number"] { width: 4.5em; }
+    input[type="text"] { flex: 1; min-width: 10em; }
+    select { width: auto; }
+  }
+  .me5e-mod-rows .empty { opacity: 0.7; font-style: italic; padding: 3px 6px; }
+  .me5e-mod-add { display: flex; gap: 6px; align-items: center; select { flex: 1; } button { flex: none; } }
+  code { font-size: var(--font-size-11); }
+}

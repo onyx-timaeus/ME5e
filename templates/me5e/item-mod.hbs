@@ -1,0 +1,105 @@
+{{!-- ME5e: Mod tab (mod-editor.mjs). Inputs have no name: the tab saves itself on change. --}}
+<section class="tab me5e-mod-tab {{ tab.cssClass }}" data-tab="{{ tab.id }}" data-group="{{ tab.group }}">
+{{#with me5eMod}}
+    <fieldset>
+        <legend>{{ localize "ME5E.ModTab.Legend" }}</legend>
+        <div class="form-group">
+            <label>{{ localize "ME5E.ModTab.Type" }}</label>
+            <div class="form-fields">
+                <select data-mod="type" {{#unless editable}}disabled{{/unless}}>
+                    {{#each typeOptions}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}
+                </select>
+            </div>
+            <p class="hint">{{ localize "ME5E.ModTab.TypeHint" }}</p>
+        </div>
+        {{#if type}}
+        <div class="form-group">
+            <label>{{ localize "ME5E.ModTab.Slot" }}</label>
+            <div class="form-fields">
+                <select data-mod="placement" {{#unless editable}}disabled{{/unless}}>
+                    {{#each slots}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{#if group}}{{ group }}: {{/if}}{{ label }}</option>{{/each}}
+                </select>
+            </div>
+        </div>
+        {{/if}}
+        {{#if isWeapon}}
+        <div class="form-group stacked">
+            <label>{{ localize "ME5E.ModTab.WeaponTypes" }}</label>
+            <div class="form-fields me5e-mod-checks">
+                {{#each weaponTypes}}
+                <label class="checkbox"><input type="checkbox" data-mod-weapon-type="{{ value }}" {{#if checked}}checked{{/if}} {{#unless ../editable}}disabled{{/unless}}> {{ label }}</label>
+                {{/each}}
+            </div>
+            <p class="hint">{{ localize "ME5E.ModTab.WeaponTypesHint" }}</p>
+        </div>
+        <div class="form-group">
+            <label>{{ localize "ME5E.ModTab.Toggle" }}</label>
+            <div class="form-fields"><input type="checkbox" data-mod="toggle" {{#if toggle}}checked{{/if}} {{#unless editable}}disabled{{/unless}}></div>
+            <p class="hint">{{ localize "ME5E.ModTab.ToggleHint" }}</p>
+        </div>
+        {{/if}}
+        {{#if isArmor}}
+        <div class="form-group stacked">
+            <label>{{ localize "ME5E.ModTab.ArmorTypes" }}</label>
+            <div class="form-fields me5e-mod-checks">
+                {{#each armorTypes}}
+                <label class="checkbox"><input type="checkbox" data-mod-armor-type="{{ value }}" {{#if checked}}checked{{/if}} {{#unless ../editable}}disabled{{/unless}}> {{ label }}</label>
+                {{/each}}
+            </div>
+            <p class="hint">{{ localize "ME5E.ModTab.ArmorTypesHint" }}</p>
+        </div>
+        {{/if}}
+    </fieldset>
+
+    {{#if isWeapon}}
+    <fieldset>
+        <legend>{{ localize "ME5E.ModTab.Effects" }}</legend>
+        <ol class="unlist me5e-mod-rows">
+            {{#each rows}}
+            <li class="me5e-mod-row" data-kind="{{ kind }}">
+                <span class="kind">{{ label }}</span>
+                <span class="fields">
+                    {{#if fields.count}}<input type="number" data-field="count" value="{{ count }}" min="0" step="1" {{#unless ../editable}}disabled{{/unless}}>{{/if}}
+                    {{#if fields.die}}<select data-field="die" {{#unless ../editable}}disabled{{/unless}}>{{#each dice}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select>{{/if}}
+                    {{#if fields.type}}<select data-field="type" {{#unless ../editable}}disabled{{/unless}}>{{#each damageTypes}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select>{{/if}}
+                    {{#if fields.value}}<input type="number" data-field="value" value="{{ value }}" step="1" {{#unless ../editable}}disabled{{/unless}}>{{/if}}
+                    {{#if fields.text}}<input type="text" data-field="text" value="{{ text }}" {{#unless ../editable}}disabled{{/unless}}>{{/if}}
+                </span>
+                {{#if ../editable}}
+                <button type="button" class="unbutton" data-mod-action="remove" data-index="{{ index }}" data-tooltip="ME5E.ModTab.Remove"
+                        aria-label="{{ localize 'ME5E.ModTab.Remove' }}"><i class="fas fa-trash" inert></i></button>
+                {{/if}}
+            </li>
+            {{else}}
+            <li class="empty">{{ localize "ME5E.ModTab.NoEffects" }}</li>
+            {{/each}}
+        </ol>
+        {{#if other.length}}
+        <p class="hint">{{ localize "ME5E.ModTab.Other" }} {{#each other}}<code>{{ this }}</code> {{/each}}</p>
+        {{/if}}
+        {{#if editable}}
+        <div class="me5e-mod-add">
+            <select>{{#each kinds}}<option value="{{ value }}">{{ label }}</option>{{/each}}</select>
+            <button type="button" data-mod-action="add"><i class="fas fa-plus" inert></i> {{ localize "ME5E.ModTab.Add" }}</button>
+        </div>
+        {{/if}}
+        <p class="hint">{{ localize "ME5E.ModTab.EffectsHint" }}</p>
+    </fieldset>
+    {{/if}}
+
+    {{#if isArmor}}
+    <fieldset>
+        <legend>{{ localize "ME5E.ModTab.Effects" }}</legend>
+        <div class="form-group">
+            <label>{{ localize "ME5E.ModTab.ShieldCapacity" }}</label>
+            <div class="form-fields"><input type="number" data-mod="capacity" value="{{ shields.capacity }}" min="0" step="1" {{#unless editable}}disabled{{/unless}}></div>
+        </div>
+        <div class="form-group">
+            <label>{{ localize "ME5E.ModTab.ShieldRegen" }}</label>
+            <div class="form-fields"><input type="number" data-mod="regen" value="{{ shields.regen }}" min="0" step="1" {{#unless editable}}disabled{{/unless}}></div>
+        </div>
+        <p class="hint">{{ localize "ME5E.ModTab.ArmorEffectsHint" }} ({{ effectCount }})</p>
+    </fieldset>
+    {{/if}}
+{{/with}}
+</section>

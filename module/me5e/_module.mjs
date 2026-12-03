@@ -15,6 +15,7 @@ import * as mods from "./mods.mjs";
 import { importN7Character, onRenderActorDirectory } from "./n7-character.mjs";
 import { onDefenseAction, registerHelpers } from "./sheet.mjs";
 import { hideDuplicateSetBonuses, registerSetBonuses } from "./armor.mjs";
+import { activateModTab } from "./mod-editor.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
 import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
@@ -124,6 +125,10 @@ Hooks.on("preCreateItem", (item, data) => {
 Hooks.on("renderActorDirectory", onRenderActorDirectory);
 Hooks.on("dnd5e.dropItemSheetData", mods.onDropItemSheetData);
 Hooks.on("dnd5e.getItemContextOptions", mods.onGetItemContextOptions);
+Hooks.on("renderItemSheet5e", (app, html) => {
+  const root = app.element ?? (html instanceof HTMLElement ? html : html[0]);
+  if ( root ) activateModTab(app, root);
+});
 Hooks.on("renderItemSheet5e", (app, html) => {
   const root = app.element ?? (html instanceof HTMLElement ? html : html[0]);
   if ( root ) mods.renderModPanel(app, root);

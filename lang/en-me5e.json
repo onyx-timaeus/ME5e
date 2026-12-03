@@ -354,6 +354,52 @@
     "Healing": {
       "Shields": "Shield Points"
     },
+    "ModTab": {
+      "Label": "Mod",
+      "Legend": "Mod",
+      "Type": "Mod type",
+      "TypeNone": "Not a mod",
+      "TypeWeapon": "Weapon mod",
+      "TypeArmor": "Armor mod",
+      "TypeHint": "Weapon and armor mods go into mod slots (drag onto the weapon or armor). Omni-tool programs stay normal equipment.",
+      "Slot": "Slot",
+      "Ranged": "Ranged",
+      "Melee": "Melee",
+      "WeaponTypes": "Fits weapon types",
+      "WeaponTypesHint": "None ticked: fits any weapon with this slot.",
+      "Toggle": "On/off switch",
+      "ToggleHint": "The mod gets an On/Off switch on the weapon and the chat card (e.g. ammo mods); its effects only apply while on.",
+      "ArmorTypes": "Fits armor types",
+      "ArmorTypesHint": "None ticked: fits light, medium and heavy armor.",
+      "Effects": "Effects",
+      "EffectsHint": "Applied when attacking and rolling damage with the weapon. Changes affect newly installed copies: uninstall and install again to update a weapon.",
+      "ArmorEffectsHint": "Other wearer bonuses (skills, saves, AC, resistances, attack/damage) go in the Effects tab; they apply to the wearer while the mod is installed. Effects on this mod",
+      "NoEffects": "No effects yet.",
+      "Other": "Also kept (imported, not editable here):",
+      "Add": "Add",
+      "Remove": "Remove",
+      "Flat": "flat",
+      "WeaponType": "weapon's type",
+      "Armor": {
+        "light": "Light",
+        "medium": "Medium",
+        "heavy": "Heavy"
+      },
+      "Kind": {
+        "hit": "Attack roll +",
+        "damage": "Damage +",
+        "dice": "Extra damage",
+        "damageType": "Damage type",
+        "crit": "Critical on",
+        "reroll": "Reroll damage below",
+        "dieStep": "Damage die steps",
+        "critDie": "Extra crit dice",
+        "bypassShields": "Bypasses shields",
+        "bypassBarrier": "Bypasses barrier",
+        "heat": "Heat +",
+        "note": "Note on chat card"
+      }
+    },
     "BarrierConfig": {
       "Title": "Barrier settings",
       "AddHint": "Add a barrier panel to this sheet (also without a Barrier feature).",
