@@ -186,6 +186,7 @@ flags:
     n7: thokin
     heat: 4
     slots: 2
+    modSlots: 0
     manufacturer: kett
 _stats:
   coreVersion: '13.351'

@@ -185,6 +185,7 @@ flags:
     n7: adas-anti-synthetic-rifle
     heat: 3
     slots: 2
+    modSlots: 0
     manufacturer: quarian
 _stats:
   coreVersion: '13.351'

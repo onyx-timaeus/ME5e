@@ -2,6 +2,7 @@
  * ME5e piece-based armor (Player's Manual › Armor / AC and Armor Bonuses & Limitations).
  */
 import { ME5E } from "./config.mjs";
+import { modShields } from "./mods.mjs";
 
 /**
  * Compute ME5e armor AC & shields from equipped armor pieces.
@@ -14,8 +15,9 @@ export function computeArmor(actor) {
   for ( const item of actor.items ) {
     if ( (item.type !== "equipment") || !item.system.equipped ) continue;
     const me5e = item.system.me5e;
-    result.capacity += me5e?.shields?.capacity ?? 0;
-    result.regen += me5e?.shields?.regen ?? 0;
+    const installed = modShields(item);
+    result.capacity += (me5e?.shields?.capacity ?? 0) + installed.capacity;
+    result.regen += (me5e?.shields?.regen ?? 0) + installed.regen;
     const placement = ME5E.armorPlacements[me5e?.placement];
     const type = item.system.type?.value;
     if ( !placement || !(type in ME5E.armorBonus) ) continue;

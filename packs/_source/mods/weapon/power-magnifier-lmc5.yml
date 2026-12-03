@@ -1,6 +1,6 @@
 _id: LMc50cIwFNaKQJRg
 name: Power Magnifier
-type: equipment
+type: loot
 img: icons/commodities/tech/blueprint.webp
 system:
   description:
@@ -27,25 +27,8 @@ system:
   identified: true
   properties: []
   type:
-    value: trinket
-    baseItem: ''
-  armor:
-    value: null
-    dex: null
-    magicalBonus: null
-  equipped: false
-  attunement: ''
-  uses:
-    max: ''
-    spent: 0
-    recovery: []
-  activities: {}
-  me5e:
-    placement: ''
-    shields:
-      capacity: 0
-      regen: 0
-    set: ''
+    value: gear
+    subtype: ''
 effects: []
 folder: null
 sort: 0
@@ -57,9 +40,13 @@ flags:
     mod:
       type: weapon
       placement: body
-      availability:
-        - heavy_pistol
+      availability: null
+      weaponTypes:
+        - heavyPistol
         - smg
+      shields:
+        capacity: 0
+        regen: 0
 _stats:
   coreVersion: '13.351'
   systemId: me5e

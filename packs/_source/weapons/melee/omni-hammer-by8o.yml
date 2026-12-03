@@ -137,6 +137,7 @@ flags:
     n7: omni-hammer
     heat: 0
     slots: 0
+    modSlots: 0
     manufacturer: ''
 _stats:
   coreVersion: '13.351'

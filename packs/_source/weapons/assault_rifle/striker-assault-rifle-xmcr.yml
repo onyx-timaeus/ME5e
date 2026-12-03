@@ -189,6 +189,7 @@ flags:
     n7: striker-assault-rifle
     heat: 12
     slots: 2
+    modSlots: 2
     manufacturer: krogan
 _stats:
   coreVersion: '13.351'

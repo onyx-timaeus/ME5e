@@ -253,6 +253,7 @@ flags:
     n7: m-76-revenant
     heat: 6
     slots: 2
+    modSlots: 2
     manufacturer: unknown
 _stats:
   coreVersion: '13.351'

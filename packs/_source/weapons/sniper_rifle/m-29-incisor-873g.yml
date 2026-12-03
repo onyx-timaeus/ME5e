@@ -253,6 +253,7 @@ flags:
     n7: m-29-incisor
     heat: 3
     slots: 2
+    modSlots: 2
     manufacturer: unknown
 _stats:
   coreVersion: '13.351'

@@ -137,6 +137,7 @@ flags:
     n7: sawblade
     heat: 0
     slots: 2
+    modSlots: 2
     manufacturer: ''
 _stats:
   coreVersion: '13.351'

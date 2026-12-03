@@ -139,6 +139,7 @@ flags:
     n7: electric-firaan
     heat: 0
     slots: 1
+    modSlots: 1
     manufacturer: taravay-industries
 _stats:
   coreVersion: '13.351'

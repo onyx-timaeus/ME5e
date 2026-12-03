@@ -185,6 +185,7 @@ flags:
     n7: m-11-suppressor
     heat: 8
     slots: 1
+    modSlots: 1
     manufacturer: systems-alliance
 _stats:
   coreVersion: '13.351'

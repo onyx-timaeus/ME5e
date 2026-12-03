@@ -102,6 +102,7 @@ flags:
   me5e:
     n7: cerberus-assault-armor
     manufacturer: cerberus-skunkworks
+    modSlots: 0
 _stats:
   coreVersion: '13.351'
   systemId: me5e

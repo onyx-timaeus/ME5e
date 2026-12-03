@@ -184,6 +184,7 @@ flags:
     n7: soned
     heat: 12
     slots: 2
+    modSlots: 2
     manufacturer: kett
 _stats:
   coreVersion: '13.351'

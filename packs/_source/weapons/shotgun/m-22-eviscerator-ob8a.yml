@@ -185,6 +185,7 @@ flags:
     n7: m-22-eviscerator
     heat: 3
     slots: 2
+    modSlots: 2
     manufacturer: human
 _stats:
   coreVersion: '13.351'

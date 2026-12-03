@@ -96,6 +96,7 @@ flags:
   me5e:
     n7: death-mask
     manufacturer: tyriel-advanced-communications-corporation
+    modSlots: 0
 _stats:
   coreVersion: '13.351'
   systemId: me5e

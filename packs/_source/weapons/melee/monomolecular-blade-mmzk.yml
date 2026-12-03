@@ -135,6 +135,7 @@ flags:
     n7: monomolecular-blade
     heat: 0
     slots: 1
+    modSlots: 1
     manufacturer: cerberus
 _stats:
   coreVersion: '13.351'

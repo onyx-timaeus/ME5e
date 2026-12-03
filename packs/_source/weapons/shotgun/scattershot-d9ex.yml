@@ -146,6 +146,7 @@ flags:
     n7: scattershot
     heat: 4
     slots: 2
+    modSlots: 0
     manufacturer: remnant
 _stats:
   coreVersion: '13.351'

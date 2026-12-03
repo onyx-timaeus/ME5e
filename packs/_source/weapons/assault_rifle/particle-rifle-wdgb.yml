@@ -215,6 +215,7 @@ flags:
     n7: particle-rifle
     heat: 6
     slots: 2
+    modSlots: 0
     manufacturer: unknown
 _stats:
   coreVersion: '13.351'

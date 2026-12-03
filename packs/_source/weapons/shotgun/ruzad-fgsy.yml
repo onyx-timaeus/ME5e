@@ -191,6 +191,7 @@ flags:
     n7: ruzad
     heat: 3
     slots: 2
+    modSlots: 0
     manufacturer: krogan
 _stats:
   coreVersion: '13.351'

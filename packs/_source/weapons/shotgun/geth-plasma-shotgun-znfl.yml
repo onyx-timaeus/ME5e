@@ -187,6 +187,7 @@ flags:
     n7: geth-plasma-shotgun
     heat: 5
     slots: 2
+    modSlots: 2
     manufacturer: geth-armory
 _stats:
   coreVersion: '13.351'

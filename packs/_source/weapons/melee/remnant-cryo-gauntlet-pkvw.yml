@@ -136,6 +136,7 @@ flags:
     n7: remnant-cryo-gauntlet
     heat: 0
     slots: 1
+    modSlots: 1
     manufacturer: remnant
 _stats:
   coreVersion: '13.351'

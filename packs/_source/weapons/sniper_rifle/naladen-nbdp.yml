@@ -186,6 +186,7 @@ flags:
     n7: naladen
     heat: 3
     slots: 2
+    modSlots: 0
     manufacturer: kett
 _stats:
   coreVersion: '13.351'

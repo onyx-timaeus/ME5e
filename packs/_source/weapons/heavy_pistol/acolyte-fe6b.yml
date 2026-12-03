@@ -187,6 +187,7 @@ flags:
     n7: acolyte
     heat: 6
     slots: 1
+    modSlots: 1
     manufacturer: asari
 _stats:
   coreVersion: '13.351'

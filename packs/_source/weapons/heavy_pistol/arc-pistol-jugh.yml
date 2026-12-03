@@ -187,6 +187,7 @@ flags:
     n7: arc-pistol
     heat: 18
     slots: 1
+    modSlots: 0
     manufacturer: quarian
 _stats:
   coreVersion: '13.351'

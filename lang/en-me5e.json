@@ -524,7 +524,53 @@
       "RollHint": "Roll the barrier reduction for one tick"
     },
     "Migration": {
-      "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x."
+      "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",
+      "Mods": "ME5e: {count} mod(s) converted to slot mods — install them via the item's Mods section."
+    },
+    "Mods": {
+      "Legend": "Mod Slots",
+      "Slots": "Mod slots",
+      "Mod": "mod",
+      "EmptySlot": "Empty slot",
+      "Install": "Install",
+      "InstallContext": "Install mod…",
+      "InstallTitle": "Install {mod}",
+      "Into": "Install into",
+      "Installed": "{mod} installed in {host}.",
+      "Removed": "{mod} removed from {host} and returned to the inventory.",
+      "Remove": "Remove mod",
+      "RemoveWarning": "In general, mods cannot be removed. Characters proficient with Armorsmith's, Tailor's or Weaponsmith's tools may try to salvage a mod at the risk of destroying the item and its other mods. Remove it anyway?",
+      "WeaponHint": "One mod per slot type ({slots}).",
+      "ArmorHint": "Customizable armor only. Extra slots: 20,000 cr or 8 h & 10 omni-gel each (max {max}).",
+      "DropHint": "Drag a mod onto this sheet, or use “Install mod…” in the mod's context menu.",
+      "Type": {
+        "armor": "armor",
+        "weapon": "weapon"
+      },
+      "Slot": {
+        "magazine": "Magazine",
+        "body": "Body",
+        "ammo": "Ammo",
+        "barrel": "Barrel",
+        "grip": "Grip",
+        "strike": "Strike",
+        "chest": "Chest",
+        "head": "Head",
+        "arms": "Arms",
+        "legs": "Legs"
+      },
+      "Error": {
+        "NotAMod": "{mod} is not a weapon or armor mod.",
+        "WrongHost": "{mod} is an {type} mod and can't go into {host}.",
+        "NoSlots": "{host} has no free mod slot.",
+        "Special": "Weapons with the Special property can't be modded.",
+        "WrongSlot": "{host} has no {slot} slot.",
+        "SlotTaken": "{host} already has a mod in its {slot} slot.",
+        "WeaponType": "{mod} doesn't fit this weapon type.",
+        "WrongPiece": "{mod} is a {slot} mod and doesn't fit {host}.",
+        "ArmorType": "{mod} doesn't fit this armor type.",
+        "NoHost": "No item can take {mod} right now (free slot, matching piece / weapon type)."
+      }
     }
   }
 }

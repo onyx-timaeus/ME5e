@@ -256,6 +256,7 @@ flags:
     n7: black-widow
     heat: 3
     slots: 2
+    modSlots: 2
     manufacturer: systems-alliance
 _stats:
   coreVersion: '13.351'

@@ -135,6 +135,7 @@ flags:
     n7: kett-vakarsh
     heat: 0
     slots: 1
+    modSlots: 1
     manufacturer: kett
 _stats:
   coreVersion: '13.351'

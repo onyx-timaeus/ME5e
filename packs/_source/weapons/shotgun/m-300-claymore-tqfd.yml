@@ -186,6 +186,7 @@ flags:
     n7: m-300-claymore
     heat: 1
     slots: 2
+    modSlots: 2
     manufacturer: krogan
 _stats:
   coreVersion: '13.351'

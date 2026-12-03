@@ -253,6 +253,7 @@ flags:
     n7: phaeston
     heat: 12
     slots: 2
+    modSlots: 2
     manufacturer: turians
 _stats:
   coreVersion: '13.351'

@@ -185,6 +185,7 @@ flags:
     n7: disciple
     heat: 4
     slots: 2
+    modSlots: 2
     manufacturer: asari
 _stats:
   coreVersion: '13.351'

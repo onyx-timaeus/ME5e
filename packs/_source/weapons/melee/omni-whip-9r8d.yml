@@ -138,6 +138,7 @@ flags:
     n7: omni-whip
     heat: 0
     slots: 0
+    modSlots: 0
     manufacturer: cerberus
 _stats:
   coreVersion: '13.351'

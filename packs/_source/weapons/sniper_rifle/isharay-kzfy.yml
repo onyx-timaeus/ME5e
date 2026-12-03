@@ -184,6 +184,7 @@ flags:
     n7: isharay
     heat: 1
     slots: 2
+    modSlots: 2
     manufacturer: taravay-industries
 _stats:
   coreVersion: '13.351'

@@ -184,6 +184,7 @@ flags:
     n7: m-358-talon
     heat: 6
     slots: 1
+    modSlots: 1
     manufacturer: cerberus
 _stats:
   coreVersion: '13.351'

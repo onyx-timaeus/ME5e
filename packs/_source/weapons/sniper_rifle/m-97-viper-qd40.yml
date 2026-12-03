@@ -184,6 +184,7 @@ flags:
     n7: m-97-viper
     heat: 6
     slots: 2
+    modSlots: 2
     manufacturer: rosenkov-materials
 _stats:
   coreVersion: '13.351'

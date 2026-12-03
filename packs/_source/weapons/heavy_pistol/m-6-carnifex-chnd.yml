@@ -184,6 +184,7 @@ flags:
     n7: m-6-carnifex
     heat: 10
     slots: 1
+    modSlots: 1
     manufacturer: unknown
 _stats:
   coreVersion: '13.351'

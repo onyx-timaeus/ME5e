@@ -186,6 +186,7 @@ flags:
     n7: chakram-launcher
     heat: 4
     slots: 2
+    modSlots: 2
     manufacturer: ama-lur-equipment
 _stats:
   coreVersion: '13.351'

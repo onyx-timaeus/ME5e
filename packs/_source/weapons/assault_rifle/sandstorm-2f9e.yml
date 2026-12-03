@@ -184,6 +184,7 @@ flags:
     n7: sandstorm
     heat: 8
     slots: 2
+    modSlots: 2
     manufacturer: nexus-exiles
 _stats:
   coreVersion: '13.351'

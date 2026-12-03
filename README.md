@@ -45,8 +45,13 @@ level, subclass level, ASIs and scale values (barrier uses & ticks, sneak attack
 - **Armor class**: piece-based ME5e armor (default for every actor), and the highest of worn armor and
   natural-armor alternatives counts (Natural Armor, Thick Hide, Chitinous Exoskeleton …; Nanite Armor only
   without armor or shield). Conditional bonuses: Void Body (+Wis in light armor), Improved Barrier (+2 while up).
-- **Mods** are equippable: armor mods apply their effects (resistances, AC, shields, skills, senses …) while
-  equipped; weapon mods have an *Install on Weapon* enchantment (attack / damage bonus, properties, priming).
+- **Mod slots**: mods are not equipped, they are installed into a weapon or armor piece (drag the mod onto the
+  item sheet, or *Install mod…* in the mod's context menu); the item sheet lists the slots and installed mods.
+  Weapons: Magazine / Body / Ammo / Barrel (ranged) or Grip / Strike (melee), one mod per slot, slot count from
+  n7, none on Special weapons, weapon-type limits. Armor: only *Customizable* armor pieces have slots
+  (chest 2 / max 3, head 1 / 3, arms & legs 0 / 2), the mod must match the piece. Installed armor mods apply to
+  the wearer while the armor is equipped; weapon mods enchant the weapon. Removing returns the mod to the
+  inventory. Omni-tool programs stay normal equipment.
 - **Powercasting**: biotic power slots (Adept / Vanguard / Explorer tables, multiclass Adept table), Sentinel slots
   (single level, short rest), **tech points** (cost = power level, tech point limit, Engineer multiclass table).
 - **Primers & Detonators**: six primed types with level-scaled detonation cards; Lifted = primed (force),

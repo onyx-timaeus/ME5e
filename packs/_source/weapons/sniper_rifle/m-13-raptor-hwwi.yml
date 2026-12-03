@@ -185,6 +185,7 @@ flags:
     n7: m-13-raptor
     heat: 15
     slots: 2
+    modSlots: 2
     manufacturer: cerberus
 _stats:
   coreVersion: '13.351'

@@ -214,6 +214,7 @@ flags:
     n7: collector-assault-rifle
     heat: 8
     slots: 2
+    modSlots: 0
     manufacturer: collectors
 _stats:
   coreVersion: '13.351'

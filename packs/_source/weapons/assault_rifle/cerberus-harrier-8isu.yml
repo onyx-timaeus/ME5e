@@ -254,6 +254,7 @@ flags:
     n7: cerberus-harrier
     heat: 6
     slots: 2
+    modSlots: 2
     manufacturer: cerberus
 _stats:
   coreVersion: '13.351'

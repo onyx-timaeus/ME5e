@@ -1,0 +1,69 @@
+_id: axwbvvXWekgxCyZj
+name: Customizable Medium Arms
+type: equipment
+img: icons/equipment/hand/gauntlet-armored-grey.webp
+system:
+  description:
+    value: >-
+      <p>Customizable armor piece. It has <strong>0</strong> mod slot(s) and can be upgraded to <strong>2</strong>
+      (20,000 credits or 8 hours &amp; 10 omni-gel per extra slot). Crafting: 8 hours & 2 omni-gel with Armorsmith's or
+      Tailor's tools.</p><p>Install armor mods with a matching placement in the item's <em>Mods</em> section.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: customizable-medium-arms
+  quantity: 1
+  weight:
+    value: 0
+    units: kg
+  price:
+    value: 3000
+    denomination: cr
+  rarity: common
+  type:
+    value: medium
+    baseItem: ''
+  armor:
+    value: null
+    dex: null
+    magicalBonus: null
+  equipped: false
+  identified: true
+  attunement: ''
+  proficient: null
+  properties: []
+  strength: null
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  me5e:
+    placement: arms
+    shields:
+      capacity: 0
+      regen: 0
+    set: ''
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: customizable-medium-arms
+    manufacturer: null
+    modSlots: 0
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!axwbvvXWekgxCyZj'

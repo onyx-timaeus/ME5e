@@ -11,10 +11,11 @@ import { registerDataModels } from "./data.mjs";
 import * as defenses from "./defenses.mjs";
 import * as heat from "./heat.mjs";
 import * as primers from "./primers.mjs";
+import * as mods from "./mods.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
-import { migrateWorldFlags, registerFlagScope } from "./flags.mjs";
+import { migrateModItems, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
-export { ME5E, defenses, heat, primers };
+export { ME5E, defenses, heat, mods, primers };
 
 /**
  * Called in `init` right after `CONFIG.DND5E` is assigned and before settings are registered.
@@ -90,6 +91,13 @@ Hooks.on("preCreateItem", (item, data) => {
 /*  Item sheet: ME5e armor fields                */
 /* -------------------------------------------- */
 
+Hooks.on("dnd5e.dropItemSheetData", mods.onDropItemSheetData);
+Hooks.on("dnd5e.getItemContextOptions", mods.onGetItemContextOptions);
+Hooks.on("renderItemSheet5e", (app, html) => {
+  const root = app.element ?? (html instanceof HTMLElement ? html : html[0]);
+  if ( root ) mods.renderModPanel(app, root);
+});
+
 Hooks.on("renderItemSheet5e", (app, html) => {
   const item = app.document;
   if ( (item.type !== "equipment") || !item.system.me5e ) return;
@@ -161,9 +169,10 @@ for ( const hook of ["renderActorSheetV2"] ) {
 /*  Public API                                  */
 /* -------------------------------------------- */
 
-Hooks.once("ready", () => {
-  migrateWorldFlags();
+Hooks.once("ready", async () => {
+  await migrateWorldFlags();
+  await migrateModItems();
   game.me5e = Object.assign(game.dnd5e, {
-    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, ...primers.api }
+    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, mods, ...primers.api }
   });
 });

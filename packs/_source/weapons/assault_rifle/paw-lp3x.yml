@@ -153,6 +153,7 @@ flags:
     n7: p-a-w
     heat: 6
     slots: 2
+    modSlots: 0
     manufacturer: remnant
 _stats:
   coreVersion: '13.351'

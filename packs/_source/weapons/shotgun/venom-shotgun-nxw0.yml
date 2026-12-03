@@ -189,6 +189,7 @@ flags:
     n7: venom-shotgun
     heat: 4
     slots: 2
+    modSlots: 0
     manufacturer: special-tasks-group
 _stats:
   coreVersion: '13.351'

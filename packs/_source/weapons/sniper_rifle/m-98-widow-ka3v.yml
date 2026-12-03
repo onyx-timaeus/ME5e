@@ -186,6 +186,7 @@ flags:
     n7: m-98-widow
     heat: 1
     slots: 2
+    modSlots: 2
     manufacturer: unknown
 _stats:
   coreVersion: '13.351'

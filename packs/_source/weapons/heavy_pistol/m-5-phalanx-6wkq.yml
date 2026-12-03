@@ -185,6 +185,7 @@ flags:
     n7: m-5-phalanx
     heat: 12
     slots: 1
+    modSlots: 1
     manufacturer: systems-alliance
 _stats:
   coreVersion: '13.351'

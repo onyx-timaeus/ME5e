@@ -523,7 +523,7 @@ function convertWeapon(w) {
 
   const doc = item({
     _id, name: w.name, type: "weapon", img: ranged ? IMG.weapon : IMG.melee,
-    flags: { me5e: { n7: w.id, heat, slots: w.slots ?? null, manufacturer: w.manufacturer ?? null } },
+    flags: { me5e: { n7: w.id, heat, slots: w.slots ?? null, modSlots: props.has("spc") ? 0 : Number(w.slots ?? 0), manufacturer: w.manufacturer ?? null } },
     system: {
       description: { value: html, chat: "" },
       source: source(), identifier: w.id,
@@ -550,6 +550,32 @@ function convertWeapon(w) {
 
 const PLACEMENT = { head: "head", chest: "chest", arms: "arms", legs: "legs", body_armor: "body" };
 
+/** Customizable armor (Player's Manual › Custom Armor): mod slots and prices per piece. */
+const ARMOR_MOD_SLOTS = { chest: { base: 2, max: 3 }, arms: { base: 0, max: 2 }, legs: { base: 0, max: 2 }, head: { base: 1, max: 3 } };
+const CUSTOM_ARMOR_COST = {
+  chest: { light: 8000, medium: 10000, heavy: 12000 }, arms: { light: 2000, medium: 3000, heavy: 4000 },
+  legs: { light: 2000, medium: 3000, heavy: 4000 }, head: { light: 5000, medium: 5000, heavy: 5000 }
+};
+const CUSTOM_ARMOR_TIME = { chest: "24 hours & 10 omni-gel", arms: "8 hours & 2 omni-gel", legs: "8 hours & 2 omni-gel", head: "16 hours & 5 omni-gel" };
+
+/** Generate the customizable armor pieces that accept armor mods. */
+function customArmor() {
+  for ( const placement of Object.keys(CUSTOM_ARMOR_COST) ) {
+    for ( const type of ["light", "medium", "heavy"] ) {
+      const slots = ARMOR_MOD_SLOTS[placement];
+      convertArmor({
+        id: `customizable-${type}-${placement}`, custom: true, placement, type, rarity: "common",
+        name: `Customizable ${capital(type)} ${placement === "head" ? "Helmet" : capital(placement)}`,
+        cost: CUSTOM_ARMOR_COST[placement][type], mechanics: [],
+        html: `<p>Customizable armor piece. It has <strong>${slots.base}</strong> mod slot(s) and can be upgraded to `
+          + `<strong>${slots.max}</strong> (20,000 credits or 8 hours &amp; 10 omni-gel per extra slot). `
+          + `Crafting: ${CUSTOM_ARMOR_TIME[placement]} with Armorsmith's or Tailor's tools.</p>`
+          + "<p>Install armor mods with a matching placement in the item's <em>Mods</em> section.</p>"
+      });
+    }
+  }
+}
+
 function convertArmor(a) {
   const _id = id("armor", a.id);
   itemIds[a.id] = { _id, pack: "armor", name: a.name };
@@ -564,7 +590,7 @@ function convertArmor(a) {
   if ( a.set ) html += `<p><strong>Armor set:</strong> ${a.set}</p>`;
   const doc = item({
     _id, name: a.name, type: "equipment", img: IMG.armor[placement] ?? IMG.armor.body, effects,
-    flags: { me5e: { n7: a.id, manufacturer: a.manufacturer ?? null } },
+    flags: { me5e: { n7: a.id, manufacturer: a.manufacturer ?? null, modSlots: a.custom ? (ARMOR_MOD_SLOTS[placement]?.base ?? 0) : 0 } },
     system: {
       description: { value: html, chat: "" },
       source: source(), identifier: a.id, quantity: 1, weight: { value: 0, units: "kg" },
@@ -663,46 +689,34 @@ function convertMod(m) {
   html += `<p><strong>Mod slot:</strong> ${where.join(", ")}</p>`;
   const mechanics = m.mechanics ?? [];
   const effects = [];
-  const activities = {};
   const shields = { capacity: 0, regen: 0 };
-
   if ( m.type === "armor" ) {
-    // Armor mods act on the wearer while the mod is equipped (installed).
+    // Applied to the wearer by the armor piece the mod is installed in (see module/me5e/mods.mjs).
     const passive = traitEffects(_id, m.name, mechanics);
     const extra = modActorChanges(mechanics, shields);
     if ( passive.length ) passive[0].changes.push(...extra);
     else if ( extra.length ) passive.push(effect(_id, "passive", { name: m.name, img: IMG.mod, changes: extra, transfer: true }));
     effects.push(...passive);
   } else {
-    // Weapon mods are installed onto one weapon through an enchantment.
+    // Applied to the weapon the mod is installed in, as an enchantment.
     const changes = modWeaponChanges(mechanics);
     if ( changes.length ) {
-      const ench = effect(_id, "install", { name: `${m.name} (mod)`, img: IMG.mod, changes, transfer: true });
+      const ench = effect(_id, "install", { name: m.name, img: IMG.mod, changes, transfer: false });
       ench.type = "enchantment";
-      ench.disabled = true;
       effects.push(ench);
-      const a = activity("enchant", `${m.id}-install`, {
-        name: "Install on Weapon", activation: "minute", activationValue: 10, spellSlot: false,
-        effects: [{ _id: ench._id, level: { min: null, max: null }, riders: { activity: [], effect: [], item: [] } }],
-        extra: {
-          enchant: { identifier: m.id },
-          restrictions: { allowMagical: true, categories: [], properties: [], type: "weapon" }
-        }
-      });
-      activities[a._id] = a;
     }
   }
+  // Template effects stay off while the mod sits in an inventory; installing copies them enabled.
+  effects.forEach(e => e.disabled = true);
+  const weaponTypes = m.type === "weapon" ? [].concat(m.availability ?? []).map(t => WEAPON_TYPE[t]).filter(Boolean) : [];
 
   const doc = item({
-    _id, name: m.name, type: "equipment", img: IMG.mod, effects,
-    flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.availability ?? null } } },
+    _id, name: m.name, type: "loot", img: IMG.mod, effects,
+    flags: { me5e: { n7: m.id, mod: { type: m.type, placement: m.placement ?? null, availability: m.type === "armor" ? [].concat(m.availability ?? []) : null, weaponTypes, shields } } },
     system: {
       description: { value: html, chat: "" }, source: source(), identifier: m.id, quantity: 1,
       weight: { value: 0, units: "kg" }, price: { value: Number.isFinite(Number(m.cost)) ? Number(m.cost) : 0, denomination: "cr" },
-      rarity: RARITY[m.rarity] ?? "common", identified: true, properties: [],
-      type: { value: "trinket", baseItem: "" }, armor: { value: null, dex: null, magicalBonus: null },
-      equipped: false, attunement: "", uses: { max: "", spent: 0, recovery: [] }, activities,
-      me5e: { placement: "", shields, set: "" }
+      rarity: RARITY[m.rarity] ?? "common", identified: true, properties: [], type: { value: "gear", subtype: "" }
     }
   });
   emit("mods", doc, m.type);
@@ -773,7 +787,6 @@ function modWeaponChanges(mechanics) {
       changes.push({ key: "flags.me5e.primes", mode: OVERRIDE, value: m.primes });
     }
   }
-  if ( changes.length ) changes.push({ key: "name", mode: OVERRIDE, value: "{} (modded)" });
   return changes;
 }
 
@@ -1224,6 +1237,7 @@ DATA.features.forEach(convertFeature);
 DATA.powers.forEach(convertPower);
 DATA.weapons.forEach(convertWeapon);
 DATA.armor.forEach(convertArmor);
+customArmor();
 DATA.gear.forEach(convertGear);
 DATA.mods.forEach(convertMod);
 DATA.traits.forEach(convertTrait);

@@ -214,6 +214,7 @@ flags:
     n7: collector-sniper-rifle
     heat: 4
     slots: 2
+    modSlots: 2
     manufacturer: ''
 _stats:
   coreVersion: '13.351'

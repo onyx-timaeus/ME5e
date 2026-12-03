@@ -254,6 +254,7 @@ flags:
     n7: m-4-shuriken
     heat: 3
     slots: 1
+    modSlots: 1
     manufacturer: elkoss-combine
 _stats:
   coreVersion: '13.351'

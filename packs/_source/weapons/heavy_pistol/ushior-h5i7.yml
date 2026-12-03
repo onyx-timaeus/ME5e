@@ -182,6 +182,7 @@ flags:
     n7: ushior
     heat: 2
     slots: 1
+    modSlots: 1
     manufacturer: taravay-industries
 _stats:
   coreVersion: '13.351'

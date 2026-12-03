@@ -215,6 +215,7 @@ flags:
     n7: collector-smg
     heat: 6
     slots: 2
+    modSlots: 0
     manufacturer: ''
 _stats:
   coreVersion: '13.351'

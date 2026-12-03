@@ -191,6 +191,7 @@ flags:
     n7: sovoa
     heat: 3
     slots: 2
+    modSlots: 0
     manufacturer: taravay-industries
 _stats:
   coreVersion: '13.351'

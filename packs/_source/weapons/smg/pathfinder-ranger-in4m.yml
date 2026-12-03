@@ -256,6 +256,7 @@ flags:
     n7: pathfinder-ranger
     heat: 6
     slots: 1
+    modSlots: 1
     manufacturer: andromeda-initiative
 _stats:
   coreVersion: '13.351'

@@ -256,6 +256,7 @@ flags:
     n7: x-5-ghost
     heat: 8
     slots: 2
+    modSlots: 2
     manufacturer: andromeda-initiative
 _stats:
   coreVersion: '13.351'

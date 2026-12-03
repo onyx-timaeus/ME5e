@@ -137,6 +137,7 @@ flags:
     n7: asari-huntress-sword
     heat: 0
     slots: 1
+    modSlots: 1
     manufacturer: ''
 _stats:
   coreVersion: '13.351'

@@ -183,6 +183,7 @@ flags:
     n7: m-92-mantis
     heat: 1
     slots: 2
+    modSlots: 2
     manufacturer: devlon-industries
 _stats:
   coreVersion: '13.351'

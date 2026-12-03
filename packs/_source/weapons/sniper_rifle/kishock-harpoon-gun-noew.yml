@@ -187,6 +187,7 @@ flags:
     n7: kishock-harpoon-gun
     heat: 1
     slots: 2
+    modSlots: 2
     manufacturer: batarian-state-arms
 _stats:
   coreVersion: '13.351'

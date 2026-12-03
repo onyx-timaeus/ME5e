@@ -140,6 +140,7 @@ flags:
     n7: klaive
     heat: 0
     slots: 2
+    modSlots: 2
     manufacturer: null
 _stats:
   coreVersion: '13.351'

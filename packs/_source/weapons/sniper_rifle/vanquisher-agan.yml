@@ -183,6 +183,7 @@ flags:
     n7: vanquisher
     heat: 4
     slots: 2
+    modSlots: 2
     manufacturer: nexus-exiles
 _stats:
   coreVersion: '13.351'

@@ -183,6 +183,7 @@ flags:
     n7: sidewinder
     heat: 6
     slots: 1
+    modSlots: 1
     manufacturer: nexus-exiles
 _stats:
   coreVersion: '13.351'

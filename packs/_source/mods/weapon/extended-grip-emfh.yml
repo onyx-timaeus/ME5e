@@ -1,6 +1,6 @@
 _id: EMFHK4AgF5Ia6mDO
 name: Extended Grip
-type: equipment
+type: loot
 img: icons/commodities/tech/blueprint.webp
 system:
   description:
@@ -28,86 +28,11 @@ system:
   identified: true
   properties: []
   type:
-    value: trinket
-    baseItem: ''
-  armor:
-    value: null
-    dex: null
-    magicalBonus: null
-  equipped: false
-  attunement: ''
-  uses:
-    max: ''
-    spent: 0
-    recovery: []
-  activities:
-    7goW1opOFpTEoJp6:
-      _id: 7goW1opOFpTEoJp6
-      type: enchant
-      name: Install on Weapon
-      img: ''
-      sort: 0
-      activation:
-        type: minute
-        value: 10
-        condition: ''
-        override: false
-      consumption:
-        targets: []
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: false
-      description:
-        chatFlavor: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-      effects:
-        - _id: j1WlPtQIsoB2eSkD
-          level:
-            min: null
-            max: null
-          riders:
-            activity: []
-            effect: []
-            item: []
-      range:
-        override: false
-      target:
-        prompt: true
-        override: false
-        template:
-          contiguous: false
-          units: m
-        affects:
-          choice: false
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      visibility:
-        level:
-          min: null
-          max: null
-      flags: {}
-      enchant:
-        identifier: extended-grip
-      restrictions:
-        allowMagical: true
-        categories: []
-        properties: []
-        type: weapon
-  me5e:
-    placement: ''
-    shields:
-      capacity: 0
-      regen: 0
-    set: ''
+    value: gear
+    subtype: ''
 effects:
   - _id: j1WlPtQIsoB2eSkD
-    name: Extended Grip (mod)
+    name: Extended Grip
     img: icons/commodities/tech/blueprint.webp
     changes:
       - key: system.properties
@@ -119,11 +44,8 @@ effects:
       - key: system.properties
         mode: 2
         value: ver
-      - key: name
-        mode: 5
-        value: '{} (modded)'
     statuses: []
-    transfer: true
+    transfer: false
     disabled: true
     description: ''
     duration:
@@ -158,8 +80,12 @@ flags:
     mod:
       type: weapon
       placement: grip
-      availability:
+      availability: null
+      weaponTypes:
         - melee
+      shields:
+        capacity: 0
+        regen: 0
 _stats:
   coreVersion: '13.351'
   systemId: me5e

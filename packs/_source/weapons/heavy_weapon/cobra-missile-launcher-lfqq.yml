@@ -138,6 +138,7 @@ flags:
     n7: cobra-missile-launcher
     heat: 0
     slots: null
+    modSlots: 0
     manufacturer: null
 _stats:
   coreVersion: '13.351'

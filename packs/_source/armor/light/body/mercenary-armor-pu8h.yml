@@ -58,6 +58,7 @@ flags:
   me5e:
     n7: mercenary-armor
     manufacturer: ariake-technologies
+    modSlots: 0
 _stats:
   coreVersion: '13.351'
   systemId: me5e

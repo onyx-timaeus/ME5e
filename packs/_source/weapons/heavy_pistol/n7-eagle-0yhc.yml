@@ -253,6 +253,7 @@ flags:
     n7: n-7-eagle
     heat: 12
     slots: 1
+    modSlots: 1
     manufacturer: systems-alliance
 _stats:
   coreVersion: '13.351'

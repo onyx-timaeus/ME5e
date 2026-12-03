@@ -254,6 +254,7 @@ flags:
     n7: m-12-locust
     heat: 3
     slots: 1
+    modSlots: 1
     manufacturer: kassa-fabrication
 _stats:
   coreVersion: '13.351'

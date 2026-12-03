@@ -182,6 +182,7 @@ flags:
     n7: executioner-pistol
     heat: 1
     slots: 1
+    modSlots: 1
     manufacturer: blood-pack
 _stats:
   coreVersion: '13.351'

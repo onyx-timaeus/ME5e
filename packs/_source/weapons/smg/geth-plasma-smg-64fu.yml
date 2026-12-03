@@ -254,6 +254,7 @@ flags:
     n7: geth-plasma-smg
     heat: 12
     slots: 1
+    modSlots: 0
     manufacturer: geth-armory
 _stats:
   coreVersion: '13.351'

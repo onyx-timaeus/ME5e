@@ -186,6 +186,7 @@ flags:
     n7: at-12-raider
     heat: 2
     slots: 2
+    modSlots: 2
     manufacturer: batarian
 _stats:
   coreVersion: '13.351'

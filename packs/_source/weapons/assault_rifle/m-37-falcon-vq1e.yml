@@ -188,6 +188,7 @@ flags:
     n7: m-37-falcon
     heat: 8
     slots: 2
+    modSlots: 2
     manufacturer: systems-alliance
 _stats:
   coreVersion: '13.351'

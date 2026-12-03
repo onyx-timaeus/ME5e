@@ -61,6 +61,7 @@ flags:
   me5e:
     n7: rosenkov-reflex-armor
     manufacturer: rosenkov-materials
+    modSlots: 0
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -10,7 +10,7 @@
 /** Keys that belong to the ME5e layer itself and stay under `flags.me5e`. */
 export const OWN_KEYS = new Set([
   "n7", "manufacturer", "primes", "primers", "classes", "tags", "reload", "heat", "slots", "mod", "species",
-  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus"
+  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus", "modSlots", "installedMods", "installedMod"
 ]);
 
 /** Allow `getFlag("dnd5e", …)` / `setFlag("dnd5e", …)` alongside the system scope. */
@@ -85,5 +85,43 @@ export async function migrateWorldFlags({ force=false }={}) {
     if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.Flags", { count }));
   } catch(err) {
     console.error("ME5e | flag scope migration failed", err);
+  }
+}
+
+/**
+ * v0.2.0 mods were equippable equipment. Replace them with the current (slot-based, loot) compendium
+ * versions so they go into mod slots instead of the equipment list. Runs once, active GM only.
+ */
+export async function migrateModItems() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "modItemMigration") ) return;
+  const pack = game.packs.get("me5e.mods");
+  if ( !pack ) return;
+  const byN7 = new Map((await pack.getDocuments()).map(d => [d.flags.me5e?.n7, d]));
+  let count = 0;
+  const replace = async (collection, parent) => {
+    const old = collection.filter(i => i.flags?.me5e?.mod && (i.type !== "loot") && byN7.has(i.flags.me5e.n7));
+    if ( !old.length ) return;
+    const data = old.map(i => {
+      const d = game.items.fromCompendium(byN7.get(i.flags.me5e.n7));
+      d.system.quantity = i.system.quantity ?? 1;
+      d.folder = i.folder?.id ?? null;
+      return d;
+    });
+    if ( parent ) {
+      await parent.deleteEmbeddedDocuments("Item", old.map(i => i.id));
+      await parent.createEmbeddedDocuments("Item", data);
+    } else {
+      await Item.deleteDocuments(old.map(i => i.id));
+      await Item.createDocuments(data);
+    }
+    count += old.length;
+  };
+  try {
+    for ( const actor of game.actors ) await replace(actor.items, actor);
+    await replace(game.items, null);
+    await game.settings.set("me5e", "modItemMigration", true);
+    if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.Mods", { count }));
+  } catch(err) {
+    console.error("ME5e | mod item migration failed", err);
   }
 }

@@ -18,6 +18,7 @@ globalThis.KeyboardManager = { MODIFIER_CODES:new Proxy({},{get:()=>[]}), MODIFI
 Array.fromRange = (n,min=0)=>Array.from({length:n},(_,i)=>i+min);
 const { bestArmorClass, computeArmor } = await import("../../module/me5e/armor.mjs");
 const D = await import("../../module/me5e/defenses.mjs");
+const Mods = await import("../../module/me5e/mods.mjs");
 const S = await import("../../module/me5e/spellcasting.mjs");
 let pass=0, fail=0; const t=(n,c)=>{ c?pass++:fail++; console.log((c?"✔ ":"✘ ")+n); };
 
@@ -79,6 +80,22 @@ t("Nanite Armor ignored while wearing armor", ac([feat({naturalArmor:{base:15,mo
 t("Nanite Armor upgrades: highest counts", ac([feat({naturalArmor:{base:12,mod:"con",unarmored:true}}),feat({naturalArmor:{base:15,mod:"con",unarmored:true}})],noArmor).value===18);
 t("Void Body: +Wis only in light armor", ac([feat({acBonus:{flat:0,mod:"wis",armor:"light"}})],lightArmor).bonus===2 && ac([feat({acBonus:{flat:0,mod:"wis",armor:"light"}})],noArmor).bonus===0);
 t("Improved Barrier +2 only while barrier is up", ac([feat({acBonus:{flat:2,barrier:true}})],noArmor).bonus===0 && ac([feat({acBonus:{flat:2,barrier:true}})],noArmor,{me5e:{barrier:{value:3}}}).bonus===2);
+
+// Mod slots
+const wpn=(type,slots,installed=[],props=[])=>({type:"weapon",name:"W",system:{type:{value:type},properties:new Set(props)},flags:{me5e:{modSlots:slots,installedMods:installed}}});
+const arm=(placement,type,slots,installed=[])=>({type:"equipment",name:"A",system:{type:{value:type},me5e:{placement}},flags:{me5e:{modSlots:slots,installedMods:installed}}});
+const mod=(type,placement,extra={})=>({name:"M",flags:{me5e:{mod:{type,placement,...extra}}}});
+t("Weapon mod fits a free ranged slot", Mods.canInstall(wpn("assaultRifle",2),mod("weapon","barrel",{weaponTypes:["assaultRifle"]})).ok);
+t("One mod per weapon slot", !Mods.canInstall(wpn("assaultRifle",2,[{slot:"barrel"}]),mod("weapon","barrel")).ok);
+t("Weapon slot count is the limit", !Mods.canInstall(wpn("assaultRifle",1,[{slot:"ammo"}]),mod("weapon","barrel")).ok);
+t("Melee weapons only take grip/strike", !Mods.canInstall(wpn("melee",2),mod("weapon","barrel")).ok && Mods.canInstall(wpn("melee",2),mod("weapon","strike")).ok);
+t("Weapon type restriction (Stunner: pistols & SMGs)", !Mods.canInstall(wpn("shotgun",2),mod("weapon","ammo",{weaponTypes:["heavyPistol","smg"]})).ok);
+t("No mods on Special weapons", !Mods.canInstall(wpn("assaultRifle",2,[],["spc"]),mod("weapon","barrel")).ok);
+t("Armor mod must match the piece", Mods.canInstall(arm("chest","medium",2),mod("armor","chest")).ok && !Mods.canInstall(arm("chest","medium",2),mod("armor","head")).ok);
+t("Body armor takes chest/arms/legs mods", Mods.canInstall(arm("body","heavy",2),mod("armor","legs")).ok);
+t("Armor without mod slots refuses mods", !Mods.canInstall(arm("head","light",0),mod("armor","head")).ok);
+t("Weapon mods don't go into armor", !Mods.canInstall(arm("chest","light",2),mod("weapon","barrel")).ok);
+t("Installed mods add shield capacity", Mods.modShields({flags:{me5e:{installedMods:[{shields:{capacity:5,regen:0}},{shields:{capacity:0,regen:5}}]}}}).capacity===5);
 
 // Tech points
 const tech = new S.TechPointSpellcasting({}, { key:"tech" });

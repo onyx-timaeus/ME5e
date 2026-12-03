@@ -186,6 +186,7 @@ flags:
     n7: reegar-carbine
     heat: 20
     slots: 2
+    modSlots: 0
     manufacturer: quarian
 _stats:
   coreVersion: '13.351'

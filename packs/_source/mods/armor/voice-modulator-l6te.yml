@@ -1,6 +1,6 @@
 _id: l6TeBj2He4PApDM4
 name: Voice Modulator
-type: equipment
+type: loot
 img: icons/commodities/tech/blueprint.webp
 system:
   description:
@@ -28,25 +28,8 @@ system:
   identified: true
   properties: []
   type:
-    value: trinket
-    baseItem: ''
-  armor:
-    value: null
-    dex: null
-    magicalBonus: null
-  equipped: false
-  attunement: ''
-  uses:
-    max: ''
-    spent: 0
-    recovery: []
-  activities: {}
-  me5e:
-    placement: ''
-    shields:
-      capacity: 0
-      regen: 0
-    set: ''
+    value: gear
+    subtype: ''
 effects:
   - _id: NXafy4i3ryqYSWAk
     name: Voice Modulator
@@ -60,7 +43,7 @@ effects:
         value: '+2'
     statuses: []
     transfer: true
-    disabled: false
+    disabled: true
     description: ''
     duration:
       startTime: null
@@ -98,6 +81,10 @@ flags:
         - light
         - medium
         - heavy
+      weaponTypes: []
+      shields:
+        capacity: 0
+        regen: 0
 _stats:
   coreVersion: '13.351'
   systemId: me5e

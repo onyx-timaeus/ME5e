@@ -184,6 +184,7 @@ flags:
     n7: scorpion
     heat: 6
     slots: 1
+    modSlots: 0
     manufacturer: special-tasks-group
 _stats:
   coreVersion: '13.351'

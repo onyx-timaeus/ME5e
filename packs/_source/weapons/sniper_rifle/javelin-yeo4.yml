@@ -185,6 +185,7 @@ flags:
     n7: javelin
     heat: 1
     slots: 2
+    modSlots: 0
     manufacturer: geth-armory
 _stats:
   coreVersion: '13.351'

@@ -184,6 +184,7 @@ flags:
     n7: l-89-halberd
     heat: 15
     slots: 2
+    modSlots: 2
     manufacturer: andromeda-initiative
 _stats:
   coreVersion: '13.351'
