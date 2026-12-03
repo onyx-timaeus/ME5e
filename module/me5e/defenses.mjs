@@ -194,6 +194,8 @@ export function onPreRestCompleted(actor, result) {
   Object.assign(result.updateData, {
     "system.me5e.shields.value": me5e.shields.max,
     "system.me5e.barrier.value": 0,
+    // Configured (actor-tracked) barrier charges recover like the Barrier feature: on a short or long rest.
+    "system.me5e.barrier.charges.spent": 0,
     "system.me5e.techArmor.value": 0
   });
 }
@@ -208,8 +210,63 @@ export function onPreRestCompleted(actor, result) {
  * @returns {number}
  */
 export function barrierTicks(actor) {
+  const override = actor.system.me5e?.barrier?.ticksMax;
+  if ( Number.isFinite(override) && (override !== null) ) return override;
   const scale = actor.system.scale ?? {};
   return Object.values(scale).reduce((max, s) => Math.max(max, Number(s["barrier-ticks"]?.value ?? 0)), 0);
+}
+
+/**
+ * Barrier charges of an actor. Charges live on the Barrier feature's uses, unless the sheet configuration sets a
+ * charge count (or there is no Barrier feature): then they are tracked on the actor (`system.me5e.barrier.charges`).
+ * @param {Actor5e} actor
+ * @returns {{ value: number, max: number, item: Item5e|null, manual: boolean }}
+ */
+export function barrierCharges(actor) {
+  const b = actor.system.me5e?.barrier;
+  const item = actor.items.find(i => i.system.identifier === "barrier") ?? null;
+  const override = b?.charges?.max;
+  if ( item && ((override === null) || (override === undefined)) ) {
+    return { value: Number(item.system.uses?.value ?? 0), max: Number(item.system.uses?.max ?? 0), item, manual: false };
+  }
+  const max = Number(override ?? 0);
+  return { value: Math.max(max - Number(b?.charges?.spent ?? 0), 0), max, item, manual: true };
+}
+
+/**
+ * Set the number of available barrier charges.
+ * @param {Actor5e} actor
+ * @param {number} value
+ */
+export async function setBarrierCharges(actor, value) {
+  const c = barrierCharges(actor);
+  const spent = Math.clamp(c.max - value, 0, c.max);
+  if ( c.manual ) return actor.update({ "system.me5e.barrier.charges.spent": spent });
+  return c.item?.update({ "system.uses.spent": spent });
+}
+
+/**
+ * Raise a barrier: spend a charge and gain the barrier ticks.
+ * Uses the Barrier feature when it holds the charges, otherwise the actor's configured charges.
+ * @param {Actor5e} actor
+ */
+export async function activateBarrier(actor) {
+  const c = barrierCharges(actor);
+  if ( c.value <= 0 ) return;
+  if ( !c.manual ) {
+    const activity = c.item.system.activities?.find(a => !a.roll?.formula && (a.type === "utility"));
+    if ( activity ) return activity.use({}, { configure: false }, {});
+  }
+  const ticks = barrierTicks(actor);
+  await actor.update({
+    "system.me5e.barrier.charges.spent": Math.min(Number(actor.system.me5e.barrier.charges.spent) + 1, c.max),
+    "system.me5e.barrier.value": ticks
+  });
+  if ( ticks ) await actor.toggleStatusEffect("barrier", { active: true });
+  await ChatMessage.create({
+    speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<p>${game.i18n.format("ME5E.Barrier.Raised", { ticks, charges: c.value - 1, max: c.max })}</p>`
+  });
 }
 
 /**

@@ -4,6 +4,12 @@
     {{#if barrier.show}}
     {{!-- Dome gauge (style 6): one arc per tick, count in the middle --}}
     <div class="me5e-barrier {{#if barrier.value}}active{{/if}}">
+        {{#if @root.editable}}
+        <button type="button" class="config-button unbutton me5e-barrier-config" data-me5e-action="configureBarrier"
+                data-tooltip="ME5E.BarrierConfig.Title" aria-label="{{ localize 'ME5E.BarrierConfig.Title' }}">
+            <i class="fas fa-cog" inert></i>
+        </button>
+        {{/if}}
         <div class="dome" data-tooltip="ME5E.Defense.BarrierHint">
             <svg viewBox="0 0 200 104" aria-hidden="true">
                 {{#each barrier.dome}}<path class="seg {{#if on}}on{{/if}}" d="{{ d }}"/>{{/each}}
@@ -37,6 +43,11 @@
         </div>
         {{/if}}
     </div>
+    {{else if @root.editable}}
+    <button type="button" class="me5e-btn barrier me5e-barrier-add" data-me5e-action="configureBarrier"
+            data-tooltip="ME5E.BarrierConfig.AddHint">
+        <i class="fas fa-cog" inert></i> {{ localize "ME5E.Defense.Barrier" }}
+    </button>
     {{/if}}
     {{#with @root.system.spells.tech}}
     {{#if max}}

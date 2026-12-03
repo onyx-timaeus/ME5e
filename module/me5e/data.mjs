@@ -38,7 +38,14 @@ function actorSchema() {
       // Tactical Barrier: choose how many ticks to spend (0+) instead of exactly one.
       tactical: new BooleanField({ required: true, initial: false }),
       // Ticks spent by the last power / feature use (Nova: X d8 where X = ticks spent).
-      spent: int(0)
+      spent: int(0),
+      // Sheet configuration: show the barrier panel without a Barrier feature, and override ticks / charges.
+      enabled: new BooleanField({ required: true, initial: false }),
+      ticksMax: new NumberField({ integer: true, min: 0, nullable: true, initial: null }),
+      charges: new SchemaField({
+        max: new NumberField({ integer: true, min: 0, nullable: true, initial: null }),
+        spent: int(0)
+      })
     }),
     techArmor: new SchemaField({
       value: int(0),

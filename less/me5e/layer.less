@@ -201,6 +201,8 @@
   .shields .me5e-meter { height: 16px; .fill { background: linear-gradient(90deg, #2f63c7, var(--me5e-shield)); } }
 }
 
+.dnd5e2 .me5e-defenses .me5e-barrier-add { grid-column: 1 / -1; justify-self: start; margin-top: 6px; opacity: 0.8; }
+
 /* Tech armor / shield buttons under temp HP */
 .dnd5e2 .me5e-defense-buttons {
   display: flex;
@@ -257,6 +259,8 @@
   gap: 6px;
   padding: 4px 0 2px;
 
+  position: relative;
+  .me5e-barrier-config { position: absolute; top: 0; right: 0; z-index: 1; font-size: var(--font-size-11); color: var(--color-text-tertiary); }
   .dome { position: relative; width: 100%; max-width: 220px; margin: 0 auto; aspect-ratio: 200 / 104; }
   .dome svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
   .dome .seg { fill: none; stroke-width: 16; stroke: color-mix(in srgb, var(--me5e-barrier) 22%, transparent); }

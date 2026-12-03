@@ -48,6 +48,22 @@
     "Healing": {
       "Shields": "Shield Points"
     },
+    "BarrierConfig": {
+      "Title": "Barrier settings",
+      "AddHint": "Add a barrier panel to this sheet (also without a Barrier feature).",
+      "Hint": "Empty fields use the class and the Barrier feature. Active effects (Heavy Barrier, Improved Barrier…) still apply on top.",
+      "Enabled": "Show barrier panel",
+      "EnabledHint": "This creature has no Barrier feature: turn this on to use a barrier anyway.",
+      "EnabledHintFeature": "The Barrier feature already shows the panel.",
+      "Ticks": "Ticks per activation",
+      "TicksHint": "Ticks you gain when you activate the barrier. Empty: your class's barrier ticks.",
+      "Charges": "Charges",
+      "ChargesHint": "Activations between rests (recover on a short or long rest). Empty: the Barrier feature's uses.",
+      "Dice": "Roll per tick",
+      "DiceHint": "Damage reduction of one tick (now {formula}).",
+      "Tactical": "Tactical Barrier",
+      "TacticalHint": "Choose how many ticks to spend against an attack instead of exactly one."
+    },
     "Config": {
       "ShieldsCurrent": "Current shields",
       "ShieldsMax": "Shield capacity (override)",
@@ -243,7 +259,8 @@
       "ChargesLabel": "Charges",
       "TicksLabel": "Ticks",
       "ActivateHint": "Activate Barrier: spend a charge, gain your barrier ticks",
-      "NoTicks": "No barrier ticks left."
+      "NoTicks": "No barrier ticks left.",
+      "Raised": "Raises a barrier: {ticks} tick(s). Charges left: {charges}/{max}."
     },
     "Migration": {
       "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",
