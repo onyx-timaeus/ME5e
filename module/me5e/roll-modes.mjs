@@ -3,7 +3,7 @@
  *
  * dnd5e applies roll modes from Active Effects (`…roll.mode`) but does not show them on the sheet. ME5e marks them:
  *  - green "A" / red "D": always applies (from an effect, an ME5e rule such as heavy armor, or a status).
- *  - outlined "A" / "D": situational, from a trait or feature that only applies sometimes ("on checks that rely on
+ *  - "A*" / "D*" (same filled box): situational, from a trait or feature that only applies sometimes ("on checks that rely on
  *    sight", "against being blinded"). Not applied automatically: choose advantage in the roll dialog.
  *  The tooltip lists the sources.
  */
@@ -82,7 +82,7 @@ function badge(actor, paths, sitKeys) {
   else if ( disadvantage ) { cls = "dis"; label = "D"; }
   else if ( sit.length ) {
     const modes = new Set(sit.map(s => s.mode));
-    cls = `sit ${modes.has(1) ? "adv" : "dis"}`;
+    cls = `sit ${modes.has(1) ? "adv" : "dis"} plus`;
     label = modes.size > 1 ? "A/D" : (modes.has(1) ? "A" : "D");
   } else return null;
   if ( sit.length && (advantage || disadvantage) ) cls += " plus";
