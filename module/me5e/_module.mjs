@@ -19,7 +19,7 @@ import { activateModTab } from "./mod-editor.mjs";
 import { activateAdvancementTab, chooseAdvancement, decoratePowerRows } from "./advancements.mjs";
 import { decoratePowerCounts, powerBudget } from "./power-counts.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
-import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
+import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateRarity, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
 export { ME5E, defenses, heat, mods, primers };
 
@@ -202,6 +202,7 @@ Hooks.once("ready", async () => {
   await migrateIcons();
   await migratePowerBonuses();
   await migratePowerAdvancements();
+  await migrateRarity();
   game.me5e = Object.assign(game.dnd5e, {
     me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, migrateMechanics: migrateItemMechanics, migrateIcons, chooseAdvancement, powerBudget, mods, importN7: importN7Character, ...primers.api }
   });

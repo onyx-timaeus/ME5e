@@ -114,32 +114,82 @@ export async function chooseAdvancement(item) {
   await item.update({ "flags.me5e.advancement": result });
 }
 
+/** Power type of a power (school) → CSS key and label. */
+const POWER_TYPE = { bio: "biotic", tec: "tech", cbt: "combat" };
+
 /**
- * Advancement labels on the power rows of an actor sheet (click to choose).
+ * Power rows on an actor sheet: icon frame in the power type colour (biotic / tech / combat), an arrow badge on the
+ * icon when an advancement is learned, and a tag line under the name: type, advancement (click to choose), class.
  * @param {Actor5e} actor
  * @param {HTMLElement} root
  */
 export function decoratePowerRows(actor, root) {
+  const esc = s => foundry.utils.escapeHTML?.(s) ?? s;
   for ( const li of root.querySelectorAll('.tab[data-tab="spells"] li[data-item-id]') ) {
     const item = actor.items.get(li.dataset.itemId);
-    if ( (item?.type !== "spell") || !advancementsOf(item).length ) continue;
-    const title = li.querySelector(".name .title");
-    if ( !title || li.querySelector(".me5e-adv-badge") ) continue;
+    if ( (item?.type !== "spell") || li.dataset.me5ePower ) continue;
+    li.dataset.me5ePower = "true";
+    const type = POWER_TYPE[item.system.school];
+    if ( type ) li.classList.add("me5e-power", `me5e-power-${type}`);
+    const all = advancementsOf(item);
     const active = activeAdvancements(item);
-    const badge = document.createElement("button");
-    badge.type = "button";
-    badge.className = `me5e-adv-badge unbutton ${active.length ? "active" : "empty"}`;
-    badge.innerHTML = `<i class="fa-solid fa-angles-up" inert></i> ${active.length
-      ? active.map(a => foundry.utils.escapeHTML?.(a.name) ?? a.name).join(" + ")
-      : game.i18n.localize("ME5E.Advancement.Choose")}`;
-    badge.dataset.tooltip = active.length ? active.map(a => `${a.name}: ${a.text}`).join("<br>") : game.i18n.localize("ME5E.Advancement.Hint");
-    if ( actor.isOwner ) badge.addEventListener("click", event => {
-      event.preventDefault();
-      event.stopPropagation();
-      chooseAdvancement(item);
-    });
-    else badge.disabled = true;
-    title.after(badge);
+
+    // Icon: frame + advancement badge
+    const img = li.querySelector(".item-name .item-image");
+    if ( img && !img.parentElement.classList.contains("me5e-power-icon") ) {
+      const wrap = document.createElement("span");
+      wrap.className = "me5e-power-icon";
+      img.replaceWith(wrap);
+      wrap.append(img);
+      if ( active.length ) {
+        const badge = document.createElement("span");
+        badge.className = "me5e-adv-corner";
+        badge.innerHTML = '<i class="fa-solid fa-angles-up" inert></i>';
+        badge.dataset.tooltip = active.map(a => `${esc(a.name)}: ${esc(a.text)}`).join("<br>");
+        wrap.append(badge);
+      }
+    }
+
+    // Tag line under the name
+    const name = li.querySelector(".item-name .name");
+    if ( !name ) continue;
+    let sub = name.querySelector(".subtitle");
+    const classText = sub?.textContent.trim() ?? "";
+    if ( !sub ) {
+      sub = document.createElement("span");
+      sub.className = "subtitle";
+      name.append(sub);
+    }
+    sub.classList.add("me5e-power-tags");
+    sub.innerHTML = "";
+    if ( type ) {
+      const t = document.createElement("span");
+      t.className = "me5e-tag type";
+      t.textContent = game.i18n.localize(CONFIG.DND5E.spellSchools[item.system.school]?.label ?? type);
+      sub.append(t);
+    }
+    if ( all.length ) {
+      const adv = document.createElement("button");
+      adv.type = "button";
+      adv.className = `me5e-tag adv unbutton ${active.length ? "active" : "empty"}`;
+      adv.innerHTML = `<i class="fa-solid fa-angles-up" inert></i> ${active.length
+        ? active.map(a => esc(a.name)).join(" + ") : esc(game.i18n.localize("ME5E.Advancement.Choose"))}`;
+      adv.dataset.tooltip = active.length ? active.map(a => `${esc(a.name)}: ${esc(a.text)}`).join("<br>")
+        : game.i18n.localize("ME5E.Advancement.Hint");
+      if ( actor.isOwner ) adv.addEventListener("click", event => {
+        event.preventDefault();
+        event.stopPropagation();
+        chooseAdvancement(item);
+      });
+      else adv.disabled = true;
+      sub.append(adv);
+    }
+    if ( classText ) {
+      const c = document.createElement("span");
+      c.className = "me5e-tag-class";
+      c.textContent = classText;
+      sub.append(c);
+    }
   }
 }
 

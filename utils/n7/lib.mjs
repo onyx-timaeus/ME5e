@@ -233,8 +233,9 @@ export const WEAPON_PROPERTY = {
 };
 
 export const RARITY = {
-  common: "common", uncommon: "uncommon", rare: "rare", spectre: "veryRare", "very-rare": "veryRare",
-  legendary: "legendary", artifact: "artifact"
+  // ME5e rarity tiers (Player's Manual): common, uncommon, rare, spectre; "varies" for gear with variants.
+  common: "common", uncommon: "uncommon", rare: "rare", spectre: "spectre", "very-rare": "spectre", very_rare: "spectre",
+  varies: "varies"
 };
 
 export const DAMAGE_TYPE = t => ({ bleeding: "bleed", bleed: "bleed", hp: "healing", temp: "temphp" }[t] ?? t);

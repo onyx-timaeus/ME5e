@@ -110,6 +110,15 @@ export function applyConfig(DND5E) {
  | |\\/| | _||__ \\ _|   built on the dnd5e system
  |_|  |_|___|___/___|`;
 
+  /* ---- Item rarity: ME5e tiers (common, uncommon, rare, spectre) ---- */
+  DND5E.itemRarity = {
+    common: "ME5E.Rarity.Common",
+    uncommon: "ME5E.Rarity.Uncommon",
+    rare: "ME5E.Rarity.Rare",
+    spectre: "ME5E.Rarity.Spectre",
+    varies: "ME5E.Rarity.Varies"
+  };
+
   /* ---- Skills: drop fantasy skills, add Electronics / Engineering / Science / Vehicle Handling ---- */
   for ( const key of ["arc", "ani", "nat", "rel"] ) delete DND5E.skills[key];
   Object.assign(DND5E.skills, {

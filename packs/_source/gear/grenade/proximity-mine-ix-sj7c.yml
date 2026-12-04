@@ -26,7 +26,7 @@ system:
   price:
     value: 8100
     denomination: cr
-  rarity: common
+  rarity: spectre
   identified: true
   properties: []
   type:

@@ -34,7 +34,7 @@ system:
   price:
     value: 82500
     denomination: cr
-  rarity: veryRare
+  rarity: spectre
   type:
     value: heavyWeapon
     baseItem: ''

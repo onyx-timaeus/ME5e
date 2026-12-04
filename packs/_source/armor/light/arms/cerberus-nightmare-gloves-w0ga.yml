@@ -32,7 +32,7 @@ system:
   price:
     value: 43200
     denomination: cr
-  rarity: veryRare
+  rarity: spectre
   type:
     value: light
     baseItem: ''

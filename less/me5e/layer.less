@@ -359,17 +359,38 @@
   code { font-size: var(--font-size-11); }
 }
 
-/* Power advancements */
-.dnd5e2 .me5e-adv-badge {
-  display: inline-flex; align-items: center; gap: 3px; margin-left: 6px; padding: 0 6px; height: 16px;
-  border-radius: 8px; font-size: var(--font-size-10); line-height: 16px; white-space: nowrap; cursor: pointer;
-  border: 1px solid var(--me5e-barrier); color: var(--me5e-barrier); background: transparent;
-  &.active { background: var(--me5e-barrier); color: #fff; }
-  &.empty { opacity: 0.55; }
-  &:hover { opacity: 1; box-shadow: 0 0 4px var(--me5e-barrier); }
+/* Power rows: type colour, advancement badge and tags (biotic purple, tech orange, combat red) */
+.dnd5e2 {
+  --me5e-type-biotic: #c855f0;
+  --me5e-type-tech: #f08a3c;
+  --me5e-type-combat: #e5433d;
 }
-.dnd5e2 .name.name-stacked:has(.me5e-adv-badge) { flex-direction: row; flex-wrap: wrap; align-items: center; }
-.dnd5e2 .name.name-stacked:has(.me5e-adv-badge) .subtitle { flex-basis: 100%; }
+.dnd5e2 li.me5e-power-biotic { --me5e-type: var(--me5e-type-biotic); }
+.dnd5e2 li.me5e-power-tech { --me5e-type: var(--me5e-type-tech); }
+.dnd5e2 li.me5e-power-combat { --me5e-type: var(--me5e-type-combat); }
+.dnd5e2 li.me5e-power {
+  .me5e-power-icon {
+    position: relative; display: inline-flex; flex: none; border-radius: 7px;
+    outline: 2px solid var(--me5e-type); outline-offset: -1px;
+    box-shadow: 0 0 7px color-mix(in srgb, var(--me5e-type) 60%, transparent);
+  }
+  .me5e-adv-corner {
+    position: absolute; right: -5px; bottom: -5px; width: 16px; height: 16px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 8px; color: #fff; background: var(--me5e-type);
+    border: 2px solid var(--dnd5e-color-card, #222); pointer-events: auto;
+  }
+  .me5e-power-tags { display: flex; align-items: center; gap: 4px; flex-wrap: nowrap; overflow: hidden; }
+  .me5e-tag {
+    flex: none; font-family: var(--dnd5e-font-roboto-condensed, inherit); font-weight: bold; font-size: 9.5px; line-height: 14px;
+    letter-spacing: 0.04em; text-transform: uppercase; padding: 0 5px; border-radius: 3px; white-space: nowrap;
+  }
+  .me5e-tag.type { background: var(--me5e-type); color: #fff; }
+  .me5e-tag.adv { border: 1px solid var(--me5e-type); color: var(--me5e-type); background: transparent; cursor: pointer;
+    max-width: 14em; overflow: hidden; text-overflow: ellipsis; i { font-size: 8px; } }
+  .me5e-tag.adv.empty { opacity: 0.5; border-style: dashed; }
+  .me5e-tag.adv:hover:not([disabled]) { opacity: 1; background: color-mix(in srgb, var(--me5e-type) 15%, transparent); }
+  .me5e-tag-class { font-size: var(--font-size-11); opacity: 0.75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
 .me5e-adv-choice { display: flex; flex-direction: column; gap: 6px;
   .me5e-adv-option { display: flex; gap: 8px; align-items: flex-start; padding: 4px 6px; border-radius: 4px; background: rgba(0, 0, 0, 0.05); }
   .me5e-adv-option input { margin-top: 3px; }

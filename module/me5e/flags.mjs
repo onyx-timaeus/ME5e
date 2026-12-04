@@ -362,3 +362,27 @@ export async function migratePowerAdvancements() {
     console.error("ME5e | power advancement migration failed", err);
   }
 }
+
+/** Once (v0.9.2): dnd5e rarities without an ME5e tier (very rare, legendary, artifact) become Spectre. */
+export async function migrateRarity() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "rarityMigration") ) return;
+  const OLD = new Set(["veryRare", "legendary", "artifact"]);
+  let count = 0;
+  const fix = i => {
+    if ( !OLD.has(i.system?._source?.rarity ?? i.system?.rarity) ) return null;
+    count++;
+    return { _id: i.id, "system.rarity": "spectre" };
+  };
+  try {
+    for ( const actor of game.actors ) {
+      const updates = actor.items.map(fix).filter(Boolean);
+      if ( updates.length ) await actor.updateEmbeddedDocuments("Item", updates, { render: false });
+    }
+    const world = game.items.map(fix).filter(Boolean);
+    if ( world.length ) await Item.updateDocuments(world);
+    await game.settings.set("me5e", "rarityMigration", true);
+    if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.Rarity", { count }));
+  } catch(err) {
+    console.error("ME5e | rarity migration failed", err);
+  }
+}

@@ -24,7 +24,7 @@ system:
   price:
     value: 53500
     denomination: cr
-  rarity: veryRare
+  rarity: spectre
   type:
     value: melee
     baseItem: ''

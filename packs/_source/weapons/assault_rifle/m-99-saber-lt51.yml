@@ -24,7 +24,7 @@ system:
   price:
     value: 60500
     denomination: cr
-  rarity: veryRare
+  rarity: spectre
   type:
     value: assaultRifle
     baseItem: ''

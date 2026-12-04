@@ -23,7 +23,7 @@ system:
   price:
     value: 59000
     denomination: cr
-  rarity: veryRare
+  rarity: spectre
   type:
     value: sniperRifle
     baseItem: ''

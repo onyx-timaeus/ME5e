@@ -23,7 +23,7 @@ system:
   price:
     value: 61000
     denomination: cr
-  rarity: veryRare
+  rarity: spectre
   type:
     value: shotgun
     baseItem: ''

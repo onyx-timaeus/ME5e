@@ -9,7 +9,7 @@ GI = sys.argv[1] if len(sys.argv) > 1 else "/tmp/gi"
 OUT = os.path.join(os.path.dirname(__file__), "..", "..", "icons", "me5e")
 COLORS = {
   "weapon": "#f0a040", "armor": "#6aa0ff", "mod": "#4fd1c5", "gear": "#f8e36b", "consumable": "#7bc96f",
-  "biotic": "#c855f0", "tech": "#4fc1f0", "combat": "#e5533d"
+  "biotic": "#c855f0", "tech": "#f08a3c", "combat": "#e5433d"
 }
 ICONS = {
   # name: (glyph, family)
