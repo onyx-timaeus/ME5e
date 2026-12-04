@@ -139,6 +139,19 @@ flags:
       - explorer
     tags:
       - debuff
+    advancements:
+      - id: disorient
+        name: Disorient
+        text: >-
+          Creatures that fail the saving throw become disoriented. Until the end of your next turn, attacks made against
+          the creature have advantage and the creature can't take reactions.
+        mechanics: []
+      - id: debilitate
+        name: Debilitate
+        text: >-
+          Creatures that fail the saving throw can barely move. Until the end of your next turn, the creature's speed
+          becomes 0 and it automatically fails Dexterity saving throws.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -64,7 +64,10 @@ effects:
     name: Blood Dragon Greaves
     img: systems/me5e/icons/me5e/armor-legs.svg
     changes:
-      - key: system.bonuses.spell.attack
+      - key: system.bonuses.msak.attack
+        mode: 2
+        value: '+1'
+      - key: system.bonuses.rsak.attack
         mode: 2
         value: '+1'
       - key: system.bonuses.spell.dc

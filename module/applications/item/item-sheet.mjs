@@ -1,4 +1,5 @@
 import { hasModTab, modTabContext } from "../../me5e/mod-editor.mjs"; // ME5e
+import { advancementTabContext, hasAdvancementTab } from "../../me5e/advancements.mjs"; // ME5e
 import UsesField from "../../data/shared/uses-field.mjs";
 import * as Trait from "../../documents/actor/trait.mjs";
 import { filteredKeys } from "../../utils.mjs";
@@ -89,6 +90,11 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
     me5eMod: {
       template: "systems/me5e/templates/me5e/item-mod.hbs",
       scrollable: [""]
+    },
+    // ME5e: power Advancement tab
+    me5eAdv: {
+      template: "systems/me5e/templates/me5e/item-advancement.hbs",
+      scrollable: [""]
     }
   };
 
@@ -102,7 +108,8 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
     { tab: "effects", label: "DND5E.ITEM.SECTIONS.Effects", condition: this.itemHasEffects.bind(this) },
     { tab: "advancement", label: "DND5E.ITEM.SECTIONS.Advancement", condition: this.itemHasAdvancement.bind(this) },
     // ME5e: Mod tab (weapon / armor mods, and loot that can become one)
-    { tab: "me5eMod", label: "ME5E.ModTab.Label", condition: item => hasModTab(item) }
+    { tab: "me5eMod", label: "ME5E.ModTab.Label", condition: item => hasModTab(item) },
+    { tab: "me5eAdv", label: "ME5E.Advancement.Tab", condition: item => hasAdvancementTab(item) }
   ];
 
   /* -------------------------------------------- */
@@ -241,6 +248,10 @@ export default class ItemSheet5e extends PrimarySheetMixin(DocumentSheet5e) {
       case "me5eMod": // ME5e
         context.tab = context.tabs.me5eMod;
         context.me5eMod = modTabContext(this.item, context.editable);
+        break;
+      case "me5eAdv": // ME5e
+        context.tab = context.tabs.me5eAdv;
+        context.me5eAdv = advancementTabContext(this.item, context.editable);
         break;
       case "header": context = await this._prepareHeaderContext(context, options); break;
     }

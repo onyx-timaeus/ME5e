@@ -211,6 +211,18 @@ flags:
       - tracker
     tags:
       - control
+    advancements:
+      - id: total-control
+        name: Total Control
+        text: You take the hacked synthetic's action. You may use its powers and abilities.
+        mechanics: []
+      - id: power-down
+        name: Power Down
+        text: >-
+          When you have a creature hacked, you may use your action to attempt to shut it down. To do so, make an
+          Intelligence check contested by the hacked creature's Intelligence check. If you win the contest, the creature
+          becomes incapacitated for 1 hour and the power ends.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -206,6 +206,21 @@ flags:
       - adept
     tags:
       - control
+    advancements:
+      - id: total-control
+        name: Total Control
+        text: You take the dominated creature's action. You may use its powers and abilities.
+        mechanics: []
+      - id: damage
+        name: Damage
+        text: >-
+          While the creature is dominated, it takes 4d6 psychic damage at the end of its turn. This damage bypasses
+          shields and does not trigger an opportunity to end Dominate.
+        mechanics:
+          - damage:
+              - dieCount: 4
+                dieType: 6
+                type: psychic
 _stats:
   coreVersion: '13.351'
   systemId: me5e

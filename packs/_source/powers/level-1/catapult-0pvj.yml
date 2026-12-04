@@ -150,6 +150,26 @@ flags:
       - explorer
     tags:
       - damage
+    advancements:
+      - id: disarm
+        name: Disarm
+        text: >-
+          You may target objects being carried. If the creature carrying the object is unwilling, it must succeed on a
+          STR saving throw, or the target is object by this power.
+        mechanics: []
+      - id: counterstrike
+        name: Counterstrike
+        text: >-
+          When a creature you can see casts a power or makes an attack within range, you may use your reaction to cast
+          this power, flinging the object toward the creature. The creature automatically fails its Dexterity saving
+          throw. If the creature was casting a power, it must succeed on a Constitution saving throw or the power fails
+          (DC 10 or half the Catapult damage, whichever is higher). If the creature was making an attack roll, it has
+          disadvantage on the attack roll.
+        mechanics:
+          - altCasting:
+              - length: 1
+                unit: reaction
+                reaction: which you take when a creature you can see casts a power or makes an attack
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -34,7 +34,7 @@ effects:
     name: Amplifier Plates
     img: systems/me5e/icons/me5e/mod-armor.svg
     changes:
-      - key: system.bonuses.spell.damage
+      - key: system.me5e.powers.damage
         mode: 2
         value: '+1'
     statuses: []

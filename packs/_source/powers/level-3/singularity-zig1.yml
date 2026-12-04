@@ -192,6 +192,22 @@ flags:
       - adept
     tags:
       - control
+    advancements:
+      - id: heavy-singularity
+        name: Heavy Singularity
+        text: Creatures have disadvantage when making the Strength saving throw or Strength (Athletics) check.
+        mechanics: []
+      - id: damage
+        name: Damage
+        text: >-
+          Any creature within singularity's radius is primed (necrotic) and takes 1d8 necrotic damage at the end of each
+          of your turns.
+        mechanics:
+          - damage:
+              - dieCount: 1
+                dieType: 8
+                type: necrotic
+            primes: necrotic
 _stats:
   coreVersion: '13.351'
   systemId: me5e

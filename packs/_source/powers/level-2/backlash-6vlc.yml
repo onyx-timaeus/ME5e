@@ -135,6 +135,29 @@ flags:
       - explorer
     tags:
       - protection
+    advancements:
+      - id: durable
+        name: Durable
+        text: Increase the aegis's hit points to 30.
+        mechanics:
+          - resource:
+              max:
+                value: 30
+          - resource:
+              max:
+                value: 40
+          - resource:
+              max:
+                value: 50
+          - resource:
+              max:
+                value: 60
+      - id: counterstrike
+        name: Counterstrike
+        text: >-
+          If you cast Backlash as a reaction against a melee attack, gain an attack of opportunity against the attacking
+          creature.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

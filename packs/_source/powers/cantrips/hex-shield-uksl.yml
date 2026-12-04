@@ -123,6 +123,21 @@ flags:
       - soldier
     tags:
       - protection
+    advancements:
+      - id: hearty-shield
+        name: Hearty Shield
+        text: Increase the shield's hit points to 100.
+        mechanics:
+          - resource:
+              max:
+                value: 100
+      - id: large-shield
+        name: Large Shield
+        text: The Shield covers a <me-distance length="10" /> wide area.
+        mechanics:
+          - range:
+              aoe:
+                size: 10
 _stats:
   coreVersion: '13.351'
   systemId: me5e

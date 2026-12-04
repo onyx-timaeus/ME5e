@@ -62,10 +62,13 @@ effects:
     name: Cerberus Shade Helmet
     img: systems/me5e/icons/me5e/armor-head.svg
     changes:
-      - key: system.bonuses.spell.attack
+      - key: system.bonuses.msak.attack
         mode: 2
         value: '+1'
-      - key: system.bonuses.spell.damage
+      - key: system.bonuses.rsak.attack
+        mode: 2
+        value: '+1'
+      - key: system.me5e.powers.damage
         mode: 2
         value: '+1'
     statuses: []

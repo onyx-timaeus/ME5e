@@ -194,6 +194,21 @@ flags:
       - explorer
     tags:
       - control
+    advancements:
+      - id: loyalty
+        name: Loyalty
+        text: >-
+          If you successfully use this ability on a creature for 30 days in a row, the creature develops a fierce,
+          chemically-induced sense of loyalty to you and remains charmed by you indefinitely.
+        mechanics: []
+      - id: aggression
+        name: Aggression
+        text: >-
+          You are able to modify the pheromone cocktail to send creatures into a frenzy. When you use this ability, you
+          may choose to frenzy creatures instead of charming them. A creature that becomes frenzied must use its
+          movement to move towards the nearest creature and attack them if able. A frenzied creature may repeat its save
+          at the end of each of its turns.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

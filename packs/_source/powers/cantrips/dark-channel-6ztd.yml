@@ -199,6 +199,20 @@ flags:
       - adept
     tags:
       - damage
+    advancements:
+      - id: cripple
+        name: Cripple
+        text: >-
+          If the affected creature would make a saving throw or attack roll, as a reaction you may increase the severity
+          of Dark Channel. The affected creature must roll a d4 and subtract the number rolled from the attack roll or
+          saving throw.
+        mechanics: []
+      - id: improved-damage
+        name: Improved Damage
+        text: Increase the damage die type to d10
+        mechanics:
+          - damage:
+              - dieType: 10
 _stats:
   coreVersion: '13.351'
   systemId: me5e

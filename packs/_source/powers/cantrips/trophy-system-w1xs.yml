@@ -130,6 +130,22 @@ flags:
       - explorer
     tags:
       - protection
+    advancements:
+      - id: advanced-notice
+        name: Advanced Notice
+        text: >-
+          The triggering range increases to <me-distance length="30" />, and you may detonate the explosive at any point
+          along its trajectory.
+        mechanics:
+          - range:
+              short: 30
+      - id: dual-trophy
+        name: Dual Trophy
+        text: You may use your trophy system twice between long rests.
+        mechanics:
+          - resource:
+              max:
+                value: 2
 _stats:
   coreVersion: '13.351'
   systemId: me5e

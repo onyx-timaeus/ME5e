@@ -50,6 +50,12 @@ function actorSchema() {
     techArmor: new SchemaField({
       value: int(0),
       max: int(0)
+    }),
+    // Power bonuses from gear, armor and mods (dnd5e has no power damage bonus for save / damage powers).
+    // damage: formula added to every power damage roll. reroll.<type>: reroll power damage dice below this number.
+    powers: new SchemaField({
+      damage: new StringField({ required: true, blank: true, initial: "" }),
+      reroll: new SchemaField({ biotic: int(0), tech: int(0), combat: int(0) })
     })
   });
 }

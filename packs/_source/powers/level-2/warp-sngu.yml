@@ -204,6 +204,31 @@ flags:
       - explorer
     tags:
       - damage
+    advancements:
+      - id: internal-bleeding
+        name: Internal Bleeding
+        text: >-
+          The shifting causes internal bleeding. At the start of each of your turns, the target suffers 1d6 damage from
+          blood loss, bypassing its shields. This effect ends if the creature uses medi-gel or if it or another creature
+          passes a DC 10 Wisdom (Medicine) check to stabilize the bleeding.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 1
+                dieType: 6
+                type: bleed
+      - id: disorient
+        name: Disorient
+        text: >-
+          A target hit by warp must pass a Constitution saving throw. On a failed save, the force of warp is so intense
+          the target is stunned until the end of its next turn.
+        mechanics:
+          - dc:
+              base: 8
+              proficient: true
+              save: con
+            notes:
+              - 'Hit: CON save (DC {{ dc }}) or stunned'
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -203,6 +203,17 @@ flags:
       - explorer
     tags:
       - damage
+    advancements:
+      - id: extended-leap
+        name: Extended Leap
+        text: Overload can leap to as many as five other targets within <me-distance length="30" />.
+        mechanics: []
+      - id: heavy-overload
+        name: Heavy Overload
+        text: Increase the damage die type to d8.
+        mechanics:
+          - damage:
+              - dieType: 8
 _stats:
   coreVersion: '13.351'
   systemId: me5e

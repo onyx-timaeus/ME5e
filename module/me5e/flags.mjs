@@ -273,3 +273,92 @@ export async function migrateIcons() {
     console.error("ME5e | icon migration failed", err);
   }
 }
+
+/** Effect change keys of ME5e ≤ 0.8.6 that dnd5e never reads (it has no power attack / damage bonus). */
+const POWER_KEY_MAP = {
+  "system.bonuses.spell.attack": ["system.bonuses.msak.attack", "system.bonuses.rsak.attack"],
+  "system.bonuses.spell.damage": ["system.me5e.powers.damage"]
+};
+
+/** Rewrite power bonus keys in a list of effect changes; returns null when nothing changed. */
+function remapPowerChanges(changes=[]) {
+  let changed = false;
+  const out = [];
+  for ( const c of changes ) {
+    const to = POWER_KEY_MAP[c.key];
+    if ( !to ) { out.push(c); continue; }
+    changed = true;
+    for ( const key of to ) out.push({ ...c, key });
+  }
+  return changed ? out : null;
+}
+
+/**
+ * Once (v0.9.0): power attack / damage bonuses from gear, armor and mods now use keys dnd5e and ME5e apply
+ * (msak / rsak attack, ME5e power damage), and owned gear / armor / mods get the new power reroll effects.
+ */
+export async function migratePowerBonuses() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "powerBonusMigration") ) return;
+  try {
+    const fixEffects = async parent => {
+      const updates = parent.effects.map(e => {
+        const changes = remapPowerChanges(e.changes);
+        return changes ? { _id: e.id, changes } : null;
+      }).filter(Boolean);
+      if ( updates.length ) await parent.updateEmbeddedDocuments("ActiveEffect", updates, { render: false });
+    };
+    for ( const actor of game.actors ) {
+      await fixEffects(actor);
+      for ( const item of actor.items ) await fixEffects(item);
+    }
+    for ( const item of game.items ) await fixEffects(item);
+    await migrateItemMechanics({ force: true });
+    await game.settings.set("me5e", "powerBonusMigration", true);
+  } catch(err) {
+    console.error("ME5e | power bonus migration failed", err);
+  }
+}
+
+/**
+ * Once (v0.9.0): give owned powers their advancements (from the compendium) and take over the advancement n7
+ * encoded in the name ("Biotic Slash (Improved Damage)" → Biotic Slash with Improved Damage chosen).
+ */
+export async function migratePowerAdvancements() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "powerAdvancementMigration") ) return;
+  try {
+    const pack = game.packs.get("me5e.powers");
+    const byN7 = new Map((await pack?.getDocuments() ?? []).map(d => [d.flags.me5e?.n7, d]));
+    const norm = s => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    let count = 0;
+    const fix = item => {
+      if ( item.type !== "spell" ) return null;
+      const source = byN7.get(item.flags?.me5e?.n7) ?? [...byN7.values()].find(d => norm(item.name).startsWith(norm(d.name)));
+      const advancements = source?.flags.me5e?.advancements;
+      if ( !advancements?.length ) return null;
+      const update = { _id: item.id };
+      if ( !item.flags?.me5e?.advancements?.length ) update["flags.me5e.advancements"] = advancements;
+      const m = item.name.match(/^(.*?)\s*\(([^)]+)\)\s*$/);
+      if ( m && (item.flags?.me5e?.advancement === undefined) ) {
+        const names = m[2].split(/\s*(?:\+|&|,| and )\s*/).map(norm);
+        const hits = advancements.filter(a => names.includes(norm(a.name)));
+        if ( hits.length ) {
+          update["flags.me5e.advancement"] = hits.length > 1 ? "both" : hits[0].id;
+          update.name = m[1];
+        }
+      }
+      if ( Object.keys(update).length === 1 ) return null;
+      count++;
+      return update;
+    };
+    for ( const actor of game.actors ) {
+      const updates = actor.items.map(fix).filter(Boolean);
+      if ( updates.length ) await actor.updateEmbeddedDocuments("Item", updates, { render: false });
+    }
+    const world = game.items.map(fix).filter(Boolean);
+    if ( world.length ) await Item.updateDocuments(world);
+    await game.settings.set("me5e", "powerAdvancementMigration", true);
+    if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.Advancements", { count }));
+  } catch(err) {
+    console.error("ME5e | power advancement migration failed", err);
+  }
+}

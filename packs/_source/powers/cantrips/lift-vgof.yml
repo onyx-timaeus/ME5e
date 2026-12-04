@@ -128,6 +128,17 @@ flags:
       - explorer
     tags:
       - control
+    advancements:
+      - id: magician
+        name: Magician
+        text: >-
+          You can exert fine motor control over the object, such as manipulating a simple tool or removing an object
+          from a container.
+        mechanics: []
+      - id: improved-lift
+        name: Improved Lift
+        text: You can manipulate an object that weighs up to <me-weight amount="55" />.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

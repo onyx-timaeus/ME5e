@@ -280,6 +280,22 @@ flags:
     tags:
       - damage
       - control
+    advancements:
+      - id: improved-pulse
+        name: Improved Pulse
+        text: >-
+          Add your Constitution modifier to the DC of the saving throw as you increase the frequency of the pulse to a
+          level you can barely withstand.
+        mechanics:
+          - dc:
+              proficient: true
+              mod: con
+      - id: lingering-pulse
+        name: Lingering Pulse
+        text: >-
+          Each creature that takes psychic damage from siege pulse has disadvantage on its melee or ranged attack rolls
+          until the start of your next turn.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

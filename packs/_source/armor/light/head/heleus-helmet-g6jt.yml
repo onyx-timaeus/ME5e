@@ -65,7 +65,7 @@ effects:
       - key: system.bonuses.rwak.damage
         mode: 2
         value: '+1'
-      - key: system.bonuses.spell.damage
+      - key: system.me5e.powers.damage
         mode: 2
         value: '+1'
     statuses: []

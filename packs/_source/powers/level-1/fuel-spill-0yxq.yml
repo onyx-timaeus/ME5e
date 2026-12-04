@@ -162,6 +162,25 @@ flags:
       - explorer
     tags:
       - debuff
+    advancements:
+      - id: corrosive-fuel
+        name: Corrosive Fuel
+        text: >-
+          When casting the power, creatures that are in the area take 3d6 acid damage on a fail, or half as much on a
+          success.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 3
+                dieType: 6
+                type: acid
+      - id: dense-oil
+        name: Dense Oil
+        text: >-
+          Creatures that fail the saving throw now become restrained by the fuel, as its density hinders movement. If a
+          creature moves into the area for the first time, they must make a Dexterity saving throw or become restrained.
+          To escape, a creature must now use its action to make a Strength check against your power saving DC.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

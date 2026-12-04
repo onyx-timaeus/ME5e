@@ -126,6 +126,17 @@ flags:
       - tracker
     tags:
       - summon
+    advancements:
+      - id: cryo-turret
+        name: Cryo Turret
+        text: >-
+          The turret's mass accelerator machine gun deals 7 (2d6) piercing and 7 (2d6) cold damage. Instead of
+          flamethrower, the turret can innately cast cryo beam 5 times per day.
+        mechanics: []
+      - id: shields
+        name: Shields
+        text: The turret has 30 shield points (regen 0).
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

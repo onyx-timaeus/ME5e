@@ -121,6 +121,20 @@ flags:
       - vanguard
     tags:
       - buff
+    advancements:
+      - id: hover
+        name: Hover
+        text: >-
+          At any point during your jump, you can end your movement and hover in place. At the start of your next turn,
+          you float to the ground, taking half your movement for that turn.
+        mechanics: []
+      - id: safe-landing
+        name: Safe Landing
+        text: >-
+          When landing in Difficult Terrain, you automatically succeed on your Dexterity (Acrobatics) check to remain
+          standing. Additionally, if you would land within an area that causes a Dexterity saving throw, you have
+          advantage on the save.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -119,6 +119,20 @@ flags:
       - vanguard
     tags:
       - movement
+    advancements:
+      - id: improved-duration
+        name: Improved Duration
+        text: Increase the duration to 5 minutes
+        mechanics:
+          - duration:
+              length: 5
+              unit: minute
+      - id: navigate
+        name: Navigate
+        text: >-
+          As you fall, you can direct your fall by <me-distance length="5" /> in any direction except up. You may do
+          this once per round.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

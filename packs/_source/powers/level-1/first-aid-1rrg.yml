@@ -136,6 +136,17 @@ flags:
       - explorer
     tags:
       - heal
+    advancements:
+      - id: adaptive
+        name: Adaptive
+        text: The healed creature gains resistance to the last damage type it suffered. This effect lasts for 1 minute.
+        mechanics: []
+      - id: improved-healing
+        name: Improved Healing
+        text: Increase the healing die type to d12
+        mechanics:
+          - damage:
+              - dieType: 12
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -108,7 +108,8 @@ system:
         units: inst
         concentration: false
         override: false
-      effects: []
+      effects:
+        - _id: VbmtqX6fLvGKVASp
       range:
         override: false
       target:
@@ -166,7 +167,71 @@ system:
               mode: ''
               number: null
               formula: ''
-effects: []
+effects:
+  - _id: VbmtqX6fLvGKVASp
+    name: Blade Armor
+    img: systems/me5e/icons/me5e/power-combat.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+      - key: system.abilities.dex.save.roll.mode
+        mode: 2
+        value: '-1'
+    statuses: []
+    transfer: false
+    disabled: false
+    description: >-
+      <p>As a bonus action or as a reaction to taking damage, you reinforce your armor with razor-sharp blades that
+      damage
+
+      nearby enemies. Until the power ends, you AC increases by 2 but you are unable to Dodge and have disadvantage on
+      Dexterity
+
+      saving throws. You can use a bonus action to deactivate blade armor.</p>
+
+      <p>While blade armor is active, it is considered a melee weapon that deals 1d6 piercing damage. If a creature is
+      grappled by
+
+      you, you have advantage on attack rolls made with blade armor against the grappled creature.</p>
+
+      <p>You have advantage on your Strength (Athletics) to grapple and deal 1d6 piercing damage when you grapple the
+      target.
+
+      A creature that is grappled by you while blade armor is active takes 1d6 piercing damage each time it attempts to
+
+      escape from the grapple.</p>
+
+      <p>You must finish a long rest before you can use this ability again.</p>
+
+      <p>Blade armor's damage increases by 1d6 when you reach 5th level (2d6), 11th level (3d6), 17th level
+      (4d6).</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Poisoned Armor.</strong> Creatures hit by your blade armor must succeed on a DC
+      14 Constitution saving throw or become poisoned for 1 hour.</li><li><strong>Retribution.</strong> When a creature
+      within 2 meters of you hits you with a melee attack while blade armor is active, you may use your reaction to make
+      a melee weapon attack with blade armor against the creature.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!leTgeVuO4LpcL8Ls.VbmtqX6fLvGKVASp'
 folder: null
 sort: 0
 ownership:
@@ -179,6 +244,23 @@ flags:
     tags:
       - damage
       - protection
+    advancements:
+      - id: poisoned-armor
+        name: Poisoned Armor
+        text: >-
+          Creatures hit by your blade armor must succeed on a DC 14 Constitution saving throw or become poisoned for 1
+          hour.
+        mechanics:
+          - conditions:
+              - poisoned
+            notes:
+              - DC 14 CON or poisoned 1H
+      - id: retribution
+        name: Retribution
+        text: >-
+          When a creature within <me-distance length="5" /> of you hits you with a melee attack while blade armor is
+          active, you may use your reaction to make a melee weapon attack with blade armor against the creature.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

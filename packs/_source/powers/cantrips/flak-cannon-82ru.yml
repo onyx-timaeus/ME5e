@@ -155,6 +155,27 @@ flags:
       - tracker
     tags:
       - damage
+    advancements:
+      - id: shredder
+        name: Shredder
+        text: >-
+          If a creature with 0 shield points takes damage from Flak Cannon, it becomes wounded. A wounded creature takes
+          1d4 damage from blood loss at the start of each of its turns. A wounded creature can make a DC 15 Constitution
+          saving throw, ending the effect on a success. Alternatively, any creature (including the wounded creature),
+          can make a DC 15 Wisdom (Medicine) check or use a charge of Medi-gel, ending the effect on a success.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 1
+                dieType: 4
+                type: bleeding
+      - id: stunner
+        name: Stunner
+        text: >-
+          When you attack with Flak Cannon, you can choose to fire concussive blasts dealing no damage. Creatures within
+          the sphere must instead make a Constitution saving throw. On a failed save, a creature becomes stunned until
+          the start of your next turn.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

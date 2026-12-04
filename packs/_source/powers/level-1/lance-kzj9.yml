@@ -148,6 +148,49 @@ flags:
       - explorer
     tags:
       - damage
+    advancements:
+      - id: anti-shield
+        name: Anti-shield
+        text: >-
+          Lance deals an additional 2d4 lightning damage. This damage increases by 2d4 for each power slot level above
+          the first.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 2
+                dieType: 4
+                type: lightning
+                addTo: base
+          - damage:
+              - {}
+              - dieCount: 4
+                dieType: 4
+                type: lightning
+                addTo: base
+          - damage:
+              - {}
+              - dieCount: 6
+                dieType: 4
+                type: lightning
+                addTo: base
+          - damage:
+              - {}
+              - dieCount: 8
+                dieType: 4
+                type: lightning
+                addTo: base
+          - damage:
+              - {}
+              - dieCount: 10
+                dieType: 4
+                type: lightning
+                addTo: base
+      - id: improved-damage
+        name: Improved Damage
+        text: Increase the damage die type to d12.
+        mechanics:
+          - damage:
+              - dieType: 12
 _stats:
   coreVersion: '13.351'
   systemId: me5e

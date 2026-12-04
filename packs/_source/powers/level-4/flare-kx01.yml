@@ -190,6 +190,23 @@ flags:
       - adept
     tags:
       - damage
+    advancements:
+      - id: improved-blind
+        name: Improved Blind
+        text: Each creature is blinded no matter the result of its saving throw.
+        mechanics: []
+      - id: heat-seeking-flare
+        name: Heat seeking flare
+        text: >-
+          Instead of choosing 4 targets, you may instead choose 1. If you do so, the target has disadvantage on the
+          saving throw. Increase the damage by 4d12.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 10
+          - damage:
+              - {}
+              - dieCount: 12
 _stats:
   coreVersion: '13.351'
   systemId: me5e

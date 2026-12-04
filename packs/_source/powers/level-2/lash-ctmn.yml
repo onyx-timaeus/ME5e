@@ -251,6 +251,17 @@ flags:
     tags:
       - damage
       - control
+    advancements:
+      - id: improved-grapple
+        name: Improved Grapple
+        text: The grappled creature has disadvantage when trying to escape.
+        mechanics: []
+      - id: improved-damage
+        name: Improved Damage
+        text: Increase the damage die type to d12.
+        mechanics:
+          - damage:
+              - dieType: 12
 _stats:
   coreVersion: '13.351'
   systemId: me5e

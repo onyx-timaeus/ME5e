@@ -138,6 +138,17 @@ flags:
     tags:
       - damage
       - buff
+    advancements:
+      - id: improved-damage
+        name: Improved Damage
+        text: Increase the damage die to 2d12
+        mechanics:
+          - damage:
+              - dieType: 12
+      - id: destined-hit
+        name: Destined Hit
+        text: Gain a +5 bonus to your next melee weapon attack roll
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

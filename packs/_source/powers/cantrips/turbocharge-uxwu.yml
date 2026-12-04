@@ -125,6 +125,15 @@ flags:
       - tracker
     tags:
       - buff
+    advancements:
+      - id: improved-damage
+        name: Improved Damage
+        text: +2 damage with the turbocharged weapon
+        mechanics: []
+      - id: improved-accuracy
+        name: Improved Accuracy
+        text: The DC of the Dexterity saving throw is increased to 18
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

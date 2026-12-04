@@ -81,7 +81,8 @@ system:
         units: inst
         concentration: false
         override: false
-      effects: []
+      effects:
+        - _id: otEQZdtftWU0W8rz
       range:
         override: false
       target:
@@ -101,7 +102,46 @@ system:
           min: null
           max: null
       flags: {}
-effects: []
+effects:
+  - _id: otEQZdtftWU0W8rz
+    name: Defense Matrix
+    img: systems/me5e/icons/me5e/power-tech.svg
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '+2'
+    statuses: []
+    transfer: false
+    disabled: false
+    description: >-
+      <p>Reinforce your armor with special Foucault currents. You gain +2 to your AC while defense matrix is
+      active.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Shield.</strong> Deploy the matrix as a stationary shield. Up to 2 creatures of
+      medium size can stand behind the shield, gaining half-cover. It lasts 1 minute and no longer requires
+      concentration.</li><li><strong>Custom Current.</strong> When you cast defense matrix, choose one damage type. You
+      have resistance to that type while defense matrix is active.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!jbkdwYE5ZTHzoDbS.otEQZdtftWU0W8rz'
 folder: null
 sort: 0
 ownership:
@@ -117,6 +157,19 @@ flags:
       - explorer
     tags:
       - buff
+    advancements:
+      - id: shield
+        name: Shield
+        text: >-
+          Deploy the matrix as a stationary shield. Up to 2 creatures of medium size can stand behind the shield,
+          gaining half-cover. It lasts 1 minute and no longer requires concentration.
+        mechanics: []
+      - id: custom-current
+        name: Custom Current
+        text: >-
+          When you cast defense matrix, choose one damage type. You have resistance to that type while defense matrix is
+          active.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

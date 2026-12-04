@@ -184,6 +184,19 @@ flags:
       - explorer
     tags:
       - control
+    advancements:
+      - id: shaped-lift
+        name: Shaped Lift
+        text: >-
+          You may change the shape of the detonation into a cone, cube, or cylinder. You may also shape it into a line,
+          if you do, the line is twice as long as the sphere's radius and <me-distance length="5" /> wide.
+        mechanics: []
+      - id: heavy-lift
+        name: Heavy Lift
+        text: >-
+          Large creatures are effected. If you spend at least 4 barrier ticks, Huge creatures must make the saving
+          throw.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

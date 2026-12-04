@@ -13,6 +13,7 @@
  */
 
 import { setBonusTooltip } from "./armor.mjs";
+import { applyAdvancementDamage } from "./advancements.mjs";
 
 export const WEAPON_SLOTS = {
   ranged: ["magazine", "body", "ammo", "barrel"],
@@ -365,7 +366,7 @@ export function wielderChanges(mechanics) {
   const changes = [];
   for ( const m of mechanics ) {
     if ( (m.type === "initiative") && (m.effect?.type === "advantage") ) changes.push({ key: "system.attributes.init.roll.mode", mode: 2, value: "1" });
-    if ( m.type === "power-damage" ) changes.push({ key: "system.bonuses.spell.damage", mode: 2, value: `+${m.value}` });
+    if ( m.type === "power-damage" ) changes.push({ key: "system.me5e.powers.damage", mode: 2, value: `+${m.value}` });
   }
   return changes;
 }
@@ -493,6 +494,10 @@ export function onPreRollDamage(config, dialog, message) {
   const notes = [];
   const base = rolls[0];
   const extra = [];
+  if ( item.type === "spell" ) {
+    applyAdvancementDamage(item, activity, rolls, message);
+    applyPowerBonuses(item, rolls);
+  }
   const isWeaponAttack = (item.type === "weapon") && (activity.type === "attack");
   if ( isWeaponAttack ) {
     for ( const { record, mechanic: m, toggle } of rollMechanics(item) ) {
@@ -538,6 +543,29 @@ export function onPreRollDamage(config, dialog, message) {
   }
   if ( notes.length && message?.data ) {
     message.data.flavor = [message.data.flavor, ...notes].filter(Boolean).join(" — ");
+  }
+}
+
+/** Power schools → ME5e power types (reroll bonuses). */
+const POWER_TYPES = { bio: "biotic", tec: "tech", cbt: "combat" };
+
+/**
+ * Power damage: ME5e power damage bonus (gear, armor, mods) and damage die rerolls by power type.
+ * Healing rolls are left alone.
+ * @param {Item5e} item     The power.
+ * @param {object[]} rolls  Damage roll configurations.
+ */
+export function applyPowerBonuses(item, rolls) {
+  const powers = item.actor?.system?.me5e?.powers;
+  if ( !powers ) return;
+  const healing = CONFIG.DND5E.healingTypes ?? {};
+  const damageRolls = rolls.filter(r => !(r.options?.type in healing));
+  if ( !damageRolls.length ) return;
+  const bonus = String(powers.damage ?? "").trim();
+  if ( bonus && (bonus !== "0") ) damageRolls[0].parts.push(bonus.replace(/^\+\s*/, ""));
+  const reroll = Number(powers.reroll?.[POWER_TYPES[item.system.school]] ?? 0);
+  if ( reroll > 1 ) {
+    for ( const r of damageRolls ) r.parts = r.parts.map(p => p.replace(/(\d*d\d+)(?![\dr])/g, `$1r<${reroll}`));
   }
 }
 

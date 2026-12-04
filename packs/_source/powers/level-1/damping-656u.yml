@@ -131,6 +131,17 @@ flags:
     tags:
       - debuff
       - control
+    advancements:
+      - id: cooldown
+        name: Cooldown
+        text: >-
+          If creature that fails its saving throw casts a tech or biotic power, it cannot cast another tech or biotic
+          power until the end of its next turn.
+        mechanics: []
+      - id: power-damping
+        name: Power Damping
+        text: Creatures have disadvantage on the saving throw against this power.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

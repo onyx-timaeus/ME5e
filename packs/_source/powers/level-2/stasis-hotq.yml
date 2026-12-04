@@ -228,6 +228,17 @@ flags:
     tags:
       - control
       - debuff
+    advancements:
+      - id: shatter
+        name: Shatter
+        text: >-
+          When stasis ends via a successful saving throw or detonating attack, the target takes 2d8 force damage for
+          each round of combat it was in stasis.
+        mechanics: []
+      - id: deep-stasis
+        name: Deep Stasis
+        text: The creature has disadvantage on its saving throws to escape Stasis.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

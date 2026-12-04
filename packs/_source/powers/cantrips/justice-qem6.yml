@@ -180,6 +180,30 @@ flags:
       - soldier
     tags:
       - damage
+    advancements:
+      - id: brutal
+        name: Brutal
+        text: >-
+          You may pull yourself to the target creature instead of pulling your target to you, if the creature is Medium
+          sized or smaller. You may then also perform an Attack as a Bonus Action after using this power on the same
+          target.
+        mechanics: []
+      - id: neutralise
+        name: Neutralise
+        text: >-
+          Your attack does not pull anymore, instead you'll temporarily attach to your enemy with your Justice hook and
+          send a high powered shock through your omni-tool. The damage type of this attack changes to lightning and
+          loses your equipped weapon's damage. If this attack hits an organic creature, that creature must succeed on a
+          Constitution saving throw (DC = 8 + Dexterity modifier + Proficiency bonus) or become stunned until the end of
+          their next turn.
+        mechanics:
+          - damage:
+              type: lightning
+            dc:
+              base: 8
+              proficient: true
+              save: con
+              mod: dex
 _stats:
   coreVersion: '13.351'
   systemId: me5e

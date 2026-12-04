@@ -237,6 +237,23 @@ flags:
       - vanguard
     tags:
       - control
+    advancements:
+      - id: pulsing-field
+        name: Pulsing Field
+        text: >-
+          As a bonus action, for the duration of the power, you can force a number of creatures equal to twice the power
+          level that are within the gravity field to make a Strength saving throw or be restrained until the power ends.
+        mechanics: []
+      - id: warping-field
+        name: Warping Field
+        text: >-
+          A creature takes 1d6 necrotic damage per power level when it enters the gravity field for the first time on a
+          turn or ends its turn there.
+        mechanics:
+          - damage:
+              - dieCount: 1
+                dieType: 6
+                type: necrotic
 _stats:
   coreVersion: '13.351'
   systemId: me5e

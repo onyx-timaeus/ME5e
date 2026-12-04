@@ -188,6 +188,21 @@ flags:
       - explorer
     tags:
       - control
+    advancements:
+      - id: heavy-pull
+        name: Heavy Pull
+        text: You may target a Large or smaller creature or object.
+        mechanics: []
+      - id: grip
+        name: Grip
+        text: >-
+          While maintaining this power, you may use your bonus action to increase pressure around the target, dealing
+          2d6 bludgeoning damage.
+        mechanics:
+          - damage:
+              - dieCount: 2
+                dieType: 6
+                type: bludgeoning
 _stats:
   coreVersion: '13.351'
   systemId: me5e

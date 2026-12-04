@@ -12,7 +12,7 @@ import { WEAPON_SLOTS } from "./mods.mjs";
 export const KINDS = {
   hit: ["value"], damage: ["value"], dice: ["count", "die", "type"], damageType: ["type"], crit: ["value"],
   reroll: ["value"], dieStep: ["value"], critDie: ["value"], bypassShields: [], bypassBarrier: [], heat: ["value"],
-  note: ["text"]
+  note: ["text"], powerDamage: ["value"]
 };
 
 const ARMOR_SLOTS = ["head", "chest", "arms", "legs"];
@@ -56,6 +56,9 @@ export function parseMechanics(mechanics=[]) {
       if ( m.hitBonus ) { rows.push({ kind: "hit", value: m.hitBonus }); delete m.hitBonus; }
       if ( m.bypassShields ) { rows.push({ kind: "bypassShields" }); delete m.bypassShields; }
       if ( m.bypassBarrier && !m.barrierStrip ) { rows.push({ kind: "bypassBarrier" }); delete m.bypassBarrier; }
+    } else if ( m.type === "power-damage" ) {
+      rows.push({ kind: "powerDamage", value: m.value });
+      continue;
     } else if ( (m.type === "weapon-heat-increase") && Number.isFinite(m.value) && !m.multiplier ) {
       rows.push({ kind: "heat", value: m.value });
       continue;
@@ -93,6 +96,7 @@ export function buildMechanics(rows) {
       case "bypassBarrier": return { type: "weapon-augment", bypassBarrier: true };
       case "heat": return { type: "weapon-heat-increase", value: n(r.value) };
       case "note": return r.text ? aa(["notes"], { notes: [{ type: "text", text: String(r.text) }] }) : null;
+      case "powerDamage": return { type: "power-damage", value: n(r.value) };
       default: return null;
     }
   }).filter(Boolean);

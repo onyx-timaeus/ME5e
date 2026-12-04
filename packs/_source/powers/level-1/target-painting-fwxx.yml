@@ -133,6 +133,21 @@ flags:
       - explorer
     tags:
       - debuff
+    advancements:
+      - id: heavy-weapon-sync
+        name: Heavy Weapon Sync
+        text: >-
+          Information about the painted targets sync with heavy weapon systems. Any creature that would make a saving
+          throw to avoid heavy weapon damage has disadvantage on the saving throw.
+        mechanics: []
+      - id: lasting-scan
+        name: Lasting Scan
+        text: Becomes a concentration power with a duration of 1 minute.
+        mechanics:
+          - concentration: true
+            duration:
+              length: 1
+              unit: minute
 _stats:
   coreVersion: '13.351'
   systemId: me5e

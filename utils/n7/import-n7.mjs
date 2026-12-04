@@ -378,6 +378,19 @@ function addBarrierCost(activities, html) {
   if ( cost.scaling ) first.consumption.scaling = cost.scaling;
 }
 
+/**
+ * Powers whose effect on the caster is only text: their buff as an effect the chat card can apply.
+ * (Values are functions of the power's base mechanics where the number comes from the data.)
+ */
+const SELF_BUFFS = {
+  "defense-matrix": { changes: [{ key: "system.attributes.ac.bonus", mode: 2, value: "+2" }] },
+  "blade-armor": { changes: [
+    { key: "system.attributes.ac.bonus", mode: 2, value: "+2" },
+    { key: "system.abilities.dex.save.roll.mode", mode: 2, value: "-1" }
+  ] },
+  "fly": { changes: [{ key: "system.attributes.movement.fly", mode: 4, value: () => String(metres(60)) }] }
+};
+
 function convertPower(p) {
   const _id = id("power", p.id);
   powerIds[p.id] = { _id, name: p.name };
@@ -421,6 +434,15 @@ function convertPower(p) {
   for ( const condition of conditions ) {
     const status = condition === "cold" ? "frozen" : condition;
     const e = effect(_id, `status-${status}`, { name: `${p.name}: ${capital(status)}`, statuses: [status], transfer: false });
+    effects.push(e);
+    effectRefs.push({ _id: e._id });
+  }
+  // Self buffs only described in the text (applied from the chat card to the caster).
+  const buff = SELF_BUFFS[p.id];
+  if ( buff ) {
+    const changes = buff.changes.map(c => ({ ...c, value: typeof c.value === "function" ? c.value(base, p) : c.value }));
+    const e = effect(_id, "self-buff", { name: p.name, changes, transfer: false, img: IMG[p.type] ?? IMG.biotic,
+      duration: buff.duration ?? {}, description: buff.description ?? "" });
     effects.push(e);
     effectRefs.push({ _id: e._id });
   }
@@ -493,7 +515,8 @@ function convertPower(p) {
 
   const doc = item({
     _id, name: p.name, type: "spell", img: IMG[p.type] ?? IMG.biotic, effects,
-    flags: { me5e: { n7: p.id, primes: base.primes || undefined, classes: p.classes ?? [], tags: p.tags ?? [] } },
+    flags: { me5e: { n7: p.id, primes: base.primes || undefined, classes: p.classes ?? [], tags: p.tags ?? [],
+      advancements: (p.advancements ?? []).map(a => ({ id: a.id, name: a.name, text: a.text ?? "", mechanics: a.mechanics ?? [] })) } },
     system: {
       description: { value: html + advancementsHTML(p), chat: "" },
       source: source(!!p.author, p.author),
@@ -903,22 +926,36 @@ function modActorChanges(mechanics, shields) {
         changes.push({ key: `system.abilities.${ABILITY[m.ability] ?? m.ability}.value`, mode: UPGRADE, value: String(m.minimum) });
         break;
       case "attack-augment": {
-        if ( m.bonus?.type !== "flat" ) break;
         const lim = m.attackLimit ?? {};
+        const isPower = [].concat(lim.model ?? lim.models ?? []).includes("power");
+        // Power damage rerolls (Savant Biotic Amp, Umbra AI, Mnemonic Visor…): by power type.
+        if ( isPower && m.rerollIfLessThan ) {
+          const types = [].concat(lim.modelTypes ?? []).filter(t => ["biotic", "tech", "combat"].includes(t));
+          for ( const t of (types.length ? types : ["biotic", "tech", "combat"]) ) {
+            changes.push({ key: `system.me5e.powers.reroll.${t}`, mode: UPGRADE, value: String(m.rerollIfLessThan) });
+          }
+        }
+        if ( m.bonus?.type !== "flat" ) break;
         // Limits to one weapon type (e.g. sniper rifles) can't be expressed as a global bonus.
         const typed = [].concat(lim.modelTypes ?? lim.weaponTypes ?? []).filter(t => !["melee", "biotic", "tech"].includes(t));
         if ( typed.length ) break;
         const models = [].concat(lim.model ?? lim.models ?? []);
         const melee = (lim.type === "melee") || [].concat(lim.modelTypes ?? lim.weaponTypes ?? []).includes("melee");
-        const keys = models.includes("power") ? ["spell"]
+        // Powers: attack rolls are melee / ranged spell attacks (msak / rsak), damage goes to ME5e's power damage
+        // bonus (applies to save and damage powers too), DC to the spell DC bonus.
+        const keys = models.includes("power") ? ["msak", "rsak"]
           : melee ? ["mwak"] : (lim.type === "ranged") ? ["rwak"]
-          : models.includes("weapon") ? ["mwak", "rwak"] : ["mwak", "rwak", "spell"];
+          : models.includes("weapon") ? ["mwak", "rwak"] : ["mwak", "rwak", "msak", "rsak"];
+        const powers = keys.includes("msak");
         const v = `${m.bonus.value >= 0 ? "+" : ""}${m.bonus.value}`;
         for ( const k of keys ) {
           if ( m.augmentTypes?.includes("hit") ) changes.push({ key: `system.bonuses.${k}.attack`, mode: ADD, value: v });
-          if ( m.augmentTypes?.includes("damage") ) changes.push({ key: `system.bonuses.${k}.damage`, mode: ADD, value: v });
+          if ( m.augmentTypes?.includes("damage") && !["msak", "rsak"].includes(k) ) {
+            changes.push({ key: `system.bonuses.${k}.damage`, mode: ADD, value: v });
+          }
         }
-        if ( m.augmentTypes?.includes("dc") && keys.includes("spell") ) changes.push({ key: "system.bonuses.spell.dc", mode: ADD, value: v });
+        if ( powers && m.augmentTypes?.includes("damage") ) changes.push({ key: "system.me5e.powers.damage", mode: ADD, value: v });
+        if ( powers && m.augmentTypes?.includes("dc") ) changes.push({ key: "system.bonuses.spell.dc", mode: ADD, value: v });
         break;
       }
       case "initiative":

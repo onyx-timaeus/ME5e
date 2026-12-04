@@ -131,6 +131,29 @@ flags:
       - adept
     tags:
       - protection
+    advancements:
+      - id: infuse-ammo
+        name: Infuse Ammo
+        text: >-
+          Friendly creatures inside the sphere add 1d6 force damage to all ranged weapon attacks against creatures
+          outside of the sphere. This damage can detonate primed targets.
+        mechanics:
+          - damage:
+              - dieCount: 1
+                dieType: 6
+                type: force
+      - id: armored
+        name: Armored
+        text: The sphere has resistance to bludgeoning, piercing, slashing, and thunder damage, but only has 75 hit points.
+        mechanics:
+          - resource:
+              max:
+                value: 75
+              label: Resistance to bludgeoning, piercing, slashing, and thunder damage
+          - resource:
+              max:
+                value: 125
+              label: Resistance to bludgeoning, piercing, slashing, and thunder damage
 _stats:
   coreVersion: '13.351'
   systemId: me5e

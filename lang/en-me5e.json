@@ -354,6 +354,32 @@
     "Healing": {
       "Shields": "Shield Points"
     },
+    "Advancement": {
+      "Tab": "Advancement",
+      "Title": "Power advancement",
+      "Chosen": "Learned advancement",
+      "Hint": "Instead of learning a new power you can learn one advancement of a power you know. It uses one of your power picks (prepared tech powers: an advanced power costs 2).",
+      "None": "No advancement",
+      "Both": "Both advancements",
+      "BothHint": "Only with a feature that grants both (e.g. Tactical Advantage).",
+      "Choose": "Advancement",
+      "Text": "Effect",
+      "Damage": "Damage changes",
+      "DamageHint": "Per damage part of the power: new die count, die size and damage type (— keeps the power's value). Parts beyond the power's own add extra damage.",
+      "Part": "Part {n}",
+      "AddDamage": "Damage change",
+      "Remove": "Remove advancement",
+      "Add": "Add advancement",
+      "New": "New advancement",
+      "Flavor": "Advancement: {names}"
+    },
+    "PowerCount": {
+      "Cantrips": "Cantrips",
+      "Known": "Powers known",
+      "Prepared": "Prepared",
+      "Combat": "Combat powers",
+      "Tooltip": "Advancements count as a pick ({advanced} advanced)."
+    },
     "ModTab": {
       "Label": "Mod",
       "Legend": "Mod",
@@ -397,7 +423,8 @@
         "bypassShields": "Bypasses shields",
         "bypassBarrier": "Bypasses barrier",
         "heat": "Heat +",
-        "note": "Note on chat card"
+        "note": "Note on chat card",
+        "powerDamage": "Power damage + (while equipped)"
       }
     },
     "BarrierConfig": {
@@ -621,7 +648,8 @@
     "Migration": {
       "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",
       "Mods": "ME5e: {count} mod(s) converted to slot mods — install them via the item's Mods section.",
-      "Mechanics": "ME5e: updated gear and armor effects on {count} owned item(s)."
+      "Mechanics": "ME5e: updated gear and armor effects on {count} owned item(s).",
+      "Advancements": "ME5e: power advancements set up on {count} power(s)."
     },
     "Mods": {
       "Legend": "Mod Slots",

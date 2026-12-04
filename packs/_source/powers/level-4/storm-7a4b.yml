@@ -148,6 +148,26 @@ flags:
     tags:
       - damage
       - control
+    advancements:
+      - id: necrotic-bolts
+        name: Necrotic Bolts
+        text: >-
+          Until the power ends, you can use a bonus action on each of your turns to cause a bolt of necrotic energy to
+          leap from the center of the sphere toward one creature you choose within <me-distance length="60" /> of the
+          center. Make a ranged power attack. You have advantage on the attack roll if the target is in the sphere. On a
+          hit, the target takes 4d10 necrotic damage. Necrotic bolts can detonate primed targets.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 4
+                dieType: 10
+                type: necrotic
+      - id: growing-storm
+        name: Growing Storm
+        text: >-
+          While the power is maintained, the storm's radius grows by <me-distance length="5" /> at the start of your
+          turn.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

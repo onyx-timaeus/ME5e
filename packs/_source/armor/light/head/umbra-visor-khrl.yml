@@ -59,7 +59,10 @@ effects:
     name: Umbra Visor
     img: systems/me5e/icons/me5e/armor-head.svg
     changes:
-      - key: system.bonuses.spell.attack
+      - key: system.bonuses.msak.attack
+        mode: 2
+        value: '+2'
+      - key: system.bonuses.rsak.attack
         mode: 2
         value: '+2'
       - key: system.bonuses.spell.dc

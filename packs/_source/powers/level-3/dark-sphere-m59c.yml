@@ -217,6 +217,17 @@ flags:
       - adept
     tags:
       - damage
+    advancements:
+      - id: control
+        name: Control
+        text: >-
+          Before the sphere moves, you may change its direction and speed. Its speed becomes <me-distance length="10"
+          />, <me-distance length="15" />, or <me-distance length="20" />.
+        mechanics: []
+      - id: amplify
+        name: Amplify
+        text: Add 1d8 to the detonation damage for each <me-distance length="10" /> the sphere travels.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

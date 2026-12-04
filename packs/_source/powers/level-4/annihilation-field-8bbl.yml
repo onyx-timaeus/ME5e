@@ -204,6 +204,15 @@ flags:
       - adept
     tags:
       - damage
+    advancements:
+      - id: disorient
+        name: Disorient
+        text: Creatures that fail the Constitution saving throw have disadvantage on their next attack roll.
+        mechanics: []
+      - id: phasic
+        name: Phasic
+        text: Annihilation Field's damage bypasses shields.
+        mechanics: []
 _stats:
   coreVersion: '13.351'
   systemId: me5e

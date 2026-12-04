@@ -142,6 +142,27 @@ flags:
       - tracker
     tags:
       - damage
+    advancements:
+      - id: anti-shield
+        name: Anti-Shield
+        text: The missile detonates a small EMP, transforming the damage to lightning.
+        mechanics:
+          - damage:
+              - type: lightning
+      - id: three-headed-beast
+        name: Three-headed beast
+        text: >-
+          Your missile splits into three separate missiles, each dealing 1d6 damage (2d6 at 5th level, 3d6 at 11th level
+          and 4d6 at 17th level). You can direct the missiles at the same target or at different ones.
+        mechanics:
+          - damage:
+              - dieCount: 1
+          - damage:
+              - dieCount: 2
+          - damage:
+              - dieCount: 3
+          - damage:
+              - dieCount: 4
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -57,7 +57,50 @@ system:
       regen: 0
       additive: true
     set: ''
-effects: []
+effects:
+  - _id: rMuxefQC63l2gGmo
+    name: Mnemonic Visor
+    img: systems/me5e/icons/me5e/armor-head.svg
+    changes:
+      - key: system.me5e.powers.reroll.biotic
+        mode: 4
+        value: '2'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Relatively new to the market, the Mnemonic Visor is difficult to find outside Alliance space. Intended for
+      biotic specialists, this headpiece plugs into the rest of the user's suit, gathering data so it can adapt to the
+      wearer's tactics. It boosts biotic performance at critical moments to allow a soldier to perform with greater
+      power than normally possible.</em></p><ul>
+
+      <li>When you roll a 1 on a damage die for an attack you make with a biotic power, you can reroll the die
+
+      and must use the new roll, even if the new roll is a 1.</li>
+
+      </ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!cpcDdunmy2KML7Q1.rMuxefQC63l2gGmo'
 folder: null
 sort: 0
 ownership:

@@ -358,3 +358,39 @@
   .me5e-mod-add { display: flex; gap: 6px; align-items: center; select { flex: 1; } button { flex: none; } }
   code { font-size: var(--font-size-11); }
 }
+
+/* Power advancements */
+.dnd5e2 .me5e-adv-badge {
+  display: inline-flex; align-items: center; gap: 3px; margin-left: 6px; padding: 0 6px; height: 16px;
+  border-radius: 8px; font-size: var(--font-size-10); line-height: 16px; white-space: nowrap; cursor: pointer;
+  border: 1px solid var(--me5e-barrier); color: var(--me5e-barrier); background: transparent;
+  &.active { background: var(--me5e-barrier); color: #fff; }
+  &.empty { opacity: 0.55; }
+  &:hover { opacity: 1; box-shadow: 0 0 4px var(--me5e-barrier); }
+}
+.dnd5e2 .name.name-stacked:has(.me5e-adv-badge) { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.dnd5e2 .name.name-stacked:has(.me5e-adv-badge) .subtitle { flex-basis: 100%; }
+.me5e-adv-choice { display: flex; flex-direction: column; gap: 6px;
+  .me5e-adv-option { display: flex; gap: 8px; align-items: flex-start; padding: 4px 6px; border-radius: 4px; background: rgba(0, 0, 0, 0.05); }
+  .me5e-adv-option input { margin-top: 3px; }
+}
+.dnd5e2 .me5e-adv-tab {
+  .me5e-adv-radios { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .me5e-adv-damages { display: flex; flex-direction: column; gap: 4px; margin: 0 0 4px; }
+  .me5e-adv-damage { display: flex; align-items: center; gap: 4px; .part { min-width: 4em; } input[type="number"] { width: 4em; } select { width: auto; } }
+  .me5e-adv-actions { display: flex; gap: 6px; }
+  textarea { width: 100%; }
+}
+
+/* Power counts (Powers tab) */
+.dnd5e2 .me5e-power-counts {
+  display: flex; flex-direction: column; gap: 4px; margin: 6px 0 2px;
+  .me5e-power-count-class { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 4px 8px;
+    border-radius: 6px; background: rgba(0, 0, 0, 0.12); font-size: var(--font-size-12); }
+  .cls { font-weight: bold; text-transform: uppercase; margin-right: 4px; }
+  .count .label { opacity: 0.8; }
+  .count .value { font-weight: bold; font-size: var(--font-size-14); }
+  .count .sep { opacity: 0.6; margin: 0 1px; }
+  .count.full .value { color: #6aa957; }
+  .count.over .value { color: #e5533d; }
+}

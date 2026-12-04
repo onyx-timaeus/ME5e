@@ -155,6 +155,31 @@ flags:
       - explorer
     tags:
       - damage
+    advancements:
+      - id: bleeding-blades
+        name: Bleeding Blades
+        text: >-
+          On a hit, the target takes an additional 3d12 damage at the start of its next turn due to blood loss. This
+          damage bypasses shields.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 3
+                dieType: 12
+                type: bleeding
+      - id: exploding-blades
+        name: Exploding blades
+        text: >-
+          On a hit, the target takes an additional 1d12 thunder damage and must pass a Constitution saving throw (DC 8 +
+          proficiency bonus) or becomes stunned until the end of your next turn.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 1
+                dieType: 12
+                type: thunder
+            notes:
+              - DC {{ 8 + profBonus }} or stunned
 _stats:
   coreVersion: '13.351'
   systemId: me5e

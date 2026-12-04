@@ -144,6 +144,30 @@ flags:
       - explorer
     tags:
       - damage
+    advancements:
+      - id: exploding-salvo
+        name: Exploding Salvo
+        text: Each dart deals an additional 1d4 thunder damage.
+        mechanics:
+          - damage:
+              - {}
+              - dieCount: 1
+                dieType: 4
+                type: thunder
+      - id: blinding-salvo
+        name: Blinding Salvo
+        text: >-
+          When you cast salvo, you may create phosphorous darts instead. The darts no longer deal damage and cannot
+          detonate primed targets. Instead, each dart explodes in a bright flash of light. Each creature hit by a dart
+          must succeed on a Constitution saving throw or becomes blinded until the end of your next turn.
+        mechanics:
+          - damage: false
+            dc:
+              base: 8
+              proficient: true
+              save: con
+            conditions:
+              - blinded
 _stats:
   coreVersion: '13.351'
   systemId: me5e

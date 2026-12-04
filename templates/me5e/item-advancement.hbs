@@ -1,0 +1,53 @@
+{{!-- ME5e: power Advancement tab (advancements.mjs). Inputs have no name: the tab saves itself on change. --}}
+<section class="tab me5e-adv-tab {{ tab.cssClass }}" data-tab="{{ tab.id }}" data-group="{{ tab.group }}">
+{{#with me5eAdv}}
+    <fieldset>
+        <legend>{{ localize "ME5E.Advancement.Chosen" }}</legend>
+        <p class="hint">{{ localize "ME5E.Advancement.Hint" }}</p>
+        <div class="me5e-adv-radios">
+            {{#each options}}
+            <label class="checkbox"><input type="radio" name="me5e-adv-choice" value="{{ value }}" {{#if checked}}checked{{/if}}
+                   {{#unless ../editable}}disabled{{/unless}}> {{ label }}</label>
+            {{/each}}
+        </div>
+    </fieldset>
+    {{#each advancements}}
+    <fieldset class="me5e-adv-block" data-index="{{ index }}">
+        <legend>{{ name }}</legend>
+        <div class="form-group">
+            <label>{{ localize "Name" }}</label>
+            <div class="form-fields"><input type="text" data-adv="name" value="{{ name }}" {{#unless ../editable}}disabled{{/unless}}></div>
+        </div>
+        <div class="form-group stacked">
+            <label>{{ localize "ME5E.Advancement.Text" }}</label>
+            <textarea data-adv="text" rows="2" {{#unless ../editable}}disabled{{/unless}}>{{ text }}</textarea>
+        </div>
+        <div class="form-group stacked">
+            <label>{{ localize "ME5E.Advancement.Damage" }}</label>
+            <ol class="unlist me5e-adv-damages">
+                {{#each damage}}
+                <li class="me5e-adv-damage">
+                    <span class="part">{{ localize "ME5E.Advancement.Part" n=partNo }}</span>
+                    <input type="number" data-adv="count" value="{{ count }}" min="0" step="1" placeholder="—" {{#unless ../../editable}}disabled{{/unless}}>
+                    <select data-adv="die" {{#unless ../../editable}}disabled{{/unless}}>{{#each dice}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select>
+                    <select data-adv="type" {{#unless ../../editable}}disabled{{/unless}}>{{#each types}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select>
+                    {{#if ../../editable}}<button type="button" class="unbutton" data-adv-action="remove-damage" data-index="{{ ../index }}" data-part="{{ part }}"
+                            aria-label="{{ localize 'ME5E.ModTab.Remove' }}"><i class="fas fa-trash" inert></i></button>{{/if}}
+                </li>
+                {{/each}}
+            </ol>
+            {{#if ../editable}}
+            <div class="me5e-adv-actions">
+                <button type="button" data-adv-action="add-damage" data-index="{{ index }}"><i class="fas fa-plus" inert></i> {{ localize "ME5E.Advancement.AddDamage" }}</button>
+                <button type="button" data-adv-action="remove" data-index="{{ index }}"><i class="fas fa-trash" inert></i> {{ localize "ME5E.Advancement.Remove" }}</button>
+            </div>
+            {{/if}}
+            <p class="hint">{{ localize "ME5E.Advancement.DamageHint" }}</p>
+        </div>
+    </fieldset>
+    {{/each}}
+    {{#if editable}}
+    <button type="button" data-adv-action="add"><i class="fas fa-plus" inert></i> {{ localize "ME5E.Advancement.Add" }}</button>
+    {{/if}}
+{{/with}}
+</section>

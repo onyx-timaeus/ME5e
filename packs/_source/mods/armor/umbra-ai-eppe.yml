@@ -31,7 +31,44 @@ system:
   type:
     value: gear
     subtype: ''
-effects: []
+effects:
+  - _id: A7bt2zPajRiOKIVF
+    name: Umbra AI
+    img: systems/me5e/icons/me5e/mod-armor.svg
+    changes:
+      - key: system.me5e.powers.reroll.tech
+        mode: 4
+        value: '3'
+    statuses: []
+    transfer: true
+    disabled: true
+    description: >-
+      <p><em>By detecting the focal point of the wearer's eyes and enhancing the image at that location, the visor helps
+      direct a biotic power or a shot from an omni-tool exactly where the wearer is looking.</em></p><p>When you roll a
+      1 or 2 on a damage die for an attack you make with a tech power, you can reroll the die and must use the new roll,
+      even if the new roll is a 1 or a 2.</p><p><strong>Mod slot:</strong> Armor (head)</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!ePPeUcMM7JTrEp2b.A7bt2zPajRiOKIVF'
 folder: null
 sort: 0
 ownership:

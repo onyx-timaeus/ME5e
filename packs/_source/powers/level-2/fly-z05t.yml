@@ -82,7 +82,8 @@ system:
         units: inst
         concentration: false
         override: false
-      effects: []
+      effects:
+        - _id: o1TGnkQ7D5qxaNDW
       range:
         override: false
       target:
@@ -102,7 +103,47 @@ system:
           min: null
           max: null
       flags: {}
-effects: []
+effects:
+  - _id: o1TGnkQ7D5qxaNDW
+    name: Fly
+    img: systems/me5e/icons/me5e/power-biotic.svg
+    changes:
+      - key: system.attributes.movement.fly
+        mode: 4
+        value: '24'
+    statuses: []
+    transfer: false
+    disabled: false
+    description: >-
+      <p>Create a negative mass effect field around yourself allowing you to move freely through the air. During the
+      duration of
+
+      this power, you gain a flying speed of 24 meters. When the power ends if you are still aloft, you fall to the
+      ground.</p><h3>Advanced Options</h3><p><em>When you learn this power you may instead learn one advanced
+      version.</em></p><ul><li><strong>Speed.</strong> You may cast fly as a bonus action. Increase the flying speed to
+      36 meters</li><li><strong>Extended Cast.</strong> The duration of fly becomes 30 minutes.</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!Z05tZTcNnnd4HIwF.o1TGnkQ7D5qxaNDW'
 folder: null
 sort: 0
 ownership:
@@ -117,6 +158,20 @@ flags:
       - explorer
     tags:
       - movement
+    advancements:
+      - id: speed
+        name: Speed
+        text: You may cast fly as a bonus action. Increase the flying speed to <me-distance length="90" />
+        mechanics:
+          - altCasting:
+              - length: 1
+                unit: bonus_action
+      - id: extended-cast
+        name: Extended Cast
+        text: The duration of fly becomes 30 minutes.
+        mechanics:
+          - duration:
+              length: 30
 _stats:
   coreVersion: '13.351'
   systemId: me5e
