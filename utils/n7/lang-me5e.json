@@ -210,7 +210,7 @@
       "Cancel": "Advantage and disadvantage cancel out.",
       "SitAdvantage": "Situational advantage",
       "SitDisadvantage": "Situational disadvantage",
-      "HeavyArmor": "Armor (Stealth column)"
+      "Armor": "Armor"
     },
     "Rules": {
       "HeavyWeapon": "Heavy weapon, Strength below 15",

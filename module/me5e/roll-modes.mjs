@@ -3,7 +3,7 @@
  *
  * dnd5e applies roll modes from Active Effects (`…roll.mode`) but does not show them on the sheet. ME5e marks them:
  *  - green "A" / red "D": always applies (from an effect, an ME5e rule such as heavy armor, or a status).
- *  - "A*" / "D*" (same filled box): situational, from a trait or feature that only applies sometimes ("on checks that rely on
+ *  - same badge for situational ones, from a trait or feature that only applies sometimes ("on checks that rely on
  *    sight", "against being blinded"). Not applied automatically: choose advantage in the roll dialog.
  *  The tooltip lists the sources.
  */
@@ -32,9 +32,9 @@ function sources(actor, paths) {
   }
   // ME5e rules that set the mode directly (rules.mjs).
   const armor = actor.system.me5e?.armor;
-  if ( armor?.stealthDisadvantage && paths.includes("skills.ste.roll.mode") ) dis.push(game.i18n.localize("ME5E.RollMode.HeavyArmor"));
+  if ( armor?.stealthDisadvantage && paths.includes("skills.ste.roll.mode") ) dis.push(game.i18n.localize("ME5E.RollMode.Armor"));
   if ( (armor?.nonProficient >= 2) && paths.some(p => /^abilities\.(str|dex)\.(check|save)/.test(p)) ) {
-    dis.push(game.i18n.localize("ME5E.Rules.ArmorNonProficient"));
+    dis.push(game.i18n.localize("ME5E.RollMode.Armor"));
   }
   return { adv: [...new Set(adv)], dis: [...new Set(dis)] };
 }
@@ -70,10 +70,11 @@ function badge(actor, paths, sitKeys) {
   const lines = [];
   if ( src.adv.length ) lines.push(`<strong>${L("ME5E.RollMode.Advantage")}</strong>: ${src.adv.map(esc).join(", ")}`);
   if ( src.dis.length ) lines.push(`<strong>${L("ME5E.RollMode.Disadvantage")}</strong>: ${src.dis.map(esc).join(", ")}`);
-  if ( advantage && disadvantage ) lines.push(`<em>${L("ME5E.RollMode.Cancel")}</em>`);
-  for ( const s of sit ) {
-    lines.push(`<strong>${L(s.mode > 0 ? "ME5E.RollMode.SitAdvantage" : "ME5E.RollMode.SitDisadvantage")}</strong> `
-      + `(${esc(s.name)}): ${esc(s.note)}`);
+  // Situational: "Advantage: Keen Eyesight – Checks that rely on sight"
+  const condition = n => { const t = String(n ?? "").trim().replace(/^on\s+/i, ""); return t ? t[0].toUpperCase() + t.slice(1) : ""; };
+  for ( const x of sit ) {
+    const c = condition(x.note);
+    lines.push(`<strong>${L(x.mode > 0 ? "ME5E.RollMode.Advantage" : "ME5E.RollMode.Disadvantage")}</strong>: ${esc(x.name)}${c ? ` – ${esc(c)}` : ""}`);
   }
   let cls;
   let label;
@@ -82,10 +83,9 @@ function badge(actor, paths, sitKeys) {
   else if ( disadvantage ) { cls = "dis"; label = "D"; }
   else if ( sit.length ) {
     const modes = new Set(sit.map(s => s.mode));
-    cls = `sit ${modes.has(1) ? "adv" : "dis"} plus`;
+    cls = `sit ${modes.has(1) ? "adv" : "dis"}`;
     label = modes.size > 1 ? "A/D" : (modes.has(1) ? "A" : "D");
   } else return null;
-  if ( sit.length && (advantage || disadvantage) ) cls += " plus";
   const el = document.createElement("span");
   el.className = `me5e-rollmode ${cls}`;
   el.textContent = label;
