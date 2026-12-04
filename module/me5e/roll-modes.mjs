@@ -104,20 +104,30 @@ export function decorateRollModes(actor, root) {
   if ( !["character", "npc"].includes(actor.type) ) return;
   root.querySelectorAll(".me5e-rollmode").forEach(e => e.remove());
   const skills = actor.system.skills ?? {};
+  // Situational entries that name no ability ("against being blinded" applies to whichever save you roll) go next to
+  // the "Saving Throws" / "Skills" heading instead of every row, where the sheet has one.
+  const saveHead = root.querySelector(".saves h3");
+  const skillHead = root.querySelector(".skills h3");
+  const allSaves = saveHead ? [] : ["saves"];
+  const allChecks = skillHead ? [] : ["checks"];
+  for ( const [head, key] of [[saveHead, "saves"], [skillHead, "checks"]] ) {
+    const b = head && badge(actor, [], [key]);
+    if ( b ) { b.classList.add("inline"); head.append(b); }
+  }
   // Ability checks (ability score blocks, character and NPC)
   for ( const el of root.querySelectorAll(".ability-score[data-ability]") ) {
     const a = el.dataset.ability;
-    const b = badge(actor, [`abilities.${a}.check.roll.mode`], ["checks", `abilities.${a}.check`]);
+    const b = badge(actor, [`abilities.${a}.check.roll.mode`], [...allChecks, `abilities.${a}.check`]);
     if ( b ) { b.classList.add("corner"); el.append(b); }
     // NPC save tab under the score
     const tab = el.querySelector(".save-tab");
-    const s = tab && badge(actor, [`abilities.${a}.save.roll.mode`], ["saves", `abilities.${a}.save`]);
+    const s = tab && badge(actor, [`abilities.${a}.save.roll.mode`], [...allSaves, `abilities.${a}.save`]);
     if ( s ) { s.classList.add("inline"); tab.append(s); }
   }
   // Saving throws (character sheet list)
   for ( const li of root.querySelectorAll(".saves li[data-ability]") ) {
     const a = li.dataset.ability;
-    const b = badge(actor, [`abilities.${a}.save.roll.mode`], ["saves", `abilities.${a}.save`]);
+    const b = badge(actor, [`abilities.${a}.save.roll.mode`], [...allSaves, `abilities.${a}.save`]);
     if ( b ) li.querySelector(".name.saving-throw.full, .name")?.after(b);
   }
   // Skills
@@ -125,7 +135,7 @@ export function decorateRollModes(actor, root) {
     const k = li.dataset.key;
     const ability = skills[k]?.ability;
     if ( !ability ) continue;
-    const b = badge(actor, [`abilities.${ability}.check.roll.mode`, `skills.${k}.roll.mode`], ["checks", `skills.${k}`]);
+    const b = badge(actor, [`abilities.${ability}.check.roll.mode`, `skills.${k}.roll.mode`], [...allChecks, `skills.${k}`]);
     if ( b ) li.querySelector(".name")?.after(b);
   }
   // Initiative
