@@ -16,7 +16,7 @@ import { importN7Character, onRenderActorDirectory } from "./n7-character.mjs";
 import { onDefenseAction, registerHelpers } from "./sheet.mjs";
 import { hideDuplicateSetBonuses, registerSetBonuses } from "./armor.mjs";
 import { activateModTab } from "./mod-editor.mjs";
-import { activateAdvancementTab, chooseAdvancement, decoratePowerRows, registerAdvancementOverlay, syncAdvancementEffects } from "./advancements.mjs";
+import { activateAdvancementTab, chooseAdvancement, decoratePowerRows, registerAdvancementOverlay, registerAdvancementTooltip, syncAdvancementEffects } from "./advancements.mjs";
 import { decoratePowerCounts, powerBudget } from "./power-counts.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
 import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateAdvancementChanges, migrateRarity, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
@@ -88,6 +88,7 @@ Hooks.on("combatTurnChange", defenses.onCombatTurnChange);
 Hooks.once("i18nInit", () => {
   registerSetBonuses();
   registerAdvancementOverlay();
+  registerAdvancementTooltip();
 });
 Hooks.once("setup", () => {
   defenses.wrapApplyDamage(CONFIG.Actor.documentClass);

@@ -601,6 +601,7 @@ export default class CharacterActorSheet extends BaseActorSheet {
       const name = item.system.spellcasting.progression === sc.progression ? item.name : item.subclass?.name;
       context.spellcasting.push({
         label: game.i18n.format("DND5E.SpellcastingClass", { class: name }),
+        classId: item.identifier, // ME5e: power counts go into this card
         ability: { mod, ability: sc.ability },
         attack: sc.attack,
         preparation: sc.preparation,

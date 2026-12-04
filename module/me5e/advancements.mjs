@@ -299,7 +299,6 @@ const POWER_TYPE = { bio: "biotic", tec: "tech", cbt: "combat" };
  * @param {HTMLElement} root
  */
 export function decoratePowerRows(actor, root) {
-  const esc = s => foundry.utils.escapeHTML?.(s) ?? s;
   for ( const li of root.querySelectorAll('.tab[data-tab="spells"] li[data-item-id]') ) {
     const item = actor.items.get(li.dataset.itemId);
     if ( (item?.type !== "spell") || li.dataset.me5ePower ) continue;
@@ -309,63 +308,77 @@ export function decoratePowerRows(actor, root) {
     const all = advancementsOf(item);
     const active = activeAdvancements(item);
 
-    // Icon: frame + advancement badge
+    // Icon: frame + advancement badge. A chosen advancement shows a filled arrow; powers that have advancements but none
+    // chosen show a faint arrow on hover. Clicking the arrow opens the choice dialog.
     const img = li.querySelector(".item-name .item-image");
     if ( img && !img.parentElement.classList.contains("me5e-power-icon") ) {
       const wrap = document.createElement("span");
       wrap.className = "me5e-power-icon";
       img.replaceWith(wrap);
       wrap.append(img);
-      if ( active.length ) {
-        const badge = document.createElement("span");
-        badge.className = "me5e-adv-corner";
+      if ( all.length ) {
+        const badge = document.createElement("button");
+        badge.type = "button";
+        badge.className = `me5e-adv-corner unbutton ${active.length ? "active" : "empty"}`;
         badge.innerHTML = '<i class="fa-solid fa-angles-up" inert></i>';
-        badge.dataset.tooltip = active.map(a => `${esc(a.name)}: ${esc(a.text)}`).join("<br>");
+        badge.dataset.tooltip = game.i18n.localize(active.length ? "ME5E.Advancement.Change" : "ME5E.Advancement.Choose");
+        badge.setAttribute("aria-label", badge.dataset.tooltip);
+        if ( actor.isOwner ) badge.addEventListener("click", event => {
+          event.preventDefault();
+          event.stopPropagation();
+          chooseAdvancement(item);
+        });
+        else badge.disabled = true;
         wrap.append(badge);
       }
     }
 
-    // Tag line under the name
+    // Under the name: only the power type as text (no class, no advancement name; those are in the hover tooltip)
     const name = li.querySelector(".item-name .name");
     if ( !name ) continue;
     let sub = name.querySelector(".subtitle");
-    const classText = sub?.textContent.trim() ?? "";
     if ( !sub ) {
       sub = document.createElement("span");
       sub.className = "subtitle";
       name.append(sub);
     }
-    sub.classList.add("me5e-power-tags");
-    sub.innerHTML = "";
-    if ( type ) {
-      const t = document.createElement("span");
-      t.className = "me5e-tag type";
-      t.textContent = game.i18n.localize(CONFIG.DND5E.spellSchools[item.system.school]?.label ?? type);
-      sub.append(t);
-    }
-    if ( all.length ) {
-      const adv = document.createElement("button");
-      adv.type = "button";
-      adv.className = `me5e-tag adv unbutton ${active.length ? "active" : "empty"}`;
-      adv.innerHTML = `<i class="fa-solid fa-angles-up" inert></i> ${active.length
-        ? active.map(a => esc(a.name)).join(" + ") : esc(game.i18n.localize("ME5E.Advancement.Choose"))}`;
-      adv.dataset.tooltip = active.length ? active.map(a => `${esc(a.name)}: ${esc(a.text)}`).join("<br>")
-        : game.i18n.localize("ME5E.Advancement.Hint");
-      if ( actor.isOwner ) adv.addEventListener("click", event => {
-        event.preventDefault();
-        event.stopPropagation();
-        chooseAdvancement(item);
-      });
-      else adv.disabled = true;
-      sub.append(adv);
-    }
-    if ( classText ) {
-      const c = document.createElement("span");
-      c.className = "me5e-tag-class";
-      c.textContent = classText;
-      sub.append(c);
-    }
+    sub.classList.add("me5e-power-type");
+    sub.textContent = type ? game.i18n.localize(CONFIG.DND5E.spellSchools[item.system.school]?.label ?? type) : "";
   }
+}
+
+/**
+ * Advancement section for the power hover tooltip: which advancements are chosen and what they do.
+ * @param {Item5e} item
+ * @returns {string}  HTML, empty when the power has no advancements.
+ */
+export function advancementTooltip(item) {
+  const all = advancementsOf(item);
+  if ( !all.length ) return "";
+  const esc = s => foundry.utils.escapeHTML?.(s) ?? s;
+  const active = activeAdvancements(item);
+  const type = POWER_TYPE[item.system.school] ?? "";
+  const rows = active.map(a => `<li><strong><i class="fa-solid fa-angles-up" inert></i> ${esc(a.name)}</strong>
+    ${a.text ? `<span class="text">${esc(a.text)}</span>` : ""}</li>`).join("");
+  return `<section class="me5e-tooltip-adv me5e-power-${type}"><h4>${game.i18n.localize("ME5E.Advancement.Chosen")}</h4>
+    ${rows ? `<ul class="unlist">${rows}</ul>` : `<p class="empty">${game.i18n.localize("ME5E.Advancement.NoneChosen")}</p>`}</section>`;
+}
+
+/** Wrap the spell data model's rich tooltip so it lists the chosen advancements above the description. */
+export function registerAdvancementTooltip() {
+  const cls = CONFIG.Item.dataModels.spell;
+  if ( !cls || cls.prototype.__me5eAdvTooltip ) return;
+  const original = cls.prototype.richTooltip;
+  cls.prototype.richTooltip = async function(...args) {
+    const result = await original.apply(this, args);
+    const html = advancementTooltip(this.parent);
+    if ( !html ) return result;
+    if ( result.content.includes('<section class="description">') ) {
+      result.content = result.content.replace('<section class="description">', `${html}<section class="description">`);
+    } else result.content += html;
+    return result;
+  };
+  cls.prototype.__me5eAdvTooltip = true;
 }
 
 /* -------------------------------------------- */

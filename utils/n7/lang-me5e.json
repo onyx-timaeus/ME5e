@@ -63,7 +63,9 @@
       "None": "No advancement",
       "Both": "Both advancements",
       "BothHint": "Only with a feature that grants both (e.g. Tactical Advantage).",
-      "Choose": "Advancement",
+      "Choose": "Choose advancement",
+      "Change": "Change advancement",
+      "NoneChosen": "No advancement chosen",
       "Text": "Effect",
       "Damage": "Damage changes",
       "DamageHint": "Per damage part of the power: new die count, die size and damage type (— keeps the power's value). Parts beyond the power's own add extra damage.",
@@ -99,9 +101,9 @@
     },
     "PowerCount": {
       "Cantrips": "Cantrips",
-      "Known": "Powers known",
+      "Known": "Known",
       "Prepared": "Prepared",
-      "Combat": "Combat powers",
+      "Combat": "Combat",
       "Tooltip": "Advancements count as a pick ({advanced} advanced)."
     },
     "ModTab": {

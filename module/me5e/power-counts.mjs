@@ -73,26 +73,50 @@ export function powerBudget(actor) {
 }
 
 /**
- * Show the power counts in the Powers tab: one line per class above the power list.
+ * Show the power counts inside each class's powercasting card (Powers tab), as extra columns after Power DC.
+ * Prepared casters get their count in the card's own "Prepared" column; known casters lose that column, because
+ * dnd5e's preparation count does not apply to them.
  * @param {Actor5e} actor
  * @param {HTMLElement} root
  */
 export function decoratePowerCounts(actor, root) {
   const tab = root.querySelector('.tab[data-tab="spells"]');
   if ( !tab || (actor.type !== "character") ) return;
-  tab.querySelector(".me5e-power-counts")?.remove();
+  tab.querySelectorAll(".me5e-power-counts, .me5e-count").forEach(e => e.remove());
   const budgets = powerBudget(actor);
   if ( !budgets.length ) return;
+  const cards = [...tab.querySelectorAll("section.top .spellcasting.card")];
   const L = k => game.i18n.localize(k);
-  const html = budgets.map(b => `<div class="me5e-power-count-class"><span class="cls">${b.name}</span>${b.rows.map(r => {
-    const over = r.used > r.max;
-    const tip = game.i18n.format("ME5E.PowerCount.Tooltip", { advanced: r.advanced });
-    return `<span class="count ${over ? "over" : (r.used === r.max ? "full" : "")}" data-tooltip="${tip}">
-      <span class="label">${L(r.label)}</span> <span class="value">${r.used}<span class="sep">/</span>${r.max}</span></span>`;
-  }).join("")}</div>`).join("");
+  const cell = r => {
+    const state = r.used > r.max ? "over" : (r.used === r.max ? "full" : "open");
+    const div = document.createElement("div");
+    div.className = `me5e-count ${r.key} ${state}`;
+    div.dataset.tooltip = game.i18n.format("ME5E.PowerCount.Tooltip", { advanced: r.advanced });
+    div.innerHTML = `<span class="label">${L(r.label)}</span><span class="value"><span class="count">${r.used}</span>`
+      + `<span class="separator">&sol;</span><span class="max">${r.max}</span></span>`;
+    return div;
+  };
+  const loose = [];
+  for ( const b of budgets ) {
+    const card = cards.find(c => c.dataset.class === b.id) ?? ((cards.length === 1) && (budgets.length === 1) ? cards[0] : null);
+    const info = card?.querySelector(".info");
+    if ( !info ) { loose.push(b); continue; }
+    card.classList.add("me5e-counted");
+    info.querySelector(".prepared")?.remove();
+    const cells = b.rows.map(cell);
+    cells[0]?.classList.add("first");
+    info.append(...cells);
+  }
+  // Fallback for a class without its own card: a line under the cards
+  if ( !loose.length ) return;
   const box = document.createElement("div");
   box.className = "me5e-power-counts";
-  box.innerHTML = html;
+  for ( const b of loose ) {
+    const line = document.createElement("div");
+    line.className = "me5e-power-count-class";
+    line.append(...b.rows.map(cell));
+    box.append(line);
+  }
   const top = tab.querySelector("section.top");
   if ( top ) top.after(box);
   else tab.prepend(box);
