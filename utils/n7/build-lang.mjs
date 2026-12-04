@@ -16,8 +16,21 @@ const TERMS = [
   [/\bSpells\b/g, "Powers"], [/\bspells\b/g, "powers"],
   [/\bSpell\b/g, "Power"], [/\bspell\b/g, "power"],
   [/\bSpellcaster\b/g, "Powercaster"], [/\bspellcaster\b/g, "powercaster"],
-  [/\bRaces\b/g, "Species"], [/\bRace\b/g, "Species"], [/\bRacial\b/g, "Species"]
+  [/\bRaces\b/g, "Species"], [/\bRace\b/g, "Species"], [/\bRacial\b/g, "Species"],
+  // ME5e: "pact" casting is the Sentinel / Vanguard power slot track; there is no magic in ME5e.
+  [/\bPact Magic\b/g, "Power Slots"], [/\bPact Slots\b/g, "Power Slots"], [/\bPact Slot\b/g, "Power Slot"],
+  [/\bLeveled Magic\b/g, "Leveled Powers"], [/\bMagical Bonus\b/g, "Enhancement Bonus"]
 ];
+
+/** Strings rewritten by key (where a generic rule would be wrong). */
+const KEYS = {
+  "DND5E.SPELLCASTING.METHODS.Pact.abbr": "Slots",
+  "DND5E.ITEM.Property.Magical": "Enhanced",
+  "DND5E.ACTIVITY.FIELDS.visibility.requireMagic.label": "Require Powers",
+  "DND5E.ACTIVITY.FIELDS.visibility.requireMagic.hint": "Activity will not be usable if powers aren't available.",
+  "DND5E.CostGP": "Cost (Credits)",
+  "DND5E.StartingEquipment.Wealth.Hint": "Formula in credits that can be used in place of starting equipment."
+};
 
 /** Recursively rewrite string values; returns only changed entries. */
 function rewrite(obj) {
@@ -44,8 +57,24 @@ function merge(a, b) {
   return a;
 }
 
-const overrides = rewrite(en);
-const result = merge(overrides, me5e);
+/** Turn dotted keys ("DND5E.SpellDC") into nested objects, so a later nested block can't replace them. */
+function expand(obj) {
+  const out = {};
+  for ( const [k, v] of Object.entries(obj) ) {
+    const value = (v && typeof v === "object" && !Array.isArray(v)) ? expand(v) : v;
+    const parts = k.split(".");
+    let target = out;
+    for ( const part of parts.slice(0, -1) ) target = (target[part] && typeof target[part] === "object") ? target[part] : (target[part] = {});
+    const last = parts.at(-1);
+    if ( value && typeof value === "object" && target[last] && typeof target[last] === "object" ) merge(target[last], value);
+    else target[last] = value;
+  }
+  return out;
+}
+
+const overrides = expand(rewrite(en));
+for ( const [k, v] of Object.entries(KEYS) ) merge(overrides, expand({ [k]: v }));
+const result = merge(overrides, expand(me5e));
 fs.writeFileSync(path.join(ROOT, "lang/en-me5e.json"), `${JSON.stringify(result, null, 2)}\n`);
 const n = JSON.stringify(overrides).match(/":"/g)?.length ?? 0;
 console.log(`lang: ${n} terminology overrides + ME5e strings → lang/en-me5e.json`);

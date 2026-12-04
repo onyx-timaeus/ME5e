@@ -22,14 +22,14 @@ function actorSchema() {
   const int = (initial=0, extra={}) => new NumberField({ required: true, nullable: false, integer: true, min: 0, initial, ...extra });
   return new SchemaField({
     shields: new SchemaField({
-      value: int(0),
+      value: int(0, { label: "ME5E.Defense.Shields" }),
       max: new NumberField({ integer: true, min: 0, nullable: true, initial: null }),
       regen: new NumberField({ integer: true, min: 0, nullable: true, initial: null }),
       bonus: new NumberField({ integer: true, nullable: false, initial: 0 }),
       regenBonus: new NumberField({ integer: true, nullable: false, initial: 0 })
     }),
     barrier: new SchemaField({
-      value: int(0),
+      value: int(0, { label: "ME5E.Barrier.Ticks" }),
       // Per tick: `dice` × `die` + `bonus`. Class features change these with Active Effects
       // (Heavy Barrier dice = 2, Ultimate Barrier dice = 3, Improved Barrier die = d10 / d12).
       die: new StringField({ required: true, initial: "d8" }),
@@ -44,11 +44,11 @@ function actorSchema() {
       ticksMax: new NumberField({ integer: true, min: 0, nullable: true, initial: null }),
       charges: new SchemaField({
         max: new NumberField({ integer: true, min: 0, nullable: true, initial: null }),
-        spent: int(0)
+        spent: int(0, { label: "ME5E.Barrier.Charges" })
       })
     }),
     techArmor: new SchemaField({
-      value: int(0),
+      value: int(0, { label: "ME5E.Defense.TechArmor" }),
       max: int(0)
     }),
     // Power bonuses from gear, armor and mods (dnd5e has no power damage bonus for save / damage powers).

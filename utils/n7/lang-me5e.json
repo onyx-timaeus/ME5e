@@ -9,7 +9,7 @@
   },
   "DND5E": {
     "SpellLevelTech": "{level} ({n} available)",
-    "SpellLevelPact": "Sentinel Slot [Level {level}] ({n} Slots)",
+    "SpellLevelPact": "Power Slot [Level {level}] ({n} Slots)",
     "SpellCastNoSlots": "You have no {level} available to cast {name}",
     "CurrencyCR": "Credits",
     "CurrencyAbbrCR": "cr"
