@@ -141,11 +141,11 @@ system:
       _id: r3bRwUTIetac450x
       type: save
       name: Burst Fire
-      img: ''
       sort: 1
+      img: ''
       activation:
         type: action
-        value: null
+        value: 1
         condition: ''
         override: false
       consumption:
@@ -175,9 +175,15 @@ system:
           size: '4'
           units: m
           contiguous: false
+          count: ''
+          stationary: false
+          width: ''
+          height: ''
         affects:
           type: creature
+          count: ''
           choice: false
+          special: ''
       uses:
         spent: 0
         recovery: []
@@ -186,7 +192,6 @@ system:
         level:
           min: null
           max: null
-      flags: {}
       damage:
         onSave: none
         parts:
@@ -200,12 +205,17 @@ system:
               formula: ''
             scaling:
               mode: ''
+              number: null
+              formula: ''
       save:
         ability:
           - dex
         dc:
           calculation: ''
-          formula: 8 + @abilities.dex.mod + @prof
+          formula: 8 + @abilities.dex.mod
+      flags:
+        me5e:
+          burstFire: true
 effects: []
 folder: null
 sort: 0
@@ -215,6 +225,7 @@ flags:
   me5e:
     n7: sweeper
     heat: 6
+    burstHeat: 2
     slots: 2
     modSlots: 0
     manufacturer: remnant

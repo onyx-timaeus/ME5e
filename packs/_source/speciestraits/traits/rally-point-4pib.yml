@@ -27,7 +27,47 @@ system:
   activities: {}
   advancement: []
   properties: []
-effects: []
+effects:
+  - _id: 1tdqrUZsdrsSaHs6
+    name: Rally Point
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.me5e.burst.dc
+        mode: 2
+        value: + @prof
+      - key: system.attributes.movement.walk
+        mode: 5
+        value: '0'
+    statuses: []
+    transfer: true
+    disabled: true
+    description: |-
+      <p>At the start of your turn, you may reduce your speed to 0 to increase the DC of
+      the next Burst Fire action you take this turn by your proficiency bonus.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags:
+      me5e:
+        burstOnce: true
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!4PIbGhFe5yLl6p4U.1tdqrUZsdrsSaHs6'
 folder: null
 sort: 0
 ownership:

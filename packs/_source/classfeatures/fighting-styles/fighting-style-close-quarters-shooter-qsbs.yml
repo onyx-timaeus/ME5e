@@ -1,0 +1,51 @@
+_id: QsbSQY79R37a3rri
+name: 'Fighting Style: Close-Quarters Shooter'
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>When making a ranged attack while you are within 2 meters of a hostile
+
+      creature, you do not have disadvantage on the attack roll. Your ranged attacks ignore half-cover against targets
+      within 12 meters of you.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-style-close-quarters-shooter
+  requirements: Experiment, Explorer, Sentinel, Soldier, Vanguard
+  type:
+    value: class
+    subtype: fightingStyle
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-style-option-close-quarters-shooter
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!QsbSQY79R37a3rri'

@@ -131,6 +131,85 @@ system:
           bonus: ''
         includeBase: true
         parts: []
+    mdCT1Nw7KTlaoynh:
+      _id: mdCT1Nw7KTlaoynh
+      type: save
+      name: Burst Fire
+      sort: 1
+      img: ''
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '3'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: true
+        template:
+          type: cube
+          size: '4'
+          units: m
+          contiguous: false
+          count: ''
+          stationary: false
+          width: ''
+          height: ''
+        affects:
+          type: creature
+          count: ''
+          choice: false
+          special: ''
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      damage:
+        onSave: none
+        parts:
+          - number: 2
+            denomination: 8
+            bonus: ''
+            types:
+              - piercing
+            custom:
+              enabled: false
+              formula: ''
+            scaling:
+              mode: ''
+              number: null
+              formula: ''
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: ''
+          formula: 8 + @abilities.dex.mod
+      flags:
+        me5e:
+          burstFire: true
     u43pk4ZtAWRNnWVI:
       _id: u43pk4ZtAWRNnWVI
       type: utility

@@ -18,8 +18,9 @@ import { hideDuplicateSetBonuses, registerSetBonuses } from "./armor.mjs";
 import { activateModTab } from "./mod-editor.mjs";
 import { activateAdvancementTab, chooseAdvancement, decoratePowerRows, registerAdvancementOverlay, registerAdvancementTooltip, syncAdvancementEffects } from "./advancements.mjs";
 import { decoratePowerCounts, powerBudget } from "./power-counts.mjs";
+import * as burst from "./burst-fire.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
-import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateAdvancementChanges, migrateRarity, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
+import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateAdvancementChanges, migrateRarity, migrateBurstFire, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
 export { ME5E, defenses, heat, mods, primers };
 
@@ -74,7 +75,9 @@ Hooks.on("dnd5e.preRollAttackV2", config => mods.onPreRollAttack(config));
 Hooks.on("dnd5e.preRollDamageV2", (config, dialog, message) => mods.onPreRollDamage(config, dialog, message));
 Hooks.on("applyActiveEffect", (doc, change) => mods.onApplyActiveEffect(doc, change));
 Hooks.on("dnd5e.renderChatMessage", (message, html) => mods.onRenderChatMessage(message, html));
+Hooks.on("dnd5e.preUseActivity", activity => burst.onPreUseActivity(activity));
 Hooks.on("dnd5e.postUseActivity", activity => {
+  burst.onPostUseActivity(activity);
   defenses.onPostUseActivity(activity);
   heat.onPostUseActivity(activity);
 });
@@ -89,6 +92,7 @@ Hooks.once("i18nInit", () => {
   registerSetBonuses();
   registerAdvancementOverlay();
   registerAdvancementTooltip();
+  burst.registerBurstFire();
 });
 Hooks.once("setup", () => {
   defenses.wrapApplyDamage(CONFIG.Actor.documentClass);
@@ -208,7 +212,8 @@ Hooks.once("ready", async () => {
   await migratePowerAdvancements();
   await migrateRarity();
   await migrateAdvancementChanges();
+  await migrateBurstFire();
   game.me5e = Object.assign(game.dnd5e, {
-    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, migrateMechanics: migrateItemMechanics, migrateIcons, chooseAdvancement, syncAdvancementEffects, powerBudget, mods, importN7: importN7Character, ...primers.api }
+    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, migrateMechanics: migrateItemMechanics, migrateIcons, chooseAdvancement, syncAdvancementEffects, powerBudget, burst, mods, importN7: importN7Character, ...primers.api }
   });
 });

@@ -16,6 +16,7 @@ import {
   WEAPON_PROF, WEAPON_PROPERTY, WEAPON_TYPE, cleanHTML, effect, id, item, kilograms, link, load, metres,
   resetPack, slug, source, stats, text, uuid, write
 } from "./lib.mjs";
+import { BURST_TYPES, burstActivityData } from "../../module/me5e/burst-fire.mjs";
 
 const PACKS = ["classes", "subclasses", "classfeatures", "species", "speciestraits", "powers", "feats",
   "backgrounds", "weapons", "armor", "gear", "mods", "rules"];
@@ -242,6 +243,49 @@ function convertFeature(f) {
   return emit("classfeatures", doc, subclass ? `${f.klass}/${f.subclass}` : f.klass);
 }
 
+/**
+ * Fighting styles (and Path of War's improved styles) as one feat per option, so the chosen style can be added to a
+ * character with its effect. n7 lists all options inside the class feature's text.
+ */
+const FIGHTING_STYLE_CHANGES = {
+  "assault": [{ key: "system.me5e.burst.dc", mode: 2, value: "+ 2" }],
+  "improved-assault": [{ key: "system.me5e.burst.perTarget", mode: 2, value: "1" }],
+  "brawler": [{ key: "system.bonuses.mwak.damage", mode: 2, value: "+ @prof" }],
+  "defense": [{ key: "system.attributes.ac.bonus", mode: 2, value: "+ 1" }],
+  "improved-defense": [{ key: "system.attributes.ac.bonus", mode: 2, value: "+ 1" }]
+};
+function convertFightingStyles() {
+  const seen = new Map();
+  for ( const f of DATA.features ) {
+    if ( !f.id.startsWith("fighting-style") && (f.id !== "improved-style") ) continue;
+    const improved = f.id === "improved-style";
+    for ( const m of String(f.html).matchAll(/<p><strong>(.*?)<\/strong>\s*:?\s*([\s\S]*?)<\/p>/g) ) {
+      const name = m[1].trim().replace(/[.:]$/, "");
+      const key = slug(name).replace(/^the-/, "");
+      const entry = seen.get(key) ?? { name, html: `<p>${m[2].trim()}</p>`, improved, sources: [] };
+      entry.sources.push(f.subclass ? `${capital(f.klass)} (${f.subclass})` : capital(f.klass));
+      seen.set(key, entry);
+    }
+  }
+  for ( const [key, s] of seen ) {
+    const _id = id("fightingstyle", key);
+    const label = `${s.improved ? "Improved Style" : "Fighting Style"}: ${s.name.replace(/^Improved /, "")}`;
+    const changes = FIGHTING_STYLE_CHANGES[key] ?? [];
+    const doc = item({
+      _id, name: label, type: "feat", img: IMG.feature,
+      effects: changes.length ? [effect(_id, "style", { name: label, img: IMG.feature, changes, transfer: true })] : [],
+      flags: { me5e: { n7: `fighting-style-option-${key}` } },
+      system: {
+        description: { value: cleanHTML(s.html), chat: "" }, source: source(), identifier: `fighting-style-${key}`,
+        requirements: s.sources.join(", "),
+        type: { value: "class", subtype: "fightingStyle" }, uses: { max: "", spent: 0, recovery: [] }, activities: {},
+        properties: [], advancement: [], prerequisites: { level: null, items: [], repeatable: false }
+      }
+    });
+    emit("classfeatures", doc, "fighting-styles");
+  }
+}
+
 /* -------------------------------------------- */
 /*  Trait / mechanic effects                    */
 /* -------------------------------------------- */
@@ -435,7 +479,12 @@ const SELF_BUFFS = {
     { key: "system.attributes.ac.bonus", mode: 2, value: "+2" },
     { key: "system.abilities.dex.save.roll.mode", mode: 2, value: "-1" }
   ] },
-  "fly": { changes: [{ key: "system.attributes.movement.fly", mode: 4, value: () => String(metres(60)) }] }
+  "fly": { changes: [{ key: "system.attributes.movement.fly", mode: 4, value: () => String(metres(60)) }] },
+  // Until the end of your turn: a held ranged weapon gains Burst Fire, Burst Fire costs 1 heat less.
+  "turbocharge": { duration: { turns: 1 }, changes: [
+    { key: "system.me5e.burst.granted", mode: 5, value: "true" },
+    { key: "system.me5e.burst.heat", mode: 2, value: "- 1" }
+  ] }
 };
 
 function convertPower(p) {
@@ -490,6 +539,7 @@ function convertPower(p) {
     const changes = buff.changes.map(c => ({ ...c, value: typeof c.value === "function" ? c.value(base, p) : c.value }));
     const e = effect(_id, "self-buff", { name: p.name, changes, transfer: false, img: IMG[p.type] ?? IMG.biotic,
       duration: buff.duration ?? {}, description: buff.description ?? "" });
+    if ( buff.duration ) Object.assign(e.duration, buff.duration);
     effects.push(e);
     effectRefs.push({ _id: e._id });
   }
@@ -641,16 +691,11 @@ function convertWeapon(w) {
     }
   });
   if ( attack ) activities[attack._id] = attack;
-  if ( props.has("burstFire") && heat ) {
-    const burst = activity("save", `${w.id}-burst`, {
-      name: "Burst Fire", activation: "action", sort: 1, spellSlot: false,
-      consume: [{ type: "itemUses", target: "", value: "3", scaling: {} }],
-      extra: {
-        damage: { onSave: "none", parts: [{ number: w.damage?.dieCount ?? 1, denomination: w.damage?.dieType ?? 6, bonus: "", types: [DAMAGE_TYPE(w.damage?.type ?? "piercing")], custom: { enabled: false, formula: "" }, scaling: { mode: "" } }] },
-        save: { ability: ["dex"], dc: { calculation: "", formula: "8 + @abilities.dex.mod + @prof" } },
-        target: { prompt: true, override: true, template: { type: "cube", size: "4", units: "m", contiguous: false }, affects: { type: "creature", choice: false } }
-      }
-    });
+  // Burst Fire: every gun gets the activity; it is only offered while the weapon has the property
+  // (own, Burst Fire System mod, Turbocharge). Damage, DC and heat are filled in live (burst-fire.mjs).
+  if ( attack && ranged && BURST_TYPES.has(type) ) {
+    const burst = burstActivityData(id("activity", `${w.id}-burst`, "save").slice(0, 16));
+    burst.damage.parts[0] = { ...burst.damage.parts[0], number: w.damage?.dieCount ?? 1, denomination: w.damage?.dieType ?? 6, types: [DAMAGE_TYPE(w.damage?.type ?? "piercing")] };
     activities[burst._id] = burst;
   }
   if ( heat && !props.has("vented") ) {
@@ -663,7 +708,7 @@ function convertWeapon(w) {
 
   const doc = item({
     _id, name: w.name, type: "weapon", img: IMG.weaponType[w.type] ?? (ranged ? IMG.weapon : IMG.melee),
-    flags: { me5e: { n7: w.id, heat, slots: w.slots ?? null, modSlots: props.has("spc") ? 0 : Number(w.slots ?? 0), manufacturer: w.manufacturer ?? null } },
+    flags: { me5e: { n7: w.id, heat, ...(/burst fire attack, spin down the die by 2/i.test(text(html)) ? { burstHeat: 2 } : {}), slots: w.slots ?? null, modSlots: props.has("spc") ? 0 : Number(w.slots ?? 0), manufacturer: w.manufacturer ?? null } },
     system: {
       description: { value: html, chat: "" },
       source: source(), identifier: w.id,
@@ -1119,12 +1164,26 @@ function asiAdvancement(key, mechanics=[]) {
 }
 
 /** Convert a species trait (shared across species). */
+/**
+ * Trait effects that n7 has as text only.
+ * Rally Point: reduce your speed to 0 at the start of your turn, the next Burst Fire this turn gets + proficiency
+ * bonus to its DC. A disabled effect: switch it on in the Effects tab, it switches off after the Burst Fire.
+ */
+function traitExtraEffects(itemId, t) {
+  if ( t.id !== "rally-point" ) return [];
+  const e = effect(itemId, "rally-point", { name: t.name, img: IMG.trait, transfer: true,
+    changes: [{ key: "system.me5e.burst.dc", mode: 2, value: "+ @prof" }, { key: "system.attributes.movement.walk", mode: 5, value: "0" }] });
+  e.disabled = true;
+  e.flags = { me5e: { burstOnce: true } };
+  return [e];
+}
+
 function convertTrait(t) {
   const _id = id("speciestrait", t.id);
   traitIds[t.id] = { _id, name: t.name };
   const advancement = [...proficiencyAdvancements(t.id, t.mechanics), ...asiAdvancement(t.id, t.mechanics)];
   const doc = item({
-    _id, name: t.name, type: "feat", img: IMG.trait, effects: traitEffects(_id, t.name, t.mechanics),
+    _id, name: t.name, type: "feat", img: IMG.trait, effects: [...traitEffects(_id, t.name, t.mechanics), ...traitExtraEffects(_id, t)],
     flags: { me5e: { n7: t.id, species: t.species ?? [], ...acFlags(t.mechanics, t.html) } },
     system: {
       description: { value: cleanHTML(t.html), chat: "" }, source: source(), identifier: t.id,
@@ -1515,6 +1574,7 @@ PACKS.forEach(resetPack);
 
 // Order matters: features & items first so classes / species can link to them.
 DATA.features.forEach(convertFeature);
+convertFightingStyles();
 DATA.powers.forEach(convertPower);
 DATA.weapons.forEach(convertWeapon);
 DATA.armor.forEach(convertArmor);

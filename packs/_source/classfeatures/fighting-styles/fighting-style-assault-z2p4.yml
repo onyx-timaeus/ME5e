@@ -1,0 +1,80 @@
+_id: Z2P4VUuppHrz5JLJ
+name: 'Fighting Style: Assault'
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: <p>When you make a Burst Fire attack, increase the DC by 2.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-style-assault
+  requirements: Experiment, Explorer, Sentinel, Soldier, Vanguard
+  type:
+    value: class
+    subtype: fightingStyle
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects:
+  - _id: Jv4UTiH4hO6eYe7b
+    name: 'Fighting Style: Assault'
+    img: icons/sundries/documents/document-sealed-signatures-red.webp
+    changes:
+      - key: system.me5e.burst.dc
+        mode: 2
+        value: + 2
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>When you make a Burst Fire attack, increase the DC by 2.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!Z2P4VUuppHrz5JLJ.Jv4UTiH4hO6eYe7b'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-style-option-assault
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!Z2P4VUuppHrz5JLJ'

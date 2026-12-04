@@ -556,6 +556,11 @@
       "None": "Select at least one hit die.",
       "Flavor": "Hit Dice ({count}): +{total} HP"
     },
+    "Burst": {
+      "Bonus": "bonus",
+      "NotAvailable": "{name} has no Burst Fire right now (the property is missing, e.g. removed by a mod).",
+      "Tooltip": "Burst Fire DC {dc} = {parts}; uses {heat} heat"
+    },
     "Heat": {
       "AlreadyCool": "{name} has no heat to vent.",
       "NoClips": "{name} has no thermal clips.",
@@ -720,6 +725,7 @@
       "Raised": "Raises a barrier: {ticks} tick(s). Charges left: {charges}/{max}."
     },
     "Migration": {
+      "Burst": "ME5e: Burst Fire updated on {count} weapons and features.",
       "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",
       "Mods": "ME5e: {count} mod(s) converted to slot mods — install them via the item's Mods section.",
       "Mechanics": "ME5e: updated gear and armor effects on {count} owned item(s).",

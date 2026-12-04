@@ -135,11 +135,11 @@ system:
       _id: 6KwrTPvvY1EjZFAD
       type: save
       name: Burst Fire
-      img: ''
       sort: 1
+      img: ''
       activation:
         type: action
-        value: null
+        value: 1
         condition: ''
         override: false
       consumption:
@@ -169,9 +169,15 @@ system:
           size: '4'
           units: m
           contiguous: false
+          count: ''
+          stationary: false
+          width: ''
+          height: ''
         affects:
           type: creature
+          count: ''
           choice: false
+          special: ''
       uses:
         spent: 0
         recovery: []
@@ -180,7 +186,6 @@ system:
         level:
           min: null
           max: null
-      flags: {}
       damage:
         onSave: none
         parts:
@@ -194,12 +199,17 @@ system:
               formula: ''
             scaling:
               mode: ''
+              number: null
+              formula: ''
       save:
         ability:
           - dex
         dc:
           calculation: ''
-          formula: 8 + @abilities.dex.mod + @prof
+          formula: 8 + @abilities.dex.mod
+      flags:
+        me5e:
+          burstFire: true
     1RkLf85e7z67Gbhl:
       _id: 1RkLf85e7z67Gbhl
       type: utility

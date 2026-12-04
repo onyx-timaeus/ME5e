@@ -1,0 +1,53 @@
+_id: qm15HjW6H51sfJP7
+name: 'Fighting Style: Protection'
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>When a creature you can see attacks a target other than you that is within 2 meters
+
+      of you, you can use your reaction and expend one barrier tick to impose disadvantage on the attack roll. If the
+      attack
+
+      hits, the damage is reduced by your barrier tick roll.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-style-protection
+  requirements: Explorer, Sentinel, Soldier, Vanguard
+  type:
+    value: class
+    subtype: fightingStyle
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-style-option-protection
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!qm15HjW6H51sfJP7'

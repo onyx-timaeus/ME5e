@@ -77,6 +77,8 @@ section("Every class & subclass feature is granted by advancement at its level",
     }
   }
   for ( const f of docs.classfeatures ) {
+    // Fighting style options are picked by the player (the class grants the "Fighting Style" feature itself).
+    if ( f.flags.me5e.n7?.startsWith("fighting-style-option-") ) continue;
     const g = granted.get(`Compendium.me5e.classfeatures.Item.${f._id}`);
     const src = load("class-features").find(x => x.id === f.flags.me5e.n7);
     check(!!g, `feature '${f.flags.me5e.n7}' is not granted by any class/subclass`);

@@ -28,7 +28,8 @@ const PACKS = ["classes", "subclasses", "classfeatures", "species", "speciestrai
   "weapons", "armor", "gear", "mods"];
 const FIGHTING_STYLE_EFFECTS = {
   brawler: [{ key: "system.bonuses.mwak.damage", mode: 2, value: "+ @prof" }],
-  defense: [{ key: "system.attributes.ac.bonus", mode: 2, value: "+1" }]
+  defense: [{ key: "system.attributes.ac.bonus", mode: 2, value: "+1" }],
+  assault: [{ key: "system.me5e.burst.dc", mode: 2, value: "+ 2" }]
 };
 
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -325,6 +326,13 @@ export async function importN7Character(json, { name }={}) {
   for ( const v of selected(json, p => p.endsWith("/fighting-styles")) ) {
     const key = String(v.value).replace(/^FS_/, "");
     const label = key.split("-").map(s => s.capitalize()).join(" ");
+    // The compendium has one feat per style with its effect (Assault: Burst Fire DC + 2 …).
+    const styleUuid = index.get(`classfeatures:fighting-style-option-${key.replace(/^the-/, "")}`);
+    const style = styleUuid ? await itemData(styleUuid) : null;
+    if ( style ) {
+      await actor.createEmbeddedDocuments("Item", [style]);
+      continue;
+    }
     const changes = FIGHTING_STYLE_EFFECTS[key] ?? [];
     await actor.createEmbeddedDocuments("Item", [{
       name: `Fighting Style: ${label}`, type: "feat", img: "icons/skills/melee/hand-grip-sword-orange.webp",

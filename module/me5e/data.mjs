@@ -56,6 +56,15 @@ function actorSchema() {
     powers: new SchemaField({
       damage: new StringField({ required: true, blank: true, initial: "" }),
       reroll: new SchemaField({ biotic: int(0), tech: int(0), combat: int(0) })
+    }),
+    // Burst Fire (burst-fire.mjs), set by Active Effects: dc = DC bonus formula (Assault "+ 2", Rally Point
+    // "+ @prof"), heat = heat cost change (Turbocharge "- 1"), perTarget = DC per targeted creature (Improved
+    // Assault), granted = every gun can Burst Fire (Turbocharge).
+    burst: new SchemaField({
+      dc: new StringField({ required: true, blank: true, initial: "" }),
+      heat: new StringField({ required: true, blank: true, initial: "" }),
+      perTarget: int(0),
+      granted: new BooleanField({ required: true, initial: false })
     })
   });
 }

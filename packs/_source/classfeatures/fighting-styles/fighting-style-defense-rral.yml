@@ -1,0 +1,80 @@
+_id: rRAL63QH4jpTzLE5
+name: 'Fighting Style: Defense'
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: <p>+1 AC.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-style-defense
+  requirements: Experiment, Explorer, Sentinel, Soldier, Vanguard
+  type:
+    value: class
+    subtype: fightingStyle
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects:
+  - _id: pwWJjCssuMLI2Lx6
+    name: 'Fighting Style: Defense'
+    img: icons/sundries/documents/document-sealed-signatures-red.webp
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: + 1
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p>+1 AC.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!rRAL63QH4jpTzLE5.pwWJjCssuMLI2Lx6'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-style-option-defense
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!rRAL63QH4jpTzLE5'

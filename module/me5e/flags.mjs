@@ -412,3 +412,72 @@ export async function migrateAdvancementChanges() {
     console.error("ME5e | advancement changes migration failed", err);
   }
 }
+
+/**
+ * Once (v0.9.5): Burst Fire for owned weapons and the features that change it.
+ *  - every gun gets the flagged Burst Fire activity (existing ones are flagged and get live DC / damage / heat)
+ *  - Turbocharge, Rally Point and fighting-style feats get their effects from the compendium
+ */
+export async function migrateBurstFire() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "burstFireMigration") ) return;
+  try {
+    const { BURST_TYPES, burstActivityData } = await import("./burst-fire.mjs");
+    const sources = new Map();
+    for ( const name of ["powers", "speciestraits", "classfeatures", "weapons"] ) {
+      for ( const d of await game.packs.get(`me5e.${name}`)?.getDocuments() ?? [] ) {
+        if ( d.flags?.me5e?.n7 ) sources.set(d.flags.me5e.n7, d);
+        if ( d.system?.type?.subtype === "fightingStyle" ) sources.set(`name:${d.name}`, d);
+      }
+    }
+    const EFFECT_SOURCES = new Set(["turbocharge", "rally-point"]);
+    let count = 0;
+    const fixWeapon = async item => {
+      if ( (item.type !== "weapon") || !BURST_TYPES.has(item.system.type?.value) ) return;
+      if ( !item.system.activities?.some(a => a.type === "attack") ) return;
+      const updates = {};
+      const existing = item.system.activities.find(a => (a.type === "save") && (a.flags?.me5e?.burstFire || (a.name === "Burst Fire")));
+      if ( existing ) {
+        if ( existing.flags?.me5e?.burstFire ) return;
+        updates[`system.activities.${existing.id}.flags.me5e.burstFire`] = true;
+        updates[`system.activities.${existing.id}.save.dc.formula`] = "8 + @abilities.dex.mod";
+      } else {
+        const data = burstActivityData(foundry.utils.randomID());
+        const base = item.system._source?.damage?.base ?? {};
+        data.damage.parts[0] = { ...data.damage.parts[0], number: base.number ?? 1, denomination: base.denomination ?? 8, types: base.types ?? ["piercing"] };
+        updates[`system.activities.${data._id}`] = data;
+      }
+      const src = sources.get(item.flags?.me5e?.n7);
+      if ( src?.flags?.me5e?.burstHeat ) updates["flags.me5e.burstHeat"] = src.flags.me5e.burstHeat;
+      await item.update(updates, { render: false });
+      count++;
+    };
+    const fixEffects = async item => {
+      const key = item.flags?.me5e?.n7;
+      const src = EFFECT_SOURCES.has(key) ? sources.get(key)
+        : (item.system?.type?.subtype === "fightingStyle") && !item.effects.size ? sources.get(`name:${item.name}`) : null;
+      if ( !src?.effects.size ) return;
+      const have = new Set(item.effects.map(e => e.name));
+      const create = src.effects.filter(e => !have.has(e.name)).map(e => e.toObject());
+      if ( !create.length ) return;
+      await item.createEmbeddedDocuments("ActiveEffect", create, { keepId: true, render: false });
+      // Powers apply their self-buff from the chat card: link it to the main activity.
+      const main = item.system.activities?.contents?.[0];
+      if ( (item.type === "spell") && main ) {
+        const links = [...(main._source?.effects ?? []), ...create.filter(e => !e.transfer).map(e => ({ _id: e._id }))];
+        await item.update({ [`system.activities.${main.id}.effects`]: links }, { render: false });
+      }
+      count++;
+    };
+    for ( const actor of game.actors ) {
+      for ( const item of actor.items ) {
+        await fixWeapon(item);
+        await fixEffects(item);
+      }
+    }
+    for ( const item of game.items ) await fixWeapon(item);
+    await game.settings.set("me5e", "burstFireMigration", true);
+    if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.Burst", { count }));
+  } catch(err) {
+    console.error("ME5e | burst fire migration failed", err);
+  }
+}

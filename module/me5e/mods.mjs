@@ -498,7 +498,8 @@ export function onPreRollDamage(config, dialog, message) {
     applyAdvancementDamage(item, activity, rolls, message);
     applyPowerBonuses(item, rolls);
   }
-  const isWeaponAttack = (item.type === "weapon") && (activity.type === "attack");
+  // Burst Fire deals the weapon's normal damage, so damage mods apply to it as well.
+  const isWeaponAttack = (item.type === "weapon") && ((activity.type === "attack") || !!activity.flags?.me5e?.burstFire);
   if ( isWeaponAttack ) {
     for ( const { record, mechanic: m, toggle } of rollMechanics(item) ) {
       if ( toggle && (m.type === "attack-augment") && (m.bonus?.type === "flat") && m.augmentTypes?.includes("damage") ) {

@@ -1,0 +1,84 @@
+_id: wk29qQsHV8Fp3EWp
+name: 'Improved Style: Assault'
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>When you make a Burst Fire attack, the DC of the saving throw increases by an additional +1 per creature in the
+      area of effect.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-style-improved-assault
+  requirements: Explorer (path-of-war)
+  type:
+    value: class
+    subtype: fightingStyle
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects:
+  - _id: SgxvesUUoAHLOfmM
+    name: 'Improved Style: Assault'
+    img: icons/sundries/documents/document-sealed-signatures-red.webp
+    changes:
+      - key: system.me5e.burst.perTarget
+        mode: 2
+        value: '1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>When you make a Burst Fire attack, the DC of the saving throw increases by an additional +1 per creature in the
+      area of effect.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!wk29qQsHV8Fp3EWp.SgxvesUUoAHLOfmM'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-style-option-improved-assault
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!wk29qQsHV8Fp3EWp'

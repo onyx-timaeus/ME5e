@@ -92,7 +92,8 @@ system:
         units: inst
         concentration: false
         override: false
-      effects: []
+      effects:
+        - _id: s7NFo8g1WfLaWZtJ
       range:
         override: false
       target:
@@ -112,7 +113,55 @@ system:
           min: null
           max: null
       flags: {}
-effects: []
+effects:
+  - _id: s7NFo8g1WfLaWZtJ
+    name: Turbocharge
+    img: systems/me5e/icons/me5e/power-combat.svg
+    changes:
+      - key: system.me5e.burst.granted
+        mode: 5
+        value: 'true'
+      - key: system.me5e.burst.heat
+        mode: 2
+        value: '- 1'
+    statuses: []
+    transfer: false
+    disabled: false
+    description: >-
+      <p>Activate a subroutine that temporarily vents weapon heat through your armor to improve thermal clip efficiency
+      and
+
+      weapon damage. Until the end of your turn, a ranged weapon you're holding gains Burst Fire, the heat cost for
+      making
+
+      a Burst Fire attack is reduced by 1 heat, and you may make a Burst Fire attack as an Attack action.</p>
+
+      <p>You must finish a short or long rest before using Turbocharge again.</p><h3>Advanced Options</h3><p><em>When
+      you learn this power you may instead learn one advanced version.</em></p><ul><li><strong>Improved Damage.</strong>
+      +2 damage with the turbocharged weapon</li><li><strong>Improved Accuracy.</strong> The DC of the Dexterity saving
+      throw is increased to 18</li></ul>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: 1
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!UxWUvrnseeW92ib2.s7NFo8g1WfLaWZtJ'
 folder: null
 sort: 0
 ownership:

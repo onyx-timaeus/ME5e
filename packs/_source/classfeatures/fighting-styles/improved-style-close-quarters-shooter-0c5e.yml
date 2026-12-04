@@ -1,0 +1,49 @@
+_id: 0C5ExVneBFi7g4Fh
+name: 'Improved Style: Close Quarters Shooter'
+type: feat
+img: icons/sundries/documents/document-sealed-signatures-red.webp
+system:
+  description:
+    value: >-
+      <p>When making a ranged attack while you are within 2m of a hostile creature, you now gain advantage on the attack
+      roll against it. Your ranged attacks now igore full cover against targets within 10m of you.</p>
+    chat: ''
+  source:
+    book: ME5e PM
+    page: ''
+    custom: ''
+    license: OGL 1.0a
+    rules: '2014'
+    revision: 1
+  identifier: fighting-style-improved-close-quarters-shooter
+  requirements: Explorer (path-of-war)
+  type:
+    value: class
+    subtype: fightingStyle
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  activities: {}
+  properties: []
+  advancement: []
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  me5e:
+    n7: fighting-style-option-improved-close-quarters-shooter
+_stats:
+  coreVersion: '13.351'
+  systemId: me5e
+  systemVersion: 5.3.3
+  createdTime: 1795651200000
+  modifiedTime: 1795651200000
+  lastModifiedBy: me5ebuilder00000
+_key: '!items!0C5ExVneBFi7g4Fh'
