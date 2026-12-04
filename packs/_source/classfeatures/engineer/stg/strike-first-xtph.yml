@@ -34,7 +34,45 @@ system:
     level: 2
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: rrSG85STcXdtthYv
+    name: Strike First
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.init.bonus
+        mode: 2
+        value: + @abilities.int.mod
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>At 2nd level, you gain a bonus to your initiative rolls equal to your Intelligence modifier. During your first
+      turn,
+
+      your attack rolls for powers have advantage. This applies to any surprise round you participate in as well as your
+      first round of each combat.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!XTphWok9k8dMFMlx.rrSG85STcXdtthYv'
 folder: null
 sort: 0
 ownership:

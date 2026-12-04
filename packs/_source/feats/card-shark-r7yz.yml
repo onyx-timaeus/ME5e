@@ -81,6 +81,13 @@ ownership:
 flags:
   me5e:
     n7: card-shark
+    situational:
+      - key: skills.dec
+        mode: 1
+        note: to bluff opponents in games of chance
+      - key: skills.per
+        mode: 1
+        note: to convince others to join you for a game of chance
 _stats:
   coreVersion: '13.351'
   systemId: me5e

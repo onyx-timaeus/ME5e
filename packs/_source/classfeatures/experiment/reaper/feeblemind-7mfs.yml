@@ -34,7 +34,45 @@ system:
     level: 14
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: UvNkX27he5X3N4lJ
+    name: Feeblemind
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.skills.itm.roll.mode
+        mode: 2
+        value: '1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: |-
+      <p>At 14th level, when you cause Psychic damage to a target, the target must roll a Charisma saving throw with a
+      DC of 8 or have their Intelligence, Wisdom and Charisma scores reduced by 1. This effect is cumulative,
+      up to your proficiency modifier, and lasts until the end of the encounter.</p>
+      <p>You roll all of your Intimidation checks with advantage.</p>
+      <p>You become Indoctrinated 4. You are not immune to this Indoctrination level's negative effect.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!7MFS7yYH62vMqkdT.UvNkX27he5X3N4lJ'
 folder: null
 sort: 0
 ownership:

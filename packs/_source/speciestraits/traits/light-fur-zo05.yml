@@ -33,6 +33,10 @@ ownership:
 flags:
   me5e:
     n7: 1w-frozen
+    situational:
+      - key: abilities.con.save
+        mode: 1
+        note: to resist exhaustion due to extreme cold
     species:
       - adaptation-frozen
 _stats:

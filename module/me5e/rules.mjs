@@ -54,6 +54,8 @@ export function registerArmorMovement(AttributesFields) {
     const armor = this.me5e?.armor;
     const str = this.abilities?.str?.value ?? 0;
     if ( !armor?.strength || (str >= armor.strength) ) return;
+    // Krogan, Yahg, Power Armor Training: "ignore the Strength requirement of armor".
+    if ( this.parent?.flags?.me5e?.ignoreArmorStrength ) return;
     let max = 0;
     for ( const type of Object.keys(CONFIG.DND5E.movementTypes) ) {
       const speed = this.attributes.movement[type];

@@ -41,6 +41,10 @@ ownership:
 flags:
   me5e:
     n7: silent-cloak
+    situational:
+      - key: skills.ste
+        mode: 1
+        note: while tactical cloak is active and you move no more that half your speed
 _stats:
   coreVersion: '13.351'
   systemId: me5e

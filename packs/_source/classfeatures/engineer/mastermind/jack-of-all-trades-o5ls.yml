@@ -31,7 +31,42 @@ system:
     level: 2
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: VForkLDG1eMoViJT
+    name: Jack of All Trades
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: flags.dnd5e.jackOfAllTrades
+        mode: 5
+        value: 'true'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: |-
+      <p>Starting at 2nd level, you can add half your proficiency bonus, rounded down, to any ability check you make
+      that doesn't already include your proficiency bonus.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!o5LsoYP5RnLgWtDm.VForkLDG1eMoViJT'
 folder: null
 sort: 0
 ownership:

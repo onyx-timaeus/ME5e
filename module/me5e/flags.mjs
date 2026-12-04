@@ -10,7 +10,8 @@
 /** Keys that belong to the ME5e layer itself and stay under `flags.me5e`. */
 export const OWN_KEYS = new Set([
   "n7", "manufacturer", "primes", "primers", "classes", "tags", "reload", "heat", "slots", "mod", "species",
-  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus", "modSlots", "installedMods", "installedMod", "setBonus", "n7Import", "n7Brew", "modSlotTypes", "weaponSlots"
+  "galaxy", "group", "type", "damagedThisRound", "detonation", "initiativeDisadvantage", "naturalArmor", "acBonus", "modSlots", "installedMods", "installedMod", "setBonus", "n7Import", "n7Brew", "modSlotTypes", "weaponSlots",
+  "situational", "ignoreArmorStrength", "burstFire", "burstHeat", "burstOnce", "doubleTap", "barrierRound", "techArmorRound"
 ]);
 
 /** Allow `getFlag("dnd5e", …)` / `setFlag("dnd5e", …)` alongside the system scope. */
@@ -505,5 +506,49 @@ export async function migrateDoubleTap() {
     if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.DoubleTap", { count }));
   } catch(err) {
     console.error("ME5e | double tap migration failed", err);
+  }
+}
+
+/**
+ * Once (v0.9.7): owned species, traits, class features and feats get the effects and situational notes the
+ * compendium has now (advantage, initiative, passive bonuses, proficiencies, Jack of All Trades, armor Strength).
+ * Effects that came from the compendium (same id) take the new changes; missing ones are created.
+ */
+export async function migrateTraitEffects() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "traitEffectsMigration") ) return;
+  try {
+    const sources = new Map();
+    for ( const name of ["species", "speciestraits", "classfeatures", "feats"] ) {
+      for ( const d of await game.packs.get(`me5e.${name}`)?.getDocuments() ?? [] ) {
+        const key = `${d.type}:${d.flags?.me5e?.n7}`;
+        if ( d.flags?.me5e?.n7 && !sources.has(key) ) sources.set(key, d);
+      }
+    }
+    let count = 0;
+    const fix = async item => {
+      const src = sources.get(`${item.type}:${item.flags?.me5e?.n7}`);
+      if ( !src ) return;
+      let changed = false;
+      const sit = src.flags.me5e.situational;
+      if ( sit?.length && !foundry.utils.objectsEqual(sit, item.flags.me5e.situational ?? []) ) {
+        await item.setFlag("me5e", "situational", sit);
+        changed = true;
+      }
+      const create = [];
+      for ( const e of src.effects ) {
+        const own = item.effects.get(e.id) ?? item.effects.find(x => x.name === e.name);
+        if ( !own ) { create.push(e.toObject()); continue; }
+        const a = JSON.stringify(own.changes.map(c => [c.key, c.mode, c.value]));
+        const b = JSON.stringify(e.changes.map(c => [c.key, c.mode, c.value]));
+        if ( a !== b ) { await own.update({ changes: e.toObject().changes }); changed = true; }
+      }
+      if ( create.length ) { await item.createEmbeddedDocuments("ActiveEffect", create, { keepId: true }); changed = true; }
+      if ( changed ) count++;
+    };
+    for ( const actor of game.actors ) for ( const item of actor.items ) await fix(item);
+    await game.settings.set("me5e", "traitEffectsMigration", true);
+    if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.TraitEffects", { count }));
+  } catch(err) {
+    console.error("ME5e | trait effect migration failed", err);
   }
 }

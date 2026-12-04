@@ -37,6 +37,13 @@ ownership:
 flags:
   me5e:
     n7: hulking-build
+    situational:
+      - key: skills.ath
+        mode: 1
+        note: to avoid/escape grapples if the grappler is your size or smaller
+      - key: skills.acr
+        mode: 1
+        note: to avoid/escape grapples if the grappler is your size or smaller
     species:
       - yahg
 _stats:

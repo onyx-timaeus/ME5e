@@ -36,7 +36,7 @@ effects:
     changes:
       - key: system.attributes.init.bonus
         mode: 2
-        value: '@prof'
+        value: + @prof
     statuses: []
     transfer: true
     disabled: false

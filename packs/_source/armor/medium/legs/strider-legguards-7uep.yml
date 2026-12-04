@@ -60,12 +60,12 @@ effects:
     name: Strider Legguards
     img: systems/me5e/icons/me5e/armor-legs.svg
     changes:
-      - key: system.attributes.movement.walk
-        mode: 2
-        value: '6'
       - key: system.skills.acr.roll.mode
         mode: 2
         value: '1'
+      - key: system.attributes.movement.walk
+        mode: 2
+        value: '6'
     statuses: []
     transfer: true
     disabled: false

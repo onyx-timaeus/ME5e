@@ -43,6 +43,12 @@ effects:
       - key: system.attributes.hp.bonuses.level
         mode: 2
         value: '1'
+      - key: system.traits.weaponProf.value
+        mode: 2
+        value: ar
+      - key: system.traits.armorProf.value
+        mode: 2
+        value: med
     statuses: []
     transfer: true
     disabled: false

@@ -77,7 +77,45 @@ system:
     level: 14
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: SZ0lt93XwFt1M7XX
+    name: VI Response
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.init.bonus
+        mode: 2
+        value: + @abilities.int.mod
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>At 14th level, the same VI that powers your drones helps with your combat analysis. While you are in your power
+      armor,
+
+      you add your Intelligence Modifier to your Initiative rolls, and you can reload your Integrated Weaponry as a
+      bonus action.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!YZzpYzKVSNinnQj5.SZ0lt93XwFt1M7XX'
 folder: null
 sort: 0
 ownership:

@@ -43,6 +43,10 @@ ownership:
 flags:
   me5e:
     n7: voice-of-royalty
+    situational:
+      - key: checks
+        mode: 1
+        note: On social checks against creatures of a high social standing
 _stats:
   coreVersion: '13.351'
   systemId: me5e

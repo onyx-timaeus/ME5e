@@ -82,6 +82,10 @@ ownership:
 flags:
   me5e:
     n7: predator-eyes
+    situational:
+      - key: skills.ins
+        mode: 1
+        note: to determine lies
     species:
       - yahg
 _stats:

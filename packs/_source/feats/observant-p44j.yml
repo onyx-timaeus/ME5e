@@ -49,7 +49,43 @@ system:
     level: null
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: KieJfiogriepEfwR
+    name: Observant
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.skills.prc.bonuses.passive
+        mode: 2
+        value: + 5
+      - key: system.skills.inv.bonuses.passive
+        mode: 2
+        value: + 5
+    statuses: []
+    transfer: true
+    disabled: false
+    description: <p><em>+1 Wisdom, quick to notice details of your environment</em></p><p>Player's Handbook, p. 168</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!P44JBDK8tEYQyWHp.KieJfiogriepEfwR'
 folder: null
 sort: 0
 ownership:

@@ -125,7 +125,55 @@ system:
     value: humanoid
     subtype: ''
     custom: ''
-effects: []
+effects:
+  - _id: Q6kp8c8VAiCG89TW
+    name: Tank-Bred
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: flags.me5e.ignoreArmorStrength
+        mode: 5
+        value: 'true'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>Variant of @UUID[Compendium.me5e.species.Item.mIGn77UcFD3UIgnV]{Krogan}.</em></p><p>Tank-bred krogan were
+      developed by the warlord Okeer, who was originally investigating the genophage. However,
+
+      Okeer gradually became obsessed with his work and realized that surviving the genophage had become the only
+
+      benchmark for a good krogan, which was weakening the species as a whole. He decided to produce a genetically pure,
+
+      superior krogan—a super soldier—and poured all his efforts into his experiments, even seeking help from the
+      Collectors.</p>
+
+      <p>As a tank-bred krogan, you may be a prototype from Okeer’s research or developed in another lab setting that
+
+      branched off of Okeer’s research.</p>
+
+      <p>If you would like to play a Tankbred Krogan, gain the following traits in addition to all Krogan traits.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!qQiu35Ug8sJ1Olab.Q6kp8c8VAiCG89TW'
 folder: null
 sort: 0
 ownership:

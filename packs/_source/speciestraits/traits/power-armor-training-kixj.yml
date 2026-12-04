@@ -45,7 +45,47 @@ system:
       value:
         chosen: []
   properties: []
-effects: []
+effects:
+  - _id: z0jhKEZSJMzAZmrP
+    name: Power Armor Training
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: flags.me5e.ignoreArmorStrength
+        mode: 5
+        value: 'true'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>Volus are trained to use power armor in combat, seamlessly integrating the armor with their hermetic suits and
+      adding
+
+      mechanisms to increase the weight and mobility. You have proficiency with light and medium armor and your speed is
+      not
+
+      reduced by wearing armor.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!kiXJlNP36bM1ZEAF.z0jhKEZSJMzAZmrP'
 folder: null
 sort: 0
 ownership:

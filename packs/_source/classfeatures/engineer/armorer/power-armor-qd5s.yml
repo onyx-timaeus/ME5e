@@ -47,7 +47,58 @@ system:
     level: 2
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: EEFmgk6o4xbPmzEg
+    name: Power Armor
+    img: icons/sundries/documents/document-sealed-signatures-red.webp
+    changes:
+      - key: system.traits.armorProf.value
+        mode: 2
+        value: hvy
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>At 2nd level, you gain proficiency with heavy armor. You also gain or create a special set of armor, hereby
+
+      called your Power Armor. Your Power Armor is a special suit of heavy armor that has the same mod slots as a fully
+
+      moddable suit of Heavy Armor: 3 slots for the chest and head, and 2 mod slots for arms and legs. Your
+
+      Power Armor also grants you the following benefits:</p>
+
+      <ul>
+
+      <li>If the armor normally has a Strength requirement, the power armor lacks this requirement for you.</li>
+
+      <li>The power armor attaches to you and can’t be removed against your will. It also expands to cover your entire
+      body, and it replaces any missing limbs, functioning identically to a body part it is replacing.</li>
+
+      </ul>
+
+      <br>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!qD5sZFei5pAU8V7T.EEFmgk6o4xbPmzEg'
 folder: null
 sort: 0
 ownership:

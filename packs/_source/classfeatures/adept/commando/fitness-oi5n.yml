@@ -38,9 +38,9 @@ effects:
     name: Fitness
     img: icons/magic/symbols/runes-star-pentagon-blue.webp
     changes:
-      - key: system.attributes.hp.bonuses.level
+      - key: system.attributes.hp.bonuses.overall
         mode: 2
-        value: '1'
+        value: + 1 * @classes.adept.levels
       - key: system.attributes.movement.walk
         mode: 2
         value: '2'

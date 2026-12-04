@@ -39,6 +39,10 @@ ownership:
 flags:
   me5e:
     n7: biotic-slayer
+    situational:
+      - key: saves
+        mode: 1
+        note: against powers cast by creatures within of you
 _stats:
   coreVersion: '13.351'
   systemId: me5e

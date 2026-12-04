@@ -38,7 +38,49 @@ system:
     level: 7
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: x8ifB3C6bmiDKJam
+    name: Ever Ready
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.init.roll.mode
+        mode: 2
+        value: '1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>By 7th level, you've learned to never let your guard down. You have advantage on initiative rolls.</p>
+
+      <p>Additionally, if you are surprised at the beginning of combat and aren't incapacitated, you can act normally on
+      your
+
+      first turn, but only if you activate your tactical focus, selecting an area that encompasses your location, before
+      doing
+
+      anything else on that turn.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!PmdMNwa6g2VVp8Q7.x8ifB3C6bmiDKJam'
 folder: null
 sort: 0
 ownership:

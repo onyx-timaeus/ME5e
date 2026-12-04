@@ -47,9 +47,9 @@ effects:
     name: Careful
     img: icons/magic/symbols/runes-star-pentagon-blue.webp
     changes:
-      - key: flags.me5e.initiativeDisadvantage
-        mode: 5
-        value: 'true'
+      - key: system.attributes.init.roll.mode
+        mode: 2
+        value: '-1'
     statuses: []
     transfer: true
     disabled: false

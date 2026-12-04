@@ -39,6 +39,10 @@ ownership:
 flags:
   me5e:
     n7: stalwart-friend
+    situational:
+      - key: saves
+        mode: 1
+        note: against Frightened
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -204,6 +204,14 @@
       "None": "Select at least one hit die.",
       "Flavor": "Hit Dice ({count}): +{total} HP"
     },
+    "RollMode": {
+      "Advantage": "Advantage",
+      "Disadvantage": "Disadvantage",
+      "Cancel": "Advantage and disadvantage cancel out.",
+      "SitAdvantage": "Situational advantage",
+      "SitDisadvantage": "Situational disadvantage",
+      "HeavyArmor": "Armor (Stealth column)"
+    },
     "Rules": {
       "HeavyWeapon": "Heavy weapon, Strength below 15",
       "ArmorNonProficient": "2+ armor pieces without proficiency",
@@ -380,6 +388,7 @@
       "Raised": "Raises a barrier: {ticks} tick(s). Charges left: {charges}/{max}."
     },
     "Migration": {
+      "TraitEffects": "ME5e: effects of {count} species traits, features and feats updated (advantage, initiative, proficiencies).",
       "DoubleTap": "ME5e: Double Tap attack added to {count} weapons.",
       "Burst": "ME5e: Burst Fire updated on {count} weapons and features.",
       "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",

@@ -222,14 +222,22 @@ function convertFeature(f) {
     activities[a._id] = a;
   }
 
-  // Simple passive mechanics as Active Effects.
+  // Simple passive mechanics as Active Effects. Class features also grant armor / weapon proficiencies this way
+  // (traits and feats use Trait advancements).
   effects = traitEffects(_id, f.name, mechanics);
+  const profChanges = mechanics.flatMap(m => (m.type === "armor") && ARMOR_PROF[m.value]
+    ? [{ key: "system.traits.armorProf.value", mode: 2, value: ARMOR_PROF[m.value] }]
+    : (m.type === "weapon") && WEAPON_PROF[m.value] ? [{ key: "system.traits.weaponProf.value", mode: 2, value: WEAPON_PROF[m.value] }] : []);
+  if ( profChanges.length ) {
+    if ( effects.length ) effects[0].changes.push(...profChanges);
+    else effects.push(effect(_id, "passive", { name: f.name, img: IMG.feature, changes: profChanges, transfer: true }));
+  }
   if ( BARRIER_EFFECTS[f.id] ) effects.push(effect(_id, "barrier", { name: f.name, img: IMG.feature, changes: BARRIER_EFFECTS[f.id], transfer: true }));
 
   const requirements = subclass ? `${subclass.name} ${f.level}` : `${klass?.name ?? capital(f.klass)} ${f.level}`;
   const doc = item({
     _id, name: f.name, type: "feat", img: IMG.feature, effects,
-    flags: { me5e: { n7: f.id, ...acFlags(mechanics, f.html) } },
+    flags: { me5e: { n7: f.id, ...acFlags(mechanics, f.html), ...sitFlag(mechanics) } },
     system: {
       description: { value: cleanHTML(f.html), chat: "" },
       source: source(!!(subclass?.author || klass?.homebrew), subclass?.author ?? klass?.author),
@@ -297,6 +305,38 @@ function convertFightingStyles() {
  * @param {object[]} mechanics
  * @returns {object[]}
  */
+const ABILITY_KEY = v => ({ ...ABILITY, str: "str", dex: "dex", con: "con", int: "int", wis: "wis", cha: "cha" })[v] ?? null;
+
+/**
+ * Situational advantage / disadvantage the sheet shows next to the roll without applying it (dnd5e cannot know
+ * whether a check "relies on sight"). [{ key: "skills.prc" | "abilities.con.save" | "saves" | "init", mode, note }]
+ * @param {object[]} mechanics
+ * @returns {object[]}
+ */
+function situational(mechanics=[]) {
+  const out = [];
+  const clean = n => text(String(n ?? "")).replace(/\s+/g, " ").trim();
+  for ( const m of mechanics ) {
+    const e = m.effect ?? {};
+    if ( !["advantage", "disadvantage"].includes(e.type) ) continue;
+    const mode = e.type === "advantage" ? 1 : -1;
+    if ( m.type === "skill-check" && e.note ) {
+      const skills = [].concat(m.value ?? []).map(v => SKILL[v]).filter(Boolean);
+      if ( skills.length ) for ( const k of skills ) out.push({ key: `skills.${k}`, mode, note: clean(e.note) });
+      else out.push({ key: "checks", mode, note: clean(e.note) });
+    } else if ( m.type === "saving-throw" && (e.note || m.against || m.note) ) {
+      const against = [].concat(m.against ?? []).map(c => game_condition(c)).join(", ");
+      const note = clean(e.note || m.note || (against ? `against ${against}` : ""));
+      const abilities = [].concat(m.value ?? []).map(ABILITY_KEY).filter(Boolean);
+      if ( abilities.length ) for ( const a of abilities ) out.push({ key: `abilities.${a}.save`, mode, note });
+      else out.push({ key: "saves", mode, note });
+    }
+  }
+  return out;
+}
+const game_condition = c => capital(String(c));
+const sitFlag = mechanics => { const s = situational(mechanics); return s.length ? { situational: s } : {}; };
+
 function traitEffects(itemId, name, mechanics=[]) {
   const changes = [];
   const ADD = 2;
@@ -328,19 +368,55 @@ function traitEffects(itemId, name, mechanics=[]) {
         if ( (m.bonus?.type === "flat") && !m.condition && !m.limit ) changes.push({ key: "system.attributes.ac.bonus", mode: ADD, value: `+${m.bonus.value}` });
         break;
       case "hp":
-        if ( m.bonus?.type === "level" ) changes.push({ key: "system.attributes.hp.bonuses.level", mode: ADD, value: String(m.bonus.multiplier ?? 1) });
+        // + n HP per character level, or per level in one class ("value": "adept").
+        if ( (m.bonus?.type === "level") && m.bonus.value ) changes.push({ key: "system.attributes.hp.bonuses.overall", mode: ADD, value: `+ ${m.bonus.multiplier ?? 1} * @classes.${m.bonus.value}.levels` });
+        else if ( m.bonus?.type === "level" ) changes.push({ key: "system.attributes.hp.bonuses.level", mode: ADD, value: String(m.bonus.multiplier ?? 1) });
         break;
       case "initiative":
-        if ( m.effect?.type === "bonus" && (m.effect.bonus?.type === "proficiency") ) {
-          changes.push({ key: "system.attributes.init.bonus", mode: ADD, value: "@prof" });
-        } else if ( m.effect?.type === "disadvantage" ) {
-          changes.push({ key: "flags.me5e.initiativeDisadvantage", mode: 5, value: "true" });
+        {
+          const b = m.effect?.bonus ?? m.effect?.value;
+          if ( (m.effect?.type === "bonus") && (b?.type === "proficiency") ) changes.push({ key: "system.attributes.init.bonus", mode: ADD, value: "+ @prof" });
+          else if ( (m.effect?.type === "bonus") && (b?.type === "flat") ) changes.push({ key: "system.attributes.init.bonus", mode: ADD, value: `+ ${b.value}` });
+          else if ( (m.effect?.type === "bonus") && (b?.type === "mod") && ABILITY_KEY(b.value) ) changes.push({ key: "system.attributes.init.bonus", mode: ADD, value: `+ @abilities.${ABILITY_KEY(b.value)}.mod` });
+          else if ( m.effect?.type === "advantage" ) changes.push({ key: "system.attributes.init.roll.mode", mode: ADD, value: "1" });
+          else if ( m.effect?.type === "disadvantage" ) changes.push({ key: "system.attributes.init.roll.mode", mode: ADD, value: "-1" });
         }
         break;
       case "speed-bonus":
         for ( const v of m.value ?? [] ) {
           if ( m.bonus?.type === "flat" ) changes.push({ key: `system.attributes.movement.${v}`, mode: ADD, value: String(metres(m.bonus.value)) });
         }
+        break;
+      // Advantage / disadvantage that always applies becomes a roll mode; situational ones ("on checks that rely
+      // on sight", "against being blinded") are listed in flags.me5e.situational instead (see `situational`).
+      case "skill-check": {
+        const skills = [].concat(m.value ?? []).map(v => SKILL[v]).filter(Boolean);
+        const e = m.effect ?? {};
+        if ( ["advantage", "disadvantage"].includes(e.type) && !e.note ) {
+          for ( const k of skills ) changes.push({ key: `system.skills.${k}.roll.mode`, mode: ADD, value: e.type === "advantage" ? "1" : "-1" });
+        } else if ( (e.type === "bonus") && (e.bonus?.type === "mod") && ABILITY_KEY(e.bonus.value) ) {
+          for ( const k of skills ) changes.push({ key: `system.skills.${k}.bonuses.check`, mode: ADD, value: `+ @abilities.${ABILITY_KEY(e.bonus.value)}.mod` });
+        }
+        break;
+      }
+      case "saving-throw": {
+        const e = m.effect ?? {};
+        const abilities = [].concat(m.value ?? []).map(ABILITY_KEY).filter(Boolean);
+        if ( ["advantage", "disadvantage"].includes(e.type) && !e.note && !m.against && !m.note ) {
+          for ( const a of abilities ) changes.push({ key: `system.abilities.${a}.save.roll.mode`, mode: ADD, value: e.type === "advantage" ? "1" : "-1" });
+        }
+        break;
+      }
+      case "passive":
+        for ( const v of [].concat(m.value ?? []) ) {
+          if ( SKILL[v] && (m.bonus?.type === "flat") ) changes.push({ key: `system.skills.${SKILL[v]}.bonuses.passive`, mode: ADD, value: `+ ${m.bonus.value}` });
+        }
+        break;
+      case "half-proficiency":
+        changes.push({ key: "flags.dnd5e.jackOfAllTrades", mode: 5, value: "true" });
+        break;
+      case "nullify-armor-str-restriction":
+        changes.push({ key: "flags.me5e.ignoreArmorStrength", mode: 5, value: "true" });
         break;
       default:
         break;
@@ -1083,7 +1159,8 @@ function wearerEffects(itemId, name, mechanics, img, shields) {
   const passive = traitEffects(itemId, name, mechanics);
   const extra = modActorChanges(mechanics, shields);
   if ( passive.length ) {
-    passive[0].changes.push(...extra);
+    const have = new Set(passive[0].changes.map(c => `${c.key}|${c.value}`));
+    passive[0].changes.push(...extra.filter(c => !have.has(`${c.key}|${c.value}`)));
     passive[0].img = img;
   } else if ( extra.length ) passive.push(effect(itemId, "passive", { name, img, changes: extra, transfer: true }));
   return passive;
@@ -1190,7 +1267,7 @@ function convertTrait(t) {
   const advancement = [...proficiencyAdvancements(t.id, t.mechanics), ...asiAdvancement(t.id, t.mechanics)];
   const doc = item({
     _id, name: t.name, type: "feat", img: IMG.trait, effects: [...traitEffects(_id, t.name, t.mechanics), ...traitExtraEffects(_id, t)],
-    flags: { me5e: { n7: t.id, species: t.species ?? [], ...acFlags(t.mechanics, t.html) } },
+    flags: { me5e: { n7: t.id, ...sitFlag(t.mechanics), species: t.species ?? [], ...acFlags(t.mechanics, t.html) } },
     system: {
       description: { value: cleanHTML(t.html), chat: "" }, source: source(), identifier: t.id,
       requirements: (t.species ?? []).map(s => DATA.species.find(x => x.id === s)?.name ?? s).join(", "),
@@ -1228,7 +1305,7 @@ function convertSubspecies(s) {
   const parent = DATA.species.find(x => x.id === s.species);
   const doc = item({
     _id, name: s.name, type: "feat", img: IMG.trait, effects: traitEffects(_id, s.name, s.mechanics),
-    flags: { me5e: { n7: s.id, species: s.species } },
+    flags: { me5e: { n7: s.id, species: s.species, ...sitFlag(s.mechanics) } },
     system: {
       description: { value: cleanHTML(s.html), chat: "" }, source: source(), identifier: s.id,
       requirements: parent?.name ?? s.species, type: { value: "race", subtype: "" },
@@ -1273,7 +1350,8 @@ function convertSpecies(sp) {
 
   const doc = item({
     _id, name: parent ? `${parent.name}: ${sp.name}` : sp.name, type: "race", img: IMG.species,
-    flags: { me5e: { n7: sp.id, galaxy: sp.galaxy ?? null, group: sp.group ?? null } },
+    effects: traitEffects(_id, sp.name, sp.mechanics?.length ? sp.mechanics : parent?.mechanics),
+    flags: { me5e: { n7: sp.id, galaxy: sp.galaxy ?? null, group: sp.group ?? null, ...sitFlag(sp.mechanics?.length ? sp.mechanics : parent?.mechanics) } },
     system: {
       description: { value: html, chat: "" }, source: source(), identifier: sp.id,
       advancement, movement: movement(sp.mechanics?.length ? sp.mechanics : parent?.mechanics),
@@ -1501,7 +1579,7 @@ function convertFeat(f) {
   if ( f.note ) html = `<p><em>${f.note}</em></p>${html}`;
   const doc = item({
     _id, name: f.name, type: "feat", img: IMG.feat, effects: traitEffects(_id, f.name, f.mechanics),
-    flags: { me5e: { n7: f.id } },
+    flags: { me5e: { n7: f.id, ...sitFlag(f.mechanics) } },
     system: {
       description: { value: html, chat: "" }, source: source(), identifier: f.id,
       requirements: typeof prereq === "string" ? text(prereq) : "", type: { value: "feat", subtype: "" },

@@ -20,8 +20,9 @@ import { activateAdvancementTab, chooseAdvancement, decoratePowerRows, registerA
 import { decoratePowerCounts, powerBudget } from "./power-counts.mjs";
 import * as burst from "./burst-fire.mjs";
 import * as rules from "./rules.mjs";
+import { decorateRollModes } from "./roll-modes.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
-import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateAdvancementChanges, migrateRarity, migrateBurstFire, migrateDoubleTap, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
+import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateAdvancementChanges, migrateRarity, migrateBurstFire, migrateDoubleTap, migrateTraitEffects, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
 export { ME5E, defenses, heat, mods, primers };
 
@@ -192,6 +193,7 @@ for ( const hook of ["renderActorSheetV2"] ) {
     if ( root ) hideDuplicateSetBonuses(app.document, root);
     if ( root ) decoratePowerRows(app.document, root);
     if ( root ) decoratePowerCounts(app.document, root);
+    if ( root ) decorateRollModes(app.document, root);
     if ( !root || root.dataset.me5eDefenses ) return;
     root.dataset.me5eDefenses = "true";
     root.addEventListener("click", event => {
@@ -225,6 +227,7 @@ Hooks.once("ready", async () => {
   await migrateAdvancementChanges();
   await migrateBurstFire();
   await migrateDoubleTap();
+  await migrateTraitEffects();
   game.me5e = Object.assign(game.dnd5e, {
     me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, migrateMechanics: migrateItemMechanics, migrateIcons, chooseAdvancement, syncAdvancementEffects, powerBudget, burst, mods, importN7: importN7Character, ...primers.api }
   });

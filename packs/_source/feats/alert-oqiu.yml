@@ -31,7 +31,42 @@ system:
     level: null
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: hvUq7mYbA5Dc4l90
+    name: Alert
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.init.bonus
+        mode: 2
+        value: + 5
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p><em>+5 to Initiative, can't be surprised, no advantage for hidden attackers</em></p><p>Player's Handbook, p.
+      165</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!oQIuxbCoUfec6b5D.hvUq7mYbA5Dc4l90'
 folder: null
 sort: 0
 ownership:

@@ -33,7 +33,44 @@ system:
     level: 14
     items: []
     repeatable: false
-effects: []
+effects:
+  - _id: bSGbQChYnThrQ1wn
+    name: Track and Kill
+    img: icons/magic/symbols/runes-star-pentagon-blue.webp
+    changes:
+      - key: system.attributes.init.roll.mode
+        mode: 2
+        value: '1'
+    statuses: []
+    transfer: true
+    disabled: false
+    description: >-
+      <p>At 14th level, when you use your Engineer's Efficiency against your Target, you can roll two more damage die
+      than normal on the power roll.</p>
+
+      <p>In addition, you roll all initiative rolls with advantage.</p>
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    origin: null
+    tint: '#ffffff'
+    type: base
+    system: {}
+    flags: {}
+    sort: 0
+    _stats:
+      coreVersion: '13.351'
+      systemId: me5e
+      systemVersion: 5.3.3
+      createdTime: 1795651200000
+      modifiedTime: 1795651200000
+      lastModifiedBy: me5ebuilder00000
+    _key: '!items.effects!rL7g2E57H5eWCO1p.bSGbQChYnThrQ1wn'
 folder: null
 sort: 0
 ownership:
