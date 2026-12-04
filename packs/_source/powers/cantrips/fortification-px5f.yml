@@ -132,12 +132,17 @@ flags:
         mechanics:
           - duration:
               length: 2
+        changes:
+          duration:
+            value: 2
+            units: ''
       - id: venting-fortification
         name: Venting Fortification
         text: >-
           When fortification ends, the currents are sent to your gauntlets. Your next melee weapon attack is made at
           advantage and deals an additional 2d10 bludgeoning damage.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

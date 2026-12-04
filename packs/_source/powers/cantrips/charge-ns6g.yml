@@ -148,14 +148,19 @@ flags:
           After you cast Charge, if you have an active barrier, regain 2 barrier ticks and reset the duration of your
           barrier to 1 minute.
         mechanics: []
+        changes: {}
       - id: area-charge
         name: Area Charge
-        text: Each creature within <me-distance length="10"/> of the target must make the Dexterity saving throw.
+        text: Each creature within 4 m of the target must make the Dexterity saving throw.
         mechanics:
           - range:
               aoe:
                 type: sphere
                 size: 10
+        changes:
+          area:
+            type: sphere
+            size: 4
 _stats:
   coreVersion: '13.351'
   systemId: me5e

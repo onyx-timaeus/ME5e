@@ -201,6 +201,7 @@ flags:
           If you successfully use this ability on a creature for 30 days in a row, the creature develops a fierce,
           chemically-induced sense of loyalty to you and remains charmed by you indefinitely.
         mechanics: []
+        changes: {}
       - id: aggression
         name: Aggression
         text: >-
@@ -209,6 +210,7 @@ flags:
           movement to move towards the nearest creature and attack them if able. A frenzied creature may repeat its save
           at the end of each of its turns.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

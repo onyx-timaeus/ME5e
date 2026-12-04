@@ -148,6 +148,9 @@ flags:
               save: con
             notes:
               - CON save (DC {{ dc }}) or stunned
+        changes:
+          save: con
+          notes: CON save (DC {{ dc }}) or stunned
       - id: reaction
         name: Reaction
         text: When a creature or object you can see becomes lifted, you may cast Slam on it as a reaction.
@@ -156,6 +159,10 @@ flags:
               - length: 1
                 unit: reaction
                 reaction: When a creature you can see becomes lifted
+        changes:
+          activation:
+            type: reaction
+            condition: When a creature you can see becomes lifted
 _stats:
   coreVersion: '13.351'
   systemId: me5e

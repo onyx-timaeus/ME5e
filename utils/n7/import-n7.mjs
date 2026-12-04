@@ -378,6 +378,53 @@ function addBarrierCost(activities, html) {
   if ( cost.scaling ) first.consumption.scaling = cost.scaling;
 }
 
+/** Advancements whose effect is only text but maps onto structured changes. */
+const ADV_EXTRA = {
+  "annihilation-field/phasic": { bypassShields: true },
+  "barrier-detonation/shaped-lift": { shapes: ["sphere", "cone", "cube", "cylinder", "line"] },
+  "phase-disruptor/improved-damage": { dieType: 6 },
+  "guidance/improved-tap": { dieType: 10 }
+};
+
+/** n7 advancement text with distance / weight tags turned into plain text. */
+function cleanAdvText(t) {
+  return String(t)
+    .replace(/<me-distance length="(\d+)"[^>]*\/>/g, (m, ft) => `${metres(ft)} m`)
+    .replace(/<me-weight amount="(\d+)"[^>]*\/>/g, (m, lb) => `${kilograms(lb)} kg`)
+    .replace(/<me-condition id="([^"]+)"\s*\/>/g, "$1")
+    .replace(/<[^>]+>/g, "").trim();
+}
+
+/**
+ * Structured changes of a power advancement (applied to the power while the advancement is learned, editable in
+ * the power's Advancement tab): range, area (type, size, choosable shapes), duration, save, concentration,
+ * conditions, primes, bypasses, uses, alternative casting time, die size and notes. Damage per part stays in
+ * `mechanics[0].damage`.
+ */
+function advancementChanges(p, a) {
+  const m = a.mechanics?.[0] ?? {};
+  const base = p.mechanics?.[0] ?? {};
+  const c = {};
+  if ( m.range?.short ) c.range = metres(m.range.short);
+  if ( m.range?.aoe ) {
+    const type = TEMPLATE[m.range.aoe.type ?? base.range?.aoe?.type] ?? "";
+    c.area = { type, size: m.range.aoe.size ? metres(m.range.aoe.size) : null };
+  }
+  if ( m.duration ) c.duration = { value: m.duration.length ?? null, units: m.duration.unit ? (DURATION[m.duration.unit] ?? "") : "" };
+  if ( m.dc?.save ) c.save = m.dc.save;
+  if ( m.concentration !== undefined ) c.concentration = !!m.concentration;
+  const conditions = (m.conditions ?? []).filter(x => typeof x === "string").map(x => x === "cold" ? "frozen" : x);
+  if ( conditions.length ) c.conditions = conditions;
+  if ( m.primes ) c.primes = m.primes;
+  if ( m.resource?.max?.value ) c.uses = m.resource.max.value;
+  const alt = m.altCasting?.[0];
+  if ( alt ) c.activation = { type: ACTIVATION[alt.unit] ?? alt.unit, condition: alt.reaction ?? "" };
+  if ( m.dieType ) c.dieType = Number(String(m.dieType).replace(/^d/, ""));
+  const notes = [].concat(m.notes ?? []).filter(n => typeof n === "string");
+  if ( notes.length ) c.notes = notes.join("; ");
+  return { ...c, ...(ADV_EXTRA[`${p.id}/${a.id}`] ?? {}) };
+}
+
 /**
  * Powers whose effect on the caster is only text: their buff as an effect the chat card can apply.
  * (Values are functions of the power's base mechanics where the number comes from the data.)
@@ -516,7 +563,8 @@ function convertPower(p) {
   const doc = item({
     _id, name: p.name, type: "spell", img: IMG[p.type] ?? IMG.biotic, effects,
     flags: { me5e: { n7: p.id, primes: base.primes || undefined, classes: p.classes ?? [], tags: p.tags ?? [],
-      advancements: (p.advancements ?? []).map(a => ({ id: a.id, name: a.name, text: a.text ?? "", mechanics: a.mechanics ?? [] })) } },
+      advancements: (p.advancements ?? []).map(a => ({ id: a.id, name: a.name, text: cleanAdvText(a.text ?? ""),
+        mechanics: a.mechanics ?? [], changes: advancementChanges(p, a) })) } },
     system: {
       description: { value: html + advancementsHTML(p), chat: "" },
       source: source(!!p.author, p.author),

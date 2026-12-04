@@ -386,3 +386,29 @@ export async function migrateRarity() {
     console.error("ME5e | rarity migration failed", err);
   }
 }
+
+/**
+ * Once (v0.9.3): give owned powers the structured advancement changes (range, area, shapes, duration, save,
+ * conditions …) from the compendium, keeping the learned choice, and create the advancement condition effects.
+ */
+export async function migrateAdvancementChanges() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "advancementChangesMigration") ) return;
+  try {
+    const { syncAdvancementEffects } = await import("./advancements.mjs");
+    const pack = game.packs.get("me5e.powers");
+    const byN7 = new Map((await pack?.getDocuments() ?? []).map(d => [d.flags.me5e?.n7, d]));
+    for ( const actor of game.actors ) {
+      for ( const item of actor.items.filter(i => i.type === "spell") ) {
+        const source = byN7.get(item.flags?.me5e?.n7);
+        const fresh = source?.flags.me5e?.advancements;
+        if ( !fresh?.length ) continue;
+        if ( (item.flags.me5e?.advancements ?? []).every(a => a.changes) && item.flags.me5e?.advancements?.length ) continue;
+        await item.update({ "flags.me5e.advancements": fresh }, { render: false });
+        if ( item.flags.me5e?.advancement ) await syncAdvancementEffects(item);
+      }
+    }
+    await game.settings.set("me5e", "advancementChangesMigration", true);
+  } catch(err) {
+    console.error("ME5e | advancement changes migration failed", err);
+  }
+}

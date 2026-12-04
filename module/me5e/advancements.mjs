@@ -64,9 +64,168 @@ export function applyAdvancementDamage(item, activity, rolls, message) {
       }
     }
   }
+  const changes = advancementChanges(item);
+  if ( changes.dieType ) {
+    for ( const r of rolls ) r.parts[0] = (r.parts[0] ?? "").replace(/(\d*)d(\d+)/, `$1d${changes.dieType}`);
+  }
   if ( message?.data ) {
     const names = active.map(a => a.name).join(", ");
-    message.data.flavor = [message.data.flavor, game.i18n.format("ME5E.Advancement.Flavor", { names })].filter(Boolean).join(" — ");
+    const notes = changes.notes ? resolveNotes(changes.notes, item) : "";
+    message.data.flavor = [message.data.flavor, game.i18n.format("ME5E.Advancement.Flavor", { names }), notes]
+      .filter(Boolean).join(" — ");
+  }
+}
+
+/** n7 note placeholders ({{ 8 + profBonus }}) with the caster's numbers. */
+function resolveNotes(text, item) {
+  const prof = item.actor?.system.attributes?.prof ?? 2;
+  return String(text).replace(/\{\{\s*([^}]+?)\s*\}\}/g, (m, expr) => {
+    const formula = expr.replace(/profBonus/g, String(prof));
+    try { return String(Roll.safeEval(formula)); } catch(err) { return m; }
+  });
+}
+
+/**
+ * Combined structured changes of the chosen advancements (later ones win; conditions and notes add up).
+ * @param {Item5e} item
+ * @returns {object}
+ */
+export function advancementChanges(item) {
+  const out = {};
+  for ( const a of activeAdvancements(item) ) {
+    const c = a.changes ?? {};
+    for ( const [k, v] of Object.entries(c) ) {
+      if ( (v === null) || (v === undefined) || (v === "") ) continue;
+      if ( k === "conditions" ) out.conditions = [...new Set([...(out.conditions ?? []), ...v])];
+      else if ( k === "notes" ) out.notes = [out.notes, v].filter(Boolean).join("; ");
+      else out[k] = v;
+    }
+  }
+  return out;
+}
+
+/** Element a power primes (advancement first, then the power's own). */
+export function primesOf(item) {
+  return advancementChanges(item).primes ?? item?.getFlag?.("me5e", "primes") ?? null;
+}
+
+/* -------------------------------------------- */
+/*  Data overlay                                */
+/* -------------------------------------------- */
+
+/**
+ * Apply the learned advancement to the power's prepared data, so the sheet, chat card and template placement show
+ * the advanced power: range, area (type / size / chosen shape), duration, concentration, bypasses, primes, uses
+ * and the chosen casting time. Save ability changes are applied to the save activities after they are prepared.
+ */
+export function registerAdvancementOverlay() {
+  const Model = CONFIG.Item.dataModels.spell;
+  if ( !Model || Model.prototype.__me5eAdvancements ) return;
+  Model.prototype.__me5eAdvancements = true;
+  const derived = Model.prototype.prepareDerivedData;
+  Model.prototype.prepareDerivedData = function(...args) {
+    const result = derived.apply(this, args);
+    try { overlayDerived(this); } catch(err) { console.error("ME5e | advancement overlay failed", err); }
+    return result;
+  };
+  const final = Model.prototype.prepareFinalData;
+  Model.prototype.prepareFinalData = function(...args) {
+    const result = final.apply(this, args);
+    try { overlayFinal(this); } catch(err) { console.error("ME5e | advancement overlay failed", err); }
+    return result;
+  };
+}
+
+function overlayDerived(system) {
+  const item = system.parent;
+  if ( !activeAdvancements(item).length ) return;
+  const c = advancementChanges(item);
+  const opts = item.flags?.me5e?.advancementOptions ?? {};
+  if ( Number.isFinite(c.range) && system.range ) {
+    system.range.value = c.range;
+    system.range.units = "m";
+  }
+  const template = system.target?.template;
+  if ( template ) {
+    const baseType = template.type;
+    let type = c.area?.type || baseType;
+    let size = Number.isFinite(c.area?.size) ? c.area.size : Number(template.size) || null;
+    if ( opts.shape && (c.shapes ?? []).includes(opts.shape) ) {
+      // A sphere turned into a line is twice as long as the radius (Shaped Lift).
+      if ( (opts.shape === "line") && (type === "sphere") && size ) size *= 2;
+      type = opts.shape;
+    }
+    if ( type ) template.type = type;
+    if ( size ) template.size = String(size);
+    if ( type && !template.units ) template.units = "m";
+  }
+  if ( c.duration && system.duration ) {
+    if ( (c.duration.value !== null) && (c.duration.value !== undefined) ) system.duration.value = String(c.duration.value);
+    if ( c.duration.units ) system.duration.units = c.duration.units;
+  }
+  const props = system.properties;
+  if ( props ) {
+    if ( c.concentration === true ) props.add("concentration");
+    if ( c.concentration === false ) props.delete("concentration");
+    if ( c.bypassShields ) props.add("bypassShields");
+    if ( c.bypassBarrier ) props.add("bypassBarrier");
+    if ( c.primes ) props.add("primes");
+  }
+  if ( Number.isFinite(c.uses) && system.uses ) system.uses.max = String(c.uses);
+  if ( c.activation?.type && (opts.activation === "alt") && system.activation ) {
+    system.activation.type = c.activation.type;
+    system.activation.condition = c.activation.condition ?? "";
+  }
+}
+
+function overlayFinal(system) {
+  const item = system.parent;
+  if ( !activeAdvancements(item).length ) return;
+  const c = advancementChanges(item);
+  if ( c.save && (c.save in CONFIG.DND5E.abilities) ) {
+    for ( const activity of system.activities ?? [] ) {
+      if ( activity.type === "save" ) activity.save.ability = new Set([c.save]);
+    }
+  }
+}
+
+/* -------------------------------------------- */
+/*  Conditions as effects                       */
+/* -------------------------------------------- */
+
+/**
+ * Keep the advancement's conditions (and primes) as status effects on the power that its main activity applies,
+ * so they are visible and editable in the Effects tab and appear on the chat card.
+ * @param {Item5e} item
+ */
+export async function syncAdvancementEffects(item) {
+  if ( item?.type !== "spell" ) return;
+  const c = advancementChanges(item);
+  // Conditions the power already applies through its own effects are not added again.
+  const own = new Set(item.effects.filter(e => !e.flags?.me5e?.advancementEffect).flatMap(e => [...e.statuses]));
+  const wanted = [...(c.conditions ?? [])].filter(st => !own.has(st));
+  if ( c.primes && !own.has(`primed${c.primes.capitalize()}`) ) wanted.push(`primed${c.primes.capitalize()}`);
+  const existing = item.effects.filter(e => e.flags?.me5e?.advancementEffect);
+  const remove = existing.filter(e => !wanted.includes(e.flags.me5e.advancementEffect)).map(e => e.id);
+  if ( remove.length ) await item.deleteEmbeddedDocuments("ActiveEffect", remove);
+  const have = new Set(existing.map(e => e.flags.me5e.advancementEffect));
+  const create = wanted.filter(w => !have.has(w)).map(status => {
+    const cfg = CONFIG.statusEffects.find(s => s.id === status);
+    return {
+      name: `${item.name}: ${game.i18n.localize(cfg?.name ?? status)}`, img: cfg?.img ?? item.img, statuses: [status],
+      transfer: false, "flags.me5e.advancementEffect": status
+    };
+  });
+  if ( create.length ) await item.createEmbeddedDocuments("ActiveEffect", create);
+  const ids = item.effects.filter(e => e.flags?.me5e?.advancementEffect).map(e => e.id);
+  const main = item.system.activities?.find(a => ["save", "attack", "damage", "utility", "heal"].includes(a.type));
+  if ( !main ) return;
+  const keep = (main._source?.effects ?? main.effects ?? []).map(e => e._id ?? e.id)
+    .filter(id => !item.effects.get(id)?.flags?.me5e?.advancementEffect || ids.includes(id));
+  const next = [...new Set([...keep, ...ids])].filter(id => item.effects.has(id));
+  const current = (main._source?.effects ?? []).map(e => e._id);
+  if ( (next.length !== current.length) || next.some(id => !current.includes(id)) ) {
+    await item.update({ [`system.activities.${main.id}.effects`]: next.map(_id => ({ _id })) });
   }
 }
 
@@ -103,15 +262,31 @@ export async function chooseAdvancement(item) {
     ${all.map(a => option(a.id, a.name, a.text)).join("")}
     ${all.length > 1 ? option("both", game.i18n.localize("ME5E.Advancement.Both"), game.i18n.localize("ME5E.Advancement.BothHint")) : ""}
   </div>`;
+  // Options of advancements that offer a choice: area shape and alternative casting time.
+  const opts = item.flags.me5e?.advancementOptions ?? {};
+  const shapes = [...new Set(all.flatMap(a => a.changes?.shapes ?? []))];
+  const alts = all.filter(a => a.changes?.activation?.type);
+  const L = k => game.i18n.localize(k);
+  const shapeSel = shapes.length ? `<div class="form-group"><label>${L("ME5E.Advancement.Shape")}</label><div class="form-fields">
+    <select name="shape"><option value="">${L("ME5E.Advancement.ShapeDefault")}</option>${shapes.map(sh =>
+      `<option value="${sh}" ${opts.shape === sh ? "selected" : ""}>${game.i18n.localize(CONFIG.DND5E.areaTargetTypes[sh]?.label ?? sh)}</option>`).join("")}</select></div></div>` : "";
+  const altSel = alts.length ? `<div class="form-group"><label>${L("ME5E.Advancement.CastAs")}</label><div class="form-fields">
+    <select name="activation"><option value="">${L("ME5E.Advancement.CastNormal")}</option><option value="alt" ${opts.activation === "alt" ? "selected" : ""}>${
+      alts.map(a => `${esc(a.name)}: ${game.i18n.localize(CONFIG.DND5E.activityActivationTypes[a.changes.activation.type]?.label ?? a.changes.activation.type)}`).join(" / ")}</option></select></div></div>` : "";
   const result = await foundry.applications.api.DialogV2.prompt({
     window: { title: `${game.i18n.localize("ME5E.Advancement.Title")}: ${item.name}`, icon: "fa-solid fa-angles-up" },
-    position: { width: 460 },
-    content,
-    ok: { label: game.i18n.localize("Save"), callback: (event, button) => button.form.elements.advancement.value },
+    position: { width: 480 },
+    content: content + shapeSel + altSel,
+    ok: { label: game.i18n.localize("Save"), callback: (event, button) => ({
+      advancement: button.form.elements.advancement.value,
+      shape: button.form.elements.shape?.value ?? "", activation: button.form.elements.activation?.value ?? ""
+    }) },
     rejectClose: false
   });
-  if ( result === null || result === undefined ) return;
-  await item.update({ "flags.me5e.advancement": result });
+  if ( !result ) return;
+  await item.update({ "flags.me5e.advancement": result.advancement,
+    "flags.me5e.advancementOptions": { shape: result.shape, activation: result.activation } });
+  await syncAdvancementEffects(item);
 }
 
 /** Power type of a power (school) → CSS key and label. */
@@ -206,6 +381,63 @@ export function hasAdvancementTab(item) {
 }
 
 const DICE = [4, 6, 8, 10, 12];
+const SHAPES = ["sphere", "cone", "cube", "cylinder", "line", "square", "radius"];
+const PRIMES = ["cold", "fire", "force", "lightning", "necrotic", "radiant"];
+
+/** Select options helper: [{ value, label, selected }] with a leading "unchanged" entry. */
+function opts(entries, current, blank="ME5E.Advancement.Unchanged") {
+  return [{ value: "", label: game.i18n.localize(blank), selected: !current },
+    ...entries.map(([value, label]) => ({ value, label: game.i18n.localize(label), selected: String(current) === String(value) }))];
+}
+
+/** View model of an advancement's structured changes for the tab. */
+function changesView(c) {
+  const area = Object.entries(CONFIG.DND5E.areaTargetTypes).map(([k, v]) => [k, v.label]);
+  const units = Object.entries({ inst: "DND5E.TimeInst", round: "DND5E.TimeRound", minute: "DND5E.TimeMinute",
+    hour: "DND5E.TimeHour", day: "DND5E.TimeDay" });
+  return {
+    range: c.range ?? "", areaSize: c.area?.size ?? "",
+    areaType: opts(area, c.area?.type),
+    shapes: SHAPES.filter(k => k in CONFIG.DND5E.areaTargetTypes)
+      .map(k => ({ value: k, label: game.i18n.localize(CONFIG.DND5E.areaTargetTypes[k].label), checked: (c.shapes ?? []).includes(k) })),
+    durationValue: c.duration?.value ?? "", durationUnits: opts(units, c.duration?.units),
+    save: opts(Object.entries(CONFIG.DND5E.abilities).map(([k, v]) => [k, v.label]), c.save),
+    concentration: opts([["true", "ME5E.Advancement.Yes"], ["false", "ME5E.Advancement.No"]],
+      (c.concentration === undefined) ? "" : String(c.concentration)),
+    conditions: (c.conditions ?? []).join(", "),
+    primes: opts(PRIMES.map(p => [p, CONFIG.DND5E.damageTypes[p]?.label ?? p]), c.primes),
+    bypassShields: !!c.bypassShields, bypassBarrier: !!c.bypassBarrier, uses: c.uses ?? "",
+    activation: opts(Object.entries(CONFIG.DND5E.activityActivationTypes).map(([k, v]) => [k, v.label]), c.activation?.type, "ME5E.Advancement.NoAlt"),
+    activationCondition: c.activation?.condition ?? "",
+    dieType: opts(DICE.map(d => [d, `d${d}`]), c.dieType),
+    notes: c.notes ?? ""
+  };
+}
+
+/** Read an advancement's changes block back into data. */
+function readChanges(block) {
+  const v = sel => block.querySelector(`[data-chg="${sel}"]`);
+  const num = sel => { const x = v(sel)?.value; return (x === "" || x === undefined) ? null : Number(x); };
+  const str = sel => v(sel)?.value || "";
+  const c = {};
+  if ( num("range") !== null ) c.range = num("range");
+  if ( str("areaType") || (num("areaSize") !== null) ) c.area = { type: str("areaType"), size: num("areaSize") };
+  const shapes = [...block.querySelectorAll("[data-chg-shape]:checked")].map(e => e.dataset.chgShape);
+  if ( shapes.length ) c.shapes = shapes;
+  if ( (num("durationValue") !== null) || str("durationUnits") ) c.duration = { value: num("durationValue"), units: str("durationUnits") };
+  if ( str("save") ) c.save = str("save");
+  if ( str("concentration") ) c.concentration = str("concentration") === "true";
+  const conditions = str("conditions").split(/[,;]/).map(x => x.trim()).filter(Boolean);
+  if ( conditions.length ) c.conditions = conditions;
+  if ( str("primes") ) c.primes = str("primes");
+  if ( v("bypassShields")?.checked ) c.bypassShields = true;
+  if ( v("bypassBarrier")?.checked ) c.bypassBarrier = true;
+  if ( num("uses") !== null ) c.uses = num("uses");
+  if ( str("activation") ) c.activation = { type: str("activation"), condition: str("activationCondition") };
+  if ( num("dieType") ) c.dieType = num("dieType");
+  if ( str("notes") ) c.notes = str("notes");
+  return c;
+}
 
 /**
  * Rendering context of a power's Advancement tab.
@@ -223,7 +455,7 @@ export function advancementTabContext(item, editable) {
       ...all.map(a => ({ value: a.id, label: a.name, checked: chosen === a.id })),
       ...(all.length > 1 ? [{ value: "both", label: game.i18n.localize("ME5E.Advancement.Both"), checked: chosen === "both" }] : [])],
     advancements: all.map((a, index) => ({
-      index, id: a.id, name: a.name, text: a.text,
+      index, id: a.id, name: a.name, text: a.text, changes: changesView(a.changes ?? {}),
       damage: (a.mechanics?.[0]?.damage ?? []).map((d, part) => ({
         part, partNo: part + 1, count: d?.dieCount ?? "", dieType: d?.dieType ?? "", type: d?.type ?? "",
         dice: [{ value: "", label: "—", selected: !d?.dieType }, ...DICE.map(f => ({ value: f, label: `d${f}`, selected: d?.dieType === f }))],
@@ -259,6 +491,7 @@ async function saveAdvancementTab(item, tab, change={}) {
     });
     a.mechanics = foundry.utils.deepClone(a.mechanics ?? []);
     a.mechanics[0] = { ...(a.mechanics[0] ?? {}), damage };
+    if ( block.querySelector(".me5e-adv-changes") ) a.changes = readChanges(block);
   }
   if ( Number.isInteger(change.addDamage) ) {
     const a = all[change.addDamage];
@@ -279,6 +512,7 @@ async function saveAdvancementTab(item, tab, change={}) {
     if ( (removed?.id === chosen) || (chosen === "both") ) chosen = "";
   }
   await item.update({ "flags.me5e.advancements": all, "flags.me5e.advancement": chosen });
+  await syncAdvancementEffects(item);
 }
 
 /**

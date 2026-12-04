@@ -146,12 +146,16 @@ flags:
               - dieCount: 8
           - damage:
               - dieCount: 10
+        changes: {}
       - id: paralyze
         name: Paralyze
         text: If a creature fails the saving throw, it is paralyzed until the end of its next turn.
         mechanics:
           - conditions:
               - paralyzed
+        changes:
+          conditions:
+            - paralyzed
 _stats:
   coreVersion: '13.351'
   systemId: me5e

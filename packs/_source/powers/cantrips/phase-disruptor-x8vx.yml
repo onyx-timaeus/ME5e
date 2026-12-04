@@ -159,10 +159,13 @@ flags:
         name: Improved Damage
         text: Increase the damage die type to d6.
         mechanics: []
+        changes:
+          dieType: 6
       - id: cripple
         name: Cripple
         text: A creature hit by Phase Disruptor has disadvantage on its next attack roll.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

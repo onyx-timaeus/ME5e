@@ -174,6 +174,7 @@ flags:
               - dieCount: 3
                 dieType: 6
                 type: acid
+        changes: {}
       - id: dense-oil
         name: Dense Oil
         text: >-
@@ -181,6 +182,7 @@ flags:
           creature moves into the area for the first time, they must make a Dexterity saving throw or become restrained.
           To escape, a creature must now use its action to make a Strength check against your power saving DC.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

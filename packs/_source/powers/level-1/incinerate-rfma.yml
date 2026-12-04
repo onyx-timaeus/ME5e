@@ -207,10 +207,12 @@ flags:
         name: Frozen Combo
         text: When you hit a creature or object with incinerate, if the target is primed cold, you deal a critical hit.
         mechanics: []
+        changes: {}
       - id: radial-blast
         name: Radial Blast
         text: On a miss, the target makes a Dexterity saving throw. On a failed save, the target takes half damage.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

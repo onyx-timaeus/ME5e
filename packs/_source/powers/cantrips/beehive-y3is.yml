@@ -159,6 +159,7 @@ flags:
         name: Anti-flesh
         text: Deals twice as much damage to organic creatures with no shield points.
         mechanics: []
+        changes: {}
       - id: remote-deploy
         name: Remote Deploy
         text: >-
@@ -168,6 +169,10 @@ flags:
           - altCasting:
               - length: 1
                 unit: action
+        changes:
+          activation:
+            type: action
+            condition: ''
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -16,10 +16,10 @@ import { importN7Character, onRenderActorDirectory } from "./n7-character.mjs";
 import { onDefenseAction, registerHelpers } from "./sheet.mjs";
 import { hideDuplicateSetBonuses, registerSetBonuses } from "./armor.mjs";
 import { activateModTab } from "./mod-editor.mjs";
-import { activateAdvancementTab, chooseAdvancement, decoratePowerRows } from "./advancements.mjs";
+import { activateAdvancementTab, chooseAdvancement, decoratePowerRows, registerAdvancementOverlay, syncAdvancementEffects } from "./advancements.mjs";
 import { decoratePowerCounts, powerBudget } from "./power-counts.mjs";
 import { overrideSettingDefaults, registerSettings } from "./settings.mjs";
-import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateRarity, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
+import { migrateEffectDescriptions, migrateModItems, migrateSetBonuses, migrateItemMechanics, migrateIcons, migratePowerBonuses, migratePowerAdvancements, migrateAdvancementChanges, migrateRarity, migrateWorldFlags, registerFlagScope } from "./flags.mjs";
 
 export { ME5E, defenses, heat, mods, primers };
 
@@ -85,7 +85,10 @@ Hooks.on("dnd5e.preRestCompleted", (actor, result, config) => {
 });
 Hooks.on("combatTurnChange", defenses.onCombatTurnChange);
 // Set bonus suppression must be in place before world documents are prepared (that happens before "setup").
-Hooks.once("i18nInit", () => registerSetBonuses());
+Hooks.once("i18nInit", () => {
+  registerSetBonuses();
+  registerAdvancementOverlay();
+});
 Hooks.once("setup", () => {
   defenses.wrapApplyDamage(CONFIG.Actor.documentClass);
   mods.registerTooltips();
@@ -203,7 +206,8 @@ Hooks.once("ready", async () => {
   await migratePowerBonuses();
   await migratePowerAdvancements();
   await migrateRarity();
+  await migrateAdvancementChanges();
   game.me5e = Object.assign(game.dnd5e, {
-    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, migrateMechanics: migrateItemMechanics, migrateIcons, chooseAdvancement, powerBudget, mods, importN7: importN7Character, ...primers.api }
+    me5e: { config: ME5E, reload: heat.reload, migrateFlags: migrateWorldFlags, migrateMods: migrateModItems, migrateMechanics: migrateItemMechanics, migrateIcons, chooseAdvancement, syncAdvancementEffects, powerBudget, mods, importN7: importN7Character, ...primers.api }
   });
 });

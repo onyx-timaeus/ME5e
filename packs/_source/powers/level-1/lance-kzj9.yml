@@ -185,12 +185,14 @@ flags:
                 dieType: 4
                 type: lightning
                 addTo: base
+        changes: {}
       - id: improved-damage
         name: Improved Damage
         text: Increase the damage die type to d12.
         mechanics:
           - damage:
               - dieType: 12
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

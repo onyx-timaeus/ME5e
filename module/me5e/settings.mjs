@@ -62,6 +62,9 @@ export function registerSettings() {
   game.settings.register("me5e", "rarityMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });
+  game.settings.register("me5e", "advancementChangesMigration", {
+    scope: "world", config: false, type: Boolean, default: false
+  });
   game.settings.register("me5e", "effectDescriptionMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });

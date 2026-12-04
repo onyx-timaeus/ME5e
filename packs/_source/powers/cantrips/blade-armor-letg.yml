@@ -255,12 +255,17 @@ flags:
               - poisoned
             notes:
               - DC 14 CON or poisoned 1H
+        changes:
+          conditions:
+            - poisoned
+          notes: DC 14 CON or poisoned 1H
       - id: retribution
         name: Retribution
         text: >-
-          When a creature within <me-distance length="5" /> of you hits you with a melee attack while blade armor is
-          active, you may use your reaction to make a melee weapon attack with blade armor against the creature.
+          When a creature within 2 m of you hits you with a melee attack while blade armor is active, you may use your
+          reaction to make a melee weapon attack with blade armor against the creature.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

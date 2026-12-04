@@ -217,6 +217,7 @@ flags:
               - dieCount: 1
                 dieType: 6
                 type: bleed
+        changes: {}
       - id: disorient
         name: Disorient
         text: >-
@@ -229,6 +230,9 @@ flags:
               save: con
             notes:
               - 'Hit: CON save (DC {{ dc }}) or stunned'
+        changes:
+          save: con
+          notes: 'Hit: CON save (DC {{ dc }}) or stunned'
 _stats:
   coreVersion: '13.351'
   systemId: me5e

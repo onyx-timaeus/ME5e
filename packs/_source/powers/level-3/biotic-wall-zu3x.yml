@@ -138,18 +138,21 @@ flags:
       - id: lifting-wall
         name: Lifting Wall
         text: >-
-          If a creature comes within <me-distance length="5" /> of the wall, you can use your reaction to make a pocket
-          of negatively charged space near the creature's location. It must pass a Strength saving throw or become
-          lifted until the end of your next turn.
+          If a creature comes within 2 m of the wall, you can use your reaction to make a pocket of negatively charged
+          space near the creature's location. It must pass a Strength saving throw or become lifted until the end of
+          your next turn.
         mechanics:
           - dc:
               save: str
+        changes:
+          save: str
       - id: shifting-wall
         name: Shifting Wall
         text: >-
-          As a bonus action, you can either move the wall up to <me-distance length="15" /> in any direction, rotate the
-          wall up to 180 degrees, or reshape the wall within the parameters listed above.
+          As a bonus action, you can either move the wall up to 6 m in any direction, rotate the wall up to 180 degrees,
+          or reshape the wall within the parameters listed above.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

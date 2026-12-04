@@ -193,14 +193,16 @@ flags:
     advancements:
       - id: radial
         name: Radial
-        text: You may cast the vortex in a <me-distance length='15' adj />-radius sphere centered on you instead.
+        text: You may cast the vortex in a -radius sphere centered on you instead.
         mechanics: []
+        changes: {}
       - id: damage
         name: Damage
         text: Increase the damage to d12
         mechanics:
           - damage:
               - dieType: 12
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -197,6 +197,7 @@ flags:
         name: Heavy Singularity
         text: Creatures have disadvantage when making the Strength saving throw or Strength (Athletics) check.
         mechanics: []
+        changes: {}
       - id: damage
         name: Damage
         text: >-
@@ -208,6 +209,8 @@ flags:
                 dieType: 8
                 type: necrotic
             primes: necrotic
+        changes:
+          primes: necrotic
 _stats:
   coreVersion: '13.351'
   systemId: me5e

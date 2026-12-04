@@ -152,12 +152,15 @@ flags:
           - resource:
               max:
                 value: 60
+        changes:
+          uses: 30
       - id: counterstrike
         name: Counterstrike
         text: >-
           If you cast Backlash as a reaction against a melee attack, gain an attack of opportunity against the attacking
           creature.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

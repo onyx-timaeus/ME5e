@@ -171,12 +171,14 @@ flags:
               - dieCount: 3
                 dieType: 8
                 type: thunder
+        changes: {}
       - id: plague
         name: Plague
         text: >-
           Three swarms spread from the initial target to as many as three other targets. When you cast this power using
           a power slot of 2nd level or higher, the number of swarms increases by 1 for each power slot above the 1st.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

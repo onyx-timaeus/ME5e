@@ -145,6 +145,7 @@ flags:
           if it has any; its Armor Class, whether it can cast biotic, tech or combat powers, its movement speed, and the
           types it has.
         mechanics: []
+        changes: {}
       - id: trackers-senses
         name: Tracker's Senses
         text: >-
@@ -153,6 +154,7 @@ flags:
           to follow creatures whose footprints are revealed by this, and you are able to identify any known species'
           footprints among them, sentient or not, synthetic or organic.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

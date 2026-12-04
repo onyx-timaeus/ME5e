@@ -155,12 +155,14 @@ flags:
         mechanics:
           - damage:
               dieType: 12
+        changes: {}
       - id: half-blast
         name: Half blast
         text: >-
           When you cast nova, it consumes half of your remaining barrier ticks (rounded up) but deals damage as if you
           had used all of your remaining barrier ticks.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

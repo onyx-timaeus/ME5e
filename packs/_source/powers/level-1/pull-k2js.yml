@@ -193,6 +193,7 @@ flags:
         name: Heavy Pull
         text: You may target a Large or smaller creature or object.
         mechanics: []
+        changes: {}
       - id: grip
         name: Grip
         text: >-
@@ -203,6 +204,7 @@ flags:
               - dieCount: 2
                 dieType: 6
                 type: bludgeoning
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

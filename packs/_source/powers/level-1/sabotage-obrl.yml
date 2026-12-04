@@ -148,6 +148,7 @@ flags:
           After the weapon fires, it vents its heat and the attacking creature becomes primed (fire) until the start of
           its next turn.
         mechanics: []
+        changes: {}
       - id: backfire
         name: Backfire
         text: After the weapon fires, it deals 2d6 thunder damage to the attacking creature.
@@ -156,6 +157,7 @@ flags:
               - dieCount: 2
                 dieType: 6
                 type: thunder
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -152,15 +152,20 @@ flags:
     advancements:
       - id: improved-distance
         name: Improved Distance
-        text: You can jump up to <me-distance length="35" />.
+        text: You can jump up to 14 m.
         mechanics: []
+        changes: {}
       - id: improved-radius
         name: Improved Radius
-        text: Increase the radius of the impact to <me-distance length="10" />.
+        text: Increase the radius of the impact to 4 m.
         mechanics:
           - range:
               aoe:
                 size: 10
+        changes:
+          area:
+            type: sphere
+            size: 4
 _stats:
   coreVersion: '13.351'
   systemId: me5e

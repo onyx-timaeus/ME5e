@@ -154,6 +154,7 @@ flags:
               - dieCount: 1
                 dieType: 4
                 type: thunder
+        changes: {}
       - id: blinding-salvo
         name: Blinding Salvo
         text: >-
@@ -168,6 +169,10 @@ flags:
               save: con
             conditions:
               - blinded
+        changes:
+          save: con
+          conditions:
+            - blinded
 _stats:
   coreVersion: '13.351'
   systemId: me5e

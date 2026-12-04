@@ -155,10 +155,12 @@ flags:
         name: Efficient Punch
         text: On a hit, gain 3 barrier ticks.
         mechanics: []
+        changes: {}
       - id: siphoning-strike
         name: Siphoning Strike
         text: On a hit, instead of gaining barrier ticks, gain 10 shield points.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

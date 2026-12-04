@@ -128,6 +128,7 @@ flags:
           At any point during your jump, you can end your movement and hover in place. At the start of your next turn,
           you float to the ground, taking half your movement for that turn.
         mechanics: []
+        changes: {}
       - id: safe-landing
         name: Safe Landing
         text: >-
@@ -135,6 +136,7 @@ flags:
           standing. Additionally, if you would land within an area that causes a Dexterity saving throw, you have
           advantage on the save.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

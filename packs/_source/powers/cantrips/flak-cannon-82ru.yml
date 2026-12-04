@@ -169,6 +169,7 @@ flags:
               - dieCount: 1
                 dieType: 4
                 type: bleeding
+        changes: {}
       - id: stunner
         name: Stunner
         text: >-
@@ -176,6 +177,7 @@ flags:
           the sphere must instead make a Constitution saving throw. On a failed save, a creature becomes stunned until
           the start of your next turn.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

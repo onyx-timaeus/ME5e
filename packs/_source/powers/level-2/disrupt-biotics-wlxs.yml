@@ -137,12 +137,14 @@ flags:
           If you successfully disrupt the power, you overload the target's biotic implant and it cannot cast biotic
           powers until the end of its turn.
         mechanics: []
+        changes: {}
       - id: psychic-strain
         name: Psychic Strain
         text: >-
           If you successfully disrupt the power, the target takes Xd10 psychic damage, where X is the level of the
           power. Targets take 1d6 psychic damage for disrupted cantrips.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

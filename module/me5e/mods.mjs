@@ -13,7 +13,7 @@
  */
 
 import { setBonusTooltip } from "./armor.mjs";
-import { applyAdvancementDamage } from "./advancements.mjs";
+import { applyAdvancementDamage, primesOf } from "./advancements.mjs";
 
 export const WEAPON_SLOTS = {
   ranged: ["magazine", "body", "ammo", "barrel"],
@@ -488,7 +488,7 @@ export function onPreRollDamage(config, dialog, message) {
   if ( !item || !rolls.length ) return;
   const addProps = new Set();
   for ( const p of ["bypassShields", "bypassBarrier", "detonates"] ) if ( item.system.properties?.has?.(p) ) addProps.add(p);
-  const primes = item.getFlag?.("me5e", "primes");
+  const primes = (item.type === "spell") ? primesOf(item) : item.getFlag?.("me5e", "primes");
   if ( primes && item.system.properties?.has?.("primes") ) addProps.add(`primes:${primes}`);
 
   const notes = [];

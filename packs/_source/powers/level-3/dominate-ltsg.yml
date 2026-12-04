@@ -211,6 +211,7 @@ flags:
         name: Total Control
         text: You take the dominated creature's action. You may use its powers and abilities.
         mechanics: []
+        changes: {}
       - id: damage
         name: Damage
         text: >-
@@ -221,6 +222,7 @@ flags:
               - dieCount: 4
                 dieType: 6
                 type: psychic
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -161,10 +161,12 @@ flags:
           current. Instead of gaining shield points, this current doubles a creature's waking speed for 1d4 rounds.
           Using this advanced tech skill more than once does not stack the speed boost.
         mechanics: []
+        changes: {}
       - id: improved-regen
         name: Improved Regen
         text: On a successful hit, you regain shield points equal to the amount of lightning damage dealt.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -207,12 +207,14 @@ flags:
           of Dark Channel. The affected creature must roll a d4 and subtract the number rolled from the attack roll or
           saving throw.
         mechanics: []
+        changes: {}
       - id: improved-damage
         name: Improved Damage
         text: Increase the damage die type to d10
         mechanics:
           - damage:
               - dieType: 10
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -127,12 +127,15 @@ flags:
           - duration:
               length: 5
               unit: minute
+        changes:
+          duration:
+            value: 5
+            units: minute
       - id: navigate
         name: Navigate
-        text: >-
-          As you fall, you can direct your fall by <me-distance length="5" /> in any direction except up. You may do
-          this once per round.
+        text: As you fall, you can direct your fall by 2 m in any direction except up. You may do this once per round.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -244,6 +244,7 @@ flags:
           As a bonus action, for the duration of the power, you can force a number of creatures equal to twice the power
           level that are within the gravity field to make a Strength saving throw or be restrained until the power ends.
         mechanics: []
+        changes: {}
       - id: warping-field
         name: Warping Field
         text: >-
@@ -254,6 +255,7 @@ flags:
               - dieCount: 1
                 dieType: 6
                 type: necrotic
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

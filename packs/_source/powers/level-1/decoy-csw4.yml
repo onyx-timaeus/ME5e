@@ -137,10 +137,13 @@ flags:
               - dieCount: 3
                 dieType: 6
                 type: thunder
+        changes:
+          save: dex
       - id: improved-decoy
         name: Improved Decoy
         text: Your decoy becomes so life-like that creatures have disadvantage on the Wisdom (Perception) check.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

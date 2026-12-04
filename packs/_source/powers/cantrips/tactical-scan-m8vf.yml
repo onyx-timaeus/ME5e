@@ -128,20 +128,25 @@ flags:
       - id: area-scan
         name: Area Scan
         text: >-
-          Scan a <me-distance length="15" adj/> cube. Each creature within the cube must make the Charisma (Deception)
-          check against your Wisdom (Insight). This feature only affects a single target, but you can choose one
-          creature from the ones that failed the contested check.
+          Scan a 6 m cube. Each creature within the cube must make the Charisma (Deception) check against your Wisdom
+          (Insight). This feature only affects a single target, but you can choose one creature from the ones that
+          failed the contested check.
         mechanics:
           - range:
               aoe:
                 size: 15
                 type: cube
+        changes:
+          area:
+            type: cube
+            size: 6
       - id: telegraphed-attacks
         name: Telegraphed Attacks
         text: >-
           Your HUD alerts you when the creature is about to attack. It has disadvantage on ranged and melee attacks
           against you and you have advantage on any saving throws caused by powers and abilities of the creature.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

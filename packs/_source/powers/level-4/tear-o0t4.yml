@@ -159,12 +159,14 @@ flags:
           A creature with an active barrier that is hit by this power must expend all remaining barrier ticks to reduce
           the damage. The total damage reduction from the remaining barrier ticks is reduced by half.
         mechanics: []
+        changes: {}
       - id: anti-synthetic
         name: Anti-Synthetic
         text: >-
           Non-organic creatures or objects take an extra 40 force damage. This power disintegrates up to a 6m cube of
           synthetic materials.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

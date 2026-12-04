@@ -161,17 +161,25 @@ flags:
     advancements:
       - id: speed
         name: Speed
-        text: You may cast fly as a bonus action. Increase the flying speed to <me-distance length="90" />
+        text: You may cast fly as a bonus action. Increase the flying speed to 36 m
         mechanics:
           - altCasting:
               - length: 1
                 unit: bonus_action
+        changes:
+          activation:
+            type: bonus
+            condition: ''
       - id: extended-cast
         name: Extended Cast
         text: The duration of fly becomes 30 minutes.
         mechanics:
           - duration:
               length: 30
+        changes:
+          duration:
+            value: 30
+            units: ''
 _stats:
   coreVersion: '13.351'
   systemId: me5e

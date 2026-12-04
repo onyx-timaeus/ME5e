@@ -290,12 +290,14 @@ flags:
           - dc:
               proficient: true
               mod: con
+        changes: {}
       - id: lingering-pulse
         name: Lingering Pulse
         text: >-
           Each creature that takes psychic damage from siege pulse has disadvantage on its melee or ranged attack rolls
           until the start of your next turn.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

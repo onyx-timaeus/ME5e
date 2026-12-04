@@ -157,6 +157,7 @@ flags:
           You may target objects being carried. If the creature carrying the object is unwilling, it must succeed on a
           STR saving throw, or the target is object by this power.
         mechanics: []
+        changes: {}
       - id: counterstrike
         name: Counterstrike
         text: >-
@@ -170,6 +171,10 @@ flags:
               - length: 1
                 unit: reaction
                 reaction: which you take when a creature you can see casts a power or makes an attack
+        changes:
+          activation:
+            type: reaction
+            condition: which you take when a creature you can see casts a power or makes an attack
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -188,6 +188,7 @@ flags:
           sized or smaller. You may then also perform an Attack as a Bonus Action after using this power on the same
           target.
         mechanics: []
+        changes: {}
       - id: neutralise
         name: Neutralise
         text: >-
@@ -204,6 +205,8 @@ flags:
               proficient: true
               save: con
               mod: dex
+        changes:
+          save: con
 _stats:
   coreVersion: '13.351'
   systemId: me5e

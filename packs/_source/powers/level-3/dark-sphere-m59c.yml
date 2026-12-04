@@ -220,14 +220,14 @@ flags:
     advancements:
       - id: control
         name: Control
-        text: >-
-          Before the sphere moves, you may change its direction and speed. Its speed becomes <me-distance length="10"
-          />, <me-distance length="15" />, or <me-distance length="20" />.
+        text: Before the sphere moves, you may change its direction and speed. Its speed becomes 4 m, 6 m, or 8 m.
         mechanics: []
+        changes: {}
       - id: amplify
         name: Amplify
-        text: Add 1d8 to the detonation damage for each <me-distance length="10" /> the sphere travels.
+        text: Add 1d8 to the detonation damage for each 4 m the sphere travels.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -216,6 +216,7 @@ flags:
         name: Total Control
         text: You take the hacked synthetic's action. You may use its powers and abilities.
         mechanics: []
+        changes: {}
       - id: power-down
         name: Power Down
         text: >-
@@ -223,6 +224,7 @@ flags:
           Intelligence check contested by the hacked creature's Intelligence check. If you win the contest, the creature
           becomes incapacitated for 1 hour and the power ends.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

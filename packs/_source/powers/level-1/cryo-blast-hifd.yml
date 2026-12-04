@@ -266,6 +266,7 @@ flags:
               - dieCount: 12
                 dieType: 4
                 type: piercing
+        changes: {}
       - id: frigid-air
         name: Frigid Air
         text: >-
@@ -277,6 +278,7 @@ flags:
               - dieCount: 2
                 dieType: 6
                 type: cold
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

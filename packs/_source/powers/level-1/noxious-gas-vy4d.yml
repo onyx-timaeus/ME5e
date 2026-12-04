@@ -192,12 +192,14 @@ flags:
               - dieCount: 13
                 dieType: 6
                 type: fire
+        changes: {}
       - id: gas-visor
         name: Gas Visor
         text: >-
           You found a way to see through the gas using a special program in your HUD. You have vision over all creatures
           inside the gas, unbothered by the cloud. Additionally, creatures cannot hide from you inside the cloud.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

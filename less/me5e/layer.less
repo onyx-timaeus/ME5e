@@ -362,7 +362,7 @@
 /* Power rows: type colour, advancement badge and tags (biotic purple, tech orange, combat red) */
 .dnd5e2 {
   --me5e-type-biotic: #c855f0;
-  --me5e-type-tech: #f08a3c;
+  --me5e-type-tech: var(--me5e-tech, #f8e36b);
   --me5e-type-combat: #e5433d;
 }
 .dnd5e2 li.me5e-power-biotic { --me5e-type: var(--me5e-type-biotic); }
@@ -385,6 +385,7 @@
     letter-spacing: 0.04em; text-transform: uppercase; padding: 0 5px; border-radius: 3px; white-space: nowrap;
   }
   .me5e-tag.type { background: var(--me5e-type); color: #fff; }
+  &.me5e-power-tech .me5e-tag.type, &.me5e-power-tech .me5e-adv-corner { color: #1b1b1b; }
   .me5e-tag.adv { border: 1px solid var(--me5e-type); color: var(--me5e-type); background: transparent; cursor: pointer;
     max-width: 14em; overflow: hidden; text-overflow: ellipsis; i { font-size: 8px; } }
   .me5e-tag.adv.empty { opacity: 0.5; border-style: dashed; }
@@ -400,6 +401,16 @@
   .me5e-adv-damages { display: flex; flex-direction: column; gap: 4px; margin: 0 0 4px; }
   .me5e-adv-damage { display: flex; align-items: center; gap: 4px; .part { min-width: 4em; } input[type="number"] { width: 4em; } select { width: auto; } }
   .me5e-adv-actions { display: flex; gap: 6px; }
+  .me5e-adv-changes { margin: 6px 0 8px; padding: 6px 8px; border-radius: 6px; background: rgba(0, 0, 0, 0.08);
+    h4 { margin: 0 0 6px; font-size: var(--font-size-12); text-transform: uppercase; }
+    .grid { display: grid; grid-template-columns: 9.5em 1fr; gap: 4px 8px; align-items: center; }
+    .grid > label { font-weight: bold; font-size: var(--font-size-12); }
+    .grid > span { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+    .grid input[type="number"] { width: 5em; }
+    .grid input[type="text"] { flex: 1; min-width: 8em; }
+    .grid select { width: auto; }
+    .checks { gap: 2px 10px !important; label.checkbox { flex: none; font-size: var(--font-size-12); } }
+  }
   textarea { width: 100%; }
 }
 

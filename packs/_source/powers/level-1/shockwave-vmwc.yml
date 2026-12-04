@@ -194,19 +194,22 @@ flags:
     advancements:
       - id: controlled-shockwave
         name: Controlled Shockwave
-        text: >-
-          The shockwave travels <me-distance length="40" />. You may change the direction of the line every <me-distance
-          length="10" />.
+        text: The shockwave travels 16 m. You may change the direction of the line every 4 m.
         mechanics:
           - range:
               aoe:
                 size: 40
+        changes:
+          area:
+            type: line
+            size: 16
       - id: improved-damage
         name: Improved Damage
         text: Increase damage die type to d10
         mechanics:
           - damage:
               - dieType: 10
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

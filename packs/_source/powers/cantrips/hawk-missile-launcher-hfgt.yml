@@ -149,6 +149,7 @@ flags:
         mechanics:
           - damage:
               - type: lightning
+        changes: {}
       - id: three-headed-beast
         name: Three-headed beast
         text: >-
@@ -163,6 +164,7 @@ flags:
               - dieCount: 3
           - damage:
               - dieCount: 4
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

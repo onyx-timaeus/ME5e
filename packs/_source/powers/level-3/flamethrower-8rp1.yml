@@ -209,20 +209,26 @@ flags:
       - id: concentrated-burn
         name: Concentrated Burn
         text: >-
-          Increase the damage to d12 and the distance to <me-distance length="30" />, but the area-of-effect is now a
-          <me-distance length="5" adj /> wide line instead of a cone.
+          Increase the damage to d12 and the distance to 12 m, but the area-of-effect is now a 2 m wide line instead of
+          a cone.
         mechanics:
           - dieType: d12
             range:
               aoe:
                 size: 30
                 type: line
+        changes:
+          area:
+            type: line
+            size: 12
+          dieType: 12
       - id: exhaust
         name: Exhaust
         text: >-
-          The flames create a thick smoke in an <me-distance length="20" adj /> cube that must encompass the cone. The
-          area is considered heavily obscured until the end of your next turn.
+          The flames create a thick smoke in an 8 m cube that must encompass the cone. The area is considered heavily
+          obscured until the end of your next turn.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

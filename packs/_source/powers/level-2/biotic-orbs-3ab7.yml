@@ -159,6 +159,7 @@ flags:
         name: Improved Orbs
         text: You may expend 2 orbs to cast a power using your highest available power slot.
         mechanics: []
+        changes: {}
       - id: retribution
         name: Retribution
         text: >-
@@ -166,6 +167,7 @@ flags:
           a ranged power attack on a target you can see within range. You can direct all attacks to hit one creature or
           several.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

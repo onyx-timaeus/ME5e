@@ -131,13 +131,19 @@ flags:
           - resource:
               max:
                 value: 100
+        changes:
+          uses: 100
       - id: large-shield
         name: Large Shield
-        text: The Shield covers a <me-distance length="10" /> wide area.
+        text: The Shield covers a 4 m wide area.
         mechanics:
           - range:
               aoe:
                 size: 10
+        changes:
+          area:
+            type: line
+            size: 4
 _stats:
   coreVersion: '13.351'
   systemId: me5e

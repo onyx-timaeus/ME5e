@@ -142,6 +142,7 @@ flags:
               - dieCount: 1
                 dieType: 6
                 type: force
+        changes: {}
       - id: armored
         name: Armored
         text: The sphere has resistance to bludgeoning, piercing, slashing, and thunder damage, but only has 75 hit points.
@@ -154,6 +155,8 @@ flags:
               max:
                 value: 125
               label: Resistance to bludgeoning, piercing, slashing, and thunder damage
+        changes:
+          uses: 75
 _stats:
   coreVersion: '13.351'
   systemId: me5e

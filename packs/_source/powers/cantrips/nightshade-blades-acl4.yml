@@ -232,12 +232,16 @@ flags:
         mechanics:
           - notes:
               - DC {{ 8 + profBonus }} CON or paralyzed 1 RND
+        changes:
+          notes: DC {{ 8 + profBonus }} CON or paralyzed 1 RND
       - id: powerful-poison
         name: Powerful Poison
         text: The creature has disadvantage on its Constitution saving throw.
         mechanics:
           - notes:
               - DC {{ 8 + profBonus }} CON (disadvantage) or poisoned
+        changes:
+          notes: DC {{ 8 + profBonus }} CON (disadvantage) or poisoned
 _stats:
   coreVersion: '13.351'
   systemId: me5e

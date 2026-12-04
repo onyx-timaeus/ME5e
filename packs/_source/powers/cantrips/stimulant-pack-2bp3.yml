@@ -130,6 +130,8 @@ flags:
         mechanics:
           - range:
               short: 5
+        changes:
+          range: 2
       - id: high-tolerance
         name: High Tolerance
         text: You can use stimulant pack twice per long rest.
@@ -137,6 +139,8 @@ flags:
           - resource:
               max:
                 value: 2
+        changes:
+          uses: 2
 _stats:
   coreVersion: '13.351'
   systemId: me5e

@@ -145,10 +145,12 @@ flags:
         mechanics:
           - damage:
               - dieType: 12
+        changes: {}
       - id: destined-hit
         name: Destined Hit
         text: Gain a +5 bonus to your next melee weapon attack roll
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

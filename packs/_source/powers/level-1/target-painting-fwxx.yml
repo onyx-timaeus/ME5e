@@ -140,6 +140,7 @@ flags:
           Information about the painted targets sync with heavy weapon systems. Any creature that would make a saving
           throw to avoid heavy weapon damage has disadvantage on the saving throw.
         mechanics: []
+        changes: {}
       - id: lasting-scan
         name: Lasting Scan
         text: Becomes a concentration power with a duration of 1 minute.
@@ -148,6 +149,11 @@ flags:
             duration:
               length: 1
               unit: minute
+        changes:
+          duration:
+            value: 1
+            units: minute
+          concentration: true
 _stats:
   coreVersion: '13.351'
   systemId: me5e

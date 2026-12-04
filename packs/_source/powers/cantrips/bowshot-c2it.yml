@@ -157,17 +157,22 @@ flags:
           - notes:
               - {}
               - 2+ hits to single target = CON save or stunned
+        changes:
+          notes: 2+ hits to single target = CON save or stunned
       - id: armor-piercing-arrow
         name: Armor Piercing Arrow
         text: >-
-          Your Bowshot power now has a range of <me-distance length="200" />. Targets hit by more than one arrow lose 1
-          point of AC until the end of their next turn.
+          Your Bowshot power now has a range of 80 m. Targets hit by more than one arrow lose 1 point of AC until the
+          end of their next turn.
         mechanics:
           - range:
               short: 250
             notes:
               - {}
               - 2+ hits to single target = -1 AC
+        changes:
+          range: 100
+          notes: 2+ hits to single target = -1 AC
 _stats:
   coreVersion: '13.351'
   systemId: me5e

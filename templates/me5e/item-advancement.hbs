@@ -22,6 +22,43 @@
             <label>{{ localize "ME5E.Advancement.Text" }}</label>
             <textarea data-adv="text" rows="2" {{#unless ../editable}}disabled{{/unless}}>{{ text }}</textarea>
         </div>
+        {{#with changes}}
+        <div class="me5e-adv-changes">
+            <h4>{{ localize "ME5E.Advancement.Changes" }}</h4>
+            <div class="grid">
+                <label>{{ localize "ME5E.Advancement.Range" }}</label>
+                <span><input type="number" data-chg="range" value="{{ range }}" min="0" step="0.5" placeholder="—" {{#unless ../../editable}}disabled{{/unless}}> m</span>
+                <label>{{ localize "ME5E.Advancement.Area" }}</label>
+                <span><select data-chg="areaType" {{#unless ../../editable}}disabled{{/unless}}>{{#each areaType}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select>
+                    <input type="number" data-chg="areaSize" value="{{ areaSize }}" min="0" step="0.5" placeholder="—" {{#unless ../../editable}}disabled{{/unless}}> m</span>
+                <label>{{ localize "ME5E.Advancement.Shapes" }}</label>
+                <span class="checks">{{#each shapes}}<label class="checkbox"><input type="checkbox" data-chg-shape="{{ value }}" {{#if checked}}checked{{/if}} {{#unless ../../../editable}}disabled{{/unless}}> {{ label }}</label>{{/each}}</span>
+                <label>{{ localize "ME5E.Advancement.Duration" }}</label>
+                <span><input type="number" data-chg="durationValue" value="{{ durationValue }}" min="0" step="1" placeholder="—" {{#unless ../../editable}}disabled{{/unless}}>
+                    <select data-chg="durationUnits" {{#unless ../../editable}}disabled{{/unless}}>{{#each durationUnits}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select></span>
+                <label>{{ localize "ME5E.Advancement.Concentration" }}</label>
+                <span><select data-chg="concentration" {{#unless ../../editable}}disabled{{/unless}}>{{#each concentration}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select></span>
+                <label>{{ localize "ME5E.Advancement.Save" }}</label>
+                <span><select data-chg="save" {{#unless ../../editable}}disabled{{/unless}}>{{#each save}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select></span>
+                <label>{{ localize "ME5E.Advancement.Conditions" }}</label>
+                <span><input type="text" data-chg="conditions" value="{{ conditions }}" placeholder="poisoned, blinded" {{#unless ../../editable}}disabled{{/unless}}></span>
+                <label>{{ localize "ME5E.Advancement.Primes" }}</label>
+                <span><select data-chg="primes" {{#unless ../../editable}}disabled{{/unless}}>{{#each primes}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select></span>
+                <label>{{ localize "ME5E.Advancement.Bypass" }}</label>
+                <span class="checks"><label class="checkbox"><input type="checkbox" data-chg="bypassShields" {{#if bypassShields}}checked{{/if}} {{#unless ../../editable}}disabled{{/unless}}> {{ localize "ME5E.Property.BypassShields" }}</label>
+                    <label class="checkbox"><input type="checkbox" data-chg="bypassBarrier" {{#if bypassBarrier}}checked{{/if}} {{#unless ../../editable}}disabled{{/unless}}> {{ localize "ME5E.Property.BypassBarrier" }}</label></span>
+                <label>{{ localize "ME5E.Advancement.Uses" }}</label>
+                <span><input type="number" data-chg="uses" value="{{ uses }}" min="0" step="1" placeholder="—" {{#unless ../../editable}}disabled{{/unless}}></span>
+                <label>{{ localize "ME5E.Advancement.AltCasting" }}</label>
+                <span><select data-chg="activation" {{#unless ../../editable}}disabled{{/unless}}>{{#each activation}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select>
+                    <input type="text" data-chg="activationCondition" value="{{ activationCondition }}" placeholder="{{ localize 'ME5E.Advancement.Trigger' }}" {{#unless ../../editable}}disabled{{/unless}}></span>
+                <label>{{ localize "ME5E.Advancement.DieSize" }}</label>
+                <span><select data-chg="dieType" {{#unless ../../editable}}disabled{{/unless}}>{{#each dieType}}<option value="{{ value }}" {{#if selected}}selected{{/if}}>{{ label }}</option>{{/each}}</select></span>
+                <label>{{ localize "ME5E.Advancement.Notes" }}</label>
+                <span><input type="text" data-chg="notes" value="{{ notes }}" placeholder="—" {{#unless ../../editable}}disabled{{/unless}}></span>
+            </div>
+        </div>
+        {{/with}}
         <div class="form-group stacked">
             <label>{{ localize "ME5E.Advancement.Damage" }}</label>
             <ol class="unlist me5e-adv-damages">

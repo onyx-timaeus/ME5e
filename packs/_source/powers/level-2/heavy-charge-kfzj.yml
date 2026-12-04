@@ -160,17 +160,20 @@ flags:
       - id: stutter-step
         name: Stutter Step
         text: >-
-          This power's range is decreased to <me-distance length="30" />, but you may cast this power twice as part of
-          the same action, choosing a different target for each cast. Each cast consumes power slots as normal.
+          This power's range is decreased to 12 m, but you may cast this power twice as part of the same action,
+          choosing a different target for each cast. Each cast consumes power slots as normal.
         mechanics:
           - range:
               short: 30
+        changes:
+          range: 12
       - id: heavy-step
         name: Heavy Step
         text: >-
           You can transport Large or smaller creatures and objects as long as the total weight does not exceed four
           times your carrying capacity.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

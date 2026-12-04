@@ -223,15 +223,17 @@ flags:
       - id: brittle-freeze
         name: Brittle Freeze
         text: >-
-          Shields no longer provide advantage on the saving throw. On a successful save, a creature is <me-condition
-          id="primed" sub="cold"/> until the end of your next turn.
+          Shields no longer provide advantage on the saving throw. On a successful save, a creature is  until the end of
+          your next turn.
         mechanics: []
+        changes: {}
       - id: frozen-ground
         name: Frozen Ground
         text: >-
           Cryo beam leaves a patch of ice on the ground that lasts for 1 minute. The ground is considered difficult
           terrain.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

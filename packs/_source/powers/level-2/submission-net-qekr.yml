@@ -223,6 +223,7 @@ flags:
               - dieCount: 2
                 dieType: 6
                 type: lightning
+        changes: {}
       - id: anti-tech
         name: Anti-Tech
         text: If a creature you can see begins to cast a tech power, you can use your reaction to cast submission net.
@@ -231,6 +232,10 @@ flags:
               - length: 1
                 unit: reaction
                 reaction: when a creature you see casts a tech power
+        changes:
+          activation:
+            type: reaction
+            condition: when a creature you see casts a tech power
 _stats:
   coreVersion: '13.351'
   systemId: me5e

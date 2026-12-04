@@ -167,6 +167,7 @@ flags:
               - dieCount: 3
                 dieType: 12
                 type: bleeding
+        changes: {}
       - id: exploding-blades
         name: Exploding blades
         text: >-
@@ -180,6 +181,8 @@ flags:
                 type: thunder
             notes:
               - DC {{ 8 + profBonus }} or stunned
+        changes:
+          notes: DC {{ 8 + profBonus }} or stunned
 _stats:
   coreVersion: '13.351'
   systemId: me5e

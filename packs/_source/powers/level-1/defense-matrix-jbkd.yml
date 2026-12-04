@@ -164,12 +164,14 @@ flags:
           Deploy the matrix as a stationary shield. Up to 2 creatures of medium size can stand behind the shield,
           gaining half-cover. It lasts 1 minute and no longer requires concentration.
         mechanics: []
+        changes: {}
       - id: custom-current
         name: Custom Current
         text: >-
           When you cast defense matrix, choose one damage type. You have resistance to that type while defense matrix is
           active.
         mechanics: []
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

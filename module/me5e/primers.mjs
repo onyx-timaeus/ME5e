@@ -11,6 +11,7 @@
  *  - Lifted counts as primed (force) and Frozen as primed (cold); detonating ends those conditions too.
  *  - The game setting "Primers and Detonators" turns the whole mechanic off (optional rule).
  */
+import { primesOf } from "./advancements.mjs";
 import { ME5E } from "./config.mjs";
 
 const statusId = type => `primed${type.capitalize()}`;
@@ -140,7 +141,7 @@ export async function onApplyDamage(actor, amount, options) {
   const props = item?.system.properties;
   const detonates = damageProps.includes("detonates") || props?.has("detonates");
   const primes = damageProps.find(p => p.startsWith("primes:"))?.split(":")[1]
-    ?? (props?.has("primes") ? item?.getFlag("me5e", "primes") : null);
+    ?? (props?.has("primes") ? ((item?.type === "spell") ? primesOf(item) : item?.getFlag("me5e", "primes")) : null);
   if ( !item && !damageProps.length ) return;
   if ( detonates ) await detonate(actor, { item });
   if ( primes ) await prime(actor, primes, primerLevel(source));

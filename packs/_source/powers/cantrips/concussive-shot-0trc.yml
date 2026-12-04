@@ -203,12 +203,15 @@ flags:
         mechanics:
           - dc:
               save: con
+        changes:
+          save: con
       - id: improved-shot
         name: Improved Shot
         text: Increase the bonus damage of concussive shot to d12.
         mechanics:
           - damage:
               - dieType: 12
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e

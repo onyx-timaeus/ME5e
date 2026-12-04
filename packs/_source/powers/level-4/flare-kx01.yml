@@ -195,6 +195,7 @@ flags:
         name: Improved Blind
         text: Each creature is blinded no matter the result of its saving throw.
         mechanics: []
+        changes: {}
       - id: heat-seeking-flare
         name: Heat seeking flare
         text: >-
@@ -207,6 +208,7 @@ flags:
           - damage:
               - {}
               - dieCount: 12
+        changes: {}
 _stats:
   coreVersion: '13.351'
   systemId: me5e
