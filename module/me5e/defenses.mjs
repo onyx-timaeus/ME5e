@@ -11,8 +11,12 @@
  * — matching ME5e's "resistance … to your hit points" wording.
  */
 
-/** Damage types that skip kinetic shields unless the source says otherwise. */
-export const SHIELD_BYPASS_TYPES = new Set(["bleed", "psychic", "poison"]);
+/**
+ * Damage types that skip kinetic shields unless the source says otherwise. The Player's Manual: shields "do not
+ * protect against extremes of temperature, toxins, or radiation" and stop "fast-moving projectiles"; only poison
+ * (toxins) and ME5e bleed damage are treated as bypassing by default. Everything else needs the bypass property.
+ */
+export const SHIELD_BYPASS_TYPES = new Set(["bleed", "poison"]);
 
 /**
  * Determine whether a damage instance originates from a melee weapon attack.
@@ -87,16 +91,25 @@ export function onPreCalculateDamage(actor, damages, options) {
     }
   }
 
-  // 3. Shields
+  // 3. Shields. Lightning damage is doubled against shields; if it breaks them, the rest is halved again for HP
+  // (Player's Manual, Shields: double, subtract the shield points, halve the remainder).
   let shields = me5e.shields.value;
   if ( (shields > 0) && !melee ) {
     let absorbed = 0;
     for ( const d of parts ) {
       if ( d.properties?.has?.("bypassShields") || SHIELD_BYPASS_TYPES.has(d.type) ) continue;
-      const used = Math.min(d.value, shields);
-      d.value -= used;
-      shields -= used;
-      absorbed += used;
+      if ( d.type === "lightning" ) {
+        const doubled = d.value * 2;
+        const used = Math.min(doubled, shields);
+        d.value = Math.floor((doubled - used) / 2);
+        shields -= used;
+        absorbed += used;
+      } else {
+        const used = Math.min(d.value, shields);
+        d.value -= used;
+        shields -= used;
+        absorbed += used;
+      }
       if ( shields <= 0 ) break;
     }
     if ( absorbed ) {
@@ -165,6 +178,7 @@ export async function onCombatTurnChange(combat, prior, current) {
   const actor = combatant?.actor;
   const shields = actor?.system.me5e?.shields;
   if ( !shields ) return;
+  await expireOneMinute(actor, combat);
   const damaged = actor.getFlag("me5e", "damagedThisRound");
   const regen = actor.statuses.has("shieldRegen") && !damaged && (shields.value < shields.max);
   const updates = { "flags.me5e.damagedThisRound": false };
@@ -175,14 +189,42 @@ export async function onCombatTurnChange(combat, prior, current) {
   }
 }
 
-/** Restore all shields when combat ends ("combat has ended for at least 1 minute"). */
+/**
+ * Barrier and Tech Armor last 1 minute (10 rounds): at the start of the actor's turn 10 rounds after they were raised
+ * (round stored in flags.me5e.barrierRound / techArmorRound), they end.
+ * @param {Actor5e} actor
+ * @param {Combat} combat
+ */
+async function expireOneMinute(actor, combat) {
+  const me5e = actor.system.me5e;
+  const updates = {};
+  for ( const [key, path] of [["barrierRound", "system.me5e.barrier.value"], ["techArmorRound", "system.me5e.techArmor.value"]] ) {
+    const start = actor.getFlag("me5e", key);
+    const value = foundry.utils.getProperty(actor, path);
+    if ( !value || !Number.isFinite(start) || ((combat.round - start) < 10) ) continue;
+    updates[path] = 0;
+    updates[`flags.me5e.${key}`] = null;
+  }
+  if ( foundry.utils.isEmpty(updates) ) return;
+  await actor.update(updates);
+  await ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }),
+    content: `<p>${game.i18n.format("ME5E.Rules.Expired", { name: actor.name })}</p>` });
+  if ( me5e.barrier.value && ("system.me5e.barrier.value" in updates) ) await syncBarrierStatus(actor);
+}
+
+/**
+ * Combat ends: shields restore ("combat has ended for at least 1 minute"); barrier and tech armor (1 minute) end.
+ */
 export async function onDeleteCombat(combat) {
   if ( !game.users.activeGM?.isSelf ) return;
   for ( const combatant of combat.combatants ) {
     const actor = combatant.actor;
-    const shields = actor?.system.me5e?.shields;
-    if ( !shields ) continue;
-    await actor.update({ "system.me5e.shields.value": shields.max, "flags.me5e.damagedThisRound": false });
+    const me5e = actor?.system.me5e;
+    if ( !me5e?.shields ) continue;
+    await actor.update({ "system.me5e.shields.value": me5e.shields.max, "flags.me5e.damagedThisRound": false,
+      "system.me5e.barrier.value": 0, "system.me5e.techArmor.value": 0,
+      "flags.me5e.barrierRound": null, "flags.me5e.techArmorRound": null });
+    await syncBarrierStatus(actor);
   }
 }
 
@@ -259,7 +301,8 @@ export async function activateBarrier(actor) {
   const ticks = barrierTicks(actor);
   await actor.update({
     "system.me5e.barrier.charges.spent": Math.min(Number(actor.system.me5e.barrier.charges.spent) + 1, c.max),
-    "system.me5e.barrier.value": ticks
+    "system.me5e.barrier.value": ticks,
+    "flags.me5e.barrierRound": game.combat?.combatants.some(c => c.actor === actor) ? game.combat.round : null
   });
   await ChatMessage.create({
     speaker: ChatMessage.getSpeaker({ actor }),
@@ -276,16 +319,20 @@ export async function onPostUseActivity(activity) {
   const actor = activity.actor;
   if ( !actor?.system.me5e ) return;
   const id = item.system.identifier;
+  const round = game.combat?.combatants.some(c => c.actor === actor) ? game.combat.round : null;
   if ( (id === "barrier") && !activity.roll?.formula ) {
     const ticks = barrierTicks(actor);
     if ( !ticks ) return;
-    await actor.update({ "system.me5e.barrier.value": ticks });
+    await actor.update({ "system.me5e.barrier.value": ticks, "flags.me5e.barrierRound": round });
     await syncBarrierStatus(actor);
+  } else if ( (id === "tech-armor") && (activity.type === "save") ) {
+    // Overload: the explosion uses up the tech armor.
+    await actor.update({ "system.me5e.techArmor.value": 0, "flags.me5e.techArmorRound": null });
   } else if ( id === "tech-armor" ) {
     const level = actor.classes?.sentinel?.system.levels ?? actor.system.details.level ?? 0;
     const mod = actor.system.attributes.spell?.mod ?? actor.system.abilities.wis.mod;
     const value = (level + mod) * 2;
-    await actor.update({ "system.me5e.techArmor.value": value, "system.me5e.techArmor.max": value });
+    await actor.update({ "system.me5e.techArmor.value": value, "system.me5e.techArmor.max": value, "flags.me5e.techArmorRound": round });
   }
 }
 
@@ -433,6 +480,12 @@ export async function syncBarrierStatus(actor) {
 /** `updateActor`: sync the Barrier status when ticks change (on the client that made the change). */
 export function onUpdateActor(actor, change, options, userId) {
   if ( userId !== game.user.id ) return;
+  // Barrier ends early when you are knocked unconscious (0 hit points).
+  const hp = foundry.utils.getProperty(change, "system.attributes.hp.value");
+  if ( (hp === 0) && (actor.system.me5e?.barrier?.value > 0) ) {
+    actor.update({ "system.me5e.barrier.value": 0, "flags.me5e.barrierRound": null });
+    return;
+  }
   if ( foundry.utils.getProperty(change, "system.me5e.barrier.value") === undefined ) return;
   syncBarrierStatus(actor);
 }

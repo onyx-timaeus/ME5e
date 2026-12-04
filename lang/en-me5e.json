@@ -556,6 +556,13 @@
       "None": "Select at least one hit die.",
       "Flavor": "Hit Dice ({count}): +{total} HP"
     },
+    "Rules": {
+      "HeavyWeapon": "Heavy weapon, Strength below 15",
+      "ArmorNonProficient": "2+ armor pieces without proficiency",
+      "Disadvantage": "{name}: disadvantage ({reasons}).",
+      "NoPowersInArmor": "{name} wears 4 armor pieces without proficiency and cannot cast powers.",
+      "Expired": "{name}: 1 minute is over, barrier / tech armor ends."
+    },
     "Burst": {
       "Bonus": "bonus",
       "NotAvailable": "{name} has no Burst Fire right now (the property is missing, e.g. removed by a mod).",
@@ -725,6 +732,7 @@
       "Raised": "Raises a barrier: {ticks} tick(s). Charges left: {charges}/{max}."
     },
     "Migration": {
+      "DoubleTap": "ME5e: Double Tap attack added to {count} weapons.",
       "Burst": "ME5e: Burst Fire updated on {count} weapons and features.",
       "Flags": "ME5e: repaired engine flags on {count} document(s) from v0.1.x.",
       "Mods": "ME5e: {count} mod(s) converted to slot mods — install them via the item's Mods section.",

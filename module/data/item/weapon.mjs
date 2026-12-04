@@ -228,7 +228,8 @@ export default class WeaponData extends ItemDataModel.mixin(
   get availableAbilities() {
     const melee = CONFIG.DND5E.defaultAbilities.meleeAttack;
     const ranged = CONFIG.DND5E.defaultAbilities.rangedAttack;
-    if ( this.properties.has("fin") || (this.type.value === "natural") ) return new Set([melee, ranged]);
+    // ME5e: Recoil works like Finesse (Strength or Dexterity).
+    if ( this.properties.has("fin") || this.properties.has("recoil") || (this.type.value === "natural") ) return new Set([melee, ranged]);
     if ( !this.attackType ) return null;
     return new Set([this.attackType === "melee" ? melee : ranged]);
   }

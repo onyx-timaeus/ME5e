@@ -16,7 +16,7 @@ import {
   WEAPON_PROF, WEAPON_PROPERTY, WEAPON_TYPE, cleanHTML, effect, id, item, kilograms, link, load, metres,
   resetPack, slug, source, stats, text, uuid, write
 } from "./lib.mjs";
-import { BURST_TYPES, burstActivityData } from "../../module/me5e/burst-fire.mjs";
+import { BURST_TYPES, burstActivityData, doubleTapActivityData } from "../../module/me5e/burst-fire.mjs";
 
 const PACKS = ["classes", "subclasses", "classfeatures", "species", "speciestraits", "powers", "feats",
   "backgrounds", "weapons", "armor", "gear", "mods", "rules"];
@@ -697,6 +697,12 @@ function convertWeapon(w) {
     const burst = burstActivityData(id("activity", `${w.id}-burst`, "save").slice(0, 16));
     burst.damage.parts[0] = { ...burst.damage.parts[0], number: w.damage?.dieCount ?? 1, denomination: w.damage?.dieType ?? 6, types: [DAMAGE_TYPE(w.damage?.type ?? "piercing")] };
     activities[burst._id] = burst;
+  }
+  // Double Tap: a second ranged attack as a bonus action, without a positive ability modifier on damage.
+  if ( attack && ranged && props.has("doubleTap") ) {
+    const tap = doubleTapActivityData(id("activity", `${w.id}-doubletap`, "attack").slice(0, 16));
+    tap.sort = 2;
+    activities[tap._id] = tap;
   }
   if ( heat && !props.has("vented") ) {
     const reload = activity("utility", `${w.id}-reload`, {

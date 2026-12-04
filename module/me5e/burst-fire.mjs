@@ -147,6 +147,27 @@ export function registerBurstFire() {
   });
 }
 
+/** Double Tap needs the weapon's Double Tap property (Single Fire System removes it). */
+export function registerDoubleTap() {
+  const Attack = CONFIG.DND5E.activityTypes?.attack?.documentClass;
+  if ( !Attack || Attack.prototype.__me5eDoubleTap ) return;
+  Attack.prototype.__me5eDoubleTap = true;
+  let proto = Attack.prototype;
+  let original = null;
+  while ( proto && !original ) {
+    original = Object.getOwnPropertyDescriptor(proto, "canUse")?.get;
+    proto = Object.getPrototypeOf(proto);
+  }
+  Object.defineProperty(Attack.prototype, "canUse", {
+    configurable: true,
+    get() {
+      const ok = original ? original.call(this) : true;
+      if ( !ok || !this.flags?.me5e?.doubleTap ) return ok;
+      return !!this.item?.system.properties?.has("doubleTap");
+    }
+  });
+}
+
 /**
  * Before a Burst Fire: refuse when the weapon cannot Burst Fire; freeze the DC (Improved Assault counts the targets now).
  * @param {Activity} activity
@@ -181,4 +202,29 @@ export async function onPostUseActivity(activity) {
 export function burstTooltip(item) {
   const { dc, heat, parts } = burstNumbers(item);
   return game.i18n.format("ME5E.Burst.Tooltip", { dc, parts: parts.join(" + "), heat });
+}
+
+/* Double Tap (weapon property), defined here because the n7 importer (Node) needs it too; rules.mjs drops the
+   positive ability modifier from its damage. */
+/**
+ * Double Tap activity data: a ranged attack as a bonus action that spends 1 heat.
+ * @param {string} id
+ * @returns {object}
+ */
+export function doubleTapActivityData(id) {
+  return {
+    _id: id, type: "attack", name: "Double Tap", sort: 1, img: "",
+    activation: { type: "bonus", value: 1, condition: "after a ranged attack with this weapon", override: false },
+    consumption: { targets: [{ type: "itemUses", target: "", value: "1", scaling: {} }], scaling: { allowed: false, max: "" }, spellSlot: false },
+    description: { chatFlavor: "" },
+    duration: { units: "inst", concentration: false, override: false },
+    effects: [],
+    range: { override: false },
+    target: { prompt: true, override: false, template: { contiguous: false, units: "m" }, affects: { choice: false } },
+    uses: { spent: 0, recovery: [], max: "" },
+    visibility: { level: { min: null, max: null } },
+    attack: { ability: "", bonus: "", critical: { threshold: null }, flat: false, type: { value: "ranged", classification: "weapon" } },
+    damage: { critical: { bonus: "" }, includeBase: true, parts: [] },
+    flags: { me5e: { doubleTap: true } }
+  };
 }

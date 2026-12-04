@@ -13,6 +13,7 @@
  *          system.me5e.set         armor set identifier (set bonuses as Active Effects)
  */
 import { bestArmorClass, computeArmor } from "./armor.mjs";
+import { applyArmorRules, registerArmorMovement } from "./rules.mjs";
 import AttributesFields from "../data/actor/templates/attributes.mjs";
 
 const { BooleanField, NumberField, SchemaField, StringField } = foundry.data.fields;
@@ -213,6 +214,7 @@ export function registerDataModels() {
     let best;
     if ( this.me5e ) {
       const armor = this.me5e.armor = computeArmor(this.parent);
+      applyArmorRules(this);
       best = bestArmorClass(this.parent, armor);
       // Highest of worn armor and natural-armor alternatives, plus conditional bonuses (formula: 10 + @…me5e).
       ac.me5e = best.value - 10 + best.bonus;
@@ -225,6 +227,8 @@ export function registerDataModels() {
       this.parent._preparationWarnings = this.parent._preparationWarnings.filter(w => w.message !== warn);
     }
   };
+
+  registerArmorMovement(AttributesFields);
 
   // Token bars & consumable resources.
   CONFIG.DND5E.consumableResources.push("me5e.barrier.value", "me5e.shields.value", "me5e.techArmor.value");

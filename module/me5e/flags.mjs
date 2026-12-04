@@ -481,3 +481,29 @@ export async function migrateBurstFire() {
     console.error("ME5e | burst fire migration failed", err);
   }
 }
+
+/** Once (v0.9.6): owned weapons with Double Tap get the bonus-action Double Tap attack. */
+export async function migrateDoubleTap() {
+  if ( !game.user.isActiveGM || game.settings.get("me5e", "doubleTapMigration") ) return;
+  try {
+    const { doubleTapActivityData } = await import("./burst-fire.mjs");
+    let count = 0;
+    const fix = async item => {
+      if ( item.type !== "weapon" ) return;
+      const props = item.system._source?.properties ?? [];
+      if ( !props.includes("doubleTap") || (item.system.type?.value === "melee") ) return;
+      if ( item.system.activities?.some(a => a.flags?.me5e?.doubleTap) ) return;
+      if ( !item.system.activities?.some(a => a.type === "attack") ) return;
+      const data = doubleTapActivityData(foundry.utils.randomID());
+      data.sort = 2;
+      await item.update({ [`system.activities.${data._id}`]: data }, { render: false });
+      count++;
+    };
+    for ( const actor of game.actors ) for ( const item of actor.items ) await fix(item);
+    for ( const item of game.items ) await fix(item);
+    await game.settings.set("me5e", "doubleTapMigration", true);
+    if ( count ) ui.notifications.info(game.i18n.format("ME5E.Migration.DoubleTap", { count }));
+  } catch(err) {
+    console.error("ME5e | double tap migration failed", err);
+  }
+}

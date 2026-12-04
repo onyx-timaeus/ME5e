@@ -211,6 +211,69 @@ system:
       flags:
         me5e:
           burstFire: true
+    sumJCh3uHFG23Jr9:
+      _id: sumJCh3uHFG23Jr9
+      type: attack
+      name: Double Tap
+      sort: 2
+      img: ''
+      activation:
+        type: bonus
+        value: 1
+        condition: after a ranged attack with this weapon
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: false
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+      target:
+        prompt: true
+        override: false
+        template:
+          contiguous: false
+          units: m
+        affects:
+          choice: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+      attack:
+        ability: ''
+        bonus: ''
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ranged
+          classification: weapon
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts: []
+      flags:
+        me5e:
+          doubleTap: true
     Gf1IMaAOrhRHszuN:
       _id: Gf1IMaAOrhRHszuN
       type: utility

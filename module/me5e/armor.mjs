@@ -10,7 +10,8 @@ import { modShields } from "./mods.mjs";
  * @returns {object}
  */
 export function computeArmor(actor) {
-  const result = { ac: 0, dex: 0, pieces: 0, light: 0, medium: 0, heavy: 0, strength: 0, capacity: 0, regen: 0 };
+  const result = { ac: 0, dex: 0, pieces: 0, light: 0, medium: 0, heavy: 0, strength: 0, capacity: 0, regen: 0,
+    nonProficient: 0, stealthDisadvantage: false };
   const filled = new Set();
   let generator = null;
   for ( const item of actor.items ) {
@@ -37,6 +38,8 @@ export function computeArmor(actor) {
       if ( slot !== "head" ) {
         result.pieces++;
         result[type]++;
+        // Armor proficiency: pieces the wearer is not proficient with (dnd5e armor proficiency of the type).
+        if ( (item.system.prof?.multiplier ?? 1) < 1 ) result.nonProficient++;
       }
     }
   }
@@ -54,6 +57,8 @@ export function computeArmor(actor) {
   const heavyReq = ME5E.armorStrength.heavy[Math.min(result.heavy, 3)] ?? 0;
   const mediumReq = ME5E.armorStrength.medium[Math.min(result.medium, 3)] ?? 0;
   result.strength = Math.max(heavyReq, mediumReq);
+  // Stealth column: 1+ heavy piece or 3+ medium pieces.
+  result.stealthDisadvantage = (result.heavy >= 1) || (result.medium >= 3);
   return result;
 }
 

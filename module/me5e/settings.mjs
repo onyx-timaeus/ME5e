@@ -59,6 +59,9 @@ export function registerSettings() {
   game.settings.register("me5e", "powerAdvancementMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });
+  game.settings.register("me5e", "doubleTapMigration", {
+    scope: "world", config: false, type: Boolean, default: false
+  });
   game.settings.register("me5e", "burstFireMigration", {
     scope: "world", config: false, type: Boolean, default: false
   });
