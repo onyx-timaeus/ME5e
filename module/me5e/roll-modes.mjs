@@ -89,9 +89,9 @@ function badge(actor, paths, sitKeys) {
   const el = document.createElement("span");
   el.className = `me5e-rollmode ${cls}`;
   el.textContent = label;
-  el.dataset.tooltip = lines.join("<br>");
+  el.dataset.tooltip = [...new Set(lines)].join("<br>");
   el.dataset.tooltipDirection = "UP";
-  el.setAttribute("aria-label", lines.join("; ").replace(/<[^>]+>/g, ""));
+  el.setAttribute("aria-label", [...new Set(lines)].join("; ").replace(/<[^>]+>/g, ""));
   return el;
 }
 
